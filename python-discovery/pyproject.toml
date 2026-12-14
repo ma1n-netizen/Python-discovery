@@ -1,0 +1,21 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "gamezone-python-discovery"
+version = "0.1.0"
+description = "Discover recent Python packages, Hacker News stories, and GitHub Marketplace listings."
+readme = "README.md"
+requires-python = ">=3.11"
+license = { text = "MIT" }
+dependencies = []
+
+[project.scripts]
+python-discovery = "python_discovery.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["python_discovery*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

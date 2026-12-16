@@ -1,6 +1,6 @@
 {
   "analyzer": {
-    "error": "Model omitted or returned invalid analysis for 4 finding(s).",
+    "error": "Model returned invalid JSON: Unterminated string starting at: line 101 column 18 (char 4994)",
     "model": "qwen2.5:0.5b",
     "provider": "ollama",
     "status": "error"
@@ -9,7 +9,7 @@
   "findings": [
     {
       "analysis": {
-        "error": "Model omitted or returned invalid analysis for 4 finding(s).",
+        "error": "Model returned invalid JSON: Unterminated string starting at: line 101 column 18 (char 4994)",
         "status": "error"
       },
       "id": "hackernews:50898411",
@@ -71,7 +71,7 @@
     },
     {
       "analysis": {
-        "error": "Model omitted or returned invalid analysis for 4 finding(s).",
+        "error": "Model returned invalid JSON: Unterminated string starting at: line 101 column 18 (char 4994)",
         "status": "error"
       },
       "id": "hackernews:50907484",
@@ -140,7 +140,7 @@
     },
     {
       "analysis": {
-        "error": "Model omitted or returned invalid analysis for 4 finding(s).",
+        "error": "Model returned invalid JSON: Unterminated string starting at: line 101 column 18 (char 4994)",
         "status": "error"
       },
       "id": "hackernews:50921223",
@@ -206,7 +206,7 @@
     },
     {
       "analysis": {
-        "error": "Model omitted or returned invalid analysis for 4 finding(s).",
+        "error": "Model returned invalid JSON: Unterminated string starting at: line 101 column 18 (char 4994)",
         "status": "error"
       },
       "id": "hackernews:50906378",
@@ -273,7 +273,7 @@
     },
     {
       "analysis": {
-        "error": "Model omitted or returned invalid analysis for 4 finding(s).",
+        "error": "Model returned invalid JSON: Unterminated string starting at: line 101 column 18 (char 4994)",
         "status": "error"
       },
       "id": "hackernews:50910578",
@@ -341,7 +341,7 @@
     },
     {
       "analysis": {
-        "error": "Model omitted or returned invalid analysis for 4 finding(s).",
+        "error": "Model returned invalid JSON: Unterminated string starting at: line 101 column 18 (char 4994)",
         "status": "error"
       },
       "id": "hackernews:50656925",
@@ -412,7 +412,7 @@
     },
     {
       "analysis": {
-        "error": "Model omitted or returned invalid analysis for 4 finding(s).",
+        "error": "Model returned invalid JSON: Unterminated string starting at: line 101 column 18 (char 4994)",
         "status": "error"
       },
       "id": "hackernews:50678367",
@@ -484,7 +484,7 @@
     },
     {
       "analysis": {
-        "error": "Model omitted or returned invalid analysis for 4 finding(s).",
+        "error": "Model returned invalid JSON: Unterminated string starting at: line 101 column 18 (char 4994)",
         "status": "error"
       },
       "id": "hackernews:50867547",
@@ -550,7 +550,7 @@
     },
     {
       "analysis": {
-        "error": "Model omitted or returned invalid analysis for 4 finding(s).",
+        "error": "Model returned invalid JSON: Unterminated string starting at: line 101 column 18 (char 4994)",
         "status": "error"
       },
       "id": "hackernews:50908294",
@@ -615,7 +615,7 @@
     },
     {
       "analysis": {
-        "error": "Model omitted or returned invalid analysis for 4 finding(s).",
+        "error": "Model returned invalid JSON: Unterminated string starting at: line 101 column 18 (char 4994)",
         "status": "error"
       },
       "id": "hackernews:50456803",
@@ -681,7 +681,7 @@
     },
     {
       "analysis": {
-        "error": "Model omitted or returned invalid analysis for 4 finding(s).",
+        "error": "Model returned invalid JSON: Unterminated string starting at: line 101 column 18 (char 4994)",
         "status": "error"
       },
       "id": "hackernews:50646030",
@@ -743,7 +743,7 @@
     },
     {
       "analysis": {
-        "error": "Model omitted or returned invalid analysis for 4 finding(s).",
+        "error": "Model returned invalid JSON: Unterminated string starting at: line 101 column 18 (char 4994)",
         "status": "error"
       },
       "id": "hackernews:50884807",
@@ -815,7 +815,7 @@
     },
     {
       "analysis": {
-        "error": "Model omitted or returned invalid analysis for 4 finding(s).",
+        "error": "Model returned invalid JSON: Unterminated string starting at: line 101 column 18 (char 4994)",
         "status": "error"
       },
       "id": "hackernews:50795839",
@@ -879,7 +879,7 @@
     },
     {
       "analysis": {
-        "error": "Model omitted or returned invalid analysis for 4 finding(s).",
+        "error": "Model returned invalid JSON: Unterminated string starting at: line 101 column 18 (char 4994)",
         "status": "error"
       },
       "id": "hackernews:50903875",
@@ -944,7 +944,7 @@
     },
     {
       "analysis": {
-        "error": "Model omitted or returned invalid analysis for 4 finding(s).",
+        "error": "Model returned invalid JSON: Unterminated string starting at: line 101 column 18 (char 4994)",
         "status": "error"
       },
       "id": "hackernews:50428858",
@@ -1007,7 +1007,7 @@
     },
     {
       "analysis": {
-        "error": "Model omitted or returned invalid analysis for 4 finding(s).",
+        "error": "Model returned invalid JSON: Unterminated string starting at: line 101 column 18 (char 4994)",
         "status": "error"
       },
       "id": "hackernews:50599285",
@@ -1078,7 +1078,7 @@
     },
     {
       "analysis": {
-        "error": "Model omitted or returned invalid analysis for 4 finding(s).",
+        "error": "Model returned invalid JSON: Unterminated string starting at: line 101 column 18 (char 4994)",
         "status": "error"
       },
       "id": "hackernews:50865302",
@@ -1144,7 +1144,7 @@
     },
     {
       "analysis": {
-        "error": "Model omitted or returned invalid analysis for 4 finding(s).",
+        "error": "Model returned invalid JSON: Unterminated string starting at: line 101 column 18 (char 4994)",
         "status": "error"
       },
       "id": "hackernews:50757717",
@@ -1210,7 +1210,7 @@
     },
     {
       "analysis": {
-        "error": "Model omitted or returned invalid analysis for 4 finding(s).",
+        "error": "Model returned invalid JSON: Unterminated string starting at: line 101 column 18 (char 4994)",
         "status": "error"
       },
       "id": "hackernews:50899188",
@@ -1272,7 +1272,7 @@
     },
     {
       "analysis": {
-        "error": "Model omitted or returned invalid analysis for 4 finding(s).",
+        "error": "Model returned invalid JSON: Unterminated string starting at: line 101 column 18 (char 4994)",
         "status": "error"
       },
       "id": "hackernews:50406924",
@@ -1334,7 +1334,7 @@
       "url": "https://neilzone.co.uk/2022/05/tinkering-with-revealjs-a-slick-javascript-based-foss-presentation-framework/"
     }
   ],
-  "generated_at": "2026-12-16T16:15:14.167359+00:00",
+  "generated_at": "2026-12-16T16:20:17.732493+00:00",
   "schema_version": 1,
   "sources": {
     "css_frameworks": {

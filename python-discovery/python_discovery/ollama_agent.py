@@ -35,13 +35,17 @@ ANALYSIS_SCHEMA = {
                 "type": "object",
                 "properties": {
                     "id": {"type": "string"},
-                    "summary": {"type": "string"},
-                    "why_it_matters": {"type": "string"},
+                    "summary": {"type": "string", "maxLength": 100},
+                    "why_it_matters": {"type": "string", "maxLength": 100},
                     "category": {
                         "type": "string",
                         "enum": sorted(ANALYSIS_CATEGORIES),
                     },
-                    "tags": {"type": "array", "items": {"type": "string"}},
+                    "tags": {
+                        "type": "array",
+                        "maxItems": 3,
+                        "items": {"type": "string", "maxLength": 20},
+                    },
                     "relevance_score": {"type": "integer", "minimum": 0, "maximum": 100},
                     "recommendation": {
                         "type": "string",
@@ -94,7 +98,7 @@ class OllamaAgent:
             {
                 "id": finding.id,
                 "title": finding.title[:300],
-                "description": finding.summary[:600],
+                "description": finding.summary[:300],
             }
             for finding in findings
         ]
@@ -111,9 +115,9 @@ class OllamaAgent:
                     "ценность, выбирай категорию из: javascript_framework, "
                     "javascript_library, css_tool, css_framework, "
                     "web_technology или other. Не выдумывай факты; если данных "
-                    "мало, укажи это. Поля summary и why_it_matters должны "
-                    "быть не длиннее 120 символов, tags — максимум 3 коротких "
-                    "тега. Верни ровно один результат на каждый исходный id. "
+                    "мало, укажи это. Отвечай кратко: поля summary и "
+                    "why_it_matters — до 100 символов, tags — до 3 тегов "
+                    "по 20 символов. Верни ровно один результат на каждый id. "
                     "Верни только JSON по заданной схеме."
                 ),
             },
@@ -132,7 +136,7 @@ class OllamaAgent:
                 "messages": messages,
                 "stream": False,
                 "format": ANALYSIS_SCHEMA,
-                "options": {"temperature": 0.1, "num_predict": 4096},
+                "options": {"temperature": 0.1, "num_predict": 2048},
             },
             ensure_ascii=False,
         ).encode("utf-8")

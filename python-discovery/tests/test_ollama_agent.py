@@ -24,7 +24,12 @@ class OllamaResponseTests(unittest.TestCase):
 
         def respond(request, timeout):
             payload = json.loads(request.data)
-            self.assertEqual(payload["options"]["num_predict"], 4096)
+            self.assertEqual(payload["options"]["num_predict"], 2048)
+            schema = payload["format"]["properties"]["analyses"]["items"][
+                "properties"
+            ]
+            self.assertEqual(schema["summary"]["maxLength"], 100)
+            self.assertEqual(schema["tags"]["maxItems"], 3)
             submitted = json.loads(payload["messages"][1]["content"])["findings"]
             self.assertLessEqual(len(submitted), 20)
             analyses = [

@@ -1,6 +1,6 @@
 {
   "analyzer": {
-    "error": "Ollama request failed: timed out",
+    "error": "Model returned invalid JSON: Unterminated string starting at: line 8 column 17836 (char 18376)",
     "model": "qwen2.5:0.5b",
     "provider": "ollama",
     "status": "error"
@@ -9,7 +9,7 @@
   "findings": [
     {
       "analysis": {
-        "error": "Ollama request failed: timed out",
+        "error": "Model returned invalid JSON: Unterminated string starting at: line 8 column 17836 (char 18376)",
         "status": "error"
       },
       "id": "hackernews:50898411",
@@ -71,7 +71,7 @@
     },
     {
       "analysis": {
-        "error": "Ollama request failed: timed out",
+        "error": "Model returned invalid JSON: Unterminated string starting at: line 8 column 17836 (char 18376)",
         "status": "error"
       },
       "id": "hackernews:50907484",
@@ -140,7 +140,7 @@
     },
     {
       "analysis": {
-        "error": "Ollama request failed: timed out",
+        "error": "Model returned invalid JSON: Unterminated string starting at: line 8 column 17836 (char 18376)",
         "status": "error"
       },
       "id": "hackernews:50921223",
@@ -148,7 +148,7 @@
         "author": "quirino",
         "comments": 0,
         "hn_url": "https://news.ycombinator.com/item?id=50921223",
-        "points": 1,
+        "points": 2,
         "topics": [
           "css_tools"
         ]
@@ -168,7 +168,7 @@
               "css",
               "tool"
             ],
-            "value": "A few weeks ago I went down a domain search rabbit hole and bought more domains than I'm interested in renewing. Rather than just listing them for sale, I built a small interactive shop with a demo for each domain.<p>Some are quite simple visualizations. Others are more elaborate challenges. I tried to polish them a good bit. I think it's a pretty neat collection. They're all canonical .com domains for various <em>CS</em>, Math and Physics concepts and artifacts.<p>Some highlights include PerlinNoise.com, <em>Topol</em>ogicalSort.com, PenroseTiling.com and ShannonEntropy.com. There are 11 domains for sale.<p>I recommend playing through &quot;Solved Game&quot; and trying out &quot;Shannon Entropy&quot;.<p>I tried to keep the prices modest. Most of the domains are in the $32–$64 range. The rest are priced at higher powers of two. It's definitely a one-off thing. I won't be making any changes to the catalogue.<p>Purchases and transfers are handled through Porkbun."
+            "value": "A few weeks ago I went down a domain search rabbit hole and bought more domains than I'm interested in renewing. Rather than just listing them for sale, I built a small interactive shop with a demo for each domain.<p>Some are quite simple visualizations. Others are more elaborate challenges. I tried to polish them a good bit. I think it's a pretty neat collection. They're all canonical .com domains for various <em>CS</em>, Math and Physics concepts and artifacts.<p>Some highlights include PerlinNoise.com, <em>Topol</em>ogicalSort.com, PenroseTiling.com and ShannonEntropy.com. There are 11 domains for sale.<p>I recommend playing through &quot;Solved Game&quot; and trying out &quot;Shannon Entropy&quot;.<p>I tried to keep the prices modest. Most of the domains are in the $32–$64 range. The rest are priced at higher powers of two. It's definitely a one-off thing. I won't be making any changes to the catalogue. Ask your agent if they're good deals :P<p>Purchases and transfers are handled through Porkbun."
           },
           "title": {
             "matchLevel": "none",
@@ -192,21 +192,21 @@
         "created_at_i": 1797435547,
         "num_comments": 0,
         "objectID": "50921223",
-        "points": 1,
+        "points": 2,
         "story_id": 50921223,
-        "story_text": "A few weeks ago I went down a domain search rabbit hole and bought more domains than I&#x27;m interested in renewing. Rather than just listing them for sale, I built a small interactive shop with a demo for each domain.<p>Some are quite simple visualizations. Others are more elaborate challenges. I tried to polish them a good bit. I think it&#x27;s a pretty neat collection. They&#x27;re all canonical .com domains for various CS, Math and Physics concepts and artifacts.<p>Some highlights include PerlinNoise.com, TopologicalSort.com, PenroseTiling.com and ShannonEntropy.com. There are 11 domains for sale.<p>I recommend playing through &quot;Solved Game&quot; and trying out &quot;Shannon Entropy&quot;.<p>I tried to keep the prices modest. Most of the domains are in the $32–$64 range. The rest are priced at higher powers of two. It&#x27;s definitely a one-off thing. I won&#x27;t be making any changes to the catalogue.<p>Purchases and transfers are handled through Porkbun.",
+        "story_text": "A few weeks ago I went down a domain search rabbit hole and bought more domains than I&#x27;m interested in renewing. Rather than just listing them for sale, I built a small interactive shop with a demo for each domain.<p>Some are quite simple visualizations. Others are more elaborate challenges. I tried to polish them a good bit. I think it&#x27;s a pretty neat collection. They&#x27;re all canonical .com domains for various CS, Math and Physics concepts and artifacts.<p>Some highlights include PerlinNoise.com, TopologicalSort.com, PenroseTiling.com and ShannonEntropy.com. There are 11 domains for sale.<p>I recommend playing through &quot;Solved Game&quot; and trying out &quot;Shannon Entropy&quot;.<p>I tried to keep the prices modest. Most of the domains are in the $32–$64 range. The rest are priced at higher powers of two. It&#x27;s definitely a one-off thing. I won&#x27;t be making any changes to the catalogue. Ask your agent if they&#x27;re good deals :P<p>Purchases and transfers are handled through Porkbun.",
         "title": "Show HN: Stanfordbunny.com – a little interactive pop-up shop for nerdy domains",
-        "updated_at": "2026-12-16T15:43:12Z",
+        "updated_at": "2026-12-16T15:53:56Z",
         "url": "https://stanfordbunny.com/"
       },
       "source": "hackernews",
-      "summary": "A few weeks ago I went down a domain search rabbit hole and bought more domains than I&#x27;m interested in renewing. Rather than just listing them for sale, I built a small interactive shop with a demo for each domain.<p>Some are quite simple visualizations. Others are more elaborate challenges. I tried to polish them a good bit. I think it&#x27;s a pretty neat collection. They&#x27;re all canonical .com domains for various CS, Math and Physics concepts and artifacts.<p>Some highlights include PerlinNoise.com, TopologicalSort.com, PenroseTiling.com and ShannonEntropy.com. There are 11 domains for sale.<p>I recommend playing through &quot;Solved Game&quot; and trying out &quot;Shannon Entropy&quot;.<p>I tried to keep the prices modest. Most of the domains are in the $32–$64 range. The rest are priced at higher powers of two. It&#x27;s definitely a one-off thing. I won&#x27;t be making any changes to the catalogue.<p>Purchases and transfers are handled through Porkbun.",
+      "summary": "A few weeks ago I went down a domain search rabbit hole and bought more domains than I&#x27;m interested in renewing. Rather than just listing them for sale, I built a small interactive shop with a demo for each domain.<p>Some are quite simple visualizations. Others are more elaborate challenges. I tried to polish them a good bit. I think it&#x27;s a pretty neat collection. They&#x27;re all canonical .com domains for various CS, Math and Physics concepts and artifacts.<p>Some highlights include PerlinNoise.com, TopologicalSort.com, PenroseTiling.com and ShannonEntropy.com. There are 11 domains for sale.<p>I recommend playing through &quot;Solved Game&quot; and trying out &quot;Shannon Entropy&quot;.<p>I tried to keep the prices modest. Most of the domains are in the $32–$64 range. The rest are priced at higher powers of two. It&#x27;s definitely a one-off thing. I won&#x27;t be making any changes to the catalogue. Ask your agent if they&#x27;re good deals :P<p>Purchases and transfers are handled through Porkbun.",
       "title": "Show HN: Stanfordbunny.com – a little interactive pop-up shop for nerdy domains",
       "url": "https://stanfordbunny.com/"
     },
     {
       "analysis": {
-        "error": "Ollama request failed: timed out",
+        "error": "Model returned invalid JSON: Unterminated string starting at: line 8 column 17836 (char 18376)",
         "status": "error"
       },
       "id": "hackernews:50906378",
@@ -273,7 +273,7 @@
     },
     {
       "analysis": {
-        "error": "Ollama request failed: timed out",
+        "error": "Model returned invalid JSON: Unterminated string starting at: line 8 column 17836 (char 18376)",
         "status": "error"
       },
       "id": "hackernews:50910578",
@@ -341,7 +341,7 @@
     },
     {
       "analysis": {
-        "error": "Ollama request failed: timed out",
+        "error": "Model returned invalid JSON: Unterminated string starting at: line 8 column 17836 (char 18376)",
         "status": "error"
       },
       "id": "hackernews:50656925",
@@ -412,7 +412,7 @@
     },
     {
       "analysis": {
-        "error": "Ollama request failed: timed out",
+        "error": "Model returned invalid JSON: Unterminated string starting at: line 8 column 17836 (char 18376)",
         "status": "error"
       },
       "id": "hackernews:50678367",
@@ -484,7 +484,7 @@
     },
     {
       "analysis": {
-        "error": "Ollama request failed: timed out",
+        "error": "Model returned invalid JSON: Unterminated string starting at: line 8 column 17836 (char 18376)",
         "status": "error"
       },
       "id": "hackernews:50867547",
@@ -550,7 +550,7 @@
     },
     {
       "analysis": {
-        "error": "Ollama request failed: timed out",
+        "error": "Model returned invalid JSON: Unterminated string starting at: line 8 column 17836 (char 18376)",
         "status": "error"
       },
       "id": "hackernews:50908294",
@@ -615,7 +615,7 @@
     },
     {
       "analysis": {
-        "error": "Ollama request failed: timed out",
+        "error": "Model returned invalid JSON: Unterminated string starting at: line 8 column 17836 (char 18376)",
         "status": "error"
       },
       "id": "hackernews:50456803",
@@ -681,7 +681,7 @@
     },
     {
       "analysis": {
-        "error": "Ollama request failed: timed out",
+        "error": "Model returned invalid JSON: Unterminated string starting at: line 8 column 17836 (char 18376)",
         "status": "error"
       },
       "id": "hackernews:50646030",
@@ -743,7 +743,7 @@
     },
     {
       "analysis": {
-        "error": "Ollama request failed: timed out",
+        "error": "Model returned invalid JSON: Unterminated string starting at: line 8 column 17836 (char 18376)",
         "status": "error"
       },
       "id": "hackernews:50884807",
@@ -815,7 +815,7 @@
     },
     {
       "analysis": {
-        "error": "Ollama request failed: timed out",
+        "error": "Model returned invalid JSON: Unterminated string starting at: line 8 column 17836 (char 18376)",
         "status": "error"
       },
       "id": "hackernews:50795839",
@@ -879,7 +879,7 @@
     },
     {
       "analysis": {
-        "error": "Ollama request failed: timed out",
+        "error": "Model returned invalid JSON: Unterminated string starting at: line 8 column 17836 (char 18376)",
         "status": "error"
       },
       "id": "hackernews:50903875",
@@ -944,7 +944,7 @@
     },
     {
       "analysis": {
-        "error": "Ollama request failed: timed out",
+        "error": "Model returned invalid JSON: Unterminated string starting at: line 8 column 17836 (char 18376)",
         "status": "error"
       },
       "id": "hackernews:50428858",
@@ -1007,7 +1007,7 @@
     },
     {
       "analysis": {
-        "error": "Ollama request failed: timed out",
+        "error": "Model returned invalid JSON: Unterminated string starting at: line 8 column 17836 (char 18376)",
         "status": "error"
       },
       "id": "hackernews:50599285",
@@ -1078,7 +1078,7 @@
     },
     {
       "analysis": {
-        "error": "Ollama request failed: timed out",
+        "error": "Model returned invalid JSON: Unterminated string starting at: line 8 column 17836 (char 18376)",
         "status": "error"
       },
       "id": "hackernews:50865302",
@@ -1144,7 +1144,7 @@
     },
     {
       "analysis": {
-        "error": "Ollama request failed: timed out",
+        "error": "Model returned invalid JSON: Unterminated string starting at: line 8 column 17836 (char 18376)",
         "status": "error"
       },
       "id": "hackernews:50757717",
@@ -1210,7 +1210,7 @@
     },
     {
       "analysis": {
-        "error": "Ollama request failed: timed out",
+        "error": "Model returned invalid JSON: Unterminated string starting at: line 8 column 17836 (char 18376)",
         "status": "error"
       },
       "id": "hackernews:50899188",
@@ -1272,7 +1272,7 @@
     },
     {
       "analysis": {
-        "error": "Ollama request failed: timed out",
+        "error": "Model returned invalid JSON: Unterminated string starting at: line 8 column 17836 (char 18376)",
         "status": "error"
       },
       "id": "hackernews:50406924",
@@ -1334,7 +1334,7 @@
       "url": "https://neilzone.co.uk/2022/05/tinkering-with-revealjs-a-slick-javascript-based-foss-presentation-framework/"
     }
   ],
-  "generated_at": "2026-12-16T15:49:08.738207+00:00",
+  "generated_at": "2026-12-16T16:12:04.887802+00:00",
   "schema_version": 1,
   "sources": {
     "css_frameworks": {

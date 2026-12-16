@@ -23,6 +23,8 @@ ANALYSIS_CATEGORIES = {
     "other",
 }
 
+ANALYSIS_BATCH_SIZE = 5
+
 
 ANALYSIS_SCHEMA = {
     "type": "object",
@@ -80,8 +82,9 @@ class OllamaAgent:
             return {}
 
         results: dict[str, dict[str, Any]] = {}
-        for finding in findings:
-            results.update(self._analyze_batch([finding]))
+        for start in range(0, len(findings), ANALYSIS_BATCH_SIZE):
+            batch = findings[start : start + ANALYSIS_BATCH_SIZE]
+            results.update(self._analyze_batch(batch))
         return results
 
     def _analyze_batch(

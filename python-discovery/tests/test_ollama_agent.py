@@ -10,7 +10,7 @@ from python_discovery.ollama_agent import OllamaAgent, OllamaError
 
 
 class OllamaResponseTests(unittest.TestCase):
-    def test_analyze_sends_each_finding_in_its_own_request(self) -> None:
+    def test_analyze_sends_findings_in_small_batches(self) -> None:
         findings = [
             Finding(
                 id=f"hackernews:{item_id}",
@@ -19,23 +19,28 @@ class OllamaResponseTests(unittest.TestCase):
                 url=f"https://example.com/{item_id}",
                 summary="A discovery.",
             )
-            for item_id in ("123", "456")
+            for item_id in ("123", "456", "789", "101", "112", "131", "415")
         ]
 
         def respond(request, timeout):
             payload = json.loads(request.data)
             submitted = json.loads(payload["messages"][1]["content"])["findings"]
-            self.assertEqual(len(submitted), 1)
-            analysis = {
-                "id": submitted[0]["id"],
-                "summary": "A JavaScript utility.",
-                "why_it_matters": "It was recently announced.",
-                "category": "javascript_library",
-                "tags": ["utility"],
-                "relevance_score": 83,
-                "recommendation": "изучить",
+            self.assertLessEqual(len(submitted), 5)
+            analyses = [
+                {
+                    "id": finding["id"],
+                    "summary": "A JavaScript utility.",
+                    "why_it_matters": "It was recently announced.",
+                    "category": "javascript_library",
+                    "tags": ["utility"],
+                    "relevance_score": 83,
+                    "recommendation": "изучить",
+                }
+                for finding in submitted
+            ]
+            response = {
+                "message": {"content": json.dumps({"analyses": analyses})}
             }
-            response = {"message": {"content": json.dumps({"analyses": [analysis]})}}
             return io.BytesIO(json.dumps(response).encode())
 
         with patch(
@@ -45,7 +50,7 @@ class OllamaResponseTests(unittest.TestCase):
             results = OllamaAgent().analyze(findings)
 
         self.assertEqual(urlopen.call_count, 2)
-        self.assertEqual(set(results), {"hackernews:123", "hackernews:456"})
+        self.assertEqual(set(results), {finding.id for finding in findings})
 
     def test_analysis_json_is_validated_and_indexed_by_finding_id(self) -> None:
         response = {

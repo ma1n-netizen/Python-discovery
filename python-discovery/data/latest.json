@@ -1,6 +1,6 @@
 {
   "analyzer": {
-    "error": "Model returned invalid JSON: Unterminated string starting at: line 101 column 18 (char 4994)",
+    "error": "Model returned invalid JSON: Expecting value: line 211 column 1 (char 6710)",
     "model": "qwen2.5:0.5b",
     "provider": "ollama",
     "status": "error"
@@ -9,7 +9,7 @@
   "findings": [
     {
       "analysis": {
-        "error": "Model returned invalid JSON: Unterminated string starting at: line 101 column 18 (char 4994)",
+        "error": "Model returned invalid JSON: Expecting value: line 211 column 1 (char 6710)",
         "status": "error"
       },
       "id": "hackernews:50898411",
@@ -71,7 +71,7 @@
     },
     {
       "analysis": {
-        "error": "Model returned invalid JSON: Unterminated string starting at: line 101 column 18 (char 4994)",
+        "error": "Model returned invalid JSON: Expecting value: line 211 column 1 (char 6710)",
         "status": "error"
       },
       "id": "hackernews:50907484",
@@ -79,7 +79,7 @@
         "author": "pstomi",
         "comments": 0,
         "hn_url": "https://news.ycombinator.com/item?id=50907484",
-        "points": 3,
+        "points": 4,
         "topics": [
           "javascript_libraries"
         ]
@@ -126,11 +126,11 @@
         "created_at_i": 1797354356,
         "num_comments": 0,
         "objectID": "50907484",
-        "points": 3,
+        "points": 4,
         "story_id": 50907484,
         "story_text": "Hi HN, I&#x27;m Pascal, the author.<p>Mandelbench computes one Mandelbrot picture seven ways, all from Python in your browser: plain Python, NumPy, JavaScript, C++ compiled to WebAssembly (on one core, on all cores, and tuned with SIMD), and a GPU shader.<p>It runs on Pyodide and Dear ImGui Bundle, a library I wrote and maintain. An AI wrote most of the code, under my direction.<p>If you feel like it, open the &quot;Your turn&quot; tab and try to make it faster with your own code. The page checks that every pixel still matches.<p>For those interested, I wrote a short article about what I discovered along the way:<p><a href=\"https:&#x2F;&#x2F;codeballads.studio&#x2F;how-fast-can-python-and-your-computer-be&#x2F;\" rel=\"nofollow\">https:&#x2F;&#x2F;codeballads.studio&#x2F;how-fast-can-python-and-your-comp...</a><p>And if you have a minute or two, I&#x27;d love to see your results, especially from machines I don&#x27;t have (AMD GPUs, Android phones): the Compare tab lets you share your run. Nothing is sent until you click.",
         "title": "Show HN: Python, NumPy, C++/WASM, SIMD, GPU in one editable browser benchmark",
-        "updated_at": "2026-12-16T09:39:10Z",
+        "updated_at": "2026-12-16T16:45:27Z",
         "url": "https://codeballads.studio/mandelbench/"
       },
       "source": "hackernews",
@@ -140,26 +140,26 @@
     },
     {
       "analysis": {
-        "error": "Model returned invalid JSON: Unterminated string starting at: line 101 column 18 (char 4994)",
+        "error": "Model returned invalid JSON: Expecting value: line 211 column 1 (char 6710)",
         "status": "error"
       },
-      "id": "hackernews:50921223",
+      "id": "hackernews:50922646",
       "metadata": {
-        "author": "quirino",
+        "author": "cerol",
         "comments": 0,
-        "hn_url": "https://news.ycombinator.com/item?id=50921223",
+        "hn_url": "https://news.ycombinator.com/item?id=50922646",
         "points": 2,
         "topics": [
           "css_tools"
         ]
       },
-      "published_at": "2026-12-16T15:39:07Z",
+      "published_at": "2026-12-16T17:21:26Z",
       "raw": {
         "_highlightResult": {
           "author": {
             "matchLevel": "none",
             "matchedWords": [],
-            "value": "quirino"
+            "value": "cerol"
           },
           "story_text": {
             "fullyHighlighted": false,
@@ -168,45 +168,48 @@
               "css",
               "tool"
             ],
-            "value": "A few weeks ago I went down a domain search rabbit hole and bought more domains than I'm interested in renewing. Rather than just listing them for sale, I built a small interactive shop with a demo for each domain.<p>Some are quite simple visualizations. Others are more elaborate challenges. I tried to polish them a good bit. I think it's a pretty neat collection. They're all canonical .com domains for various <em>CS</em>, Math and Physics concepts and artifacts.<p>Some highlights include PerlinNoise.com, <em>Topol</em>ogicalSort.com, PenroseTiling.com and ShannonEntropy.com. There are 11 domains for sale.<p>I recommend playing through &quot;Solved Game&quot; and trying out &quot;Shannon Entropy&quot;.<p>I tried to keep the prices modest. Most of the domains are in the $32–$64 range. The rest are priced at higher powers of two. It's definitely a one-off thing. I won't be making any changes to the catalogue. Ask your agent if they're good deals :P<p>Purchases and transfers are handled through Porkbun."
+            "value": "I've been doing a lot of UI work at PostHog, and I've built this little <em>tool</em> to help me quickly explore and develop creative ideas for designing UIs.<p>Instead of asking agents for edits, you can create &quot;taste rounds&quot;. Let's say you're designing a data table. It will give you a couple of high level designs for it, and you can choose the one you like the most. It will then do another round based on that. If you explain why you didn't like something, it will take into consideration for the next round. If you decide you've gone too far and you want to start from scratch, you can just &quot;zoom out&quot;.<p>It generates each round on demand, and it only stops when you tell it to build it. It renders things with pure HTML/<em>CSS</em>/JS, so don't expect it to follow your brand pixel-perfect. It's pretty good to just iterate on ideas quickly."
           },
           "title": {
             "matchLevel": "none",
             "matchedWords": [],
-            "value": "Show HN: Stanfordbunny.com – a little interactive pop-up shop for nerdy domains"
+            "value": "Show HN: TasteLab, iterative UI design with agents"
           },
           "url": {
             "matchLevel": "none",
             "matchedWords": [],
-            "value": "https://stanfordbunny.com/"
+            "value": "https://github.com/posthog/tastelab"
           }
         },
         "_tags": [
           "story",
-          "author_quirino",
-          "story_50921223",
+          "author_cerol",
+          "story_50922646",
           "show_hn"
         ],
-        "author": "quirino",
-        "created_at": "2026-12-16T15:39:07Z",
-        "created_at_i": 1797435547,
+        "author": "cerol",
+        "children": [
+          50922820
+        ],
+        "created_at": "2026-12-16T17:21:26Z",
+        "created_at_i": 1797441686,
         "num_comments": 0,
-        "objectID": "50921223",
+        "objectID": "50922646",
         "points": 2,
-        "story_id": 50921223,
-        "story_text": "A few weeks ago I went down a domain search rabbit hole and bought more domains than I&#x27;m interested in renewing. Rather than just listing them for sale, I built a small interactive shop with a demo for each domain.<p>Some are quite simple visualizations. Others are more elaborate challenges. I tried to polish them a good bit. I think it&#x27;s a pretty neat collection. They&#x27;re all canonical .com domains for various CS, Math and Physics concepts and artifacts.<p>Some highlights include PerlinNoise.com, TopologicalSort.com, PenroseTiling.com and ShannonEntropy.com. There are 11 domains for sale.<p>I recommend playing through &quot;Solved Game&quot; and trying out &quot;Shannon Entropy&quot;.<p>I tried to keep the prices modest. Most of the domains are in the $32–$64 range. The rest are priced at higher powers of two. It&#x27;s definitely a one-off thing. I won&#x27;t be making any changes to the catalogue. Ask your agent if they&#x27;re good deals :P<p>Purchases and transfers are handled through Porkbun.",
-        "title": "Show HN: Stanfordbunny.com – a little interactive pop-up shop for nerdy domains",
-        "updated_at": "2026-12-16T15:53:56Z",
-        "url": "https://stanfordbunny.com/"
+        "story_id": 50922646,
+        "story_text": "I&#x27;ve been doing a lot of UI work at PostHog, and I&#x27;ve built this little tool to help me quickly explore and develop creative ideas for designing UIs.<p>Instead of asking agents for edits, you can create &quot;taste rounds&quot;. Let&#x27;s say you&#x27;re designing a data table. It will give you a couple of high level designs for it, and you can choose the one you like the most. It will then do another round based on that. If you explain why you didn&#x27;t like something, it will take into consideration for the next round. If you decide you&#x27;ve gone too far and you want to start from scratch, you can just &quot;zoom out&quot;.<p>It generates each round on demand, and it only stops when you tell it to build it. It renders things with pure HTML&#x2F;CSS&#x2F;JS, so don&#x27;t expect it to follow your brand pixel-perfect. It&#x27;s pretty good to just iterate on ideas quickly.",
+        "title": "Show HN: TasteLab, iterative UI design with agents",
+        "updated_at": "2026-12-16T17:34:11Z",
+        "url": "https://github.com/posthog/tastelab"
       },
       "source": "hackernews",
-      "summary": "A few weeks ago I went down a domain search rabbit hole and bought more domains than I&#x27;m interested in renewing. Rather than just listing them for sale, I built a small interactive shop with a demo for each domain.<p>Some are quite simple visualizations. Others are more elaborate challenges. I tried to polish them a good bit. I think it&#x27;s a pretty neat collection. They&#x27;re all canonical .com domains for various CS, Math and Physics concepts and artifacts.<p>Some highlights include PerlinNoise.com, TopologicalSort.com, PenroseTiling.com and ShannonEntropy.com. There are 11 domains for sale.<p>I recommend playing through &quot;Solved Game&quot; and trying out &quot;Shannon Entropy&quot;.<p>I tried to keep the prices modest. Most of the domains are in the $32–$64 range. The rest are priced at higher powers of two. It&#x27;s definitely a one-off thing. I won&#x27;t be making any changes to the catalogue. Ask your agent if they&#x27;re good deals :P<p>Purchases and transfers are handled through Porkbun.",
-      "title": "Show HN: Stanfordbunny.com – a little interactive pop-up shop for nerdy domains",
-      "url": "https://stanfordbunny.com/"
+      "summary": "I&#x27;ve been doing a lot of UI work at PostHog, and I&#x27;ve built this little tool to help me quickly explore and develop creative ideas for designing UIs.<p>Instead of asking agents for edits, you can create &quot;taste rounds&quot;. Let&#x27;s say you&#x27;re designing a data table. It will give you a couple of high level designs for it, and you can choose the one you like the most. It will then do another round based on that. If you explain why you didn&#x27;t like something, it will take into consideration for the next round. If you decide you&#x27;ve gone too far and you want to start from scratch, you can just &quot;zoom out&quot;.<p>It generates each round on demand, and it only stops when you tell it to build it. It renders things with pure HTML&#x2F;CSS&#x2F;JS, so don&#x27;t expect it to follow your brand pixel-perfect. It&#x27;s pretty good to just iterate on ideas quickly.",
+      "title": "Show HN: TasteLab, iterative UI design with agents",
+      "url": "https://github.com/posthog/tastelab"
     },
     {
       "analysis": {
-        "error": "Model returned invalid JSON: Unterminated string starting at: line 101 column 18 (char 4994)",
+        "error": "Model returned invalid JSON: Expecting value: line 211 column 1 (char 6710)",
         "status": "error"
       },
       "id": "hackernews:50906378",
@@ -273,26 +276,26 @@
     },
     {
       "analysis": {
-        "error": "Model returned invalid JSON: Unterminated string starting at: line 101 column 18 (char 4994)",
+        "error": "Model returned invalid JSON: Expecting value: line 211 column 1 (char 6710)",
         "status": "error"
       },
-      "id": "hackernews:50910578",
+      "id": "hackernews:50923452",
       "metadata": {
-        "author": "abedelez",
+        "author": "boscovn",
         "comments": 0,
-        "hn_url": "https://news.ycombinator.com/item?id=50910578",
+        "hn_url": "https://news.ycombinator.com/item?id=50923452",
         "points": 2,
         "topics": [
           "web_technologies"
         ]
       },
-      "published_at": "2026-12-15T20:54:00Z",
+      "published_at": "2026-12-16T18:12:32Z",
       "raw": {
         "_highlightResult": {
           "author": {
             "matchLevel": "none",
             "matchedWords": [],
-            "value": "abedelez"
+            "value": "boscovn"
           },
           "story_text": {
             "fullyHighlighted": false,
@@ -300,48 +303,45 @@
             "matchedWords": [
               "frontend"
             ],
-            "value": "As someone that's been doing web scraping for years, I have an aresenal of tools that I constantly juggle, so I built this benchmark and live tester to make it easy to track what's performing best and test against specific URLs.<p>Open Scraping Benchmark is an open-source project that scrapes 150 sites every day using 20 fully or partially open-source web scraping tools.<p>There's also a live test tool that visitors can use to test 18 of the 20 tools (the other two ship closed-source binaries) across any URL.<p>Each <em>contend</em>er runs in it's own container, using a unique IP per scrape job. Anytime someone submits a URL, it starts all containers in parallel which uses a lot of ram and CPU. So I had to build a queueing system to keep my server from catching on fire.<p>Some interesting findings so far:<p>- Plain Chrome controlled via CDP beats 15 of the 20 tools, only 4 tools have a higher success rate.\n- Non-browser tools such as curl_cffi or wreq are able to successfully scrape 54-58% of the sites in ~2 seconds while browser-based tools need ~15 seconds.<p>I plan to maintain this for a while and keep it free with no signup required, so I'd appreciate feedback."
+            "value": "Mediarr is an alternative to radarr, sonarr and seerr in a single binary.\nIt uses prowlarr for indexing.\nUsing the traditional arr stack became too cumbersome for me, since I have to manage configs for different services that do largely the same and its configuration is handled by clicking UI elements instead of a config file that can be used for recreating the setup and version controlled.\nMine wasn't the first project to attempt this, it heavily borrows (to put it lightly) from <a href=\"https://github.com/maxdorninger/MediaManager\" rel=\"nofollow\">https://github.com/maxdorninger/MediaManager</a> \nThere were, however, some issues I found with it:\n- Setup is so convoluted they actually ship docker compose files and it's tricky to run it on bear metal\n- It has a hard requirement on postgresql while I use sqlite, I find that for its use case nothing else is needed\n- The application itself is a bit on the heavy side on resources, mine aims to be lighter\n- It uses a full blown webapp from the <em>fronted</em> with Svelte, I wanted my setup simple so I went with SSR via topcoat UI components<p>Mine, however was heavily LLM assisted (vibe slopped if you will). I still lack some features such as usenet client integrations (I never used it so I figured I can put it in the back burner for now)\nHappy to hear from the community and open for pointers\nThanks"
           },
           "title": {
             "matchLevel": "none",
             "matchedWords": [],
-            "value": "Show HN: Open Scraping Benchmark – 20 scraping tools vs. 150 real sites, daily"
+            "value": "Show HN: Mediarr, Manage TV shows, movies and requests"
           },
           "url": {
             "matchLevel": "none",
             "matchedWords": [],
-            "value": "https://proxier.com/benchmarks/open-scraping"
+            "value": "https://github.com/boscovn/mediarr"
           }
         },
         "_tags": [
           "story",
-          "author_abedelez",
-          "story_50910578",
+          "author_boscovn",
+          "story_50923452",
           "show_hn"
         ],
-        "author": "abedelez",
-        "children": [
-          50921097
-        ],
-        "created_at": "2026-12-15T20:54:00Z",
-        "created_at_i": 1797368040,
+        "author": "boscovn",
+        "created_at": "2026-12-16T18:12:32Z",
+        "created_at_i": 1797444752,
         "num_comments": 0,
-        "objectID": "50910578",
+        "objectID": "50923452",
         "points": 2,
-        "story_id": 50910578,
-        "story_text": "As someone that&#x27;s been doing web scraping for years, I have an aresenal of tools that I constantly juggle, so I built this benchmark and live tester to make it easy to track what&#x27;s performing best and test against specific URLs.<p>Open Scraping Benchmark is an open-source project that scrapes 150 sites every day using 20 fully or partially open-source web scraping tools.<p>There&#x27;s also a live test tool that visitors can use to test 18 of the 20 tools (the other two ship closed-source binaries) across any URL.<p>Each contender runs in it&#x27;s own container, using a unique IP per scrape job. Anytime someone submits a URL, it starts all containers in parallel which uses a lot of ram and CPU. So I had to build a queueing system to keep my server from catching on fire.<p>Some interesting findings so far:<p>- Plain Chrome controlled via CDP beats 15 of the 20 tools, only 4 tools have a higher success rate.\n- Non-browser tools such as curl_cffi or wreq are able to successfully scrape 54-58% of the sites in ~2 seconds while browser-based tools need ~15 seconds.<p>I plan to maintain this for a while and keep it free with no signup required, so I&#x27;d appreciate feedback.",
-        "title": "Show HN: Open Scraping Benchmark – 20 scraping tools vs. 150 real sites, daily",
-        "updated_at": "2026-12-16T15:32:12Z",
-        "url": "https://proxier.com/benchmarks/open-scraping"
+        "story_id": 50923452,
+        "story_text": "Mediarr is an alternative to radarr, sonarr and seerr in a single binary.\nIt uses prowlarr for indexing.\nUsing the traditional arr stack became too cumbersome for me, since I have to manage configs for different services that do largely the same and its configuration is handled by clicking UI elements instead of a config file that can be used for recreating the setup and version controlled.\nMine wasn&#x27;t the first project to attempt this, it heavily borrows (to put it lightly) from <a href=\"https:&#x2F;&#x2F;github.com&#x2F;maxdorninger&#x2F;MediaManager\" rel=\"nofollow\">https:&#x2F;&#x2F;github.com&#x2F;maxdorninger&#x2F;MediaManager</a> \nThere were, however, some issues I found with it:\n- Setup is so convoluted they actually ship docker compose files and it&#x27;s tricky to run it on bear metal\n- It has a hard requirement on postgresql while I use sqlite, I find that for its use case nothing else is needed\n- The application itself is a bit on the heavy side on resources, mine aims to be lighter\n- It uses a full blown webapp from the fronted with Svelte, I wanted my setup simple so I went with SSR via topcoat UI components<p>Mine, however was heavily LLM assisted (vibe slopped if you will). I still lack some features such as usenet client integrations (I never used it so I figured I can put it in the back burner for now)\nHappy to hear from the community and open for pointers\nThanks",
+        "title": "Show HN: Mediarr, Manage TV shows, movies and requests",
+        "updated_at": "2026-12-16T18:15:43Z",
+        "url": "https://github.com/boscovn/mediarr"
       },
       "source": "hackernews",
-      "summary": "As someone that&#x27;s been doing web scraping for years, I have an aresenal of tools that I constantly juggle, so I built this benchmark and live tester to make it easy to track what&#x27;s performing best and test against specific URLs.<p>Open Scraping Benchmark is an open-source project that scrapes 150 sites every day using 20 fully or partially open-source web scraping tools.<p>There&#x27;s also a live test tool that visitors can use to test 18 of the 20 tools (the other two ship closed-source binaries) across any URL.<p>Each contender runs in it&#x27;s own container, using a unique IP per scrape job. Anytime someone submits a URL, it starts all containers in parallel which uses a lot of ram and CPU. So I had to build a queueing system to keep my server from catching on fire.<p>Some interesting findings so far:<p>- Plain Chrome controlled via CDP beats 15 of the 20 tools, only 4 tools have a higher success rate.\n- Non-browser tools such as curl_cffi or wreq are able to successfully scrape 54-58% of the sites in ~2 seconds while browser-based tools need ~15 seconds.<p>I plan to maintain this for a while and keep it free with no signup required, so I&#x27;d appreciate feedback.",
-      "title": "Show HN: Open Scraping Benchmark – 20 scraping tools vs. 150 real sites, daily",
-      "url": "https://proxier.com/benchmarks/open-scraping"
+      "summary": "Mediarr is an alternative to radarr, sonarr and seerr in a single binary.\nIt uses prowlarr for indexing.\nUsing the traditional arr stack became too cumbersome for me, since I have to manage configs for different services that do largely the same and its configuration is handled by clicking UI elements instead of a config file that can be used for recreating the setup and version controlled.\nMine wasn&#x27;t the first project to attempt this, it heavily borrows (to put it lightly) from <a href=\"https:&#x2F;&#x2F;github.com&#x2F;maxdorninger&#x2F;MediaManager\" rel=\"nofollow\">https:&#x2F;&#x2F;github.com&#x2F;maxdorninger&#x2F;MediaManager</a> \nThere were, however, some issues I found with it:\n- Setup is so convoluted they actually ship docker compose files and it&#x27;s tricky to run it on bear metal\n- It has a hard requirement on postgresql while I use sqlite, I find that for its use case nothing else is needed\n- The application itself is a bit on the heavy side on resources, mine aims to be lighter\n- It uses a full blown webapp from the fronted with Svelte, I wanted my setup simple so I went with SSR via topcoat UI components<p>Mine, however was heavily LLM assisted (vibe slopped if you will). I still lack some features such as usenet client integrations (I never used it so I figured I can put it in the back burner for now)\nHappy to hear from the community and open for pointers\nThanks",
+      "title": "Show HN: Mediarr, Manage TV shows, movies and requests",
+      "url": "https://github.com/boscovn/mediarr"
     },
     {
       "analysis": {
-        "error": "Model returned invalid JSON: Unterminated string starting at: line 101 column 18 (char 4994)",
+        "error": "Model returned invalid JSON: Expecting value: line 211 column 1 (char 6710)",
         "status": "error"
       },
       "id": "hackernews:50656925",
@@ -412,7 +412,7 @@
     },
     {
       "analysis": {
-        "error": "Model returned invalid JSON: Unterminated string starting at: line 101 column 18 (char 4994)",
+        "error": "Model returned invalid JSON: Expecting value: line 211 column 1 (char 6710)",
         "status": "error"
       },
       "id": "hackernews:50678367",
@@ -484,7 +484,71 @@
     },
     {
       "analysis": {
-        "error": "Model returned invalid JSON: Unterminated string starting at: line 101 column 18 (char 4994)",
+        "error": "Model returned invalid JSON: Expecting value: line 211 column 1 (char 6710)",
+        "status": "error"
+      },
+      "id": "hackernews:50922534",
+      "metadata": {
+        "author": "kristianalberty",
+        "comments": 1,
+        "hn_url": "https://news.ycombinator.com/item?id=50922534",
+        "points": 2,
+        "topics": [
+          "css_tools"
+        ]
+      },
+      "published_at": "2026-12-16T17:14:00Z",
+      "raw": {
+        "_highlightResult": {
+          "author": {
+            "matchLevel": "none",
+            "matchedWords": [],
+            "value": "kristianalberty"
+          },
+          "title": {
+            "fullyHighlighted": false,
+            "matchLevel": "partial",
+            "matchedWords": [
+              "tool"
+            ],
+            "value": "Python <em>tools</em> for reproducible data research"
+          },
+          "url": {
+            "fullyHighlighted": false,
+            "matchLevel": "partial",
+            "matchedWords": [
+              "css"
+            ],
+            "value": "https://github.com/kristianalbertyn-svg/ectolink-dataguard-<em>oss</em>/tree/main/examples/research-pipeline"
+          }
+        },
+        "_tags": [
+          "story",
+          "author_kristianalberty",
+          "story_50922534"
+        ],
+        "author": "kristianalberty",
+        "children": [
+          50922535
+        ],
+        "created_at": "2026-12-16T17:14:00Z",
+        "created_at_i": 1797441240,
+        "num_comments": 1,
+        "objectID": "50922534",
+        "points": 2,
+        "story_id": 50922534,
+        "title": "Python tools for reproducible data research",
+        "updated_at": "2026-12-16T21:49:29Z",
+        "url": "https://github.com/kristianalbertyn-svg/ectolink-dataguard-oss/tree/main/examples/research-pipeline"
+      },
+      "source": "hackernews",
+      "summary": "",
+      "title": "Python tools for reproducible data research",
+      "url": "https://github.com/kristianalbertyn-svg/ectolink-dataguard-oss/tree/main/examples/research-pipeline"
+    },
+    {
+      "analysis": {
+        "error": "Model returned invalid JSON: Expecting value: line 211 column 1 (char 6710)",
         "status": "error"
       },
       "id": "hackernews:50867547",
@@ -550,26 +614,26 @@
     },
     {
       "analysis": {
-        "error": "Model returned invalid JSON: Unterminated string starting at: line 101 column 18 (char 4994)",
+        "error": "Model returned invalid JSON: Expecting value: line 211 column 1 (char 6710)",
         "status": "error"
       },
-      "id": "hackernews:50908294",
+      "id": "hackernews:50910578",
       "metadata": {
-        "author": "AnxKhn",
+        "author": "abedelez",
         "comments": 0,
-        "hn_url": "https://news.ycombinator.com/item?id=50908294",
-        "points": 1,
+        "hn_url": "https://news.ycombinator.com/item?id=50910578",
+        "points": 2,
         "topics": [
           "web_technologies"
         ]
       },
-      "published_at": "2026-12-15T18:00:39Z",
+      "published_at": "2026-12-15T20:54:00Z",
       "raw": {
         "_highlightResult": {
           "author": {
             "matchLevel": "none",
             "matchedWords": [],
-            "value": "AnxKhn"
+            "value": "abedelez"
           },
           "story_text": {
             "fullyHighlighted": false,
@@ -577,45 +641,48 @@
             "matchedWords": [
               "frontend"
             ],
-            "value": "It is a better <em>front end</em> for Hacker News with dark mode and live previews.<p>I've been using it for a while. I wanted to bring it to the world.<p>Video: <a href=\"https://cdn.anaskhan.me/debut/gallery/betterhacker-v5.mp4\" rel=\"nofollow\">https://cdn.anaskhan.me/debut/gallery/betterhacker-v5.mp4</a><p>Screenshots: <a href=\"https://github.com/anxkhn/betterhacker#screenshots\" rel=\"nofollow\">https://github.com/anxkhn/betterhacker#screenshots</a><p>GitHub: <a href=\"https://github.com/anxkhn/betterhacker\" rel=\"nofollow\">https://github.com/anxkhn/betterhacker</a>"
+            "value": "As someone that's been doing web scraping for years, I have an aresenal of tools that I constantly juggle, so I built this benchmark and live tester to make it easy to track what's performing best and test against specific URLs.<p>Open Scraping Benchmark is an open-source project that scrapes 150 sites every day using 20 fully or partially open-source web scraping tools.<p>There's also a live test tool that visitors can use to test 18 of the 20 tools (the other two ship closed-source binaries) across any URL.<p>Each <em>contend</em>er runs in it's own container, using a unique IP per scrape job. Anytime someone submits a URL, it starts all containers in parallel which uses a lot of ram and CPU. So I had to build a queueing system to keep my server from catching on fire.<p>Some interesting findings so far:<p>- Plain Chrome controlled via CDP beats 15 of the 20 tools, only 4 tools have a higher success rate.\n- Non-browser tools such as curl_cffi or wreq are able to successfully scrape 54-58% of the sites in ~2 seconds while browser-based tools need ~15 seconds.<p>I plan to maintain this for a while and keep it free with no signup required, so I'd appreciate feedback."
           },
           "title": {
             "matchLevel": "none",
             "matchedWords": [],
-            "value": "Show HN: BetterHacker"
+            "value": "Show HN: Open Scraping Benchmark – 20 scraping tools vs. 150 real sites, daily"
           },
           "url": {
             "matchLevel": "none",
             "matchedWords": [],
-            "value": "https://labs.anaskhan.me/betterhacker/"
+            "value": "https://proxier.com/benchmarks/open-scraping"
           }
         },
         "_tags": [
           "story",
-          "author_AnxKhn",
-          "story_50908294",
+          "author_abedelez",
+          "story_50910578",
           "show_hn"
         ],
-        "author": "AnxKhn",
-        "created_at": "2026-12-15T18:00:39Z",
-        "created_at_i": 1797357639,
+        "author": "abedelez",
+        "children": [
+          50921097
+        ],
+        "created_at": "2026-12-15T20:54:00Z",
+        "created_at_i": 1797368040,
         "num_comments": 0,
-        "objectID": "50908294",
-        "points": 1,
-        "story_id": 50908294,
-        "story_text": "It is a better front end for Hacker News with dark mode and live previews.<p>I&#x27;ve been using it for a while. I wanted to bring it to the world.<p>Video: <a href=\"https:&#x2F;&#x2F;cdn.anaskhan.me&#x2F;debut&#x2F;gallery&#x2F;betterhacker-v5.mp4\" rel=\"nofollow\">https:&#x2F;&#x2F;cdn.anaskhan.me&#x2F;debut&#x2F;gallery&#x2F;betterhacker-v5.mp4</a><p>Screenshots: <a href=\"https:&#x2F;&#x2F;github.com&#x2F;anxkhn&#x2F;betterhacker#screenshots\" rel=\"nofollow\">https:&#x2F;&#x2F;github.com&#x2F;anxkhn&#x2F;betterhacker#screenshots</a><p>GitHub: <a href=\"https:&#x2F;&#x2F;github.com&#x2F;anxkhn&#x2F;betterhacker\" rel=\"nofollow\">https:&#x2F;&#x2F;github.com&#x2F;anxkhn&#x2F;betterhacker</a>",
-        "title": "Show HN: BetterHacker",
-        "updated_at": "2026-12-15T18:04:41Z",
-        "url": "https://labs.anaskhan.me/betterhacker/"
+        "objectID": "50910578",
+        "points": 2,
+        "story_id": 50910578,
+        "story_text": "As someone that&#x27;s been doing web scraping for years, I have an aresenal of tools that I constantly juggle, so I built this benchmark and live tester to make it easy to track what&#x27;s performing best and test against specific URLs.<p>Open Scraping Benchmark is an open-source project that scrapes 150 sites every day using 20 fully or partially open-source web scraping tools.<p>There&#x27;s also a live test tool that visitors can use to test 18 of the 20 tools (the other two ship closed-source binaries) across any URL.<p>Each contender runs in it&#x27;s own container, using a unique IP per scrape job. Anytime someone submits a URL, it starts all containers in parallel which uses a lot of ram and CPU. So I had to build a queueing system to keep my server from catching on fire.<p>Some interesting findings so far:<p>- Plain Chrome controlled via CDP beats 15 of the 20 tools, only 4 tools have a higher success rate.\n- Non-browser tools such as curl_cffi or wreq are able to successfully scrape 54-58% of the sites in ~2 seconds while browser-based tools need ~15 seconds.<p>I plan to maintain this for a while and keep it free with no signup required, so I&#x27;d appreciate feedback.",
+        "title": "Show HN: Open Scraping Benchmark – 20 scraping tools vs. 150 real sites, daily",
+        "updated_at": "2026-12-16T15:32:12Z",
+        "url": "https://proxier.com/benchmarks/open-scraping"
       },
       "source": "hackernews",
-      "summary": "It is a better front end for Hacker News with dark mode and live previews.<p>I&#x27;ve been using it for a while. I wanted to bring it to the world.<p>Video: <a href=\"https:&#x2F;&#x2F;cdn.anaskhan.me&#x2F;debut&#x2F;gallery&#x2F;betterhacker-v5.mp4\" rel=\"nofollow\">https:&#x2F;&#x2F;cdn.anaskhan.me&#x2F;debut&#x2F;gallery&#x2F;betterhacker-v5.mp4</a><p>Screenshots: <a href=\"https:&#x2F;&#x2F;github.com&#x2F;anxkhn&#x2F;betterhacker#screenshots\" rel=\"nofollow\">https:&#x2F;&#x2F;github.com&#x2F;anxkhn&#x2F;betterhacker#screenshots</a><p>GitHub: <a href=\"https:&#x2F;&#x2F;github.com&#x2F;anxkhn&#x2F;betterhacker\" rel=\"nofollow\">https:&#x2F;&#x2F;github.com&#x2F;anxkhn&#x2F;betterhacker</a>",
-      "title": "Show HN: BetterHacker",
-      "url": "https://labs.anaskhan.me/betterhacker/"
+      "summary": "As someone that&#x27;s been doing web scraping for years, I have an aresenal of tools that I constantly juggle, so I built this benchmark and live tester to make it easy to track what&#x27;s performing best and test against specific URLs.<p>Open Scraping Benchmark is an open-source project that scrapes 150 sites every day using 20 fully or partially open-source web scraping tools.<p>There&#x27;s also a live test tool that visitors can use to test 18 of the 20 tools (the other two ship closed-source binaries) across any URL.<p>Each contender runs in it&#x27;s own container, using a unique IP per scrape job. Anytime someone submits a URL, it starts all containers in parallel which uses a lot of ram and CPU. So I had to build a queueing system to keep my server from catching on fire.<p>Some interesting findings so far:<p>- Plain Chrome controlled via CDP beats 15 of the 20 tools, only 4 tools have a higher success rate.\n- Non-browser tools such as curl_cffi or wreq are able to successfully scrape 54-58% of the sites in ~2 seconds while browser-based tools need ~15 seconds.<p>I plan to maintain this for a while and keep it free with no signup required, so I&#x27;d appreciate feedback.",
+      "title": "Show HN: Open Scraping Benchmark – 20 scraping tools vs. 150 real sites, daily",
+      "url": "https://proxier.com/benchmarks/open-scraping"
     },
     {
       "analysis": {
-        "error": "Model returned invalid JSON: Unterminated string starting at: line 101 column 18 (char 4994)",
+        "error": "Model returned invalid JSON: Expecting value: line 211 column 1 (char 6710)",
         "status": "error"
       },
       "id": "hackernews:50456803",
@@ -681,7 +748,7 @@
     },
     {
       "analysis": {
-        "error": "Model returned invalid JSON: Unterminated string starting at: line 101 column 18 (char 4994)",
+        "error": "Model returned invalid JSON: Expecting value: line 211 column 1 (char 6710)",
         "status": "error"
       },
       "id": "hackernews:50646030",
@@ -743,26 +810,26 @@
     },
     {
       "analysis": {
-        "error": "Model returned invalid JSON: Unterminated string starting at: line 101 column 18 (char 4994)",
+        "error": "Model returned invalid JSON: Expecting value: line 211 column 1 (char 6710)",
         "status": "error"
       },
-      "id": "hackernews:50884807",
+      "id": "hackernews:50921223",
       "metadata": {
-        "author": "Crux_xurC",
-        "comments": 1,
-        "hn_url": "https://news.ycombinator.com/item?id=50884807",
+        "author": "quirino",
+        "comments": 0,
+        "hn_url": "https://news.ycombinator.com/item?id=50921223",
         "points": 2,
         "topics": [
           "css_tools"
         ]
       },
-      "published_at": "2026-12-14T03:35:34Z",
+      "published_at": "2026-12-16T15:39:07Z",
       "raw": {
         "_highlightResult": {
           "author": {
             "matchLevel": "none",
             "matchedWords": [],
-            "value": "Crux_xurC"
+            "value": "quirino"
           },
           "story_text": {
             "fullyHighlighted": false,
@@ -771,51 +838,48 @@
               "css",
               "tool"
             ],
-            "value": "mict is a Nix package bundle for using repositories that I developed.\nIt lets you\ntrack large codebases that are too big to read line by line,\nand control outbound connections flexibly,\nand manage workflows across multiple terminals.<p>Before describing the details, I will mention two points.<p>1.Developing with AI.<p>the repositories were designed by myself,and I wrote and ran many of the tests,\nbut I should mention this beforehand, the majority of mict and included repositories were implemented by vibe coding<p>2.about me.<p>I have no experience with professional software development.\nmict is my first project.\nI live in Japan, and English is not my native language.<p>The available features are as follows by installing via mict.\nthose are designed to be available for use independently,but I recommended to use on tezcatl.<p>reasons why I developed it.\n1.To get a development environment equipped with a flexible UI<p>-&gt;tezcatl<p>development environment running in a self-made browser named poca (<a href=\"https://github.com/Crux-xurC/poca\" rel=\"nofollow\">https://github.com/Crux-xurC/poca</a>)\nThe greatest advantage is the ease of adding features,because JS/<em>CSS</em> are loosely coupled to Elixir backends.\nDetails in the reply.<p>2.I could no longer keep up with source code generated by AI.<p>-&gt;xipe_totec<p>This is a <em>tool</em> that enables the following operations.\nfunction calls in a REPL are recorded as calc rows composed of function,arguments,and value.\ncalc-rows can be re-evaluated at any time by using the project's own REPL.\nthe user can track an impact of modification like a spreadsheet,because xipe_totec can use the value from one row as an argument for another row.\nScanning also reveals the callers of each function.It also supports MCP, making it available for use by AI agents as well.\nbut xipe_totec has limits.for example,it is not the sandbox,so REPL execute function as is, using your own permissions.The supported languages are limited.<p>3.Outbound connections could not be observed during testing.<p>-&gt;citlalpol<p>First,a related repository forbidden(<a href=\"https://github.com/Crux-xurC/forbidden\" rel=\"nofollow\">https://github.com/Crux-xurC/forbidden</a>) builds a wall having only one door by using a Linux network namespace.\nTherefore, it can be used exclusively on Linux.and forbidden's object is limited to &quot;outbound connections by normal means&quot;.it is impossible to protect against kernel exploits.\nthe wall isolates the network.next through the door.citlalpol stands there.it determines PASS/REFUSE for each connection based on &quot;access.json&quot;.\nIf the communication goes through the door, then all of connection attempts reaching the door is recorded as one line of JSONL.\nWhen catch-all is enabled,the wall catches the program ignoring proxy configuration,and denies connection having no declaration at access.json.\nzoozve(<a href=\"https://github.com/Crux-xurC/zoozve\" rel=\"nofollow\">https://github.com/Crux-xurC/zoozve</a>) is the gatekeeper standing in front of a local server specified by &quot;to&quot; in access.json.<p>4.Having to open multiple terminal tabs can feel like a hassle.<p>-&gt;witness<p>Before running it, you prepare a file defining the execution steps.\nwitness tui guides you through these steps one by one, switching the terminal focus to the appropriate window for each step. this makes the workflow explicit and sequential.\nThis TUI requires tmux.Details in the reply.<p>I suspect there may be other concerns as well.I have compiled answers to these in a README or FAQ file within each repository.\nand I documented responsibilities in a file named scope.md.\nWhen actually using it,Please confirm your environment such as Linux x86_64, Nix flakes, and available disk space(The total size of mict is approximately 2 GB.),\nand execute the following commands to perform the installation.<p><pre><code>  nix profile add github:Crux-xurC/mict\n  mict check      \n  mict setup      \n  mict start      </code></pre>\nThank you."
+            "value": "A few weeks ago I went down a domain search rabbit hole and bought more domains than I'm interested in renewing. Rather than just listing them for sale, I built a small interactive shop with a demo for each domain.<p>Some are quite simple visualizations. Others are more elaborate challenges. I tried to polish them a good bit. I think it's a pretty neat collection. They're all canonical .com domains for various <em>CS</em>, Math and Physics concepts and artifacts.<p>Some highlights include PerlinNoise.com, <em>Topol</em>ogicalSort.com, PenroseTiling.com and ShannonEntropy.com. There are 11 domains for sale.<p>I recommend playing through &quot;Solved Game&quot; and trying out &quot;Shannon Entropy&quot;.<p>I tried to keep the prices modest. Most of the domains are in the $32–$64 range. The rest are priced at higher powers of two. It's definitely a one-off thing. I won't be making any changes to the catalogue. Ask your agent if they're good deals :P<p>Purchases and transfers are handled through Porkbun."
           },
           "title": {
-            "fullyHighlighted": false,
-            "matchLevel": "partial",
-            "matchedWords": [
-              "tool"
-            ],
-            "value": "Show HN: Mict – A Nix bundle of <em>tools</em> for code tracing and network control"
+            "matchLevel": "none",
+            "matchedWords": [],
+            "value": "Show HN: Stanfordbunny.com – a little interactive pop-up shop for nerdy domains"
           },
           "url": {
             "matchLevel": "none",
             "matchedWords": [],
-            "value": "https://github.com/Crux-xurC/mict"
+            "value": "https://stanfordbunny.com/"
           }
         },
         "_tags": [
           "story",
-          "author_Crux_xurC",
-          "story_50884807",
+          "author_quirino",
+          "story_50921223",
           "show_hn"
         ],
-        "author": "Crux_xurC",
+        "author": "quirino",
         "children": [
-          50884852
+          50921913
         ],
-        "created_at": "2026-12-14T03:35:34Z",
-        "created_at_i": 1797219334,
-        "num_comments": 1,
-        "objectID": "50884807",
+        "created_at": "2026-12-16T15:39:07Z",
+        "created_at_i": 1797435547,
+        "num_comments": 0,
+        "objectID": "50921223",
         "points": 2,
-        "story_id": 50884807,
-        "story_text": "mict is a Nix package bundle for using repositories that I developed.\nIt lets you\ntrack large codebases that are too big to read line by line,\nand control outbound connections flexibly,\nand manage workflows across multiple terminals.<p>Before describing the details, I will mention two points.<p>1.Developing with AI.<p>the repositories were designed by myself,and I wrote and ran many of the tests,\nbut I should mention this beforehand, the majority of mict and included repositories were implemented by vibe coding<p>2.about me.<p>I have no experience with professional software development.\nmict is my first project.\nI live in Japan, and English is not my native language.<p>The available features are as follows by installing via mict.\nthose are designed to be available for use independently,but I recommended to use on tezcatl.<p>reasons why I developed it.\n1.To get a development environment equipped with a flexible UI<p>-&gt;tezcatl<p>development environment running in a self-made browser named poca (<a href=\"https:&#x2F;&#x2F;github.com&#x2F;Crux-xurC&#x2F;poca\" rel=\"nofollow\">https:&#x2F;&#x2F;github.com&#x2F;Crux-xurC&#x2F;poca</a>)\nThe greatest advantage is the ease of adding features,because JS&#x2F;CSS are loosely coupled to Elixir backends.\nDetails in the reply.<p>2.I could no longer keep up with source code generated by AI.<p>-&gt;xipe_totec<p>This is a tool that enables the following operations.\nfunction calls in a REPL are recorded as calc rows composed of function,arguments,and value.\ncalc-rows can be re-evaluated at any time by using the project&#x27;s own REPL.\nthe user can track an impact of modification like a spreadsheet,because xipe_totec can use the value from one row as an argument for another row.\nScanning also reveals the callers of each function.It also supports MCP, making it available for use by AI agents as well.\nbut xipe_totec has limits.for example,it is not the sandbox,so REPL execute function as is, using your own permissions.The supported languages are limited.<p>3.Outbound connections could not be observed during testing.<p>-&gt;citlalpol<p>First,a related repository forbidden(<a href=\"https:&#x2F;&#x2F;github.com&#x2F;Crux-xurC&#x2F;forbidden\" rel=\"nofollow\">https:&#x2F;&#x2F;github.com&#x2F;Crux-xurC&#x2F;forbidden</a>) builds a wall having only one door by using a Linux network namespace.\nTherefore, it can be used exclusively on Linux.and forbidden&#x27;s object is limited to &quot;outbound connections by normal means&quot;.it is impossible to protect against kernel exploits.\nthe wall isolates the network.next through the door.citlalpol stands there.it determines PASS&#x2F;REFUSE for each connection based on &quot;access.json&quot;.\nIf the communication goes through the door, then all of connection attempts reaching the door is recorded as one line of JSONL.\nWhen catch-all is enabled,the wall catches the program ignoring proxy configuration,and denies connection having no declaration at access.json.\nzoozve(<a href=\"https:&#x2F;&#x2F;github.com&#x2F;Crux-xurC&#x2F;zoozve\" rel=\"nofollow\">https:&#x2F;&#x2F;github.com&#x2F;Crux-xurC&#x2F;zoozve</a>) is the gatekeeper standing in front of a local server specified by &quot;to&quot; in access.json.<p>4.Having to open multiple terminal tabs can feel like a hassle.<p>-&gt;witness<p>Before running it, you prepare a file defining the execution steps.\nwitness tui guides you through these steps one by one, switching the terminal focus to the appropriate window for each step. this makes the workflow explicit and sequential.\nThis TUI requires tmux.Details in the reply.<p>I suspect there may be other concerns as well.I have compiled answers to these in a README or FAQ file within each repository.\nand I documented responsibilities in a file named scope.md.\nWhen actually using it,Please confirm your environment such as Linux x86_64, Nix flakes, and available disk space(The total size of mict is approximately 2 GB.),\nand execute the following commands to perform the installation.<p><pre><code>  nix profile add github:Crux-xurC&#x2F;mict\n  mict check      \n  mict setup      \n  mict start      </code></pre>\nThank you.",
-        "title": "Show HN: Mict – A Nix bundle of tools for code tracing and network control",
-        "updated_at": "2026-12-14T03:55:49Z",
-        "url": "https://github.com/Crux-xurC/mict"
+        "story_id": 50921223,
+        "story_text": "A few weeks ago I went down a domain search rabbit hole and bought more domains than I&#x27;m interested in renewing. Rather than just listing them for sale, I built a small interactive shop with a demo for each domain.<p>Some are quite simple visualizations. Others are more elaborate challenges. I tried to polish them a good bit. I think it&#x27;s a pretty neat collection. They&#x27;re all canonical .com domains for various CS, Math and Physics concepts and artifacts.<p>Some highlights include PerlinNoise.com, TopologicalSort.com, PenroseTiling.com and ShannonEntropy.com. There are 11 domains for sale.<p>I recommend playing through &quot;Solved Game&quot; and trying out &quot;Shannon Entropy&quot;.<p>I tried to keep the prices modest. Most of the domains are in the $32–$64 range. The rest are priced at higher powers of two. It&#x27;s definitely a one-off thing. I won&#x27;t be making any changes to the catalogue. Ask your agent if they&#x27;re good deals :P<p>Purchases and transfers are handled through Porkbun.",
+        "title": "Show HN: Stanfordbunny.com – a little interactive pop-up shop for nerdy domains",
+        "updated_at": "2026-12-16T16:30:58Z",
+        "url": "https://stanfordbunny.com/"
       },
       "source": "hackernews",
-      "summary": "mict is a Nix package bundle for using repositories that I developed.\nIt lets you\ntrack large codebases that are too big to read line by line,\nand control outbound connections flexibly,\nand manage workflows across multiple terminals.<p>Before describing the details, I will mention two points.<p>1.Developing with AI.<p>the repositories were designed by myself,and I wrote and ran many of the tests,\nbut I should mention this beforehand, the majority of mict and included repositories were implemented by vibe coding<p>2.about me.<p>I have no experience with professional software development.\nmict is my first project.\nI live in Japan, and English is not my native language.<p>The available features are as follows by installing via mict.\nthose are designed to be available for use independently,but I recommended to use on tezcatl.<p>reasons why I developed it.\n1.To get a development environment equipped with a flexible UI<p>-&gt;tezcatl<p>development environment running in a self-made browser named poca (<a href=\"https:&#x2F;&#x2F;github.com&#x2F;Crux-xurC&#x2F;poca\" rel=\"nofollow\">https:&#x2F;&#x2F;github.com&#x2F;Crux-xurC&#x2F;poca</a>)\nThe greatest advantage is the ease of adding features,because JS&#x2F;CSS are loosely coupled to Elixir backends.\nDetails in the reply.<p>2.I could no longer keep up with source code generated by AI.<p>-&gt;xipe_totec<p>This is a tool that enables the following operations.\nfunction calls in a REPL are recorded as calc rows composed of function,arguments,and value.\ncalc-rows can be re-evaluated at any time by using the project&#x27;s own REPL.\nthe user can track an impact of modification like a spreadsheet,because xipe_totec can use the value from one row as an argument for another row.\nScanning also reveals the callers of each function.It also supports MCP, making it available for use by AI agents as well.\nbut xipe_totec has limits.for example,it is not the sandbox,so REPL execute function as is, using your own permissions.The supported languages are limited.<p>3.Outbound connections could not be observed during testing.<p>-&gt;citlalpol<p>First,a related repository forbidden(<a href=\"https:&#x2F;&#x2F;github.com&#x2F;Crux-xurC&#x2F;forbidden\" rel=\"nofollow\">https:&#x2F;&#x2F;github.com&#x2F;Crux-xurC&#x2F;forbidden</a>) builds a wall having only one door by using a Linux network namespace.\nTherefore, it can be used exclusively on Linux.and forbidden&#x27;s object is limited to &quot;outbound connections by normal means&quot;.it is impossible to protect against kernel exploits.\nthe wall isolates the network.next through the door.citlalpol stands there.it determines PASS&#x2F;REFUSE for each connection based on &quot;access.json&quot;.\nIf the communication goes through the door, then all of connection attempts reaching the door is recorded as one line of JSONL.\nWhen catch-all is enabled,the wall catches the program ignoring proxy configuration,and denies connection having no declaration at access.json.\nzoozve(<a href=\"https:&#x2F;&#x2F;github.com&#x2F;Crux-xurC&#x2F;zoozve\" rel=\"nofollow\">https:&#x2F;&#x2F;github.com&#x2F;Crux-xurC&#x2F;zoozve</a>) is the gatekeeper standing in front of a local server specified by &quot;to&quot; in access.json.<p>4.Having to open multiple terminal tabs can feel like a hassle.<p>-&gt;witness<p>Before running it, you prepare a file defining the execution steps.\nwitness tui guides you through these steps one by one, switching the terminal focus to the appropriate window for each step. this makes the workflow explicit and sequential.\nThis TUI requires tmux.Details in the reply.<p>I suspect there may be other concerns as well.I have compiled answers to these in a README or FAQ file within each repository.\nand I documented responsibilities in a file named scope.md.\nWhen actually using it,Please confirm your environment such as Linux x86_64, Nix flakes, and available disk space(The total size of mict is approximately 2 GB.),\nand execute the following commands to perform the installation.<p><pre><code>  nix profile add github:Crux-xurC&#x2F;mict\n  mict check      \n  mict setup      \n  mict start      </code></pre>\nThank you.",
-      "title": "Show HN: Mict – A Nix bundle of tools for code tracing and network control",
-      "url": "https://github.com/Crux-xurC/mict"
+      "summary": "A few weeks ago I went down a domain search rabbit hole and bought more domains than I&#x27;m interested in renewing. Rather than just listing them for sale, I built a small interactive shop with a demo for each domain.<p>Some are quite simple visualizations. Others are more elaborate challenges. I tried to polish them a good bit. I think it&#x27;s a pretty neat collection. They&#x27;re all canonical .com domains for various CS, Math and Physics concepts and artifacts.<p>Some highlights include PerlinNoise.com, TopologicalSort.com, PenroseTiling.com and ShannonEntropy.com. There are 11 domains for sale.<p>I recommend playing through &quot;Solved Game&quot; and trying out &quot;Shannon Entropy&quot;.<p>I tried to keep the prices modest. Most of the domains are in the $32–$64 range. The rest are priced at higher powers of two. It&#x27;s definitely a one-off thing. I won&#x27;t be making any changes to the catalogue. Ask your agent if they&#x27;re good deals :P<p>Purchases and transfers are handled through Porkbun.",
+      "title": "Show HN: Stanfordbunny.com – a little interactive pop-up shop for nerdy domains",
+      "url": "https://stanfordbunny.com/"
     },
     {
       "analysis": {
-        "error": "Model returned invalid JSON: Unterminated string starting at: line 101 column 18 (char 4994)",
+        "error": "Model returned invalid JSON: Expecting value: line 211 column 1 (char 6710)",
         "status": "error"
       },
       "id": "hackernews:50795839",
@@ -879,26 +943,26 @@
     },
     {
       "analysis": {
-        "error": "Model returned invalid JSON: Unterminated string starting at: line 101 column 18 (char 4994)",
+        "error": "Model returned invalid JSON: Expecting value: line 211 column 1 (char 6710)",
         "status": "error"
       },
-      "id": "hackernews:50903875",
+      "id": "hackernews:50908294",
       "metadata": {
-        "author": "oblo_mov",
+        "author": "AnxKhn",
         "comments": 0,
-        "hn_url": "https://news.ycombinator.com/item?id=50903875",
-        "points": 2,
+        "hn_url": "https://news.ycombinator.com/item?id=50908294",
+        "points": 1,
         "topics": [
           "web_technologies"
         ]
       },
-      "published_at": "2026-12-15T12:17:12Z",
+      "published_at": "2026-12-15T18:00:39Z",
       "raw": {
         "_highlightResult": {
           "author": {
             "matchLevel": "none",
             "matchedWords": [],
-            "value": "oblo_mov"
+            "value": "AnxKhn"
           },
           "story_text": {
             "fullyHighlighted": false,
@@ -906,45 +970,45 @@
             "matchedWords": [
               "frontend"
             ],
-            "value": "Hey HN:<p>I have built Dark Agents, by-weekly logic deduction puzzles think Mimesweeper/Murdoko/Murdle/Clues by Sam set in an misaligned AI agent context.<p>It's got zero-guess &amp; no answer-leaking, mathematically verified solution, static <em>frontend</em>, no accounts, no cookies, no tracking scripts, local progress only.<p>I have found playing these rather entertaining. Would appreciate your thoughts and feedback.<p>Thank you!"
+            "value": "It is a better <em>front end</em> for Hacker News with dark mode and live previews.<p>I've been using it for a while. I wanted to bring it to the world.<p>Video: <a href=\"https://cdn.anaskhan.me/debut/gallery/betterhacker-v5.mp4\" rel=\"nofollow\">https://cdn.anaskhan.me/debut/gallery/betterhacker-v5.mp4</a><p>Screenshots: <a href=\"https://github.com/anxkhn/betterhacker#screenshots\" rel=\"nofollow\">https://github.com/anxkhn/betterhacker#screenshots</a><p>GitHub: <a href=\"https://github.com/anxkhn/betterhacker\" rel=\"nofollow\">https://github.com/anxkhn/betterhacker</a>"
           },
           "title": {
             "matchLevel": "none",
             "matchedWords": [],
-            "value": "Show HN: Dark Agents – Logic deduction puzzles"
+            "value": "Show HN: BetterHacker"
           },
           "url": {
             "matchLevel": "none",
             "matchedWords": [],
-            "value": "https://playdarkagents.com/"
+            "value": "https://labs.anaskhan.me/betterhacker/"
           }
         },
         "_tags": [
           "story",
-          "author_oblo_mov",
-          "story_50903875",
+          "author_AnxKhn",
+          "story_50908294",
           "show_hn"
         ],
-        "author": "oblo_mov",
-        "created_at": "2026-12-15T12:17:12Z",
-        "created_at_i": 1797337032,
+        "author": "AnxKhn",
+        "created_at": "2026-12-15T18:00:39Z",
+        "created_at_i": 1797357639,
         "num_comments": 0,
-        "objectID": "50903875",
-        "points": 2,
-        "story_id": 50903875,
-        "story_text": "Hey HN:<p>I have built Dark Agents, by-weekly logic deduction puzzles think Mimesweeper&#x2F;Murdoko&#x2F;Murdle&#x2F;Clues by Sam set in an misaligned AI agent context.<p>It&#x27;s got zero-guess &amp; no answer-leaking, mathematically verified solution, static frontend, no accounts, no cookies, no tracking scripts, local progress only.<p>I have found playing these rather entertaining. Would appreciate your thoughts and feedback.<p>Thank you!",
-        "title": "Show HN: Dark Agents – Logic deduction puzzles",
-        "updated_at": "2026-12-15T12:21:08Z",
-        "url": "https://playdarkagents.com/"
+        "objectID": "50908294",
+        "points": 1,
+        "story_id": 50908294,
+        "story_text": "It is a better front end for Hacker News with dark mode and live previews.<p>I&#x27;ve been using it for a while. I wanted to bring it to the world.<p>Video: <a href=\"https:&#x2F;&#x2F;cdn.anaskhan.me&#x2F;debut&#x2F;gallery&#x2F;betterhacker-v5.mp4\" rel=\"nofollow\">https:&#x2F;&#x2F;cdn.anaskhan.me&#x2F;debut&#x2F;gallery&#x2F;betterhacker-v5.mp4</a><p>Screenshots: <a href=\"https:&#x2F;&#x2F;github.com&#x2F;anxkhn&#x2F;betterhacker#screenshots\" rel=\"nofollow\">https:&#x2F;&#x2F;github.com&#x2F;anxkhn&#x2F;betterhacker#screenshots</a><p>GitHub: <a href=\"https:&#x2F;&#x2F;github.com&#x2F;anxkhn&#x2F;betterhacker\" rel=\"nofollow\">https:&#x2F;&#x2F;github.com&#x2F;anxkhn&#x2F;betterhacker</a>",
+        "title": "Show HN: BetterHacker",
+        "updated_at": "2026-12-15T18:04:41Z",
+        "url": "https://labs.anaskhan.me/betterhacker/"
       },
       "source": "hackernews",
-      "summary": "Hey HN:<p>I have built Dark Agents, by-weekly logic deduction puzzles think Mimesweeper&#x2F;Murdoko&#x2F;Murdle&#x2F;Clues by Sam set in an misaligned AI agent context.<p>It&#x27;s got zero-guess &amp; no answer-leaking, mathematically verified solution, static frontend, no accounts, no cookies, no tracking scripts, local progress only.<p>I have found playing these rather entertaining. Would appreciate your thoughts and feedback.<p>Thank you!",
-      "title": "Show HN: Dark Agents – Logic deduction puzzles",
-      "url": "https://playdarkagents.com/"
+      "summary": "It is a better front end for Hacker News with dark mode and live previews.<p>I&#x27;ve been using it for a while. I wanted to bring it to the world.<p>Video: <a href=\"https:&#x2F;&#x2F;cdn.anaskhan.me&#x2F;debut&#x2F;gallery&#x2F;betterhacker-v5.mp4\" rel=\"nofollow\">https:&#x2F;&#x2F;cdn.anaskhan.me&#x2F;debut&#x2F;gallery&#x2F;betterhacker-v5.mp4</a><p>Screenshots: <a href=\"https:&#x2F;&#x2F;github.com&#x2F;anxkhn&#x2F;betterhacker#screenshots\" rel=\"nofollow\">https:&#x2F;&#x2F;github.com&#x2F;anxkhn&#x2F;betterhacker#screenshots</a><p>GitHub: <a href=\"https:&#x2F;&#x2F;github.com&#x2F;anxkhn&#x2F;betterhacker\" rel=\"nofollow\">https:&#x2F;&#x2F;github.com&#x2F;anxkhn&#x2F;betterhacker</a>",
+      "title": "Show HN: BetterHacker",
+      "url": "https://labs.anaskhan.me/betterhacker/"
     },
     {
       "analysis": {
-        "error": "Model returned invalid JSON: Unterminated string starting at: line 101 column 18 (char 4994)",
+        "error": "Model returned invalid JSON: Expecting value: line 211 column 1 (char 6710)",
         "status": "error"
       },
       "id": "hackernews:50428858",
@@ -1007,7 +1071,7 @@
     },
     {
       "analysis": {
-        "error": "Model returned invalid JSON: Unterminated string starting at: line 101 column 18 (char 4994)",
+        "error": "Model returned invalid JSON: Expecting value: line 211 column 1 (char 6710)",
         "status": "error"
       },
       "id": "hackernews:50599285",
@@ -1078,201 +1142,164 @@
     },
     {
       "analysis": {
-        "error": "Model returned invalid JSON: Unterminated string starting at: line 101 column 18 (char 4994)",
+        "error": "Model returned invalid JSON: Expecting value: line 211 column 1 (char 6710)",
         "status": "error"
       },
-      "id": "hackernews:50865302",
+      "id": "hackernews:50767278",
       "metadata": {
-        "author": "sliqqq",
-        "comments": 0,
-        "hn_url": "https://news.ycombinator.com/item?id=50865302",
-        "points": 2,
+        "author": "qlong-seattle",
+        "comments": 12,
+        "hn_url": "https://news.ycombinator.com/item?id=50767278",
+        "points": 16,
         "topics": [
-          "css_tools"
+          "css_frameworks"
         ]
       },
-      "published_at": "2026-12-12T13:10:15Z",
+      "published_at": "2026-12-04T21:39:40Z",
       "raw": {
         "_highlightResult": {
           "author": {
             "matchLevel": "none",
             "matchedWords": [],
-            "value": "sliqqq"
+            "value": "qlong-seattle"
           },
           "story_text": {
             "fullyHighlighted": false,
             "matchLevel": "full",
             "matchedWords": [
               "css",
-              "tool"
-            ],
-            "value": "Another vibecoded notes app? Yes! To be honest with you, I did exactly what so many other also did, using AI to clone popular apps, that's exactly what it is, then added features that i personally wanted. But maybe this is interesting for somebody:<p>What it is: Basically the cloned desktop version of Apple Notes, but every note is just a local Markdown file. Written in Rust (NO electron) with a TS/HTML/<em>CSS</em> layer on top. Can render many formats (mhchem, math, Mermaid diagrams, UMLs, ...) inline, as well as code, and can show images, PDF, CSV etc. in the same folder.<p>I originally planned to create a paid software here, but after some months of feedback (on the macOS and Windows versions) and the very unclear legal aspects I'm not sure if this is still a good idea. The app is currently 100% free without any trials or so, but be aware that future version might not be.<p>I kindly ask people who actually test this to send as much feedback as possible!\nThe app has nearly 1000 e2e tests that run in VMs on the actual distro, but it's hard to test everything manually, so DO NOT USE ON IMPORTANT DATA FOR NOW, as this is vibecoded software in early stage. The app contains my email and a link to a bugreport <em>tool</em>.<p>Releases as .deb and AppImage with proper SHA265 checksums on GitHub\n<a href=\"https://notesplus.io/linux-versions\" rel=\"nofollow\">https://notesplus.io/linux-versions</a><p>Bye"
-          },
-          "title": {
-            "matchLevel": "none",
-            "matchedWords": [],
-            "value": "Show HN: I Vibecoded Apple Notes to Linux"
-          },
-          "url": {
-            "matchLevel": "none",
-            "matchedWords": [],
-            "value": "https://notesplus.io/linux-versions"
-          }
-        },
-        "_tags": [
-          "story",
-          "author_sliqqq",
-          "story_50865302",
-          "show_hn"
-        ],
-        "author": "sliqqq",
-        "created_at": "2026-12-12T13:10:15Z",
-        "created_at_i": 1797081015,
-        "num_comments": 0,
-        "objectID": "50865302",
-        "points": 2,
-        "story_id": 50865302,
-        "story_text": "Another vibecoded notes app? Yes! To be honest with you, I did exactly what so many other also did, using AI to clone popular apps, that&#x27;s exactly what it is, then added features that i personally wanted. But maybe this is interesting for somebody:<p>What it is: Basically the cloned desktop version of Apple Notes, but every note is just a local Markdown file. Written in Rust (NO electron) with a TS&#x2F;HTML&#x2F;CSS layer on top. Can render many formats (mhchem, math, Mermaid diagrams, UMLs, ...) inline, as well as code, and can show images, PDF, CSV etc. in the same folder.<p>I originally planned to create a paid software here, but after some months of feedback (on the macOS and Windows versions) and the very unclear legal aspects I&#x27;m not sure if this is still a good idea. The app is currently 100% free without any trials or so, but be aware that future version might not be.<p>I kindly ask people who actually test this to send as much feedback as possible!\nThe app has nearly 1000 e2e tests that run in VMs on the actual distro, but it&#x27;s hard to test everything manually, so DO NOT USE ON IMPORTANT DATA FOR NOW, as this is vibecoded software in early stage. The app contains my email and a link to a bugreport tool.<p>Releases as .deb and AppImage with proper SHA265 checksums on GitHub\n<a href=\"https:&#x2F;&#x2F;notesplus.io&#x2F;linux-versions\" rel=\"nofollow\">https:&#x2F;&#x2F;notesplus.io&#x2F;linux-versions</a><p>Bye",
-        "title": "Show HN: I Vibecoded Apple Notes to Linux",
-        "updated_at": "2026-12-12T14:49:59Z",
-        "url": "https://notesplus.io/linux-versions"
-      },
-      "source": "hackernews",
-      "summary": "Another vibecoded notes app? Yes! To be honest with you, I did exactly what so many other also did, using AI to clone popular apps, that&#x27;s exactly what it is, then added features that i personally wanted. But maybe this is interesting for somebody:<p>What it is: Basically the cloned desktop version of Apple Notes, but every note is just a local Markdown file. Written in Rust (NO electron) with a TS&#x2F;HTML&#x2F;CSS layer on top. Can render many formats (mhchem, math, Mermaid diagrams, UMLs, ...) inline, as well as code, and can show images, PDF, CSV etc. in the same folder.<p>I originally planned to create a paid software here, but after some months of feedback (on the macOS and Windows versions) and the very unclear legal aspects I&#x27;m not sure if this is still a good idea. The app is currently 100% free without any trials or so, but be aware that future version might not be.<p>I kindly ask people who actually test this to send as much feedback as possible!\nThe app has nearly 1000 e2e tests that run in VMs on the actual distro, but it&#x27;s hard to test everything manually, so DO NOT USE ON IMPORTANT DATA FOR NOW, as this is vibecoded software in early stage. The app contains my email and a link to a bugreport tool.<p>Releases as .deb and AppImage with proper SHA265 checksums on GitHub\n<a href=\"https:&#x2F;&#x2F;notesplus.io&#x2F;linux-versions\" rel=\"nofollow\">https:&#x2F;&#x2F;notesplus.io&#x2F;linux-versions</a><p>Bye",
-      "title": "Show HN: I Vibecoded Apple Notes to Linux",
-      "url": "https://notesplus.io/linux-versions"
-    },
-    {
-      "analysis": {
-        "error": "Model returned invalid JSON: Unterminated string starting at: line 101 column 18 (char 4994)",
-        "status": "error"
-      },
-      "id": "hackernews:50757717",
-      "metadata": {
-        "author": "jjba23",
-        "comments": 2,
-        "hn_url": "https://news.ycombinator.com/item?id=50757717",
-        "points": 4,
-        "topics": [
-          "css_frameworks"
-        ]
-      },
-      "published_at": "2026-12-04T07:52:06Z",
-      "raw": {
-        "_highlightResult": {
-          "author": {
-            "matchLevel": "none",
-            "matchedWords": [],
-            "value": "jjba23"
-          },
-          "title": {
-            "fullyHighlighted": false,
-            "matchLevel": "full",
-            "matchedWords": [
-              "css",
               "framework"
             ],
-            "value": "Olive <em>CSS</em>: Utility class vanilla <em>CSS</em> <em>framework</em>, Lisp powered, Tailwind syntax"
+            "value": "Hi HN - I am Long here with my co-founder Zane Zheng. \nToday we want to share our durable execution engine. We launched it  last month, then a few companies using it production now and gave us really good feedback.<p><a href=\"https://github.com/superdurable/dex\" rel=\"nofollow\">https://github.com/superdurable/dex</a><p>It's zero dependencies. You can use Object Storage like S3 or just local disk only. The sever is built in Rust, with only 22MB in size, and only requires tens of MB memory to run (so you can run in a device).<p>It's easy to operate - single binary with S3 dependency. Efficient &amp; performt (67K read actions or 10K write actions per second on a 16 core ec2 instance).<p>It's a different programming <em>framework</em> that I worked on for 6 years since iWF( <a href=\"https://news.ycombinator.com/item?id=34686216\">https://news.ycombinator.com/item?id=34686216</a> which I shared here 4 years ago) -- A comment there was &quot;needing to spin up an unfamiliar database (elastic) is pretty much a show stopper for me.&quot;\nNow you don't need it. \nYou don't even need Temporal (iWF was built on Temporal first which I got lots of questions why)<p>Dex doesn't replay your code(No Replay). It's unlike other &quot;Durable Execution&quot; frameworks that let you author the workflow as a single function. I did this intentionally because after building &amp; supporting Cadence &amp; Temporal for a decade, I believe that's not the future.<p>Without replay, code won't run into non deterministic error, won't have history size &amp; length performance issue, data can cache more efficiently in disk, etc etc. \nSee more: <a href=\"https://docs.superdurable.io/evaluate-dex/dex-vs-temporal/\" rel=\"nofollow\">https://docs.superdurable.io/evaluate-dex/dex-vs-temporal/</a><p>And today in AI era, it should matter less for the code looks like a fluent/monolithic function or not. Dex provides the same durable execution that Temporal can, and even more and better:\n1. The workflow can be visualized directly in a graph. Funny that this is today the most loved features from our current users -- simply they don't review code line by line anymore, reviewing the digram is a lot easier\n2. Can store more data, requires less workaround and glues with other storage systems.\n3. Much more efficient.\n4. Time travel is more friendly to use (not coupling with workflowTask) and more options. \n5. ofc, no need to versioning, or worker versions, continueAsNew, history size &amp; lenght &amp; event payload limits. etc.<p>It's Sustainable Use license like N8N/ElasticSearch. You are free to use for any business as long as you don't sell it to compete with us(like AWS would do).<p>It's hard to know the future for <em>OSS</em> projects today in this AI era. Although we got great feedback from early users, we make zero $$ for now. But still, this is my only passion in the last 6 years. There is still a long way to go -- e.g. move syncing attributes to standby node, support multiple active nodes for diffenret partitions, etc). If you have any suggestions, feel free to leave your comments.<p>I hope you can give it a try!"
+          },
+          "title": {
+            "matchLevel": "none",
+            "matchedWords": [],
+            "value": "Show HN: Dex by SuperDurable – Lightweight Durable Execution Zero Dependencies"
           },
           "url": {
-            "fullyHighlighted": false,
-            "matchLevel": "partial",
-            "matchedWords": [
-              "css"
-            ],
-            "value": "https://jointhefreeworld.org/blog/articles/development/olive-<em>css</em>-tailwinds-class-names-lisp-engine/"
+            "matchLevel": "none",
+            "matchedWords": [],
+            "value": "https://superdurable.io/"
           }
         },
         "_tags": [
           "story",
-          "author_jjba23",
-          "story_50757717"
+          "author_qlong-seattle",
+          "story_50767278",
+          "show_hn"
         ],
-        "author": "jjba23",
+        "author": "qlong-seattle",
         "children": [
-          50757859,
-          50764606
+          50770891,
+          50767399,
+          50768259,
+          50768609,
+          50775695,
+          50776108,
+          50767703,
+          50767490,
+          50768401,
+          50872013,
+          50851473,
+          50771551,
+          50767662,
+          50771107,
+          50770163,
+          50771494,
+          50782355,
+          50771296,
+          50768543,
+          50770138
         ],
-        "created_at": "2026-12-04T07:52:06Z",
-        "created_at_i": 1796370726,
-        "num_comments": 2,
-        "objectID": "50757717",
-        "points": 4,
-        "story_id": 50757717,
-        "title": "Olive CSS: Utility class vanilla CSS framework, Lisp powered, Tailwind syntax",
-        "updated_at": "2026-12-09T05:46:18Z",
-        "url": "https://jointhefreeworld.org/blog/articles/development/olive-css-tailwinds-class-names-lisp-engine/"
+        "created_at": "2026-12-04T21:39:40Z",
+        "created_at_i": 1796420380,
+        "num_comments": 12,
+        "objectID": "50767278",
+        "points": 16,
+        "story_id": 50767278,
+        "story_text": "Hi HN - I am Long here with my co-founder Zane Zheng. \nToday we want to share our durable execution engine. We launched it  last month, then a few companies using it production now and gave us really good feedback.<p><a href=\"https:&#x2F;&#x2F;github.com&#x2F;superdurable&#x2F;dex\" rel=\"nofollow\">https:&#x2F;&#x2F;github.com&#x2F;superdurable&#x2F;dex</a><p>It&#x27;s zero dependencies. You can use Object Storage like S3 or just local disk only. The sever is built in Rust, with only 22MB in size, and only requires tens of MB memory to run (so you can run in a device).<p>It&#x27;s easy to operate - single binary with S3 dependency. Efficient &amp; performt (67K read actions or 10K write actions per second on a 16 core ec2 instance).<p>It&#x27;s a different programming framework that I worked on for 6 years since iWF( <a href=\"https:&#x2F;&#x2F;news.ycombinator.com&#x2F;item?id=34686216\">https:&#x2F;&#x2F;news.ycombinator.com&#x2F;item?id=34686216</a> which I shared here 4 years ago) -- A comment there was &quot;needing to spin up an unfamiliar database (elastic) is pretty much a show stopper for me.&quot;\nNow you don&#x27;t need it. \nYou don&#x27;t even need Temporal (iWF was built on Temporal first which I got lots of questions why)<p>Dex doesn&#x27;t replay your code(No Replay). It&#x27;s unlike other &quot;Durable Execution&quot; frameworks that let you author the workflow as a single function. I did this intentionally because after building &amp; supporting Cadence &amp; Temporal for a decade, I believe that&#x27;s not the future.<p>Without replay, code won&#x27;t run into non deterministic error, won&#x27;t have history size &amp; length performance issue, data can cache more efficiently in disk, etc etc. \nSee more: <a href=\"https:&#x2F;&#x2F;docs.superdurable.io&#x2F;evaluate-dex&#x2F;dex-vs-temporal&#x2F;\" rel=\"nofollow\">https:&#x2F;&#x2F;docs.superdurable.io&#x2F;evaluate-dex&#x2F;dex-vs-temporal&#x2F;</a><p>And today in AI era, it should matter less for the code looks like a fluent&#x2F;monolithic function or not. Dex provides the same durable execution that Temporal can, and even more and better:\n1. The workflow can be visualized directly in a graph. Funny that this is today the most loved features from our current users -- simply they don&#x27;t review code line by line anymore, reviewing the digram is a lot easier\n2. Can store more data, requires less workaround and glues with other storage systems.\n3. Much more efficient.\n4. Time travel is more friendly to use (not coupling with workflowTask) and more options. \n5. ofc, no need to versioning, or worker versions, continueAsNew, history size &amp; lenght &amp; event payload limits. etc.<p>It&#x27;s Sustainable Use license like N8N&#x2F;ElasticSearch. You are free to use for any business as long as you don&#x27;t sell it to compete with us(like AWS would do).<p>It&#x27;s hard to know the future for OSS projects today in this AI era. Although we got great feedback from early users, we make zero $$ for now. But still, this is my only passion in the last 6 years. There is still a long way to go -- e.g. move syncing attributes to standby node, support multiple active nodes for diffenret partitions, etc). If you have any suggestions, feel free to leave your comments.<p>I hope you can give it a try!",
+        "title": "Show HN: Dex by SuperDurable – Lightweight Durable Execution Zero Dependencies",
+        "updated_at": "2026-12-16T22:12:59Z",
+        "url": "https://superdurable.io/"
       },
       "source": "hackernews",
-      "summary": "",
-      "title": "Olive CSS: Utility class vanilla CSS framework, Lisp powered, Tailwind syntax",
-      "url": "https://jointhefreeworld.org/blog/articles/development/olive-css-tailwinds-class-names-lisp-engine/"
+      "summary": "Hi HN - I am Long here with my co-founder Zane Zheng. \nToday we want to share our durable execution engine. We launched it  last month, then a few companies using it production now and gave us really good feedback.<p><a href=\"https:&#x2F;&#x2F;github.com&#x2F;superdurable&#x2F;dex\" rel=\"nofollow\">https:&#x2F;&#x2F;github.com&#x2F;superdurable&#x2F;dex</a><p>It&#x27;s zero dependencies. You can use Object Storage like S3 or just local disk only. The sever is built in Rust, with only 22MB in size, and only requires tens of MB memory to run (so you can run in a device).<p>It&#x27;s easy to operate - single binary with S3 dependency. Efficient &amp; performt (67K read actions or 10K write actions per second on a 16 core ec2 instance).<p>It&#x27;s a different programming framework that I worked on for 6 years since iWF( <a href=\"https:&#x2F;&#x2F;news.ycombinator.com&#x2F;item?id=34686216\">https:&#x2F;&#x2F;news.ycombinator.com&#x2F;item?id=34686216</a> which I shared here 4 years ago) -- A comment there was &quot;needing to spin up an unfamiliar database (elastic) is pretty much a show stopper for me.&quot;\nNow you don&#x27;t need it. \nYou don&#x27;t even need Temporal (iWF was built on Temporal first which I got lots of questions why)<p>Dex doesn&#x27;t replay your code(No Replay). It&#x27;s unlike other &quot;Durable Execution&quot; frameworks that let you author the workflow as a single function. I did this intentionally because after building &amp; supporting Cadence &amp; Temporal for a decade, I believe that&#x27;s not the future.<p>Without replay, code won&#x27;t run into non deterministic error, won&#x27;t have history size &amp; length performance issue, data can cache more efficiently in disk, etc etc. \nSee more: <a href=\"https:&#x2F;&#x2F;docs.superdurable.io&#x2F;evaluate-dex&#x2F;dex-vs-temporal&#x2F;\" rel=\"nofollow\">https:&#x2F;&#x2F;docs.superdurable.io&#x2F;evaluate-dex&#x2F;dex-vs-temporal&#x2F;</a><p>And today in AI era, it should matter less for the code looks like a fluent&#x2F;monolithic function or not. Dex provides the same durable execution that Temporal can, and even more and better:\n1. The workflow can be visualized directly in a graph. Funny that this is today the most loved features from our current users -- simply they don&#x27;t review code line by line anymore, reviewing the digram is a lot easier\n2. Can store more data, requires less workaround and glues with other storage systems.\n3. Much more efficient.\n4. Time travel is more friendly to use (not coupling with workflowTask) and more options. \n5. ofc, no need to versioning, or worker versions, continueAsNew, history size &amp; lenght &amp; event payload limits. etc.<p>It&#x27;s Sustainable Use license like N8N&#x2F;ElasticSearch. You are free to use for any business as long as you don&#x27;t sell it to compete with us(like AWS would do).<p>It&#x27;s hard to know the future for OSS projects today in this AI era. Although we got great feedback from early users, we make zero $$ for now. But still, this is my only passion in the last 6 years. There is still a long way to go -- e.g. move syncing attributes to standby node, support multiple active nodes for diffenret partitions, etc). If you have any suggestions, feel free to leave your comments.<p>I hope you can give it a try!",
+      "title": "Show HN: Dex by SuperDurable – Lightweight Durable Execution Zero Dependencies",
+      "url": "https://superdurable.io/"
     },
     {
       "analysis": {
-        "error": "Model returned invalid JSON: Unterminated string starting at: line 101 column 18 (char 4994)",
+        "error": "Model returned invalid JSON: Expecting value: line 211 column 1 (char 6710)",
         "status": "error"
       },
-      "id": "hackernews:50899188",
+      "id": "hackernews:50903875",
       "metadata": {
-        "author": "nftdude2024",
-        "comments": 0,
-        "hn_url": "https://news.ycombinator.com/item?id=50899188",
+        "author": "oblo_mov",
+        "comments": 1,
+        "hn_url": "https://news.ycombinator.com/item?id=50903875",
         "points": 2,
         "topics": [
           "web_technologies"
         ]
       },
-      "published_at": "2026-12-15T00:14:58Z",
+      "published_at": "2026-12-15T12:17:12Z",
       "raw": {
         "_highlightResult": {
           "author": {
             "matchLevel": "none",
             "matchedWords": [],
-            "value": "nftdude2024"
+            "value": "oblo_mov"
           },
-          "title": {
+          "story_text": {
             "fullyHighlighted": false,
             "matchLevel": "full",
             "matchedWords": [
               "frontend"
             ],
-            "value": "Show HN: Jopa, a <em>Front End</em> for ComfyUI"
+            "value": "Hey HN:<p>I have built Dark Agents, by-weekly logic deduction puzzles think Mimesweeper/Murdoko/Murdle/Clues by Sam set in an misaligned AI agent context.<p>It's got zero-guess &amp; no answer-leaking, mathematically verified solution, static <em>frontend</em>, no accounts, no cookies, no tracking scripts, local progress only.<p>I have found playing these rather entertaining. Would appreciate your thoughts and feedback.<p>Thank you!"
+          },
+          "title": {
+            "matchLevel": "none",
+            "matchedWords": [],
+            "value": "Show HN: Dark Agents – Logic deduction puzzles"
           },
           "url": {
             "matchLevel": "none",
             "matchedWords": [],
-            "value": "https://vovala14.github.io/Jopa/"
+            "value": "https://playdarkagents.com/"
           }
         },
         "_tags": [
           "story",
-          "author_nftdude2024",
-          "story_50899188",
+          "author_oblo_mov",
+          "story_50903875",
           "show_hn"
         ],
-        "author": "nftdude2024",
+        "author": "oblo_mov",
         "children": [
-          50899202
+          50923082,
+          50922926
         ],
-        "created_at": "2026-12-15T00:14:58Z",
-        "created_at_i": 1797293698,
-        "num_comments": 0,
-        "objectID": "50899188",
+        "created_at": "2026-12-15T12:17:12Z",
+        "created_at_i": 1797337032,
+        "num_comments": 1,
+        "objectID": "50903875",
         "points": 2,
-        "story_id": 50899188,
-        "title": "Show HN: Jopa, a Front End for ComfyUI",
-        "updated_at": "2026-12-15T02:29:37Z",
-        "url": "https://vovala14.github.io/Jopa/"
+        "story_id": 50903875,
+        "story_text": "Hey HN:<p>I have built Dark Agents, by-weekly logic deduction puzzles think Mimesweeper&#x2F;Murdoko&#x2F;Murdle&#x2F;Clues by Sam set in an misaligned AI agent context.<p>It&#x27;s got zero-guess &amp; no answer-leaking, mathematically verified solution, static frontend, no accounts, no cookies, no tracking scripts, local progress only.<p>I have found playing these rather entertaining. Would appreciate your thoughts and feedback.<p>Thank you!",
+        "title": "Show HN: Dark Agents – Logic deduction puzzles",
+        "updated_at": "2026-12-16T17:50:26Z",
+        "url": "https://playdarkagents.com/"
       },
       "source": "hackernews",
-      "summary": "",
-      "title": "Show HN: Jopa, a Front End for ComfyUI",
-      "url": "https://vovala14.github.io/Jopa/"
+      "summary": "Hey HN:<p>I have built Dark Agents, by-weekly logic deduction puzzles think Mimesweeper&#x2F;Murdoko&#x2F;Murdle&#x2F;Clues by Sam set in an misaligned AI agent context.<p>It&#x27;s got zero-guess &amp; no answer-leaking, mathematically verified solution, static frontend, no accounts, no cookies, no tracking scripts, local progress only.<p>I have found playing these rather entertaining. Would appreciate your thoughts and feedback.<p>Thank you!",
+      "title": "Show HN: Dark Agents – Logic deduction puzzles",
+      "url": "https://playdarkagents.com/"
     },
     {
       "analysis": {
-        "error": "Model returned invalid JSON: Unterminated string starting at: line 101 column 18 (char 4994)",
+        "error": "Model returned invalid JSON: Expecting value: line 211 column 1 (char 6710)",
         "status": "error"
       },
       "id": "hackernews:50406924",
@@ -1334,7 +1361,7 @@
       "url": "https://neilzone.co.uk/2022/05/tinkering-with-revealjs-a-slick-javascript-based-foss-presentation-framework/"
     }
   ],
-  "generated_at": "2026-12-16T16:20:17.732493+00:00",
+  "generated_at": "2026-12-16T22:37:06.260265+00:00",
   "schema_version": 1,
   "sources": {
     "css_frameworks": {

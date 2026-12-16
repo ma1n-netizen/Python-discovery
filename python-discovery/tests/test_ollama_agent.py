@@ -50,6 +50,9 @@ class OllamaResponseTests(unittest.TestCase):
             results = OllamaAgent().analyze(findings)
 
         self.assertEqual(urlopen.call_count, 2)
+        self.assertTrue(
+            all(call.kwargs["timeout"] == 600 for call in urlopen.call_args_list)
+        )
         self.assertEqual(set(results), {finding.id for finding in findings})
 
     def test_analysis_json_is_validated_and_indexed_by_finding_id(self) -> None:

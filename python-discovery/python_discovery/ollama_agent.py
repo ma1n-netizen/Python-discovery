@@ -71,7 +71,7 @@ class OllamaAgent:
         self,
         model: str = "qwen2.5:0.5b",
         base_url: str = "http://127.0.0.1:11434",
-        timeout: float = 240,
+        timeout: float = 600,
     ) -> None:
         self.model = model
         self.base_url = base_url.rstrip("/")

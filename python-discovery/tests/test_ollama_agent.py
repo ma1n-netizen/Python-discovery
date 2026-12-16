@@ -10,7 +10,7 @@ from python_discovery.ollama_agent import OllamaAgent, OllamaError
 
 
 class OllamaResponseTests(unittest.TestCase):
-    def test_analyze_sends_findings_in_small_batches(self) -> None:
+    def test_analyze_sends_findings_in_bounded_batches(self) -> None:
         findings = [
             Finding(
                 id=f"hackernews:{item_id}",
@@ -19,13 +19,14 @@ class OllamaResponseTests(unittest.TestCase):
                 url=f"https://example.com/{item_id}",
                 summary="A discovery.",
             )
-            for item_id in ("123", "456", "789", "101", "112", "131", "415")
+            for item_id in range(22)
         ]
 
         def respond(request, timeout):
             payload = json.loads(request.data)
+            self.assertEqual(payload["options"]["num_predict"], 4096)
             submitted = json.loads(payload["messages"][1]["content"])["findings"]
-            self.assertLessEqual(len(submitted), 5)
+            self.assertLessEqual(len(submitted), 20)
             analyses = [
                 {
                     "id": finding["id"],
@@ -51,7 +52,7 @@ class OllamaResponseTests(unittest.TestCase):
 
         self.assertEqual(urlopen.call_count, 2)
         self.assertTrue(
-            all(call.kwargs["timeout"] == 600 for call in urlopen.call_args_list)
+            all(call.kwargs["timeout"] == 240 for call in urlopen.call_args_list)
         )
         self.assertEqual(set(results), {finding.id for finding in findings})
 

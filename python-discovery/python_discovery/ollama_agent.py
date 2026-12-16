@@ -23,7 +23,7 @@ ANALYSIS_CATEGORIES = {
     "other",
 }
 
-ANALYSIS_BATCH_SIZE = 5
+ANALYSIS_BATCH_SIZE = 20
 
 
 ANALYSIS_SCHEMA = {
@@ -71,7 +71,7 @@ class OllamaAgent:
         self,
         model: str = "qwen2.5:0.5b",
         base_url: str = "http://127.0.0.1:11434",
-        timeout: float = 600,
+        timeout: float = 240,
     ) -> None:
         self.model = model
         self.base_url = base_url.rstrip("/")
@@ -93,12 +93,8 @@ class OllamaAgent:
         payload_findings = [
             {
                 "id": finding.id,
-                "source": finding.source,
                 "title": finding.title[:300],
-                "url": finding.url,
-                "description": finding.summary[:1200],
-                "published_at": finding.published_at,
-                "metadata": finding.metadata,
+                "description": finding.summary[:600],
             }
             for finding in findings
         ]
@@ -115,7 +111,9 @@ class OllamaAgent:
                     "ценность, выбирай категорию из: javascript_framework, "
                     "javascript_library, css_tool, css_framework, "
                     "web_technology или other. Не выдумывай факты; если данных "
-                    "мало, укажи это. "
+                    "мало, укажи это. Поля summary и why_it_matters должны "
+                    "быть не длиннее 120 символов, tags — максимум 3 коротких "
+                    "тега. Верни ровно один результат на каждый исходный id. "
                     "Верни только JSON по заданной схеме."
                 ),
             },
@@ -134,7 +132,7 @@ class OllamaAgent:
                 "messages": messages,
                 "stream": False,
                 "format": ANALYSIS_SCHEMA,
-                "options": {"temperature": 0.1},
+                "options": {"temperature": 0.1, "num_predict": 4096},
             },
             ensure_ascii=False,
         ).encode("utf-8")

@@ -143,6 +143,72 @@
         "error": "Ollama request failed: timed out",
         "status": "error"
       },
+      "id": "hackernews:50921223",
+      "metadata": {
+        "author": "quirino",
+        "comments": 0,
+        "hn_url": "https://news.ycombinator.com/item?id=50921223",
+        "points": 1,
+        "topics": [
+          "css_tools"
+        ]
+      },
+      "published_at": "2026-12-16T15:39:07Z",
+      "raw": {
+        "_highlightResult": {
+          "author": {
+            "matchLevel": "none",
+            "matchedWords": [],
+            "value": "quirino"
+          },
+          "story_text": {
+            "fullyHighlighted": false,
+            "matchLevel": "full",
+            "matchedWords": [
+              "css",
+              "tool"
+            ],
+            "value": "A few weeks ago I went down a domain search rabbit hole and bought more domains than I'm interested in renewing. Rather than just listing them for sale, I built a small interactive shop with a demo for each domain.<p>Some are quite simple visualizations. Others are more elaborate challenges. I tried to polish them a good bit. I think it's a pretty neat collection. They're all canonical .com domains for various <em>CS</em>, Math and Physics concepts and artifacts.<p>Some highlights include PerlinNoise.com, <em>Topol</em>ogicalSort.com, PenroseTiling.com and ShannonEntropy.com. There are 11 domains for sale.<p>I recommend playing through &quot;Solved Game&quot; and trying out &quot;Shannon Entropy&quot;.<p>I tried to keep the prices modest. Most of the domains are in the $32–$64 range. The rest are priced at higher powers of two. It's definitely a one-off thing. I won't be making any changes to the catalogue.<p>Purchases and transfers are handled through Porkbun."
+          },
+          "title": {
+            "matchLevel": "none",
+            "matchedWords": [],
+            "value": "Show HN: Stanfordbunny.com – a little interactive pop-up shop for nerdy domains"
+          },
+          "url": {
+            "matchLevel": "none",
+            "matchedWords": [],
+            "value": "https://stanfordbunny.com/"
+          }
+        },
+        "_tags": [
+          "story",
+          "author_quirino",
+          "story_50921223",
+          "show_hn"
+        ],
+        "author": "quirino",
+        "created_at": "2026-12-16T15:39:07Z",
+        "created_at_i": 1797435547,
+        "num_comments": 0,
+        "objectID": "50921223",
+        "points": 1,
+        "story_id": 50921223,
+        "story_text": "A few weeks ago I went down a domain search rabbit hole and bought more domains than I&#x27;m interested in renewing. Rather than just listing them for sale, I built a small interactive shop with a demo for each domain.<p>Some are quite simple visualizations. Others are more elaborate challenges. I tried to polish them a good bit. I think it&#x27;s a pretty neat collection. They&#x27;re all canonical .com domains for various CS, Math and Physics concepts and artifacts.<p>Some highlights include PerlinNoise.com, TopologicalSort.com, PenroseTiling.com and ShannonEntropy.com. There are 11 domains for sale.<p>I recommend playing through &quot;Solved Game&quot; and trying out &quot;Shannon Entropy&quot;.<p>I tried to keep the prices modest. Most of the domains are in the $32–$64 range. The rest are priced at higher powers of two. It&#x27;s definitely a one-off thing. I won&#x27;t be making any changes to the catalogue.<p>Purchases and transfers are handled through Porkbun.",
+        "title": "Show HN: Stanfordbunny.com – a little interactive pop-up shop for nerdy domains",
+        "updated_at": "2026-12-16T15:43:12Z",
+        "url": "https://stanfordbunny.com/"
+      },
+      "source": "hackernews",
+      "summary": "A few weeks ago I went down a domain search rabbit hole and bought more domains than I&#x27;m interested in renewing. Rather than just listing them for sale, I built a small interactive shop with a demo for each domain.<p>Some are quite simple visualizations. Others are more elaborate challenges. I tried to polish them a good bit. I think it&#x27;s a pretty neat collection. They&#x27;re all canonical .com domains for various CS, Math and Physics concepts and artifacts.<p>Some highlights include PerlinNoise.com, TopologicalSort.com, PenroseTiling.com and ShannonEntropy.com. There are 11 domains for sale.<p>I recommend playing through &quot;Solved Game&quot; and trying out &quot;Shannon Entropy&quot;.<p>I tried to keep the prices modest. Most of the domains are in the $32–$64 range. The rest are priced at higher powers of two. It&#x27;s definitely a one-off thing. I won&#x27;t be making any changes to the catalogue.<p>Purchases and transfers are handled through Porkbun.",
+      "title": "Show HN: Stanfordbunny.com – a little interactive pop-up shop for nerdy domains",
+      "url": "https://stanfordbunny.com/"
+    },
+    {
+      "analysis": {
+        "error": "Ollama request failed: timed out",
+        "status": "error"
+      },
       "id": "hackernews:50906378",
       "metadata": {
         "author": "chandramani1451",
@@ -421,78 +487,6 @@
         "error": "Ollama request failed: timed out",
         "status": "error"
       },
-      "id": "hackernews:50884807",
-      "metadata": {
-        "author": "Crux_xurC",
-        "comments": 1,
-        "hn_url": "https://news.ycombinator.com/item?id=50884807",
-        "points": 2,
-        "topics": [
-          "css_tools"
-        ]
-      },
-      "published_at": "2026-12-14T03:35:34Z",
-      "raw": {
-        "_highlightResult": {
-          "author": {
-            "matchLevel": "none",
-            "matchedWords": [],
-            "value": "Crux_xurC"
-          },
-          "story_text": {
-            "fullyHighlighted": false,
-            "matchLevel": "full",
-            "matchedWords": [
-              "css",
-              "tool"
-            ],
-            "value": "mict is a Nix package bundle for using repositories that I developed.\nIt lets you\ntrack large codebases that are too big to read line by line,\nand control outbound connections flexibly,\nand manage workflows across multiple terminals.<p>Before describing the details, I will mention two points.<p>1.Developing with AI.<p>the repositories were designed by myself,and I wrote and ran many of the tests,\nbut I should mention this beforehand, the majority of mict and included repositories were implemented by vibe coding<p>2.about me.<p>I have no experience with professional software development.\nmict is my first project.\nI live in Japan, and English is not my native language.<p>The available features are as follows by installing via mict.\nthose are designed to be available for use independently,but I recommended to use on tezcatl.<p>reasons why I developed it.\n1.To get a development environment equipped with a flexible UI<p>-&gt;tezcatl<p>development environment running in a self-made browser named poca (<a href=\"https://github.com/Crux-xurC/poca\" rel=\"nofollow\">https://github.com/Crux-xurC/poca</a>)\nThe greatest advantage is the ease of adding features,because JS/<em>CSS</em> are loosely coupled to Elixir backends.\nDetails in the reply.<p>2.I could no longer keep up with source code generated by AI.<p>-&gt;xipe_totec<p>This is a <em>tool</em> that enables the following operations.\nfunction calls in a REPL are recorded as calc rows composed of function,arguments,and value.\ncalc-rows can be re-evaluated at any time by using the project's own REPL.\nthe user can track an impact of modification like a spreadsheet,because xipe_totec can use the value from one row as an argument for another row.\nScanning also reveals the callers of each function.It also supports MCP, making it available for use by AI agents as well.\nbut xipe_totec has limits.for example,it is not the sandbox,so REPL execute function as is, using your own permissions.The supported languages are limited.<p>3.Outbound connections could not be observed during testing.<p>-&gt;citlalpol<p>First,a related repository forbidden(<a href=\"https://github.com/Crux-xurC/forbidden\" rel=\"nofollow\">https://github.com/Crux-xurC/forbidden</a>) builds a wall having only one door by using a Linux network namespace.\nTherefore, it can be used exclusively on Linux.and forbidden's object is limited to &quot;outbound connections by normal means&quot;.it is impossible to protect against kernel exploits.\nthe wall isolates the network.next through the door.citlalpol stands there.it determines PASS/REFUSE for each connection based on &quot;access.json&quot;.\nIf the communication goes through the door, then all of connection attempts reaching the door is recorded as one line of JSONL.\nWhen catch-all is enabled,the wall catches the program ignoring proxy configuration,and denies connection having no declaration at access.json.\nzoozve(<a href=\"https://github.com/Crux-xurC/zoozve\" rel=\"nofollow\">https://github.com/Crux-xurC/zoozve</a>) is the gatekeeper standing in front of a local server specified by &quot;to&quot; in access.json.<p>4.Having to open multiple terminal tabs can feel like a hassle.<p>-&gt;witness<p>Before running it, you prepare a file defining the execution steps.\nwitness tui guides you through these steps one by one, switching the terminal focus to the appropriate window for each step. this makes the workflow explicit and sequential.\nThis TUI requires tmux.Details in the reply.<p>I suspect there may be other concerns as well.I have compiled answers to these in a README or FAQ file within each repository.\nand I documented responsibilities in a file named scope.md.\nWhen actually using it,Please confirm your environment such as Linux x86_64, Nix flakes, and available disk space(The total size of mict is approximately 2 GB.),\nand execute the following commands to perform the installation.<p><pre><code>  nix profile add github:Crux-xurC/mict\n  mict check      \n  mict setup      \n  mict start      </code></pre>\nThank you."
-          },
-          "title": {
-            "fullyHighlighted": false,
-            "matchLevel": "partial",
-            "matchedWords": [
-              "tool"
-            ],
-            "value": "Show HN: Mict – A Nix bundle of <em>tools</em> for code tracing and network control"
-          },
-          "url": {
-            "matchLevel": "none",
-            "matchedWords": [],
-            "value": "https://github.com/Crux-xurC/mict"
-          }
-        },
-        "_tags": [
-          "story",
-          "author_Crux_xurC",
-          "story_50884807",
-          "show_hn"
-        ],
-        "author": "Crux_xurC",
-        "children": [
-          50884852
-        ],
-        "created_at": "2026-12-14T03:35:34Z",
-        "created_at_i": 1797219334,
-        "num_comments": 1,
-        "objectID": "50884807",
-        "points": 2,
-        "story_id": 50884807,
-        "story_text": "mict is a Nix package bundle for using repositories that I developed.\nIt lets you\ntrack large codebases that are too big to read line by line,\nand control outbound connections flexibly,\nand manage workflows across multiple terminals.<p>Before describing the details, I will mention two points.<p>1.Developing with AI.<p>the repositories were designed by myself,and I wrote and ran many of the tests,\nbut I should mention this beforehand, the majority of mict and included repositories were implemented by vibe coding<p>2.about me.<p>I have no experience with professional software development.\nmict is my first project.\nI live in Japan, and English is not my native language.<p>The available features are as follows by installing via mict.\nthose are designed to be available for use independently,but I recommended to use on tezcatl.<p>reasons why I developed it.\n1.To get a development environment equipped with a flexible UI<p>-&gt;tezcatl<p>development environment running in a self-made browser named poca (<a href=\"https:&#x2F;&#x2F;github.com&#x2F;Crux-xurC&#x2F;poca\" rel=\"nofollow\">https:&#x2F;&#x2F;github.com&#x2F;Crux-xurC&#x2F;poca</a>)\nThe greatest advantage is the ease of adding features,because JS&#x2F;CSS are loosely coupled to Elixir backends.\nDetails in the reply.<p>2.I could no longer keep up with source code generated by AI.<p>-&gt;xipe_totec<p>This is a tool that enables the following operations.\nfunction calls in a REPL are recorded as calc rows composed of function,arguments,and value.\ncalc-rows can be re-evaluated at any time by using the project&#x27;s own REPL.\nthe user can track an impact of modification like a spreadsheet,because xipe_totec can use the value from one row as an argument for another row.\nScanning also reveals the callers of each function.It also supports MCP, making it available for use by AI agents as well.\nbut xipe_totec has limits.for example,it is not the sandbox,so REPL execute function as is, using your own permissions.The supported languages are limited.<p>3.Outbound connections could not be observed during testing.<p>-&gt;citlalpol<p>First,a related repository forbidden(<a href=\"https:&#x2F;&#x2F;github.com&#x2F;Crux-xurC&#x2F;forbidden\" rel=\"nofollow\">https:&#x2F;&#x2F;github.com&#x2F;Crux-xurC&#x2F;forbidden</a>) builds a wall having only one door by using a Linux network namespace.\nTherefore, it can be used exclusively on Linux.and forbidden&#x27;s object is limited to &quot;outbound connections by normal means&quot;.it is impossible to protect against kernel exploits.\nthe wall isolates the network.next through the door.citlalpol stands there.it determines PASS&#x2F;REFUSE for each connection based on &quot;access.json&quot;.\nIf the communication goes through the door, then all of connection attempts reaching the door is recorded as one line of JSONL.\nWhen catch-all is enabled,the wall catches the program ignoring proxy configuration,and denies connection having no declaration at access.json.\nzoozve(<a href=\"https:&#x2F;&#x2F;github.com&#x2F;Crux-xurC&#x2F;zoozve\" rel=\"nofollow\">https:&#x2F;&#x2F;github.com&#x2F;Crux-xurC&#x2F;zoozve</a>) is the gatekeeper standing in front of a local server specified by &quot;to&quot; in access.json.<p>4.Having to open multiple terminal tabs can feel like a hassle.<p>-&gt;witness<p>Before running it, you prepare a file defining the execution steps.\nwitness tui guides you through these steps one by one, switching the terminal focus to the appropriate window for each step. this makes the workflow explicit and sequential.\nThis TUI requires tmux.Details in the reply.<p>I suspect there may be other concerns as well.I have compiled answers to these in a README or FAQ file within each repository.\nand I documented responsibilities in a file named scope.md.\nWhen actually using it,Please confirm your environment such as Linux x86_64, Nix flakes, and available disk space(The total size of mict is approximately 2 GB.),\nand execute the following commands to perform the installation.<p><pre><code>  nix profile add github:Crux-xurC&#x2F;mict\n  mict check      \n  mict setup      \n  mict start      </code></pre>\nThank you.",
-        "title": "Show HN: Mict – A Nix bundle of tools for code tracing and network control",
-        "updated_at": "2026-12-14T03:55:49Z",
-        "url": "https://github.com/Crux-xurC/mict"
-      },
-      "source": "hackernews",
-      "summary": "mict is a Nix package bundle for using repositories that I developed.\nIt lets you\ntrack large codebases that are too big to read line by line,\nand control outbound connections flexibly,\nand manage workflows across multiple terminals.<p>Before describing the details, I will mention two points.<p>1.Developing with AI.<p>the repositories were designed by myself,and I wrote and ran many of the tests,\nbut I should mention this beforehand, the majority of mict and included repositories were implemented by vibe coding<p>2.about me.<p>I have no experience with professional software development.\nmict is my first project.\nI live in Japan, and English is not my native language.<p>The available features are as follows by installing via mict.\nthose are designed to be available for use independently,but I recommended to use on tezcatl.<p>reasons why I developed it.\n1.To get a development environment equipped with a flexible UI<p>-&gt;tezcatl<p>development environment running in a self-made browser named poca (<a href=\"https:&#x2F;&#x2F;github.com&#x2F;Crux-xurC&#x2F;poca\" rel=\"nofollow\">https:&#x2F;&#x2F;github.com&#x2F;Crux-xurC&#x2F;poca</a>)\nThe greatest advantage is the ease of adding features,because JS&#x2F;CSS are loosely coupled to Elixir backends.\nDetails in the reply.<p>2.I could no longer keep up with source code generated by AI.<p>-&gt;xipe_totec<p>This is a tool that enables the following operations.\nfunction calls in a REPL are recorded as calc rows composed of function,arguments,and value.\ncalc-rows can be re-evaluated at any time by using the project&#x27;s own REPL.\nthe user can track an impact of modification like a spreadsheet,because xipe_totec can use the value from one row as an argument for another row.\nScanning also reveals the callers of each function.It also supports MCP, making it available for use by AI agents as well.\nbut xipe_totec has limits.for example,it is not the sandbox,so REPL execute function as is, using your own permissions.The supported languages are limited.<p>3.Outbound connections could not be observed during testing.<p>-&gt;citlalpol<p>First,a related repository forbidden(<a href=\"https:&#x2F;&#x2F;github.com&#x2F;Crux-xurC&#x2F;forbidden\" rel=\"nofollow\">https:&#x2F;&#x2F;github.com&#x2F;Crux-xurC&#x2F;forbidden</a>) builds a wall having only one door by using a Linux network namespace.\nTherefore, it can be used exclusively on Linux.and forbidden&#x27;s object is limited to &quot;outbound connections by normal means&quot;.it is impossible to protect against kernel exploits.\nthe wall isolates the network.next through the door.citlalpol stands there.it determines PASS&#x2F;REFUSE for each connection based on &quot;access.json&quot;.\nIf the communication goes through the door, then all of connection attempts reaching the door is recorded as one line of JSONL.\nWhen catch-all is enabled,the wall catches the program ignoring proxy configuration,and denies connection having no declaration at access.json.\nzoozve(<a href=\"https:&#x2F;&#x2F;github.com&#x2F;Crux-xurC&#x2F;zoozve\" rel=\"nofollow\">https:&#x2F;&#x2F;github.com&#x2F;Crux-xurC&#x2F;zoozve</a>) is the gatekeeper standing in front of a local server specified by &quot;to&quot; in access.json.<p>4.Having to open multiple terminal tabs can feel like a hassle.<p>-&gt;witness<p>Before running it, you prepare a file defining the execution steps.\nwitness tui guides you through these steps one by one, switching the terminal focus to the appropriate window for each step. this makes the workflow explicit and sequential.\nThis TUI requires tmux.Details in the reply.<p>I suspect there may be other concerns as well.I have compiled answers to these in a README or FAQ file within each repository.\nand I documented responsibilities in a file named scope.md.\nWhen actually using it,Please confirm your environment such as Linux x86_64, Nix flakes, and available disk space(The total size of mict is approximately 2 GB.),\nand execute the following commands to perform the installation.<p><pre><code>  nix profile add github:Crux-xurC&#x2F;mict\n  mict check      \n  mict setup      \n  mict start      </code></pre>\nThank you.",
-      "title": "Show HN: Mict – A Nix bundle of tools for code tracing and network control",
-      "url": "https://github.com/Crux-xurC/mict"
-    },
-    {
-      "analysis": {
-        "error": "Ollama request failed: timed out",
-        "status": "error"
-      },
       "id": "hackernews:50867547",
       "metadata": {
         "author": "Otman77",
@@ -752,23 +746,23 @@
         "error": "Ollama request failed: timed out",
         "status": "error"
       },
-      "id": "hackernews:50865302",
+      "id": "hackernews:50884807",
       "metadata": {
-        "author": "sliqqq",
-        "comments": 0,
-        "hn_url": "https://news.ycombinator.com/item?id=50865302",
+        "author": "Crux_xurC",
+        "comments": 1,
+        "hn_url": "https://news.ycombinator.com/item?id=50884807",
         "points": 2,
         "topics": [
           "css_tools"
         ]
       },
-      "published_at": "2026-12-12T13:10:15Z",
+      "published_at": "2026-12-14T03:35:34Z",
       "raw": {
         "_highlightResult": {
           "author": {
             "matchLevel": "none",
             "matchedWords": [],
-            "value": "sliqqq"
+            "value": "Crux_xurC"
           },
           "story_text": {
             "fullyHighlighted": false,
@@ -777,41 +771,47 @@
               "css",
               "tool"
             ],
-            "value": "Another vibecoded notes app? Yes! To be honest with you, I did exactly what so many other also did, using AI to clone popular apps, that's exactly what it is, then added features that i personally wanted. But maybe this is interesting for somebody:<p>What it is: Basically the cloned desktop version of Apple Notes, but every note is just a local Markdown file. Written in Rust (NO electron) with a TS/HTML/<em>CSS</em> layer on top. Can render many formats (mhchem, math, Mermaid diagrams, UMLs, ...) inline, as well as code, and can show images, PDF, CSV etc. in the same folder.<p>I originally planned to create a paid software here, but after some months of feedback (on the macOS and Windows versions) and the very unclear legal aspects I'm not sure if this is still a good idea. The app is currently 100% free without any trials or so, but be aware that future version might not be.<p>I kindly ask people who actually test this to send as much feedback as possible!\nThe app has nearly 1000 e2e tests that run in VMs on the actual distro, but it's hard to test everything manually, so DO NOT USE ON IMPORTANT DATA FOR NOW, as this is vibecoded software in early stage. The app contains my email and a link to a bugreport <em>tool</em>.<p>Releases as .deb and AppImage with proper SHA265 checksums on GitHub\n<a href=\"https://notesplus.io/linux-versions\" rel=\"nofollow\">https://notesplus.io/linux-versions</a><p>Bye"
+            "value": "mict is a Nix package bundle for using repositories that I developed.\nIt lets you\ntrack large codebases that are too big to read line by line,\nand control outbound connections flexibly,\nand manage workflows across multiple terminals.<p>Before describing the details, I will mention two points.<p>1.Developing with AI.<p>the repositories were designed by myself,and I wrote and ran many of the tests,\nbut I should mention this beforehand, the majority of mict and included repositories were implemented by vibe coding<p>2.about me.<p>I have no experience with professional software development.\nmict is my first project.\nI live in Japan, and English is not my native language.<p>The available features are as follows by installing via mict.\nthose are designed to be available for use independently,but I recommended to use on tezcatl.<p>reasons why I developed it.\n1.To get a development environment equipped with a flexible UI<p>-&gt;tezcatl<p>development environment running in a self-made browser named poca (<a href=\"https://github.com/Crux-xurC/poca\" rel=\"nofollow\">https://github.com/Crux-xurC/poca</a>)\nThe greatest advantage is the ease of adding features,because JS/<em>CSS</em> are loosely coupled to Elixir backends.\nDetails in the reply.<p>2.I could no longer keep up with source code generated by AI.<p>-&gt;xipe_totec<p>This is a <em>tool</em> that enables the following operations.\nfunction calls in a REPL are recorded as calc rows composed of function,arguments,and value.\ncalc-rows can be re-evaluated at any time by using the project's own REPL.\nthe user can track an impact of modification like a spreadsheet,because xipe_totec can use the value from one row as an argument for another row.\nScanning also reveals the callers of each function.It also supports MCP, making it available for use by AI agents as well.\nbut xipe_totec has limits.for example,it is not the sandbox,so REPL execute function as is, using your own permissions.The supported languages are limited.<p>3.Outbound connections could not be observed during testing.<p>-&gt;citlalpol<p>First,a related repository forbidden(<a href=\"https://github.com/Crux-xurC/forbidden\" rel=\"nofollow\">https://github.com/Crux-xurC/forbidden</a>) builds a wall having only one door by using a Linux network namespace.\nTherefore, it can be used exclusively on Linux.and forbidden's object is limited to &quot;outbound connections by normal means&quot;.it is impossible to protect against kernel exploits.\nthe wall isolates the network.next through the door.citlalpol stands there.it determines PASS/REFUSE for each connection based on &quot;access.json&quot;.\nIf the communication goes through the door, then all of connection attempts reaching the door is recorded as one line of JSONL.\nWhen catch-all is enabled,the wall catches the program ignoring proxy configuration,and denies connection having no declaration at access.json.\nzoozve(<a href=\"https://github.com/Crux-xurC/zoozve\" rel=\"nofollow\">https://github.com/Crux-xurC/zoozve</a>) is the gatekeeper standing in front of a local server specified by &quot;to&quot; in access.json.<p>4.Having to open multiple terminal tabs can feel like a hassle.<p>-&gt;witness<p>Before running it, you prepare a file defining the execution steps.\nwitness tui guides you through these steps one by one, switching the terminal focus to the appropriate window for each step. this makes the workflow explicit and sequential.\nThis TUI requires tmux.Details in the reply.<p>I suspect there may be other concerns as well.I have compiled answers to these in a README or FAQ file within each repository.\nand I documented responsibilities in a file named scope.md.\nWhen actually using it,Please confirm your environment such as Linux x86_64, Nix flakes, and available disk space(The total size of mict is approximately 2 GB.),\nand execute the following commands to perform the installation.<p><pre><code>  nix profile add github:Crux-xurC/mict\n  mict check      \n  mict setup      \n  mict start      </code></pre>\nThank you."
           },
           "title": {
-            "matchLevel": "none",
-            "matchedWords": [],
-            "value": "Show HN: I Vibecoded Apple Notes to Linux"
+            "fullyHighlighted": false,
+            "matchLevel": "partial",
+            "matchedWords": [
+              "tool"
+            ],
+            "value": "Show HN: Mict – A Nix bundle of <em>tools</em> for code tracing and network control"
           },
           "url": {
             "matchLevel": "none",
             "matchedWords": [],
-            "value": "https://notesplus.io/linux-versions"
+            "value": "https://github.com/Crux-xurC/mict"
           }
         },
         "_tags": [
           "story",
-          "author_sliqqq",
-          "story_50865302",
+          "author_Crux_xurC",
+          "story_50884807",
           "show_hn"
         ],
-        "author": "sliqqq",
-        "created_at": "2026-12-12T13:10:15Z",
-        "created_at_i": 1797081015,
-        "num_comments": 0,
-        "objectID": "50865302",
+        "author": "Crux_xurC",
+        "children": [
+          50884852
+        ],
+        "created_at": "2026-12-14T03:35:34Z",
+        "created_at_i": 1797219334,
+        "num_comments": 1,
+        "objectID": "50884807",
         "points": 2,
-        "story_id": 50865302,
-        "story_text": "Another vibecoded notes app? Yes! To be honest with you, I did exactly what so many other also did, using AI to clone popular apps, that&#x27;s exactly what it is, then added features that i personally wanted. But maybe this is interesting for somebody:<p>What it is: Basically the cloned desktop version of Apple Notes, but every note is just a local Markdown file. Written in Rust (NO electron) with a TS&#x2F;HTML&#x2F;CSS layer on top. Can render many formats (mhchem, math, Mermaid diagrams, UMLs, ...) inline, as well as code, and can show images, PDF, CSV etc. in the same folder.<p>I originally planned to create a paid software here, but after some months of feedback (on the macOS and Windows versions) and the very unclear legal aspects I&#x27;m not sure if this is still a good idea. The app is currently 100% free without any trials or so, but be aware that future version might not be.<p>I kindly ask people who actually test this to send as much feedback as possible!\nThe app has nearly 1000 e2e tests that run in VMs on the actual distro, but it&#x27;s hard to test everything manually, so DO NOT USE ON IMPORTANT DATA FOR NOW, as this is vibecoded software in early stage. The app contains my email and a link to a bugreport tool.<p>Releases as .deb and AppImage with proper SHA265 checksums on GitHub\n<a href=\"https:&#x2F;&#x2F;notesplus.io&#x2F;linux-versions\" rel=\"nofollow\">https:&#x2F;&#x2F;notesplus.io&#x2F;linux-versions</a><p>Bye",
-        "title": "Show HN: I Vibecoded Apple Notes to Linux",
-        "updated_at": "2026-12-12T14:49:59Z",
-        "url": "https://notesplus.io/linux-versions"
+        "story_id": 50884807,
+        "story_text": "mict is a Nix package bundle for using repositories that I developed.\nIt lets you\ntrack large codebases that are too big to read line by line,\nand control outbound connections flexibly,\nand manage workflows across multiple terminals.<p>Before describing the details, I will mention two points.<p>1.Developing with AI.<p>the repositories were designed by myself,and I wrote and ran many of the tests,\nbut I should mention this beforehand, the majority of mict and included repositories were implemented by vibe coding<p>2.about me.<p>I have no experience with professional software development.\nmict is my first project.\nI live in Japan, and English is not my native language.<p>The available features are as follows by installing via mict.\nthose are designed to be available for use independently,but I recommended to use on tezcatl.<p>reasons why I developed it.\n1.To get a development environment equipped with a flexible UI<p>-&gt;tezcatl<p>development environment running in a self-made browser named poca (<a href=\"https:&#x2F;&#x2F;github.com&#x2F;Crux-xurC&#x2F;poca\" rel=\"nofollow\">https:&#x2F;&#x2F;github.com&#x2F;Crux-xurC&#x2F;poca</a>)\nThe greatest advantage is the ease of adding features,because JS&#x2F;CSS are loosely coupled to Elixir backends.\nDetails in the reply.<p>2.I could no longer keep up with source code generated by AI.<p>-&gt;xipe_totec<p>This is a tool that enables the following operations.\nfunction calls in a REPL are recorded as calc rows composed of function,arguments,and value.\ncalc-rows can be re-evaluated at any time by using the project&#x27;s own REPL.\nthe user can track an impact of modification like a spreadsheet,because xipe_totec can use the value from one row as an argument for another row.\nScanning also reveals the callers of each function.It also supports MCP, making it available for use by AI agents as well.\nbut xipe_totec has limits.for example,it is not the sandbox,so REPL execute function as is, using your own permissions.The supported languages are limited.<p>3.Outbound connections could not be observed during testing.<p>-&gt;citlalpol<p>First,a related repository forbidden(<a href=\"https:&#x2F;&#x2F;github.com&#x2F;Crux-xurC&#x2F;forbidden\" rel=\"nofollow\">https:&#x2F;&#x2F;github.com&#x2F;Crux-xurC&#x2F;forbidden</a>) builds a wall having only one door by using a Linux network namespace.\nTherefore, it can be used exclusively on Linux.and forbidden&#x27;s object is limited to &quot;outbound connections by normal means&quot;.it is impossible to protect against kernel exploits.\nthe wall isolates the network.next through the door.citlalpol stands there.it determines PASS&#x2F;REFUSE for each connection based on &quot;access.json&quot;.\nIf the communication goes through the door, then all of connection attempts reaching the door is recorded as one line of JSONL.\nWhen catch-all is enabled,the wall catches the program ignoring proxy configuration,and denies connection having no declaration at access.json.\nzoozve(<a href=\"https:&#x2F;&#x2F;github.com&#x2F;Crux-xurC&#x2F;zoozve\" rel=\"nofollow\">https:&#x2F;&#x2F;github.com&#x2F;Crux-xurC&#x2F;zoozve</a>) is the gatekeeper standing in front of a local server specified by &quot;to&quot; in access.json.<p>4.Having to open multiple terminal tabs can feel like a hassle.<p>-&gt;witness<p>Before running it, you prepare a file defining the execution steps.\nwitness tui guides you through these steps one by one, switching the terminal focus to the appropriate window for each step. this makes the workflow explicit and sequential.\nThis TUI requires tmux.Details in the reply.<p>I suspect there may be other concerns as well.I have compiled answers to these in a README or FAQ file within each repository.\nand I documented responsibilities in a file named scope.md.\nWhen actually using it,Please confirm your environment such as Linux x86_64, Nix flakes, and available disk space(The total size of mict is approximately 2 GB.),\nand execute the following commands to perform the installation.<p><pre><code>  nix profile add github:Crux-xurC&#x2F;mict\n  mict check      \n  mict setup      \n  mict start      </code></pre>\nThank you.",
+        "title": "Show HN: Mict – A Nix bundle of tools for code tracing and network control",
+        "updated_at": "2026-12-14T03:55:49Z",
+        "url": "https://github.com/Crux-xurC/mict"
       },
       "source": "hackernews",
-      "summary": "Another vibecoded notes app? Yes! To be honest with you, I did exactly what so many other also did, using AI to clone popular apps, that&#x27;s exactly what it is, then added features that i personally wanted. But maybe this is interesting for somebody:<p>What it is: Basically the cloned desktop version of Apple Notes, but every note is just a local Markdown file. Written in Rust (NO electron) with a TS&#x2F;HTML&#x2F;CSS layer on top. Can render many formats (mhchem, math, Mermaid diagrams, UMLs, ...) inline, as well as code, and can show images, PDF, CSV etc. in the same folder.<p>I originally planned to create a paid software here, but after some months of feedback (on the macOS and Windows versions) and the very unclear legal aspects I&#x27;m not sure if this is still a good idea. The app is currently 100% free without any trials or so, but be aware that future version might not be.<p>I kindly ask people who actually test this to send as much feedback as possible!\nThe app has nearly 1000 e2e tests that run in VMs on the actual distro, but it&#x27;s hard to test everything manually, so DO NOT USE ON IMPORTANT DATA FOR NOW, as this is vibecoded software in early stage. The app contains my email and a link to a bugreport tool.<p>Releases as .deb and AppImage with proper SHA265 checksums on GitHub\n<a href=\"https:&#x2F;&#x2F;notesplus.io&#x2F;linux-versions\" rel=\"nofollow\">https:&#x2F;&#x2F;notesplus.io&#x2F;linux-versions</a><p>Bye",
-      "title": "Show HN: I Vibecoded Apple Notes to Linux",
-      "url": "https://notesplus.io/linux-versions"
+      "summary": "mict is a Nix package bundle for using repositories that I developed.\nIt lets you\ntrack large codebases that are too big to read line by line,\nand control outbound connections flexibly,\nand manage workflows across multiple terminals.<p>Before describing the details, I will mention two points.<p>1.Developing with AI.<p>the repositories were designed by myself,and I wrote and ran many of the tests,\nbut I should mention this beforehand, the majority of mict and included repositories were implemented by vibe coding<p>2.about me.<p>I have no experience with professional software development.\nmict is my first project.\nI live in Japan, and English is not my native language.<p>The available features are as follows by installing via mict.\nthose are designed to be available for use independently,but I recommended to use on tezcatl.<p>reasons why I developed it.\n1.To get a development environment equipped with a flexible UI<p>-&gt;tezcatl<p>development environment running in a self-made browser named poca (<a href=\"https:&#x2F;&#x2F;github.com&#x2F;Crux-xurC&#x2F;poca\" rel=\"nofollow\">https:&#x2F;&#x2F;github.com&#x2F;Crux-xurC&#x2F;poca</a>)\nThe greatest advantage is the ease of adding features,because JS&#x2F;CSS are loosely coupled to Elixir backends.\nDetails in the reply.<p>2.I could no longer keep up with source code generated by AI.<p>-&gt;xipe_totec<p>This is a tool that enables the following operations.\nfunction calls in a REPL are recorded as calc rows composed of function,arguments,and value.\ncalc-rows can be re-evaluated at any time by using the project&#x27;s own REPL.\nthe user can track an impact of modification like a spreadsheet,because xipe_totec can use the value from one row as an argument for another row.\nScanning also reveals the callers of each function.It also supports MCP, making it available for use by AI agents as well.\nbut xipe_totec has limits.for example,it is not the sandbox,so REPL execute function as is, using your own permissions.The supported languages are limited.<p>3.Outbound connections could not be observed during testing.<p>-&gt;citlalpol<p>First,a related repository forbidden(<a href=\"https:&#x2F;&#x2F;github.com&#x2F;Crux-xurC&#x2F;forbidden\" rel=\"nofollow\">https:&#x2F;&#x2F;github.com&#x2F;Crux-xurC&#x2F;forbidden</a>) builds a wall having only one door by using a Linux network namespace.\nTherefore, it can be used exclusively on Linux.and forbidden&#x27;s object is limited to &quot;outbound connections by normal means&quot;.it is impossible to protect against kernel exploits.\nthe wall isolates the network.next through the door.citlalpol stands there.it determines PASS&#x2F;REFUSE for each connection based on &quot;access.json&quot;.\nIf the communication goes through the door, then all of connection attempts reaching the door is recorded as one line of JSONL.\nWhen catch-all is enabled,the wall catches the program ignoring proxy configuration,and denies connection having no declaration at access.json.\nzoozve(<a href=\"https:&#x2F;&#x2F;github.com&#x2F;Crux-xurC&#x2F;zoozve\" rel=\"nofollow\">https:&#x2F;&#x2F;github.com&#x2F;Crux-xurC&#x2F;zoozve</a>) is the gatekeeper standing in front of a local server specified by &quot;to&quot; in access.json.<p>4.Having to open multiple terminal tabs can feel like a hassle.<p>-&gt;witness<p>Before running it, you prepare a file defining the execution steps.\nwitness tui guides you through these steps one by one, switching the terminal focus to the appropriate window for each step. this makes the workflow explicit and sequential.\nThis TUI requires tmux.Details in the reply.<p>I suspect there may be other concerns as well.I have compiled answers to these in a README or FAQ file within each repository.\nand I documented responsibilities in a file named scope.md.\nWhen actually using it,Please confirm your environment such as Linux x86_64, Nix flakes, and available disk space(The total size of mict is approximately 2 GB.),\nand execute the following commands to perform the installation.<p><pre><code>  nix profile add github:Crux-xurC&#x2F;mict\n  mict check      \n  mict setup      \n  mict start      </code></pre>\nThank you.",
+      "title": "Show HN: Mict – A Nix bundle of tools for code tracing and network control",
+      "url": "https://github.com/Crux-xurC/mict"
     },
     {
       "analysis": {
@@ -1081,23 +1081,23 @@
         "error": "Ollama request failed: timed out",
         "status": "error"
       },
-      "id": "hackernews:50863119",
+      "id": "hackernews:50865302",
       "metadata": {
-        "author": "hzqtc",
-        "comments": 60,
-        "hn_url": "https://news.ycombinator.com/item?id=50863119",
-        "points": 117,
+        "author": "sliqqq",
+        "comments": 0,
+        "hn_url": "https://news.ycombinator.com/item?id=50865302",
+        "points": 2,
         "topics": [
           "css_tools"
         ]
       },
-      "published_at": "2026-12-12T06:23:05Z",
+      "published_at": "2026-12-12T13:10:15Z",
       "raw": {
         "_highlightResult": {
           "author": {
             "matchLevel": "none",
             "matchedWords": [],
-            "value": "hzqtc"
+            "value": "sliqqq"
           },
           "story_text": {
             "fullyHighlighted": false,
@@ -1106,73 +1106,41 @@
               "css",
               "tool"
             ],
-            "value": "Hi HN! I built this because I had an old 2013 iPad mini 2 stuck on iOS 12.5.7 that still had a great Retina screen.<p>The blog post walks through the open-source web version (Glance — Preact compiled down to ~127 KB ES5 with Safari 12-safe <em>CSS</em> so it runs 24/7 on 1 GB RAM without reloading tabs). It's designed as a PWA so works full screen by &quot;Adding to home screen&quot; from Safari. Nothing <em>too</em> crazy but gave a 2nd life to my old iPad - I just plug it to power, mount it to the wall and open this PWA 24/7.<p>A friend saw this and asked for a zero-setup version that connects natively to Apple Photos and Apple Calendar without self-hosting or public Google Photos links, I also built a native iPadOS 15+ app (*Solari: Always-On Display*, linked at the top of the post)."
+            "value": "Another vibecoded notes app? Yes! To be honest with you, I did exactly what so many other also did, using AI to clone popular apps, that's exactly what it is, then added features that i personally wanted. But maybe this is interesting for somebody:<p>What it is: Basically the cloned desktop version of Apple Notes, but every note is just a local Markdown file. Written in Rust (NO electron) with a TS/HTML/<em>CSS</em> layer on top. Can render many formats (mhchem, math, Mermaid diagrams, UMLs, ...) inline, as well as code, and can show images, PDF, CSV etc. in the same folder.<p>I originally planned to create a paid software here, but after some months of feedback (on the macOS and Windows versions) and the very unclear legal aspects I'm not sure if this is still a good idea. The app is currently 100% free without any trials or so, but be aware that future version might not be.<p>I kindly ask people who actually test this to send as much feedback as possible!\nThe app has nearly 1000 e2e tests that run in VMs on the actual distro, but it's hard to test everything manually, so DO NOT USE ON IMPORTANT DATA FOR NOW, as this is vibecoded software in early stage. The app contains my email and a link to a bugreport <em>tool</em>.<p>Releases as .deb and AppImage with proper SHA265 checksums on GitHub\n<a href=\"https://notesplus.io/linux-versions\" rel=\"nofollow\">https://notesplus.io/linux-versions</a><p>Bye"
           },
           "title": {
             "matchLevel": "none",
             "matchedWords": [],
-            "value": "Show HN: Turning an old iPad into an always-on wall dashboard"
+            "value": "Show HN: I Vibecoded Apple Notes to Linux"
           },
           "url": {
             "matchLevel": "none",
             "matchedWords": [],
-            "value": "https://hzqtc.github.io/2026/11/turn-an-old-ipad-into-a-wall-dashboard-with-glance.html"
+            "value": "https://notesplus.io/linux-versions"
           }
         },
         "_tags": [
           "story",
-          "author_hzqtc",
-          "story_50863119",
+          "author_sliqqq",
+          "story_50865302",
           "show_hn"
         ],
-        "author": "hzqtc",
-        "children": [
-          50869532,
-          50864378,
-          50863857,
-          50913978,
-          50864173,
-          50869826,
-          50871912,
-          50864278,
-          50916389,
-          50872933,
-          50890215,
-          50869798,
-          50870293,
-          50864322,
-          50870069,
-          50869951,
-          50872347,
-          50867421,
-          50887991,
-          50886057,
-          50869476,
-          50871302,
-          50864575,
-          50866580,
-          50869778,
-          50863836,
-          50864920,
-          50873987,
-          50865280,
-          50866504
-        ],
-        "created_at": "2026-12-12T06:23:05Z",
-        "created_at_i": 1797056585,
-        "num_comments": 60,
-        "objectID": "50863119",
-        "points": 117,
-        "story_id": 50863119,
-        "story_text": "Hi HN! I built this because I had an old 2013 iPad mini 2 stuck on iOS 12.5.7 that still had a great Retina screen.<p>The blog post walks through the open-source web version (Glance — Preact compiled down to ~127 KB ES5 with Safari 12-safe CSS so it runs 24&#x2F;7 on 1 GB RAM without reloading tabs). It&#x27;s designed as a PWA so works full screen by &quot;Adding to home screen&quot; from Safari. Nothing too crazy but gave a 2nd life to my old iPad - I just plug it to power, mount it to the wall and open this PWA 24&#x2F;7.<p>A friend saw this and asked for a zero-setup version that connects natively to Apple Photos and Apple Calendar without self-hosting or public Google Photos links, I also built a native iPadOS 15+ app (*Solari: Always-On Display*, linked at the top of the post).",
-        "title": "Show HN: Turning an old iPad into an always-on wall dashboard",
-        "updated_at": "2026-12-16T14:50:42Z",
-        "url": "https://hzqtc.github.io/2026/11/turn-an-old-ipad-into-a-wall-dashboard-with-glance.html"
+        "author": "sliqqq",
+        "created_at": "2026-12-12T13:10:15Z",
+        "created_at_i": 1797081015,
+        "num_comments": 0,
+        "objectID": "50865302",
+        "points": 2,
+        "story_id": 50865302,
+        "story_text": "Another vibecoded notes app? Yes! To be honest with you, I did exactly what so many other also did, using AI to clone popular apps, that&#x27;s exactly what it is, then added features that i personally wanted. But maybe this is interesting for somebody:<p>What it is: Basically the cloned desktop version of Apple Notes, but every note is just a local Markdown file. Written in Rust (NO electron) with a TS&#x2F;HTML&#x2F;CSS layer on top. Can render many formats (mhchem, math, Mermaid diagrams, UMLs, ...) inline, as well as code, and can show images, PDF, CSV etc. in the same folder.<p>I originally planned to create a paid software here, but after some months of feedback (on the macOS and Windows versions) and the very unclear legal aspects I&#x27;m not sure if this is still a good idea. The app is currently 100% free without any trials or so, but be aware that future version might not be.<p>I kindly ask people who actually test this to send as much feedback as possible!\nThe app has nearly 1000 e2e tests that run in VMs on the actual distro, but it&#x27;s hard to test everything manually, so DO NOT USE ON IMPORTANT DATA FOR NOW, as this is vibecoded software in early stage. The app contains my email and a link to a bugreport tool.<p>Releases as .deb and AppImage with proper SHA265 checksums on GitHub\n<a href=\"https:&#x2F;&#x2F;notesplus.io&#x2F;linux-versions\" rel=\"nofollow\">https:&#x2F;&#x2F;notesplus.io&#x2F;linux-versions</a><p>Bye",
+        "title": "Show HN: I Vibecoded Apple Notes to Linux",
+        "updated_at": "2026-12-12T14:49:59Z",
+        "url": "https://notesplus.io/linux-versions"
       },
       "source": "hackernews",
-      "summary": "Hi HN! I built this because I had an old 2013 iPad mini 2 stuck on iOS 12.5.7 that still had a great Retina screen.<p>The blog post walks through the open-source web version (Glance — Preact compiled down to ~127 KB ES5 with Safari 12-safe CSS so it runs 24&#x2F;7 on 1 GB RAM without reloading tabs). It&#x27;s designed as a PWA so works full screen by &quot;Adding to home screen&quot; from Safari. Nothing too crazy but gave a 2nd life to my old iPad - I just plug it to power, mount it to the wall and open this PWA 24&#x2F;7.<p>A friend saw this and asked for a zero-setup version that connects natively to Apple Photos and Apple Calendar without self-hosting or public Google Photos links, I also built a native iPadOS 15+ app (*Solari: Always-On Display*, linked at the top of the post).",
-      "title": "Show HN: Turning an old iPad into an always-on wall dashboard",
-      "url": "https://hzqtc.github.io/2026/11/turn-an-old-ipad-into-a-wall-dashboard-with-glance.html"
+      "summary": "Another vibecoded notes app? Yes! To be honest with you, I did exactly what so many other also did, using AI to clone popular apps, that&#x27;s exactly what it is, then added features that i personally wanted. But maybe this is interesting for somebody:<p>What it is: Basically the cloned desktop version of Apple Notes, but every note is just a local Markdown file. Written in Rust (NO electron) with a TS&#x2F;HTML&#x2F;CSS layer on top. Can render many formats (mhchem, math, Mermaid diagrams, UMLs, ...) inline, as well as code, and can show images, PDF, CSV etc. in the same folder.<p>I originally planned to create a paid software here, but after some months of feedback (on the macOS and Windows versions) and the very unclear legal aspects I&#x27;m not sure if this is still a good idea. The app is currently 100% free without any trials or so, but be aware that future version might not be.<p>I kindly ask people who actually test this to send as much feedback as possible!\nThe app has nearly 1000 e2e tests that run in VMs on the actual distro, but it&#x27;s hard to test everything manually, so DO NOT USE ON IMPORTANT DATA FOR NOW, as this is vibecoded software in early stage. The app contains my email and a link to a bugreport tool.<p>Releases as .deb and AppImage with proper SHA265 checksums on GitHub\n<a href=\"https:&#x2F;&#x2F;notesplus.io&#x2F;linux-versions\" rel=\"nofollow\">https:&#x2F;&#x2F;notesplus.io&#x2F;linux-versions</a><p>Bye",
+      "title": "Show HN: I Vibecoded Apple Notes to Linux",
+      "url": "https://notesplus.io/linux-versions"
     },
     {
       "analysis": {
@@ -1366,7 +1334,7 @@
       "url": "https://neilzone.co.uk/2022/05/tinkering-with-revealjs-a-slick-javascript-based-foss-presentation-framework/"
     }
   ],
-  "generated_at": "2026-12-16T15:39:12.373015+00:00",
+  "generated_at": "2026-12-16T15:49:08.738207+00:00",
   "schema_version": 1,
   "sources": {
     "css_frameworks": {

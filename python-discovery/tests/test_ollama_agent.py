@@ -1,12 +1,52 @@
 from __future__ import annotations
 
+import io
 import json
 import unittest
+from unittest.mock import patch
 
+from python_discovery.models import Finding
 from python_discovery.ollama_agent import OllamaAgent, OllamaError
 
 
 class OllamaResponseTests(unittest.TestCase):
+    def test_analyze_sends_each_finding_in_its_own_request(self) -> None:
+        findings = [
+            Finding(
+                id=f"hackernews:{item_id}",
+                source="hackernews",
+                title=f"Finding {item_id}",
+                url=f"https://example.com/{item_id}",
+                summary="A discovery.",
+            )
+            for item_id in ("123", "456")
+        ]
+
+        def respond(request, timeout):
+            payload = json.loads(request.data)
+            submitted = json.loads(payload["messages"][1]["content"])["findings"]
+            self.assertEqual(len(submitted), 1)
+            analysis = {
+                "id": submitted[0]["id"],
+                "summary": "A JavaScript utility.",
+                "why_it_matters": "It was recently announced.",
+                "category": "javascript_library",
+                "tags": ["utility"],
+                "relevance_score": 83,
+                "recommendation": "изучить",
+            }
+            response = {"message": {"content": json.dumps({"analyses": [analysis]})}}
+            return io.BytesIO(json.dumps(response).encode())
+
+        with patch(
+            "python_discovery.ollama_agent.urllib.request.urlopen",
+            side_effect=respond,
+        ) as urlopen:
+            results = OllamaAgent().analyze(findings)
+
+        self.assertEqual(urlopen.call_count, 2)
+        self.assertEqual(set(results), {"hackernews:123", "hackernews:456"})
+
     def test_analysis_json_is_validated_and_indexed_by_finding_id(self) -> None:
         response = {
             "analyses": [

@@ -79,6 +79,14 @@ class OllamaAgent:
         if not findings:
             return {}
 
+        results: dict[str, dict[str, Any]] = {}
+        for finding in findings:
+            results.update(self._analyze_batch([finding]))
+        return results
+
+    def _analyze_batch(
+        self, findings: list[Finding]
+    ) -> dict[str, dict[str, Any]]:
         payload_findings = [
             {
                 "id": finding.id,

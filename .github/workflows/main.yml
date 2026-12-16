@@ -1,0 +1,45 @@
+name: Python Discovery Scout
+
+on:
+  schedule:
+    - cron: '0 */3 * * *' # Автозапуск каждые 3 часа (по UTC)
+  workflow_dispatch:      # Кнопка для ручного запуска в любое время
+
+permissions:
+  contents: write         # Разрешаем роботу сохранять отчёты в репозиторий
+
+jobs:
+  run-scout:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Install dependencies
+        run: |
+          pip install -e ./python-discovery || pip install requests pydantic
+
+      - name: Install and start Ollama
+        run: |
+          curl -fsSL https://ollama.com/install.sh | sh
+          ollama serve &
+          sleep 5
+          ollama pull qwen2.5:1.5b
+
+      - name: Run discovery agent
+        run: |
+          cd python-discovery
+          python -m python_discovery
+
+      - name: Commit and push updated report
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add -A
+          git commit -m "chore: update discovery report" || exit 0
+          git push

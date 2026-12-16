@@ -88,11 +88,23 @@ class OllamaAgent:
         results: dict[str, dict[str, Any]] = {}
         for start in range(0, len(findings), ANALYSIS_BATCH_SIZE):
             batch = findings[start : start + ANALYSIS_BATCH_SIZE]
-            results.update(self._analyze_batch(batch))
+            batch_results = self._analyze_batch(batch, require_all=False)
+            missing = [finding for finding in batch if finding.id not in batch_results]
+            if missing:
+                batch_results.update(self._analyze_batch(missing, require_all=False))
+            unresolved = [
+                finding for finding in batch if finding.id not in batch_results
+            ]
+            if unresolved:
+                raise OllamaError(
+                    f"Model omitted or returned invalid analysis for "
+                    f"{len(unresolved)} finding(s) after retry."
+                )
+            results.update(batch_results)
         return results
 
     def _analyze_batch(
-        self, findings: list[Finding]
+        self, findings: list[Finding], *, require_all: bool = True
     ) -> dict[str, dict[str, Any]]:
         payload_findings = [
             {
@@ -166,11 +178,15 @@ class OllamaAgent:
         content = body["message"].get("content")
         if not isinstance(content, str):
             raise OllamaError("Ollama response has no message content.")
-        return self.parse_analyses(content, {finding.id for finding in findings})
+        return self.parse_analyses(
+            content,
+            {finding.id for finding in findings},
+            require_all=require_all,
+        )
 
     @staticmethod
     def parse_analyses(
-        content: str, expected_ids: set[str]
+        content: str, expected_ids: set[str], *, require_all: bool = True
     ) -> dict[str, dict[str, Any]]:
         try:
             payload = json.loads(content)
@@ -216,7 +232,7 @@ class OllamaAgent:
             }
 
         missing_ids = expected_ids - results.keys()
-        if missing_ids:
+        if missing_ids and require_all:
             raise OllamaError(
                 f"Model omitted or returned invalid analysis for "
                 f"{len(missing_ids)} finding(s)."

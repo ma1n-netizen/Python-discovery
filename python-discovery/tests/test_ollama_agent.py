@@ -10,6 +10,52 @@ from python_discovery.ollama_agent import OllamaAgent, OllamaError
 
 
 class OllamaResponseTests(unittest.TestCase):
+    def test_analyze_retries_only_findings_missing_from_model_response(self) -> None:
+        findings = [
+            Finding(
+                id=f"hackernews:{item_id}",
+                source="hackernews",
+                title=f"Finding {item_id}",
+                url=f"https://example.com/{item_id}",
+                summary="A discovery.",
+            )
+            for item_id in ("123", "456")
+        ]
+        requests = []
+
+        def respond(request, timeout):
+            submitted = json.loads(
+                json.loads(request.data)["messages"][1]["content"]
+            )["findings"]
+            requests.append(submitted)
+            returned = submitted if len(requests) == 2 else submitted[:1]
+            analyses = [
+                {
+                    "id": finding["id"],
+                    "summary": "A JavaScript utility.",
+                    "why_it_matters": "It was recently announced.",
+                    "category": "javascript_library",
+                    "tags": ["utility"],
+                    "relevance_score": 83,
+                    "recommendation": "изучить",
+                }
+                for finding in returned
+            ]
+            response = {
+                "message": {"content": json.dumps({"analyses": analyses})}
+            }
+            return io.BytesIO(json.dumps(response).encode())
+
+        with patch(
+            "python_discovery.ollama_agent.urllib.request.urlopen",
+            side_effect=respond,
+        ) as urlopen:
+            results = OllamaAgent().analyze(findings)
+
+        self.assertEqual(urlopen.call_count, 2)
+        self.assertEqual([finding["id"] for finding in requests[1]], ["hackernews:456"])
+        self.assertEqual(set(results), {finding.id for finding in findings})
+
     def test_analyze_sends_findings_in_bounded_batches(self) -> None:
         findings = [
             Finding(

@@ -3,16 +3,16 @@ requires = ["setuptools>=68"]
 build-backend = "setuptools.build_meta"
 
 [project]
-name = "gamezone-python-discovery"
+name = "web-dev-scout"
 version = "0.1.0"
-description = "Discover recent Python packages, Hacker News stories, and GitHub Marketplace listings."
+description = "Discover and analyze emerging web development tools and technologies."
 readme = "README.md"
 requires-python = ">=3.11"
 license = { text = "MIT" }
 dependencies = []
 
 [project.scripts]
-python-discovery = "python_discovery.cli:main"
+web-dev-scout = "python_discovery.cli:main"
 
 [tool.setuptools.packages.find]
 include = ["python_discovery*"]

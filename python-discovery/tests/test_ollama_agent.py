@@ -11,9 +11,10 @@ class OllamaResponseTests(unittest.TestCase):
         response = {
             "analyses": [
                 {
-                    "id": "pypi:cool-lib",
-                    "summary": "A Python utility.",
-                    "why_it_matters": "It was newly published.",
+                    "id": "hackernews:123",
+                    "summary": "A JavaScript utility.",
+                    "why_it_matters": "It was recently announced.",
+                    "category": "javascript_library",
                     "tags": ["utility"],
                     "relevance_score": 83,
                     "recommendation": "изучить",
@@ -21,11 +22,12 @@ class OllamaResponseTests(unittest.TestCase):
             ]
         }
         result = OllamaAgent.parse_analyses(
-            json.dumps(response), {"pypi:cool-lib"}
+            json.dumps(response), {"hackernews:123"}
         )
 
-        self.assertEqual(result["pypi:cool-lib"]["status"], "ok")
-        self.assertEqual(result["pypi:cool-lib"]["relevance_score"], 83)
+        self.assertEqual(result["hackernews:123"]["status"], "ok")
+        self.assertEqual(result["hackernews:123"]["relevance_score"], 83)
+        self.assertEqual(result["hackernews:123"]["category"], "javascript_library")
 
     def test_analysis_rejects_missing_or_invalid_result(self) -> None:
         with self.assertRaises(OllamaError):
@@ -40,6 +42,7 @@ class OllamaResponseTests(unittest.TestCase):
                     "id": ["not", "an", "id"],
                     "summary": "",
                     "why_it_matters": "",
+                    "category": [],
                     "tags": [],
                     "relevance_score": 0,
                     "recommendation": [],

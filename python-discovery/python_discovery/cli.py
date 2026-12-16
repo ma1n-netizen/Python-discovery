@@ -1,4 +1,4 @@
-"""Command-line entry point for scheduled Python ecosystem discovery."""
+"""Command-line entry point for the Web Development Scout."""
 
 from __future__ import annotations
 
@@ -14,7 +14,7 @@ from .sources import collect_sources
 
 def _arguments() -> argparse.Namespace:
     parser = argparse.ArgumentParser(
-        description="Find and analyze recent Python ecosystem discoveries."
+        description="Find and analyze recent web development discoveries."
     )
     parser.add_argument(
         "--output",
@@ -26,7 +26,7 @@ def _arguments() -> argparse.Namespace:
         "--limit",
         type=int,
         default=20,
-        help="Maximum records fetched from each source (1-100).",
+        help="Maximum findings in the report (1-100).",
     )
     parser.add_argument(
         "--model",

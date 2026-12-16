@@ -1,3 +1,3 @@
-"""Discover and analyze recent Python ecosystem findings."""
+"""Discover and analyze recent web development findings."""
 
 __version__ = "0.1.0"

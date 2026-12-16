@@ -1,22 +1,24 @@
-"""Public, read-only discovery sources for Python ecosystem updates."""
+"""Public, read-only sources for web development discoveries."""
 
 from __future__ import annotations
 
 import json
-import re
 import urllib.error
 import urllib.parse
 import urllib.request
-import xml.etree.ElementTree as ET
-from html.parser import HTMLParser
 from typing import Any
 
 from .models import Finding
 
-USER_AGENT = "GameZone-Python-Discovery/0.1 (+https://github.com)"
-PYPI_NEW_PACKAGES_URL = "https://pypi.org/rss/packages.xml"
+USER_AGENT = "Web-Dev-Scout/0.1 (+https://github.com)"
 HACKER_NEWS_URL = "https://hn.algolia.com/api/v1/search_by_date"
-GITHUB_MARKETPLACE_URL = "https://github.com/marketplace"
+HACKER_NEWS_TOPICS = (
+    ("javascript_frameworks", "JavaScript framework"),
+    ("javascript_libraries", "JavaScript library"),
+    ("css_tools", "CSS tool"),
+    ("css_frameworks", "CSS framework"),
+    ("web_technologies", "frontend"),
+)
 
 
 class SourceFetchError(RuntimeError):
@@ -28,7 +30,7 @@ def fetch_text(url: str, timeout: float = 20) -> str:
         url,
         headers={
             "User-Agent": USER_AGENT,
-            "Accept": "application/json, application/rss+xml, application/xml, text/html",
+            "Accept": "application/json",
         },
     )
     try:
@@ -50,58 +52,20 @@ def fetch_json(url: str, timeout: float = 20) -> dict[str, Any]:
     return result
 
 
-def fetch_pypi_new_packages(limit: int = 20) -> list[Finding]:
-    """Read the PyPI feed for newly registered projects."""
-    try:
-        root = ET.fromstring(fetch_text(PYPI_NEW_PACKAGES_URL))
-    except ET.ParseError as exc:
-        raise SourceFetchError(f"Invalid PyPI RSS feed: {exc}") from exc
-
-    findings: list[Finding] = []
-    for item in root.findall("./channel/item")[:limit]:
-        title = _xml_text(item, "title")
-        url = _xml_text(item, "link")
-        if not title or not url:
-            continue
-        package_name = _package_name_from_url(url)
-        summary = _xml_text(item, "description")
-        published_at = _xml_text(item, "pubDate") or None
-        raw = {
-            child.tag: (child.text or "").strip()
-            for child in item
-            if isinstance(child.tag, str)
+def fetch_hacker_news(
+    limit: int = 20,
+    query: str = "frontend",
+    topic: str = "web_technologies",
+) -> list[Finding]:
+    """Search recent Hacker News stories for one web development topic."""
+    encoded_query = urllib.parse.urlencode(
+        {
+            "query": query,
+            "tags": "story",
+            "hitsPerPage": min(max(limit, 1), 100),
         }
-        findings.append(
-            Finding(
-                id=f"pypi:{package_name}",
-                source="pypi",
-                title=package_name or title,
-                url=url,
-                summary=summary,
-                published_at=published_at,
-                metadata={"package_name": package_name},
-                raw=raw,
-            )
-        )
-    return findings
-
-
-def _xml_text(element: ET.Element, tag: str) -> str:
-    child = element.find(tag)
-    return (child.text or "").strip() if child is not None else ""
-
-
-def _package_name_from_url(url: str) -> str:
-    match = re.search(r"/project/([^/]+)/?", urllib.parse.urlparse(url).path)
-    return urllib.parse.unquote(match.group(1)) if match else ""
-
-
-def fetch_hacker_news(limit: int = 20) -> list[Finding]:
-    """Search recent Hacker News stories mentioning Python."""
-    query = urllib.parse.urlencode(
-        {"query": "python", "tags": "story", "hitsPerPage": min(max(limit, 1), 100)}
     )
-    payload = fetch_json(f"{HACKER_NEWS_URL}?{query}")
+    payload = fetch_json(f"{HACKER_NEWS_URL}?{encoded_query}")
     hits = payload.get("hits")
     if not isinstance(hits, list):
         raise SourceFetchError("Hacker News response has no hits array.")
@@ -129,6 +93,7 @@ def fetch_hacker_news(limit: int = 20) -> list[Finding]:
                     "comments": hit.get("num_comments"),
                     "author": hit.get("author"),
                     "hn_url": f"https://news.ycombinator.com/item?id={object_id}",
+                    "topics": [topic],
                 },
                 raw=hit,
             )
@@ -136,139 +101,49 @@ def fetch_hacker_news(limit: int = 20) -> list[Finding]:
     return findings
 
 
-class _MarketplaceParser(HTMLParser):
-    """Extract public Marketplace listing links and their visible card text."""
-
-    def __init__(self) -> None:
-        super().__init__(convert_charrefs=True)
-        self._active_href: str | None = None
-        self._active_text: list[str] = []
-        self.links: list[tuple[str, str]] = []
-
-    def handle_starttag(
-        self, tag: str, attrs: list[tuple[str, str | None]]
-    ) -> None:
-        if tag != "a":
-            return
-        href = dict(attrs).get("href")
-        if href and re.match(r"^/marketplace/(actions|apps)/[^/?#]+", href):
-            self._active_href = urllib.parse.urljoin(
-                "https://github.com", href.split("?", 1)[0]
-            )
-            self._active_text = []
-
-    def handle_data(self, data: str) -> None:
-        if self._active_href:
-            text = " ".join(data.split())
-            if text:
-                self._active_text.append(text)
-
-    def handle_endtag(self, tag: str) -> None:
-        if tag == "a" and self._active_href:
-            text = " ".join(" ".join(self._active_text).split())
-            if text:
-                self.links.append((self._active_href, text))
-            self._active_href = None
-            self._active_text = []
-
-
-def fetch_github_marketplace(limit: int = 20) -> list[Finding]:
-    """Search public GitHub Marketplace listings for Python-related tools."""
-    findings: list[Finding] = []
-    seen_urls: set[str] = set()
-    remaining = limit
-    listing_types = ("actions", "apps")
-    for index, listing_type in enumerate(listing_types):
-        if remaining <= 0:
-            break
-        types_left = len(listing_types) - index
-        type_limit = (remaining + types_left - 1) // types_left
-        query = urllib.parse.urlencode({"type": listing_type, "query": "python"})
-        page_url = f"{GITHUB_MARKETPLACE_URL}?{query}"
-        response = fetch_text(page_url)
-        try:
-            payload = json.loads(response)
-        except json.JSONDecodeError:
-            parser = _MarketplaceParser()
-            parser.feed(response)
-            entries = [
-                (url, _marketplace_title(url), card_text, {"visible_text": card_text})
-                for url, card_text in parser.links
-            ]
-        else:
-            if not isinstance(payload, dict) or not isinstance(
-                payload.get("results"), list
-            ):
-                raise SourceFetchError(
-                    f"Invalid GitHub Marketplace response for {listing_type}."
-                )
-            entries = []
-            for item in payload["results"]:
-                if not isinstance(item, dict):
-                    continue
-                slug = item.get("slug")
-                if not isinstance(slug, str) or not slug.strip():
-                    continue
-                name = item.get("name")
-                title = name.strip() if isinstance(name, str) and name.strip() else slug
-                description = item.get("description") or item.get("shortDescription")
-                summary = description.strip() if isinstance(description, str) else ""
-                url = f"{GITHUB_MARKETPLACE_URL}/{listing_type}/{urllib.parse.quote(slug, safe='-')}"
-                entries.append((url, title, summary, item))
-
-        for url, title, summary, raw in entries[:type_limit]:
-            if url in seen_urls:
-                continue
-            seen_urls.add(url)
-            path = urllib.parse.urlparse(url).path.rstrip("/")
-            findings.append(
-                Finding(
-                    id=f"github-marketplace:{path}",
-                    source="github_marketplace",
-                    title=title,
-                    url=url,
-                    summary=summary[:800],
-                    metadata={"listing_type": listing_type},
-                    raw=raw,
-                )
-            )
-            remaining -= 1
-    return findings
-
-
-def _marketplace_title(url: str) -> str:
-    slug = urllib.parse.urlparse(url).path.rstrip("/").rsplit("/", 1)[-1]
-    return urllib.parse.unquote(slug).replace("-", " ")
-
-
 def collect_sources(limit: int) -> tuple[list[Finding], dict[str, dict[str, Any]]]:
-    """Collect all sources independently, preserving per-source failures."""
-    collectors = {
-        "pypi": fetch_pypi_new_packages,
-        "hackernews": fetch_hacker_news,
-        "github_marketplace": fetch_github_marketplace,
-    }
-    all_findings: list[Finding] = []
+    """Collect topic searches independently, preserving failures and diversity."""
     source_reports: dict[str, dict[str, Any]] = {}
-    seen_ids: set[str] = set()
+    topic_findings: dict[str, list[Finding]] = {}
+    findings_by_id: dict[str, Finding] = {}
 
-    for source_name, collector in collectors.items():
+    for topic, query in HACKER_NEWS_TOPICS:
         try:
-            findings = collector(limit)
+            findings = fetch_hacker_news(limit, query=query, topic=topic)
         except SourceFetchError as exc:
-            source_reports[source_name] = {
+            source_reports[topic] = {
                 "status": "error",
                 "fetched_count": 0,
                 "error": str(exc),
             }
             continue
-        source_reports[source_name] = {
+        source_reports[topic] = {
             "status": "ok",
             "fetched_count": len(findings),
             "error": None,
         }
+        topic_findings[topic] = []
         for finding in findings:
-            if finding.id not in seen_ids:
-                seen_ids.add(finding.id)
-                all_findings.append(finding)
-    return all_findings, source_reports
+            existing = findings_by_id.get(finding.id)
+            if existing is None:
+                findings_by_id[finding.id] = finding
+            else:
+                existing.metadata["topics"].append(topic)
+            topic_findings[topic].append(finding.id)
+
+    selected: list[Finding] = []
+    selected_ids: set[str] = set()
+    max_topic_results = max(
+        (len(topic_ids) for topic_ids in topic_findings.values()), default=0
+    )
+    for index in range(max_topic_results):
+        for topic, _ in HACKER_NEWS_TOPICS:
+            topic_ids = topic_findings.get(topic, [])
+            if index < len(topic_ids):
+                finding_id = topic_ids[index]
+                if finding_id not in selected_ids:
+                    selected.append(findings_by_id[finding_id])
+                    selected_ids.add(finding_id)
+                    if len(selected) == limit:
+                        return selected, source_reports
+    return selected, source_reports

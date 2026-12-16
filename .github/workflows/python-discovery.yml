@@ -1,15 +1,15 @@
-name: Python ecosystem discovery
+name: Web Development Scout
 
 on:
   schedule:
-    - cron: "0 */6 * * *"
+    - cron: "0 */3 * * *"
   workflow_dispatch:
 
 permissions:
   contents: write
 
 concurrency:
-  group: python-discovery
+  group: web-dev-scout
   cancel-in-progress: false
 
 jobs:
@@ -57,7 +57,7 @@ jobs:
         if: always()
         uses: actions/upload-artifact@v4
         with:
-          name: python-discovery-${{ github.run_id }}
+          name: web-dev-scout-${{ github.run_id }}
           path: python-discovery/data/latest.json
           if-no-files-found: warn
           retention-days: 90
@@ -72,5 +72,5 @@ jobs:
             echo "Report is unchanged."
             exit 0
           fi
-          git commit -m "Update Python discovery report"
+          git commit -m "Update web development scout report"
           git push

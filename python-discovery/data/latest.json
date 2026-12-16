@@ -1,6 +1,6 @@
 {
   "analyzer": {
-    "error": "Model omitted or returned invalid analysis for 13 finding(s).",
+    "error": "Ollama request failed: timed out",
     "model": "qwen2.5:0.5b",
     "provider": "ollama",
     "status": "error"
@@ -9,7 +9,7 @@
   "findings": [
     {
       "analysis": {
-        "error": "Model omitted or returned invalid analysis for 13 finding(s).",
+        "error": "Ollama request failed: timed out",
         "status": "error"
       },
       "id": "hackernews:50898411",
@@ -71,7 +71,7 @@
     },
     {
       "analysis": {
-        "error": "Model omitted or returned invalid analysis for 13 finding(s).",
+        "error": "Ollama request failed: timed out",
         "status": "error"
       },
       "id": "hackernews:50907484",
@@ -140,7 +140,7 @@
     },
     {
       "analysis": {
-        "error": "Model omitted or returned invalid analysis for 13 finding(s).",
+        "error": "Ollama request failed: timed out",
         "status": "error"
       },
       "id": "hackernews:50906378",
@@ -207,26 +207,26 @@
     },
     {
       "analysis": {
-        "error": "Model omitted or returned invalid analysis for 13 finding(s).",
+        "error": "Ollama request failed: timed out",
         "status": "error"
       },
-      "id": "hackernews:50908294",
+      "id": "hackernews:50910578",
       "metadata": {
-        "author": "AnxKhn",
+        "author": "abedelez",
         "comments": 0,
-        "hn_url": "https://news.ycombinator.com/item?id=50908294",
-        "points": 1,
+        "hn_url": "https://news.ycombinator.com/item?id=50910578",
+        "points": 2,
         "topics": [
           "web_technologies"
         ]
       },
-      "published_at": "2026-12-15T18:00:39Z",
+      "published_at": "2026-12-15T20:54:00Z",
       "raw": {
         "_highlightResult": {
           "author": {
             "matchLevel": "none",
             "matchedWords": [],
-            "value": "AnxKhn"
+            "value": "abedelez"
           },
           "story_text": {
             "fullyHighlighted": false,
@@ -234,45 +234,48 @@
             "matchedWords": [
               "frontend"
             ],
-            "value": "It is a better <em>front end</em> for Hacker News with dark mode and live previews.<p>I've been using it for a while. I wanted to bring it to the world.<p>Video: <a href=\"https://cdn.anaskhan.me/debut/gallery/betterhacker-v5.mp4\" rel=\"nofollow\">https://cdn.anaskhan.me/debut/gallery/betterhacker-v5.mp4</a><p>Screenshots: <a href=\"https://github.com/anxkhn/betterhacker#screenshots\" rel=\"nofollow\">https://github.com/anxkhn/betterhacker#screenshots</a><p>GitHub: <a href=\"https://github.com/anxkhn/betterhacker\" rel=\"nofollow\">https://github.com/anxkhn/betterhacker</a>"
+            "value": "As someone that's been doing web scraping for years, I have an aresenal of tools that I constantly juggle, so I built this benchmark and live tester to make it easy to track what's performing best and test against specific URLs.<p>Open Scraping Benchmark is an open-source project that scrapes 150 sites every day using 20 fully or partially open-source web scraping tools.<p>There's also a live test tool that visitors can use to test 18 of the 20 tools (the other two ship closed-source binaries) across any URL.<p>Each <em>contend</em>er runs in it's own container, using a unique IP per scrape job. Anytime someone submits a URL, it starts all containers in parallel which uses a lot of ram and CPU. So I had to build a queueing system to keep my server from catching on fire.<p>Some interesting findings so far:<p>- Plain Chrome controlled via CDP beats 15 of the 20 tools, only 4 tools have a higher success rate.\n- Non-browser tools such as curl_cffi or wreq are able to successfully scrape 54-58% of the sites in ~2 seconds while browser-based tools need ~15 seconds.<p>I plan to maintain this for a while and keep it free with no signup required, so I'd appreciate feedback."
           },
           "title": {
             "matchLevel": "none",
             "matchedWords": [],
-            "value": "Show HN: BetterHacker"
+            "value": "Show HN: Open Scraping Benchmark – 20 scraping tools vs. 150 real sites, daily"
           },
           "url": {
             "matchLevel": "none",
             "matchedWords": [],
-            "value": "https://labs.anaskhan.me/betterhacker/"
+            "value": "https://proxier.com/benchmarks/open-scraping"
           }
         },
         "_tags": [
           "story",
-          "author_AnxKhn",
-          "story_50908294",
+          "author_abedelez",
+          "story_50910578",
           "show_hn"
         ],
-        "author": "AnxKhn",
-        "created_at": "2026-12-15T18:00:39Z",
-        "created_at_i": 1797357639,
+        "author": "abedelez",
+        "children": [
+          50921097
+        ],
+        "created_at": "2026-12-15T20:54:00Z",
+        "created_at_i": 1797368040,
         "num_comments": 0,
-        "objectID": "50908294",
-        "points": 1,
-        "story_id": 50908294,
-        "story_text": "It is a better front end for Hacker News with dark mode and live previews.<p>I&#x27;ve been using it for a while. I wanted to bring it to the world.<p>Video: <a href=\"https:&#x2F;&#x2F;cdn.anaskhan.me&#x2F;debut&#x2F;gallery&#x2F;betterhacker-v5.mp4\" rel=\"nofollow\">https:&#x2F;&#x2F;cdn.anaskhan.me&#x2F;debut&#x2F;gallery&#x2F;betterhacker-v5.mp4</a><p>Screenshots: <a href=\"https:&#x2F;&#x2F;github.com&#x2F;anxkhn&#x2F;betterhacker#screenshots\" rel=\"nofollow\">https:&#x2F;&#x2F;github.com&#x2F;anxkhn&#x2F;betterhacker#screenshots</a><p>GitHub: <a href=\"https:&#x2F;&#x2F;github.com&#x2F;anxkhn&#x2F;betterhacker\" rel=\"nofollow\">https:&#x2F;&#x2F;github.com&#x2F;anxkhn&#x2F;betterhacker</a>",
-        "title": "Show HN: BetterHacker",
-        "updated_at": "2026-12-15T18:04:41Z",
-        "url": "https://labs.anaskhan.me/betterhacker/"
+        "objectID": "50910578",
+        "points": 2,
+        "story_id": 50910578,
+        "story_text": "As someone that&#x27;s been doing web scraping for years, I have an aresenal of tools that I constantly juggle, so I built this benchmark and live tester to make it easy to track what&#x27;s performing best and test against specific URLs.<p>Open Scraping Benchmark is an open-source project that scrapes 150 sites every day using 20 fully or partially open-source web scraping tools.<p>There&#x27;s also a live test tool that visitors can use to test 18 of the 20 tools (the other two ship closed-source binaries) across any URL.<p>Each contender runs in it&#x27;s own container, using a unique IP per scrape job. Anytime someone submits a URL, it starts all containers in parallel which uses a lot of ram and CPU. So I had to build a queueing system to keep my server from catching on fire.<p>Some interesting findings so far:<p>- Plain Chrome controlled via CDP beats 15 of the 20 tools, only 4 tools have a higher success rate.\n- Non-browser tools such as curl_cffi or wreq are able to successfully scrape 54-58% of the sites in ~2 seconds while browser-based tools need ~15 seconds.<p>I plan to maintain this for a while and keep it free with no signup required, so I&#x27;d appreciate feedback.",
+        "title": "Show HN: Open Scraping Benchmark – 20 scraping tools vs. 150 real sites, daily",
+        "updated_at": "2026-12-16T15:32:12Z",
+        "url": "https://proxier.com/benchmarks/open-scraping"
       },
       "source": "hackernews",
-      "summary": "It is a better front end for Hacker News with dark mode and live previews.<p>I&#x27;ve been using it for a while. I wanted to bring it to the world.<p>Video: <a href=\"https:&#x2F;&#x2F;cdn.anaskhan.me&#x2F;debut&#x2F;gallery&#x2F;betterhacker-v5.mp4\" rel=\"nofollow\">https:&#x2F;&#x2F;cdn.anaskhan.me&#x2F;debut&#x2F;gallery&#x2F;betterhacker-v5.mp4</a><p>Screenshots: <a href=\"https:&#x2F;&#x2F;github.com&#x2F;anxkhn&#x2F;betterhacker#screenshots\" rel=\"nofollow\">https:&#x2F;&#x2F;github.com&#x2F;anxkhn&#x2F;betterhacker#screenshots</a><p>GitHub: <a href=\"https:&#x2F;&#x2F;github.com&#x2F;anxkhn&#x2F;betterhacker\" rel=\"nofollow\">https:&#x2F;&#x2F;github.com&#x2F;anxkhn&#x2F;betterhacker</a>",
-      "title": "Show HN: BetterHacker",
-      "url": "https://labs.anaskhan.me/betterhacker/"
+      "summary": "As someone that&#x27;s been doing web scraping for years, I have an aresenal of tools that I constantly juggle, so I built this benchmark and live tester to make it easy to track what&#x27;s performing best and test against specific URLs.<p>Open Scraping Benchmark is an open-source project that scrapes 150 sites every day using 20 fully or partially open-source web scraping tools.<p>There&#x27;s also a live test tool that visitors can use to test 18 of the 20 tools (the other two ship closed-source binaries) across any URL.<p>Each contender runs in it&#x27;s own container, using a unique IP per scrape job. Anytime someone submits a URL, it starts all containers in parallel which uses a lot of ram and CPU. So I had to build a queueing system to keep my server from catching on fire.<p>Some interesting findings so far:<p>- Plain Chrome controlled via CDP beats 15 of the 20 tools, only 4 tools have a higher success rate.\n- Non-browser tools such as curl_cffi or wreq are able to successfully scrape 54-58% of the sites in ~2 seconds while browser-based tools need ~15 seconds.<p>I plan to maintain this for a while and keep it free with no signup required, so I&#x27;d appreciate feedback.",
+      "title": "Show HN: Open Scraping Benchmark – 20 scraping tools vs. 150 real sites, daily",
+      "url": "https://proxier.com/benchmarks/open-scraping"
     },
     {
       "analysis": {
-        "error": "Model omitted or returned invalid analysis for 13 finding(s).",
+        "error": "Ollama request failed: timed out",
         "status": "error"
       },
       "id": "hackernews:50656925",
@@ -343,7 +346,7 @@
     },
     {
       "analysis": {
-        "error": "Model omitted or returned invalid analysis for 13 finding(s).",
+        "error": "Ollama request failed: timed out",
         "status": "error"
       },
       "id": "hackernews:50678367",
@@ -415,7 +418,7 @@
     },
     {
       "analysis": {
-        "error": "Model omitted or returned invalid analysis for 13 finding(s).",
+        "error": "Ollama request failed: timed out",
         "status": "error"
       },
       "id": "hackernews:50884807",
@@ -487,7 +490,7 @@
     },
     {
       "analysis": {
-        "error": "Model omitted or returned invalid analysis for 13 finding(s).",
+        "error": "Ollama request failed: timed out",
         "status": "error"
       },
       "id": "hackernews:50867547",
@@ -553,26 +556,26 @@
     },
     {
       "analysis": {
-        "error": "Model omitted or returned invalid analysis for 13 finding(s).",
+        "error": "Ollama request failed: timed out",
         "status": "error"
       },
-      "id": "hackernews:50903875",
+      "id": "hackernews:50908294",
       "metadata": {
-        "author": "oblo_mov",
+        "author": "AnxKhn",
         "comments": 0,
-        "hn_url": "https://news.ycombinator.com/item?id=50903875",
-        "points": 2,
+        "hn_url": "https://news.ycombinator.com/item?id=50908294",
+        "points": 1,
         "topics": [
           "web_technologies"
         ]
       },
-      "published_at": "2026-12-15T12:17:12Z",
+      "published_at": "2026-12-15T18:00:39Z",
       "raw": {
         "_highlightResult": {
           "author": {
             "matchLevel": "none",
             "matchedWords": [],
-            "value": "oblo_mov"
+            "value": "AnxKhn"
           },
           "story_text": {
             "fullyHighlighted": false,
@@ -580,45 +583,45 @@
             "matchedWords": [
               "frontend"
             ],
-            "value": "Hey HN:<p>I have built Dark Agents, by-weekly logic deduction puzzles think Mimesweeper/Murdoko/Murdle/Clues by Sam set in an misaligned AI agent context.<p>It's got zero-guess &amp; no answer-leaking, mathematically verified solution, static <em>frontend</em>, no accounts, no cookies, no tracking scripts, local progress only.<p>I have found playing these rather entertaining. Would appreciate your thoughts and feedback.<p>Thank you!"
+            "value": "It is a better <em>front end</em> for Hacker News with dark mode and live previews.<p>I've been using it for a while. I wanted to bring it to the world.<p>Video: <a href=\"https://cdn.anaskhan.me/debut/gallery/betterhacker-v5.mp4\" rel=\"nofollow\">https://cdn.anaskhan.me/debut/gallery/betterhacker-v5.mp4</a><p>Screenshots: <a href=\"https://github.com/anxkhn/betterhacker#screenshots\" rel=\"nofollow\">https://github.com/anxkhn/betterhacker#screenshots</a><p>GitHub: <a href=\"https://github.com/anxkhn/betterhacker\" rel=\"nofollow\">https://github.com/anxkhn/betterhacker</a>"
           },
           "title": {
             "matchLevel": "none",
             "matchedWords": [],
-            "value": "Show HN: Dark Agents – Logic deduction puzzles"
+            "value": "Show HN: BetterHacker"
           },
           "url": {
             "matchLevel": "none",
             "matchedWords": [],
-            "value": "https://playdarkagents.com/"
+            "value": "https://labs.anaskhan.me/betterhacker/"
           }
         },
         "_tags": [
           "story",
-          "author_oblo_mov",
-          "story_50903875",
+          "author_AnxKhn",
+          "story_50908294",
           "show_hn"
         ],
-        "author": "oblo_mov",
-        "created_at": "2026-12-15T12:17:12Z",
-        "created_at_i": 1797337032,
+        "author": "AnxKhn",
+        "created_at": "2026-12-15T18:00:39Z",
+        "created_at_i": 1797357639,
         "num_comments": 0,
-        "objectID": "50903875",
-        "points": 2,
-        "story_id": 50903875,
-        "story_text": "Hey HN:<p>I have built Dark Agents, by-weekly logic deduction puzzles think Mimesweeper&#x2F;Murdoko&#x2F;Murdle&#x2F;Clues by Sam set in an misaligned AI agent context.<p>It&#x27;s got zero-guess &amp; no answer-leaking, mathematically verified solution, static frontend, no accounts, no cookies, no tracking scripts, local progress only.<p>I have found playing these rather entertaining. Would appreciate your thoughts and feedback.<p>Thank you!",
-        "title": "Show HN: Dark Agents – Logic deduction puzzles",
-        "updated_at": "2026-12-15T12:21:08Z",
-        "url": "https://playdarkagents.com/"
+        "objectID": "50908294",
+        "points": 1,
+        "story_id": 50908294,
+        "story_text": "It is a better front end for Hacker News with dark mode and live previews.<p>I&#x27;ve been using it for a while. I wanted to bring it to the world.<p>Video: <a href=\"https:&#x2F;&#x2F;cdn.anaskhan.me&#x2F;debut&#x2F;gallery&#x2F;betterhacker-v5.mp4\" rel=\"nofollow\">https:&#x2F;&#x2F;cdn.anaskhan.me&#x2F;debut&#x2F;gallery&#x2F;betterhacker-v5.mp4</a><p>Screenshots: <a href=\"https:&#x2F;&#x2F;github.com&#x2F;anxkhn&#x2F;betterhacker#screenshots\" rel=\"nofollow\">https:&#x2F;&#x2F;github.com&#x2F;anxkhn&#x2F;betterhacker#screenshots</a><p>GitHub: <a href=\"https:&#x2F;&#x2F;github.com&#x2F;anxkhn&#x2F;betterhacker\" rel=\"nofollow\">https:&#x2F;&#x2F;github.com&#x2F;anxkhn&#x2F;betterhacker</a>",
+        "title": "Show HN: BetterHacker",
+        "updated_at": "2026-12-15T18:04:41Z",
+        "url": "https://labs.anaskhan.me/betterhacker/"
       },
       "source": "hackernews",
-      "summary": "Hey HN:<p>I have built Dark Agents, by-weekly logic deduction puzzles think Mimesweeper&#x2F;Murdoko&#x2F;Murdle&#x2F;Clues by Sam set in an misaligned AI agent context.<p>It&#x27;s got zero-guess &amp; no answer-leaking, mathematically verified solution, static frontend, no accounts, no cookies, no tracking scripts, local progress only.<p>I have found playing these rather entertaining. Would appreciate your thoughts and feedback.<p>Thank you!",
-      "title": "Show HN: Dark Agents – Logic deduction puzzles",
-      "url": "https://playdarkagents.com/"
+      "summary": "It is a better front end for Hacker News with dark mode and live previews.<p>I&#x27;ve been using it for a while. I wanted to bring it to the world.<p>Video: <a href=\"https:&#x2F;&#x2F;cdn.anaskhan.me&#x2F;debut&#x2F;gallery&#x2F;betterhacker-v5.mp4\" rel=\"nofollow\">https:&#x2F;&#x2F;cdn.anaskhan.me&#x2F;debut&#x2F;gallery&#x2F;betterhacker-v5.mp4</a><p>Screenshots: <a href=\"https:&#x2F;&#x2F;github.com&#x2F;anxkhn&#x2F;betterhacker#screenshots\" rel=\"nofollow\">https:&#x2F;&#x2F;github.com&#x2F;anxkhn&#x2F;betterhacker#screenshots</a><p>GitHub: <a href=\"https:&#x2F;&#x2F;github.com&#x2F;anxkhn&#x2F;betterhacker\" rel=\"nofollow\">https:&#x2F;&#x2F;github.com&#x2F;anxkhn&#x2F;betterhacker</a>",
+      "title": "Show HN: BetterHacker",
+      "url": "https://labs.anaskhan.me/betterhacker/"
     },
     {
       "analysis": {
-        "error": "Model omitted or returned invalid analysis for 13 finding(s).",
+        "error": "Ollama request failed: timed out",
         "status": "error"
       },
       "id": "hackernews:50456803",
@@ -684,7 +687,7 @@
     },
     {
       "analysis": {
-        "error": "Model omitted or returned invalid analysis for 13 finding(s).",
+        "error": "Ollama request failed: timed out",
         "status": "error"
       },
       "id": "hackernews:50646030",
@@ -746,7 +749,7 @@
     },
     {
       "analysis": {
-        "error": "Model omitted or returned invalid analysis for 13 finding(s).",
+        "error": "Ollama request failed: timed out",
         "status": "error"
       },
       "id": "hackernews:50865302",
@@ -812,7 +815,7 @@
     },
     {
       "analysis": {
-        "error": "Model omitted or returned invalid analysis for 13 finding(s).",
+        "error": "Ollama request failed: timed out",
         "status": "error"
       },
       "id": "hackernews:50795839",
@@ -876,69 +879,72 @@
     },
     {
       "analysis": {
-        "error": "Model omitted or returned invalid analysis for 13 finding(s).",
+        "error": "Ollama request failed: timed out",
         "status": "error"
       },
-      "id": "hackernews:50899188",
+      "id": "hackernews:50903875",
       "metadata": {
-        "author": "nftdude2024",
+        "author": "oblo_mov",
         "comments": 0,
-        "hn_url": "https://news.ycombinator.com/item?id=50899188",
+        "hn_url": "https://news.ycombinator.com/item?id=50903875",
         "points": 2,
         "topics": [
           "web_technologies"
         ]
       },
-      "published_at": "2026-12-15T00:14:58Z",
+      "published_at": "2026-12-15T12:17:12Z",
       "raw": {
         "_highlightResult": {
           "author": {
             "matchLevel": "none",
             "matchedWords": [],
-            "value": "nftdude2024"
+            "value": "oblo_mov"
           },
-          "title": {
+          "story_text": {
             "fullyHighlighted": false,
             "matchLevel": "full",
             "matchedWords": [
               "frontend"
             ],
-            "value": "Show HN: Jopa, a <em>Front End</em> for ComfyUI"
+            "value": "Hey HN:<p>I have built Dark Agents, by-weekly logic deduction puzzles think Mimesweeper/Murdoko/Murdle/Clues by Sam set in an misaligned AI agent context.<p>It's got zero-guess &amp; no answer-leaking, mathematically verified solution, static <em>frontend</em>, no accounts, no cookies, no tracking scripts, local progress only.<p>I have found playing these rather entertaining. Would appreciate your thoughts and feedback.<p>Thank you!"
+          },
+          "title": {
+            "matchLevel": "none",
+            "matchedWords": [],
+            "value": "Show HN: Dark Agents – Logic deduction puzzles"
           },
           "url": {
             "matchLevel": "none",
             "matchedWords": [],
-            "value": "https://vovala14.github.io/Jopa/"
+            "value": "https://playdarkagents.com/"
           }
         },
         "_tags": [
           "story",
-          "author_nftdude2024",
-          "story_50899188",
+          "author_oblo_mov",
+          "story_50903875",
           "show_hn"
         ],
-        "author": "nftdude2024",
-        "children": [
-          50899202
-        ],
-        "created_at": "2026-12-15T00:14:58Z",
-        "created_at_i": 1797293698,
+        "author": "oblo_mov",
+        "created_at": "2026-12-15T12:17:12Z",
+        "created_at_i": 1797337032,
         "num_comments": 0,
-        "objectID": "50899188",
+        "objectID": "50903875",
         "points": 2,
-        "story_id": 50899188,
-        "title": "Show HN: Jopa, a Front End for ComfyUI",
-        "updated_at": "2026-12-15T02:29:37Z",
-        "url": "https://vovala14.github.io/Jopa/"
+        "story_id": 50903875,
+        "story_text": "Hey HN:<p>I have built Dark Agents, by-weekly logic deduction puzzles think Mimesweeper&#x2F;Murdoko&#x2F;Murdle&#x2F;Clues by Sam set in an misaligned AI agent context.<p>It&#x27;s got zero-guess &amp; no answer-leaking, mathematically verified solution, static frontend, no accounts, no cookies, no tracking scripts, local progress only.<p>I have found playing these rather entertaining. Would appreciate your thoughts and feedback.<p>Thank you!",
+        "title": "Show HN: Dark Agents – Logic deduction puzzles",
+        "updated_at": "2026-12-15T12:21:08Z",
+        "url": "https://playdarkagents.com/"
       },
       "source": "hackernews",
-      "summary": "",
-      "title": "Show HN: Jopa, a Front End for ComfyUI",
-      "url": "https://vovala14.github.io/Jopa/"
+      "summary": "Hey HN:<p>I have built Dark Agents, by-weekly logic deduction puzzles think Mimesweeper&#x2F;Murdoko&#x2F;Murdle&#x2F;Clues by Sam set in an misaligned AI agent context.<p>It&#x27;s got zero-guess &amp; no answer-leaking, mathematically verified solution, static frontend, no accounts, no cookies, no tracking scripts, local progress only.<p>I have found playing these rather entertaining. Would appreciate your thoughts and feedback.<p>Thank you!",
+      "title": "Show HN: Dark Agents – Logic deduction puzzles",
+      "url": "https://playdarkagents.com/"
     },
     {
       "analysis": {
-        "error": "Model omitted or returned invalid analysis for 13 finding(s).",
+        "error": "Ollama request failed: timed out",
         "status": "error"
       },
       "id": "hackernews:50428858",
@@ -1001,7 +1007,7 @@
     },
     {
       "analysis": {
-        "error": "Model omitted or returned invalid analysis for 13 finding(s).",
+        "error": "Ollama request failed: timed out",
         "status": "error"
       },
       "id": "hackernews:50599285",
@@ -1072,7 +1078,7 @@
     },
     {
       "analysis": {
-        "error": "Model omitted or returned invalid analysis for 13 finding(s).",
+        "error": "Ollama request failed: timed out",
         "status": "error"
       },
       "id": "hackernews:50863119",
@@ -1170,7 +1176,7 @@
     },
     {
       "analysis": {
-        "error": "Model omitted or returned invalid analysis for 13 finding(s).",
+        "error": "Ollama request failed: timed out",
         "status": "error"
       },
       "id": "hackernews:50757717",
@@ -1236,66 +1242,69 @@
     },
     {
       "analysis": {
-        "error": "Model omitted or returned invalid analysis for 13 finding(s).",
+        "error": "Ollama request failed: timed out",
         "status": "error"
       },
-      "id": "hackernews:50898591",
+      "id": "hackernews:50899188",
       "metadata": {
-        "author": "paiva01",
+        "author": "nftdude2024",
         "comments": 0,
-        "hn_url": "https://news.ycombinator.com/item?id=50898591",
-        "points": 1,
+        "hn_url": "https://news.ycombinator.com/item?id=50899188",
+        "points": 2,
         "topics": [
           "web_technologies"
         ]
       },
-      "published_at": "2026-12-14T23:09:28Z",
+      "published_at": "2026-12-15T00:14:58Z",
       "raw": {
         "_highlightResult": {
           "author": {
             "matchLevel": "none",
             "matchedWords": [],
-            "value": "paiva01"
+            "value": "nftdude2024"
           },
-          "story_text": {
+          "title": {
             "fullyHighlighted": false,
             "matchLevel": "full",
             "matchedWords": [
               "frontend"
             ],
-            "value": "I have a game dev degree and have been job hunting since June. I know the market is rough right now. I've had around 12 interviews and made it to the final round 5 times, with no offers yet.<p>My professional experience is in <em>frontend</em> and DevOps (which I really enjoyed), and I've been building backend projects with the goal of moving into backend engineering.\n Right now, I'm enrolled in a master's program that could lead toward sysadmin/infrastructure work. The problem is that it's tough to keep up with: the classes are late in the evening, and a lot of the coursework covers topics I have no background in.<p>Should I push through and finish the master's, or focus entirely on finding a job?"
+            "value": "Show HN: Jopa, a <em>Front End</em> for ComfyUI"
           },
-          "title": {
+          "url": {
             "matchLevel": "none",
             "matchedWords": [],
-            "value": "Ask HN: Finish my Msc to delay unemployment, or keep trying to find a job?"
+            "value": "https://vovala14.github.io/Jopa/"
           }
         },
         "_tags": [
           "story",
-          "author_paiva01",
-          "story_50898591",
-          "ask_hn"
+          "author_nftdude2024",
+          "story_50899188",
+          "show_hn"
         ],
-        "author": "paiva01",
-        "created_at": "2026-12-14T23:09:28Z",
-        "created_at_i": 1797289768,
+        "author": "nftdude2024",
+        "children": [
+          50899202
+        ],
+        "created_at": "2026-12-15T00:14:58Z",
+        "created_at_i": 1797293698,
         "num_comments": 0,
-        "objectID": "50898591",
-        "points": 1,
-        "story_id": 50898591,
-        "story_text": "I have a game dev degree and have been job hunting since June. I know the market is rough right now. I&#x27;ve had around 12 interviews and made it to the final round 5 times, with no offers yet.<p>My professional experience is in frontend and DevOps (which I really enjoyed), and I&#x27;ve been building backend projects with the goal of moving into backend engineering.\n Right now, I&#x27;m enrolled in a master&#x27;s program that could lead toward sysadmin&#x2F;infrastructure work. The problem is that it&#x27;s tough to keep up with: the classes are late in the evening, and a lot of the coursework covers topics I have no background in.<p>Should I push through and finish the master&#x27;s, or focus entirely on finding a job?",
-        "title": "Ask HN: Finish my Msc to delay unemployment, or keep trying to find a job?",
-        "updated_at": "2026-12-15T01:16:09Z"
+        "objectID": "50899188",
+        "points": 2,
+        "story_id": 50899188,
+        "title": "Show HN: Jopa, a Front End for ComfyUI",
+        "updated_at": "2026-12-15T02:29:37Z",
+        "url": "https://vovala14.github.io/Jopa/"
       },
       "source": "hackernews",
-      "summary": "I have a game dev degree and have been job hunting since June. I know the market is rough right now. I&#x27;ve had around 12 interviews and made it to the final round 5 times, with no offers yet.<p>My professional experience is in frontend and DevOps (which I really enjoyed), and I&#x27;ve been building backend projects with the goal of moving into backend engineering.\n Right now, I&#x27;m enrolled in a master&#x27;s program that could lead toward sysadmin&#x2F;infrastructure work. The problem is that it&#x27;s tough to keep up with: the classes are late in the evening, and a lot of the coursework covers topics I have no background in.<p>Should I push through and finish the master&#x27;s, or focus entirely on finding a job?",
-      "title": "Ask HN: Finish my Msc to delay unemployment, or keep trying to find a job?",
-      "url": "https://news.ycombinator.com/item?id=50898591"
+      "summary": "",
+      "title": "Show HN: Jopa, a Front End for ComfyUI",
+      "url": "https://vovala14.github.io/Jopa/"
     },
     {
       "analysis": {
-        "error": "Model omitted or returned invalid analysis for 13 finding(s).",
+        "error": "Ollama request failed: timed out",
         "status": "error"
       },
       "id": "hackernews:50406924",
@@ -1357,7 +1366,7 @@
       "url": "https://neilzone.co.uk/2022/05/tinkering-with-revealjs-a-slick-javascript-based-foss-presentation-framework/"
     }
   ],
-  "generated_at": "2026-12-16T15:30:13.482765+00:00",
+  "generated_at": "2026-12-16T15:39:12.373015+00:00",
   "schema_version": 1,
   "sources": {
     "css_frameworks": {

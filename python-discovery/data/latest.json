@@ -1,16 +1,25 @@
 {
   "analyzer": {
-    "error": "Model returned invalid JSON: Expecting property name enclosed in double quotes: line 145 column 6 (char 6452)",
+    "error": null,
     "model": "qwen2.5:0.5b",
     "provider": "ollama",
-    "status": "error"
+    "status": "ok"
   },
   "finding_count": 20,
   "findings": [
     {
       "analysis": {
-        "error": "Model returned invalid JSON: Expecting property name enclosed in double quotes: line 145 column 6 (char 6452)",
-        "status": "error"
+        "category": "javascript_framework",
+        "recommendation": "пропустить",
+        "relevance_score": 0,
+        "status": "ok",
+        "summary": "Why build another JavaScript framework when we have React, Vue, and Angular?",
+        "tags": [
+          "react",
+          "vue",
+          "angular"
+        ],
+        "why_it_matters": "React, Vue, and Angular are popular JavaScript frameworks that offer a lot of features and libraries"
       },
       "id": "hackernews:50898411",
       "metadata": {
@@ -71,8 +80,17 @@
     },
     {
       "analysis": {
-        "error": "Model returned invalid JSON: Expecting property name enclosed in double quotes: line 145 column 6 (char 6452)",
-        "status": "error"
+        "category": "javascript_library",
+        "recommendation": "пропустить",
+        "relevance_score": 0,
+        "status": "ok",
+        "summary": "Show HN: Python, NumPy, C++/WASM, SIMD, GPU in one editable browser benchmark",
+        "tags": [
+          "python",
+          "numpy",
+          "c++"
+        ],
+        "why_it_matters": "Python, NumPy, C++/WASM, SIMD, GPU are powerful tools for web development"
       },
       "id": "hackernews:50907484",
       "metadata": {
@@ -140,26 +158,35 @@
     },
     {
       "analysis": {
-        "error": "Model returned invalid JSON: Expecting property name enclosed in double quotes: line 145 column 6 (char 6452)",
-        "status": "error"
+        "category": "css_tool",
+        "recommendation": "пропустить",
+        "relevance_score": 0,
+        "status": "ok",
+        "summary": "Show HN: Fold.page – Turn HTML/CSS/JS into 3D web pages",
+        "tags": [
+          "fold",
+          "html",
+          "css"
+        ],
+        "why_it_matters": "Fold.page is a powerful tool for web development"
       },
-      "id": "hackernews:50922646",
+      "id": "hackernews:50937787",
       "metadata": {
-        "author": "cerol",
-        "comments": 0,
-        "hn_url": "https://news.ycombinator.com/item?id=50922646",
+        "author": "folder",
+        "comments": 4,
+        "hn_url": "https://news.ycombinator.com/item?id=50937787",
         "points": 3,
         "topics": [
           "css_tools"
         ]
       },
-      "published_at": "2026-12-16T17:21:26Z",
+      "published_at": "2026-12-17T15:56:55Z",
       "raw": {
         "_highlightResult": {
           "author": {
             "matchLevel": "none",
             "matchedWords": [],
-            "value": "cerol"
+            "value": "folder"
           },
           "story_text": {
             "fullyHighlighted": false,
@@ -168,50 +195,63 @@
               "css",
               "tool"
             ],
-            "value": "I've been doing a lot of UI work at PostHog, and I've built this little <em>tool</em> to help me quickly explore and develop creative ideas for designing UIs.<p>Instead of asking agents for edits, you can create &quot;taste rounds&quot;. Let's say you're designing a data table. It will give you a couple of high level designs for it, and you can choose the one you like the most. It will then do another round based on that. If you explain why you didn't like something, it will take into consideration for the next round. If you decide you've gone too far and you want to start from scratch, you can just &quot;zoom out&quot;.<p>It generates each round on demand, and it only stops when you tell it to build it. It renders things with pure HTML/<em>CSS</em>/JS, so don't expect it to follow your brand pixel-perfect. It's pretty good to just iterate on ideas quickly."
+            "value": "Today I'm proud to be showing Fold.page - A 3D rendering system for standard web pages. This JS UI library reads html/<em>css</em> and faithfully generates an interactive scene that looks and works like a web page. We're so confident in Fold.page we used it on our own web page. Check it out at: <a href=\"https://fold.page\" rel=\"nofollow\">https://fold.page</a><p>This project started with the goal of being able to make 3D web pages quickly without all the complexities that are usually required. The vision is a <em>tool</em>, nay a medium, that can run on any web page and progressively enhance a 3D and XR experience while keeping the DOM in place to leverage native browser features and keep the page highly accessible. We like to think what we've made is more than a &quot;novelty&quot; and something that has the potential to transform the web as we know it.<p>Think of Fold.page as a polyfill for the immersive web we deserve. Web standards are lagging behind spatial design needs, but the browser already has everything needed to make immersive web pages. We think our API is the right approach to extend 2D browser interfaces spatially using HTML and <em>CSS</em> as an API; we hope some of our concepts may even become standards in the future.<p>If you're making or own a web page - I challenge you to try Fold.page on it. With a few easy install steps and some 3D fine-tuning, you can have an immersive experience that enhances web pages. 3D capable phones are in our pockets and headsets/glasses are maturing - web pages need become responsive to another dimension.<p>Give Fold.page a try, we're confident we hit the mark on our <em>CSS</em> api and our current 1.0 release is bug free enough for large production sites. Explore the Demos and Docs to get familiar with some of the concepts.<p>Fold.page was started over two years ago, the old fashion way - as a sweat and tears web development project. It remains a hand curated project however AI has been used to move it from a limited use-case <em>tool</em> to a mature library that works on most web pages. Our small team could not of covered a majority of the html/<em>css</em> spec features in 3D without the use of AI."
           },
           "title": {
-            "matchLevel": "none",
-            "matchedWords": [],
-            "value": "Show HN: TasteLab, iterative UI design with agents"
+            "fullyHighlighted": false,
+            "matchLevel": "partial",
+            "matchedWords": [
+              "css"
+            ],
+            "value": "Show HN: Fold.page – Turn HTML/<em>CSS</em>/JS into 3D web pages"
           },
           "url": {
             "matchLevel": "none",
             "matchedWords": [],
-            "value": "https://github.com/posthog/tastelab"
+            "value": "https://fold.page/"
           }
         },
         "_tags": [
           "story",
-          "author_cerol",
-          "story_50922646",
+          "author_folder",
+          "story_50937787",
           "show_hn"
         ],
-        "author": "cerol",
+        "author": "folder",
         "children": [
-          50922820,
-          50928565
+          50938584,
+          50937836,
+          50938074
         ],
-        "created_at": "2026-12-16T17:21:26Z",
-        "created_at_i": 1797441686,
-        "num_comments": 0,
-        "objectID": "50922646",
+        "created_at": "2026-12-17T15:56:55Z",
+        "created_at_i": 1797523015,
+        "num_comments": 4,
+        "objectID": "50937787",
         "points": 3,
-        "story_id": 50922646,
-        "story_text": "I&#x27;ve been doing a lot of UI work at PostHog, and I&#x27;ve built this little tool to help me quickly explore and develop creative ideas for designing UIs.<p>Instead of asking agents for edits, you can create &quot;taste rounds&quot;. Let&#x27;s say you&#x27;re designing a data table. It will give you a couple of high level designs for it, and you can choose the one you like the most. It will then do another round based on that. If you explain why you didn&#x27;t like something, it will take into consideration for the next round. If you decide you&#x27;ve gone too far and you want to start from scratch, you can just &quot;zoom out&quot;.<p>It generates each round on demand, and it only stops when you tell it to build it. It renders things with pure HTML&#x2F;CSS&#x2F;JS, so don&#x27;t expect it to follow your brand pixel-perfect. It&#x27;s pretty good to just iterate on ideas quickly.",
-        "title": "Show HN: TasteLab, iterative UI design with agents",
-        "updated_at": "2026-12-17T07:05:29Z",
-        "url": "https://github.com/posthog/tastelab"
+        "story_id": 50937787,
+        "story_text": "Today I&#x27;m proud to be showing Fold.page - A 3D rendering system for standard web pages. This JS UI library reads html&#x2F;css and faithfully generates an interactive scene that looks and works like a web page. We&#x27;re so confident in Fold.page we used it on our own web page. Check it out at: <a href=\"https:&#x2F;&#x2F;fold.page\" rel=\"nofollow\">https:&#x2F;&#x2F;fold.page</a><p>This project started with the goal of being able to make 3D web pages quickly without all the complexities that are usually required. The vision is a tool, nay a medium, that can run on any web page and progressively enhance a 3D and XR experience while keeping the DOM in place to leverage native browser features and keep the page highly accessible. We like to think what we&#x27;ve made is more than a &quot;novelty&quot; and something that has the potential to transform the web as we know it.<p>Think of Fold.page as a polyfill for the immersive web we deserve. Web standards are lagging behind spatial design needs, but the browser already has everything needed to make immersive web pages. We think our API is the right approach to extend 2D browser interfaces spatially using HTML and CSS as an API; we hope some of our concepts may even become standards in the future.<p>If you&#x27;re making or own a web page - I challenge you to try Fold.page on it. With a few easy install steps and some 3D fine-tuning, you can have an immersive experience that enhances web pages. 3D capable phones are in our pockets and headsets&#x2F;glasses are maturing - web pages need become responsive to another dimension.<p>Give Fold.page a try, we&#x27;re confident we hit the mark on our CSS api and our current 1.0 release is bug free enough for large production sites. Explore the Demos and Docs to get familiar with some of the concepts.<p>Fold.page was started over two years ago, the old fashion way - as a sweat and tears web development project. It remains a hand curated project however AI has been used to move it from a limited use-case tool to a mature library that works on most web pages. Our small team could not of covered a majority of the html&#x2F;css spec features in 3D without the use of AI.",
+        "title": "Show HN: Fold.page – Turn HTML/CSS/JS into 3D web pages",
+        "updated_at": "2026-12-17T19:22:33Z",
+        "url": "https://fold.page/"
       },
       "source": "hackernews",
-      "summary": "I&#x27;ve been doing a lot of UI work at PostHog, and I&#x27;ve built this little tool to help me quickly explore and develop creative ideas for designing UIs.<p>Instead of asking agents for edits, you can create &quot;taste rounds&quot;. Let&#x27;s say you&#x27;re designing a data table. It will give you a couple of high level designs for it, and you can choose the one you like the most. It will then do another round based on that. If you explain why you didn&#x27;t like something, it will take into consideration for the next round. If you decide you&#x27;ve gone too far and you want to start from scratch, you can just &quot;zoom out&quot;.<p>It generates each round on demand, and it only stops when you tell it to build it. It renders things with pure HTML&#x2F;CSS&#x2F;JS, so don&#x27;t expect it to follow your brand pixel-perfect. It&#x27;s pretty good to just iterate on ideas quickly.",
-      "title": "Show HN: TasteLab, iterative UI design with agents",
-      "url": "https://github.com/posthog/tastelab"
+      "summary": "Today I&#x27;m proud to be showing Fold.page - A 3D rendering system for standard web pages. This JS UI library reads html&#x2F;css and faithfully generates an interactive scene that looks and works like a web page. We&#x27;re so confident in Fold.page we used it on our own web page. Check it out at: <a href=\"https:&#x2F;&#x2F;fold.page\" rel=\"nofollow\">https:&#x2F;&#x2F;fold.page</a><p>This project started with the goal of being able to make 3D web pages quickly without all the complexities that are usually required. The vision is a tool, nay a medium, that can run on any web page and progressively enhance a 3D and XR experience while keeping the DOM in place to leverage native browser features and keep the page highly accessible. We like to think what we&#x27;ve made is more than a &quot;novelty&quot; and something that has the potential to transform the web as we know it.<p>Think of Fold.page as a polyfill for the immersive web we deserve. Web standards are lagging behind spatial design needs, but the browser already has everything needed to make immersive web pages. We think our API is the right approach to extend 2D browser interfaces spatially using HTML and CSS as an API; we hope some of our concepts may even become standards in the future.<p>If you&#x27;re making or own a web page - I challenge you to try Fold.page on it. With a few easy install steps and some 3D fine-tuning, you can have an immersive experience that enhances web pages. 3D capable phones are in our pockets and headsets&#x2F;glasses are maturing - web pages need become responsive to another dimension.<p>Give Fold.page a try, we&#x27;re confident we hit the mark on our CSS api and our current 1.0 release is bug free enough for large production sites. Explore the Demos and Docs to get familiar with some of the concepts.<p>Fold.page was started over two years ago, the old fashion way - as a sweat and tears web development project. It remains a hand curated project however AI has been used to move it from a limited use-case tool to a mature library that works on most web pages. Our small team could not of covered a majority of the html&#x2F;css spec features in 3D without the use of AI.",
+      "title": "Show HN: Fold.page – Turn HTML/CSS/JS into 3D web pages",
+      "url": "https://fold.page/"
     },
     {
       "analysis": {
-        "error": "Model returned invalid JSON: Expecting property name enclosed in double quotes: line 145 column 6 (char 6452)",
-        "status": "error"
+        "category": "web_technology",
+        "recommendation": "пропустить",
+        "relevance_score": 0,
+        "status": "ok",
+        "summary": "Show HN: Universal Code Maker, QR and barcode generators with labels and guides",
+        "tags": [
+          "universal-code-maker",
+          "qr-code",
+          "barcode-generator"
+        ],
+        "why_it_matters": "Universal Code Maker is a powerful tool for web development"
       },
       "id": "hackernews:50906378",
       "metadata": {
@@ -277,26 +317,35 @@
     },
     {
       "analysis": {
-        "error": "Model returned invalid JSON: Expecting property name enclosed in double quotes: line 145 column 6 (char 6452)",
-        "status": "error"
+        "category": "web_technology",
+        "recommendation": "пропустить",
+        "relevance_score": 0,
+        "status": "ok",
+        "summary": "Show HN: Whiteboard (YC W26) – code review for the 10k-line PR",
+        "tags": [
+          "whiteboard",
+          "code-review",
+          "code-approval"
+        ],
+        "why_it_matters": "Whiteboard is a tool for code review"
       },
-      "id": "hackernews:50929056",
+      "id": "hackernews:50941287",
       "metadata": {
-        "author": "garrinm",
+        "author": "sidharthkmenon",
         "comments": 0,
-        "hn_url": "https://news.ycombinator.com/item?id=50929056",
-        "points": 1,
+        "hn_url": "https://news.ycombinator.com/item?id=50941287",
+        "points": 3,
         "topics": [
           "web_technologies"
         ]
       },
-      "published_at": "2026-12-17T01:17:37Z",
+      "published_at": "2026-12-17T19:35:30Z",
       "raw": {
         "_highlightResult": {
           "author": {
             "matchLevel": "none",
             "matchedWords": [],
-            "value": "garrinm"
+            "value": "sidharthkmenon"
           },
           "story_text": {
             "fullyHighlighted": false,
@@ -304,46 +353,55 @@
             "matchedWords": [
               "frontend"
             ],
-            "value": "The idea started from Chrome Music Lab, which was addictive and satisfying. I felt it could be that fun and easy to put down musical ideas and hear them grow into something more. Simple at first, but with progressively more depth if the player wants to go there. That was the seed, and it spiraled from there into RJam.<p>You start by filling in for a drummer at a live gig, from there you meet musicians, write music and get a record deal.<p>The audio code is Rust/WASM running in a worklet. This is the part I had prior experience in, and it's been fun getting that into a browser. The instruments are decent and the signal chains hold their own. The <em>front end</em> and render are agent-driven designs.<p>The UI is normal typescript, the renderer is three.js, with assets designed then baked offline using Blender. The optimization work there was interesting because of how busy the UI gets and how many elements come into view. I focused on measuring React renders per interaction, instruction counts for the audio engine, load times and frame times. The result is something that runs decently even on a phone.<p>The multiplayer side is simple. Each studio is a Cloudflare Durable Object that holds the song. Players connect to it over a WebSocket and send small actions (add a note, turn a knob). The object applies each action, stores the result and sends the updated session to anyone else in the room. This simple setup allows collaborative music making out of the gate, even though it's not the game's main focus (yet).<p>This is a beta: feedback, comments and criticisms are all welcome. You can get into the game with no signup, and if you want to save your progress you'll be prompted to enter an email address."
+            "value": "Hello, we're the co-founders of Whiteboard, a tool which turns pull requests into visually rich, interactive RFCs. It's similar to internal code review tools at Anthropic [1].<p>Each Whiteboard starts with videos and diagrams focusing on software architecture. You can click each diagram to zoom down to the actual line-by-line diff, like you might do on a map. Since it's quite a visual tool, our website has a bunch of examples you can peruse: <a href=\"https://whiteboard.build\" rel=\"nofollow\">https://whiteboard.build</a>.<p>We built Whiteboard for ourselves. Despite using AI coding and code review tools, like CodeRabbit or Greptile, we still found it difficult to pass Mitchell Hashimoto's &quot;whiteboard test&quot;: could you sit down, whiteboard out your system, and defend its design decisions [2]?<p>To solve this problem, we previously built an open-source desktop app [3] to help developers understand their AI-generated code. We discovered that a lot of folks were using it to understand their coworker's changes instead, including changes from less technical teammates like FDEs and PMs. So we rebuilt Whiteboard as a multiplayer tool in the cloud.<p>Instead of a vanilla 'git push', your agent uses the whiteboard CLI or MCP to push up agent traces and verification evidence alongside code. Then, you can watch your agent use our APIs to sketch out an interactive walkthrough to describe its work, or you can use our hosted agent to build the walkthrough for you. There are a few rules that govern this process:<p>1. When agents create diagrams and animations in Whiteboard, they must link it to the code underneath<p>2. when making claims about requirements or design decisions, agents need to link sources of evidence, like the specific instructions you gave them in a session<p>Developers at companies like Brilliant and Fieldguide are using Whiteboard where traditional code review processes don't scale (in our experience). Here are some examples:<p>1. <i>connecting user impact to code</i>: you can scrub through a video of a user interacting with your app and follow the corresponding codepaths through your codebase, from <em>frontend</em> to backend [4]<p>2. <i>process contributions from non-technical teammates</i>: as PMs, FDEs, and sales start shipping code, engineers use Whiteboard to understand what changed and why.<p>3. <i>stay on top of changes to your codebase as it evolves quickly</i>: some folks use Whiteboards as living documentation. Others periodically generate a Whiteboard “digest” covering everything that's changed in their codebase since they last looked<p>Try it out! It's a work in progress, so any feedback is appreciated. You can sign in to Whiteboard with Github and it supports all of the usual flows you're used to (commenting, approving, etc.). It supports auth via Github app or via individual token, so you can still use Whiteboard even if your team doesn't yet.<p>To get it working on your own repo, start at our website (<a href=\"https://whiteboard.build\" rel=\"nofollow\">https://whiteboard.build</a>) or quickstart (<a href=\"https://docs.whiteboard.build/quick-start\" rel=\"nofollow\">https://docs.whiteboard.build/quick-start</a>). Looking forward to your comments and thoughts!<p>[1] <a href=\"https://www.anthropic.com/research/redesigning-source-control\" rel=\"nofollow\">https://www.anthropic.com/research/redesigning-source-contro...</a> (specifically 'Antique')\n[2] <a href=\"https://x.com/mitchellh/status/2100249348345057389?a=nbbrCAgrzYBf-hW0ycU&amp;s=20\" rel=\"nofollow\">https://x.com/mitchellh/status/2100249348345057389?a=nbbrCAg...</a>\n[3] <a href=\"https://news.ycombinator.com/item?id=49833867\">https://news.ycombinator.com/item?id=49833867</a> + <a href=\"https://github.com/devdotfast/whiteboard\" rel=\"nofollow\">https://github.com/devdotfast/whiteboard</a>\n[4] <a href=\"https://whiteboard.build/#features/verification\" rel=\"nofollow\">https://whiteboard.build/#features/verification</a>"
           },
           "title": {
             "matchLevel": "none",
             "matchedWords": [],
-            "value": "Show HN: A music game where you play gigs, make a record, earn gear"
+            "value": "Show HN: Whiteboard (YC W26) – code review for the 10k-line PR"
           },
           "url": {
             "matchLevel": "none",
             "matchedWords": [],
-            "value": "https://rjam.app"
+            "value": "https://whiteboard.build/"
           }
         },
         "_tags": [
           "story",
-          "author_garrinm",
-          "story_50929056",
+          "author_sidharthkmenon",
+          "story_50941287",
           "show_hn"
         ],
-        "author": "garrinm",
-        "created_at": "2026-12-17T01:17:37Z",
-        "created_at_i": 1797470257,
+        "author": "sidharthkmenon",
+        "created_at": "2026-12-17T19:35:30Z",
+        "created_at_i": 1797536130,
         "num_comments": 0,
-        "objectID": "50929056",
-        "points": 1,
-        "story_id": 50929056,
-        "story_text": "The idea started from Chrome Music Lab, which was addictive and satisfying. I felt it could be that fun and easy to put down musical ideas and hear them grow into something more. Simple at first, but with progressively more depth if the player wants to go there. That was the seed, and it spiraled from there into RJam.<p>You start by filling in for a drummer at a live gig, from there you meet musicians, write music and get a record deal.<p>The audio code is Rust&#x2F;WASM running in a worklet. This is the part I had prior experience in, and it&#x27;s been fun getting that into a browser. The instruments are decent and the signal chains hold their own. The front end and render are agent-driven designs.<p>The UI is normal typescript, the renderer is three.js, with assets designed then baked offline using Blender. The optimization work there was interesting because of how busy the UI gets and how many elements come into view. I focused on measuring React renders per interaction, instruction counts for the audio engine, load times and frame times. The result is something that runs decently even on a phone.<p>The multiplayer side is simple. Each studio is a Cloudflare Durable Object that holds the song. Players connect to it over a WebSocket and send small actions (add a note, turn a knob). The object applies each action, stores the result and sends the updated session to anyone else in the room. This simple setup allows collaborative music making out of the gate, even though it&#x27;s not the game&#x27;s main focus (yet).<p>This is a beta: feedback, comments and criticisms are all welcome. You can get into the game with no signup, and if you want to save your progress you&#x27;ll be prompted to enter an email address.",
-        "title": "Show HN: A music game where you play gigs, make a record, earn gear",
-        "updated_at": "2026-12-17T01:20:28Z",
-        "url": "https://rjam.app"
+        "objectID": "50941287",
+        "points": 3,
+        "story_id": 50941287,
+        "story_text": "Hello, we&#x27;re the co-founders of Whiteboard, a tool which turns pull requests into visually rich, interactive RFCs. It&#x27;s similar to internal code review tools at Anthropic [1].<p>Each Whiteboard starts with videos and diagrams focusing on software architecture. You can click each diagram to zoom down to the actual line-by-line diff, like you might do on a map. Since it&#x27;s quite a visual tool, our website has a bunch of examples you can peruse: <a href=\"https:&#x2F;&#x2F;whiteboard.build\" rel=\"nofollow\">https:&#x2F;&#x2F;whiteboard.build</a>.<p>We built Whiteboard for ourselves. Despite using AI coding and code review tools, like CodeRabbit or Greptile, we still found it difficult to pass Mitchell Hashimoto&#x27;s &quot;whiteboard test&quot;: could you sit down, whiteboard out your system, and defend its design decisions [2]?<p>To solve this problem, we previously built an open-source desktop app [3] to help developers understand their AI-generated code. We discovered that a lot of folks were using it to understand their coworker&#x27;s changes instead, including changes from less technical teammates like FDEs and PMs. So we rebuilt Whiteboard as a multiplayer tool in the cloud.<p>Instead of a vanilla &#x27;git push&#x27;, your agent uses the whiteboard CLI or MCP to push up agent traces and verification evidence alongside code. Then, you can watch your agent use our APIs to sketch out an interactive walkthrough to describe its work, or you can use our hosted agent to build the walkthrough for you. There are a few rules that govern this process:<p>1. When agents create diagrams and animations in Whiteboard, they must link it to the code underneath<p>2. when making claims about requirements or design decisions, agents need to link sources of evidence, like the specific instructions you gave them in a session<p>Developers at companies like Brilliant and Fieldguide are using Whiteboard where traditional code review processes don&#x27;t scale (in our experience). Here are some examples:<p>1. <i>connecting user impact to code</i>: you can scrub through a video of a user interacting with your app and follow the corresponding codepaths through your codebase, from frontend to backend [4]<p>2. <i>process contributions from non-technical teammates</i>: as PMs, FDEs, and sales start shipping code, engineers use Whiteboard to understand what changed and why.<p>3. <i>stay on top of changes to your codebase as it evolves quickly</i>: some folks use Whiteboards as living documentation. Others periodically generate a Whiteboard “digest” covering everything that&#x27;s changed in their codebase since they last looked<p>Try it out! It&#x27;s a work in progress, so any feedback is appreciated. You can sign in to Whiteboard with Github and it supports all of the usual flows you&#x27;re used to (commenting, approving, etc.). It supports auth via Github app or via individual token, so you can still use Whiteboard even if your team doesn&#x27;t yet.<p>To get it working on your own repo, start at our website (<a href=\"https:&#x2F;&#x2F;whiteboard.build\" rel=\"nofollow\">https:&#x2F;&#x2F;whiteboard.build</a>) or quickstart (<a href=\"https:&#x2F;&#x2F;docs.whiteboard.build&#x2F;quick-start\" rel=\"nofollow\">https:&#x2F;&#x2F;docs.whiteboard.build&#x2F;quick-start</a>). Looking forward to your comments and thoughts!<p>[1] <a href=\"https:&#x2F;&#x2F;www.anthropic.com&#x2F;research&#x2F;redesigning-source-control\" rel=\"nofollow\">https:&#x2F;&#x2F;www.anthropic.com&#x2F;research&#x2F;redesigning-source-contro...</a> (specifically &#x27;Antique&#x27;)\n[2] <a href=\"https:&#x2F;&#x2F;x.com&#x2F;mitchellh&#x2F;status&#x2F;2100249348345057389?a=nbbrCAgrzYBf-hW0ycU&amp;s=20\" rel=\"nofollow\">https:&#x2F;&#x2F;x.com&#x2F;mitchellh&#x2F;status&#x2F;2100249348345057389?a=nbbrCAg...</a>\n[3] <a href=\"https:&#x2F;&#x2F;news.ycombinator.com&#x2F;item?id=49833867\">https:&#x2F;&#x2F;news.ycombinator.com&#x2F;item?id=49833867</a> + <a href=\"https:&#x2F;&#x2F;github.com&#x2F;devdotfast&#x2F;whiteboard\" rel=\"nofollow\">https:&#x2F;&#x2F;github.com&#x2F;devdotfast&#x2F;whiteboard</a>\n[4] <a href=\"https:&#x2F;&#x2F;whiteboard.build&#x2F;#features&#x2F;verification\" rel=\"nofollow\">https:&#x2F;&#x2F;whiteboard.build&#x2F;#features&#x2F;verification</a>",
+        "title": "Show HN: Whiteboard (YC W26) – code review for the 10k-line PR",
+        "updated_at": "2026-12-17T19:39:19Z",
+        "url": "https://whiteboard.build/"
       },
       "source": "hackernews",
-      "summary": "The idea started from Chrome Music Lab, which was addictive and satisfying. I felt it could be that fun and easy to put down musical ideas and hear them grow into something more. Simple at first, but with progressively more depth if the player wants to go there. That was the seed, and it spiraled from there into RJam.<p>You start by filling in for a drummer at a live gig, from there you meet musicians, write music and get a record deal.<p>The audio code is Rust&#x2F;WASM running in a worklet. This is the part I had prior experience in, and it&#x27;s been fun getting that into a browser. The instruments are decent and the signal chains hold their own. The front end and render are agent-driven designs.<p>The UI is normal typescript, the renderer is three.js, with assets designed then baked offline using Blender. The optimization work there was interesting because of how busy the UI gets and how many elements come into view. I focused on measuring React renders per interaction, instruction counts for the audio engine, load times and frame times. The result is something that runs decently even on a phone.<p>The multiplayer side is simple. Each studio is a Cloudflare Durable Object that holds the song. Players connect to it over a WebSocket and send small actions (add a note, turn a knob). The object applies each action, stores the result and sends the updated session to anyone else in the room. This simple setup allows collaborative music making out of the gate, even though it&#x27;s not the game&#x27;s main focus (yet).<p>This is a beta: feedback, comments and criticisms are all welcome. You can get into the game with no signup, and if you want to save your progress you&#x27;ll be prompted to enter an email address.",
-      "title": "Show HN: A music game where you play gigs, make a record, earn gear",
-      "url": "https://rjam.app"
+      "summary": "Hello, we&#x27;re the co-founders of Whiteboard, a tool which turns pull requests into visually rich, interactive RFCs. It&#x27;s similar to internal code review tools at Anthropic [1].<p>Each Whiteboard starts with videos and diagrams focusing on software architecture. You can click each diagram to zoom down to the actual line-by-line diff, like you might do on a map. Since it&#x27;s quite a visual tool, our website has a bunch of examples you can peruse: <a href=\"https:&#x2F;&#x2F;whiteboard.build\" rel=\"nofollow\">https:&#x2F;&#x2F;whiteboard.build</a>.<p>We built Whiteboard for ourselves. Despite using AI coding and code review tools, like CodeRabbit or Greptile, we still found it difficult to pass Mitchell Hashimoto&#x27;s &quot;whiteboard test&quot;: could you sit down, whiteboard out your system, and defend its design decisions [2]?<p>To solve this problem, we previously built an open-source desktop app [3] to help developers understand their AI-generated code. We discovered that a lot of folks were using it to understand their coworker&#x27;s changes instead, including changes from less technical teammates like FDEs and PMs. So we rebuilt Whiteboard as a multiplayer tool in the cloud.<p>Instead of a vanilla &#x27;git push&#x27;, your agent uses the whiteboard CLI or MCP to push up agent traces and verification evidence alongside code. Then, you can watch your agent use our APIs to sketch out an interactive walkthrough to describe its work, or you can use our hosted agent to build the walkthrough for you. There are a few rules that govern this process:<p>1. When agents create diagrams and animations in Whiteboard, they must link it to the code underneath<p>2. when making claims about requirements or design decisions, agents need to link sources of evidence, like the specific instructions you gave them in a session<p>Developers at companies like Brilliant and Fieldguide are using Whiteboard where traditional code review processes don&#x27;t scale (in our experience). Here are some examples:<p>1. <i>connecting user impact to code</i>: you can scrub through a video of a user interacting with your app and follow the corresponding codepaths through your codebase, from frontend to backend [4]<p>2. <i>process contributions from non-technical teammates</i>: as PMs, FDEs, and sales start shipping code, engineers use Whiteboard to understand what changed and why.<p>3. <i>stay on top of changes to your codebase as it evolves quickly</i>: some folks use Whiteboards as living documentation. Others periodically generate a Whiteboard “digest” covering everything that&#x27;s changed in their codebase since they last looked<p>Try it out! It&#x27;s a work in progress, so any feedback is appreciated. You can sign in to Whiteboard with Github and it supports all of the usual flows you&#x27;re used to (commenting, approving, etc.). It supports auth via Github app or via individual token, so you can still use Whiteboard even if your team doesn&#x27;t yet.<p>To get it working on your own repo, start at our website (<a href=\"https:&#x2F;&#x2F;whiteboard.build\" rel=\"nofollow\">https:&#x2F;&#x2F;whiteboard.build</a>) or quickstart (<a href=\"https:&#x2F;&#x2F;docs.whiteboard.build&#x2F;quick-start\" rel=\"nofollow\">https:&#x2F;&#x2F;docs.whiteboard.build&#x2F;quick-start</a>). Looking forward to your comments and thoughts!<p>[1] <a href=\"https:&#x2F;&#x2F;www.anthropic.com&#x2F;research&#x2F;redesigning-source-control\" rel=\"nofollow\">https:&#x2F;&#x2F;www.anthropic.com&#x2F;research&#x2F;redesigning-source-contro...</a> (specifically &#x27;Antique&#x27;)\n[2] <a href=\"https:&#x2F;&#x2F;x.com&#x2F;mitchellh&#x2F;status&#x2F;2100249348345057389?a=nbbrCAgrzYBf-hW0ycU&amp;s=20\" rel=\"nofollow\">https:&#x2F;&#x2F;x.com&#x2F;mitchellh&#x2F;status&#x2F;2100249348345057389?a=nbbrCAg...</a>\n[3] <a href=\"https:&#x2F;&#x2F;news.ycombinator.com&#x2F;item?id=49833867\">https:&#x2F;&#x2F;news.ycombinator.com&#x2F;item?id=49833867</a> + <a href=\"https:&#x2F;&#x2F;github.com&#x2F;devdotfast&#x2F;whiteboard\" rel=\"nofollow\">https:&#x2F;&#x2F;github.com&#x2F;devdotfast&#x2F;whiteboard</a>\n[4] <a href=\"https:&#x2F;&#x2F;whiteboard.build&#x2F;#features&#x2F;verification\" rel=\"nofollow\">https:&#x2F;&#x2F;whiteboard.build&#x2F;#features&#x2F;verification</a>",
+      "title": "Show HN: Whiteboard (YC W26) – code review for the 10k-line PR",
+      "url": "https://whiteboard.build/"
     },
     {
       "analysis": {
-        "error": "Model returned invalid JSON: Expecting property name enclosed in double quotes: line 145 column 6 (char 6452)",
-        "status": "error"
+        "category": "web_technology",
+        "recommendation": "пропустить",
+        "relevance_score": 0,
+        "status": "ok",
+        "summary": "Show HN: Graphvein – Trace calls to handlers and tables across repos, no LLM",
+        "tags": [
+          "graphvein",
+          "code-review",
+          "code-approval"
+        ],
+        "why_it_matters": "Graphvein is a tool for code review"
       },
       "id": "hackernews:50656925",
       "metadata": {
@@ -413,8 +471,17 @@
     },
     {
       "analysis": {
-        "error": "Model returned invalid JSON: Expecting property name enclosed in double quotes: line 145 column 6 (char 6452)",
-        "status": "error"
+        "category": "web_technology",
+        "recommendation": "пропустить",
+        "relevance_score": 0,
+        "status": "ok",
+        "summary": "Show HN: Quark – native apps with react. no webview or Chromium",
+        "tags": [
+          "quark",
+          "code-review",
+          "code-approval"
+        ],
+        "why_it_matters": "Quark is a tool for code review"
       },
       "id": "hackernews:50678367",
       "metadata": {
@@ -485,72 +552,95 @@
     },
     {
       "analysis": {
-        "error": "Model returned invalid JSON: Expecting property name enclosed in double quotes: line 145 column 6 (char 6452)",
-        "status": "error"
+        "category": "javascript_framework",
+        "recommendation": "пропустить",
+        "relevance_score": 0,
+        "status": "ok",
+        "summary": "GTFS media – Open-source live displays, maps, and schedules",
+        "tags": [
+          "javascript",
+          "GTFS",
+          "live displays"
+        ],
+        "why_it_matters": "show_hn"
       },
-      "id": "hackernews:50922534",
+      "id": "hackernews:50936750",
       "metadata": {
-        "author": "kristianalberty",
-        "comments": 1,
-        "hn_url": "https://news.ycombinator.com/item?id=50922534",
+        "author": "tylershuster",
+        "comments": 0,
+        "hn_url": "https://news.ycombinator.com/item?id=50936750",
         "points": 2,
         "topics": [
           "css_tools"
         ]
       },
-      "published_at": "2026-12-16T17:14:00Z",
+      "published_at": "2026-12-17T15:00:54Z",
       "raw": {
         "_highlightResult": {
           "author": {
             "matchLevel": "none",
             "matchedWords": [],
-            "value": "kristianalberty"
+            "value": "tylershuster"
           },
-          "title": {
+          "story_text": {
             "fullyHighlighted": false,
-            "matchLevel": "partial",
+            "matchLevel": "full",
             "matchedWords": [
+              "css",
               "tool"
             ],
-            "value": "Python <em>tools</em> for reproducible data research"
+            "value": "Hi HN,<p>For those unfamiliar, GTFS, and GTFS-RT, the realtime equivalent, are the file formats that transit agencies use to distribute their routes, stops, departures, and other information to Google/Apple Maps. Pretty much every transit agency already produces them from their planning software. The GTFS format is basically just a ZIP of <em>CSV</em> files and GTFS-RT a protocol buffer for realtime transit data (eg. bus positions), so they resist any kind of programmatic access without a layer of interpretation.<p>Eight years ago SFMTA* (Muni) asked us to make a web page to get realtime transit displays running in the new Salesforce Transit Center, because their existing vendor was taking too long. We are a web shop that works on very large sets of content (SFMTA's website has more than 30,000 pages), and we are pretty allergic to over-built application solutions where a simple webpage will do. We saw an opportunity to solve our client's problem and create a general-purpose solution with the <em>tool</em> we already love using to manage large sets of content.<p>We built a custom module that imports GTFS feeds into Drupal, which allows them to be fielded with annotations, such as &quot;This stop is closed from X to Y&quot; or to have different &quot;skins&quot; applied to stops at different locations. Over time, this one module grew into several as SFMTA wanted to add realtime data to their website's stop pages, and custom maps. We then developed Caltrain and SMCTD's websites using the same tools (all open-sourced as Drupal modules).<p>GTFS.media now gives transit agencies the tools to leverage their existing GTFS data to solve problems that have been handled manually for years: Instead of hand-entering times into schedule tables, they can automatically generate them. Instead of manually drawing print maps in Illustrator, they can use their own branded map styles to create them from data. Instead of hiring another vendor to manage software running on their shelter displays, they can just point the display's browser at their own webpage. The list goes on, and these are built from actual use cases, not imagined ones.<p>The whole suite is free and open-source, and if an agency is already running Drupal (many are), it integrates into their existing site. It can also be run on its own and exposes data via a permissioned API to select consumers (or the whole world). It's solved a lot of problems for us and our clients, and we hope that it can be used for a lot more use cases we've never considered before. We strongly believe in the open-source ideology and community, and if you're working for a transit agency and have ideas, we would love to hear from you.<p>Oh, and the transit center displays are still running the suite, eight years later.<p>Check it out at <a href=\"https://gtfs.media\" rel=\"nofollow\">https://gtfs.media</a><p>* Mention of SFMTA, Caltrain, or SMCTD  does not imply endorsement"
+          },
+          "title": {
+            "matchLevel": "none",
+            "matchedWords": [],
+            "value": "Show HN: GTFS.media – Open-source live displays, maps, and schedules, from GTFS"
           },
           "url": {
-            "fullyHighlighted": false,
-            "matchLevel": "partial",
-            "matchedWords": [
-              "css"
-            ],
-            "value": "https://github.com/kristianalbertyn-svg/ectolink-dataguard-<em>oss</em>/tree/main/examples/research-pipeline"
+            "matchLevel": "none",
+            "matchedWords": [],
+            "value": "https://gtfs.media/"
           }
         },
         "_tags": [
           "story",
-          "author_kristianalberty",
-          "story_50922534"
+          "author_tylershuster",
+          "story_50936750",
+          "show_hn"
         ],
-        "author": "kristianalberty",
+        "author": "tylershuster",
         "children": [
-          50922535
+          50938627
         ],
-        "created_at": "2026-12-16T17:14:00Z",
-        "created_at_i": 1797441240,
-        "num_comments": 1,
-        "objectID": "50922534",
+        "created_at": "2026-12-17T15:00:54Z",
+        "created_at_i": 1797519654,
+        "num_comments": 0,
+        "objectID": "50936750",
         "points": 2,
-        "story_id": 50922534,
-        "title": "Python tools for reproducible data research",
-        "updated_at": "2026-12-16T23:17:28Z",
-        "url": "https://github.com/kristianalbertyn-svg/ectolink-dataguard-oss/tree/main/examples/research-pipeline"
+        "story_id": 50936750,
+        "story_text": "Hi HN,<p>For those unfamiliar, GTFS, and GTFS-RT, the realtime equivalent, are the file formats that transit agencies use to distribute their routes, stops, departures, and other information to Google&#x2F;Apple Maps. Pretty much every transit agency already produces them from their planning software. The GTFS format is basically just a ZIP of CSV files and GTFS-RT a protocol buffer for realtime transit data (eg. bus positions), so they resist any kind of programmatic access without a layer of interpretation.<p>Eight years ago SFMTA* (Muni) asked us to make a web page to get realtime transit displays running in the new Salesforce Transit Center, because their existing vendor was taking too long. We are a web shop that works on very large sets of content (SFMTA&#x27;s website has more than 30,000 pages), and we are pretty allergic to over-built application solutions where a simple webpage will do. We saw an opportunity to solve our client&#x27;s problem and create a general-purpose solution with the tool we already love using to manage large sets of content.<p>We built a custom module that imports GTFS feeds into Drupal, which allows them to be fielded with annotations, such as &quot;This stop is closed from X to Y&quot; or to have different &quot;skins&quot; applied to stops at different locations. Over time, this one module grew into several as SFMTA wanted to add realtime data to their website&#x27;s stop pages, and custom maps. We then developed Caltrain and SMCTD&#x27;s websites using the same tools (all open-sourced as Drupal modules).<p>GTFS.media now gives transit agencies the tools to leverage their existing GTFS data to solve problems that have been handled manually for years: Instead of hand-entering times into schedule tables, they can automatically generate them. Instead of manually drawing print maps in Illustrator, they can use their own branded map styles to create them from data. Instead of hiring another vendor to manage software running on their shelter displays, they can just point the display&#x27;s browser at their own webpage. The list goes on, and these are built from actual use cases, not imagined ones.<p>The whole suite is free and open-source, and if an agency is already running Drupal (many are), it integrates into their existing site. It can also be run on its own and exposes data via a permissioned API to select consumers (or the whole world). It&#x27;s solved a lot of problems for us and our clients, and we hope that it can be used for a lot more use cases we&#x27;ve never considered before. We strongly believe in the open-source ideology and community, and if you&#x27;re working for a transit agency and have ideas, we would love to hear from you.<p>Oh, and the transit center displays are still running the suite, eight years later.<p>Check it out at <a href=\"https:&#x2F;&#x2F;gtfs.media\" rel=\"nofollow\">https:&#x2F;&#x2F;gtfs.media</a><p>* Mention of SFMTA, Caltrain, or SMCTD  does not imply endorsement",
+        "title": "Show HN: GTFS.media – Open-source live displays, maps, and schedules, from GTFS",
+        "updated_at": "2026-12-17T18:45:00Z",
+        "url": "https://gtfs.media/"
       },
       "source": "hackernews",
-      "summary": "",
-      "title": "Python tools for reproducible data research",
-      "url": "https://github.com/kristianalbertyn-svg/ectolink-dataguard-oss/tree/main/examples/research-pipeline"
+      "summary": "Hi HN,<p>For those unfamiliar, GTFS, and GTFS-RT, the realtime equivalent, are the file formats that transit agencies use to distribute their routes, stops, departures, and other information to Google&#x2F;Apple Maps. Pretty much every transit agency already produces them from their planning software. The GTFS format is basically just a ZIP of CSV files and GTFS-RT a protocol buffer for realtime transit data (eg. bus positions), so they resist any kind of programmatic access without a layer of interpretation.<p>Eight years ago SFMTA* (Muni) asked us to make a web page to get realtime transit displays running in the new Salesforce Transit Center, because their existing vendor was taking too long. We are a web shop that works on very large sets of content (SFMTA&#x27;s website has more than 30,000 pages), and we are pretty allergic to over-built application solutions where a simple webpage will do. We saw an opportunity to solve our client&#x27;s problem and create a general-purpose solution with the tool we already love using to manage large sets of content.<p>We built a custom module that imports GTFS feeds into Drupal, which allows them to be fielded with annotations, such as &quot;This stop is closed from X to Y&quot; or to have different &quot;skins&quot; applied to stops at different locations. Over time, this one module grew into several as SFMTA wanted to add realtime data to their website&#x27;s stop pages, and custom maps. We then developed Caltrain and SMCTD&#x27;s websites using the same tools (all open-sourced as Drupal modules).<p>GTFS.media now gives transit agencies the tools to leverage their existing GTFS data to solve problems that have been handled manually for years: Instead of hand-entering times into schedule tables, they can automatically generate them. Instead of manually drawing print maps in Illustrator, they can use their own branded map styles to create them from data. Instead of hiring another vendor to manage software running on their shelter displays, they can just point the display&#x27;s browser at their own webpage. The list goes on, and these are built from actual use cases, not imagined ones.<p>The whole suite is free and open-source, and if an agency is already running Drupal (many are), it integrates into their existing site. It can also be run on its own and exposes data via a permissioned API to select consumers (or the whole world). It&#x27;s solved a lot of problems for us and our clients, and we hope that it can be used for a lot more use cases we&#x27;ve never considered before. We strongly believe in the open-source ideology and community, and if you&#x27;re working for a transit agency and have ideas, we would love to hear from you.<p>Oh, and the transit center displays are still running the suite, eight years later.<p>Check it out at <a href=\"https:&#x2F;&#x2F;gtfs.media\" rel=\"nofollow\">https:&#x2F;&#x2F;gtfs.media</a><p>* Mention of SFMTA, Caltrain, or SMCTD  does not imply endorsement",
+      "title": "Show HN: GTFS.media – Open-source live displays, maps, and schedules, from GTFS",
+      "url": "https://gtfs.media/"
     },
     {
       "analysis": {
-        "error": "Model returned invalid JSON: Expecting property name enclosed in double quotes: line 145 column 6 (char 6452)",
-        "status": "error"
+        "category": "javascript_framework",
+        "recommendation": "пропустить",
+        "relevance_score": 0,
+        "status": "ok",
+        "summary": "Surveil.watch – Magic: The Gathering Meta Viewer (Node.js, SQLite)",
+        "tags": [
+          "javascript",
+          "Meta Viewer",
+          "Magic: The Gathering"
+        ],
+        "why_it_matters": "show_hn"
       },
       "id": "hackernews:50867547",
       "metadata": {
@@ -615,26 +705,35 @@
     },
     {
       "analysis": {
-        "error": "Model returned invalid JSON: Expecting property name enclosed in double quotes: line 145 column 6 (char 6452)",
-        "status": "error"
+        "category": "web_technology",
+        "recommendation": "пропустить",
+        "relevance_score": 0,
+        "status": "ok",
+        "summary": "Show HN: A music game where you play gigs, make a record, earn gear",
+        "tags": [
+          "music-game",
+          "coding",
+          "coding-game"
+        ],
+        "why_it_matters": "A music game is a fun way to learn and practice coding"
       },
-      "id": "hackernews:50928922",
+      "id": "hackernews:50929056",
       "metadata": {
-        "author": "bojanm07",
+        "author": "garrinm",
         "comments": 0,
-        "hn_url": "https://news.ycombinator.com/item?id=50928922",
-        "points": 2,
+        "hn_url": "https://news.ycombinator.com/item?id=50929056",
+        "points": 1,
         "topics": [
           "web_technologies"
         ]
       },
-      "published_at": "2026-12-17T01:06:30Z",
+      "published_at": "2026-12-17T01:17:37Z",
       "raw": {
         "_highlightResult": {
           "author": {
             "matchLevel": "none",
             "matchedWords": [],
-            "value": "bojanm07"
+            "value": "garrinm"
           },
           "story_text": {
             "fullyHighlighted": false,
@@ -642,46 +741,55 @@
             "matchedWords": [
               "frontend"
             ],
-            "value": "Hi HN, I built CollectivvsA, a web tool for facilitating the initial phase of workplace organizing. About me: research engineer based in the Bay Area, working in a science facility. With all its drawbacks, this LLM coding era gave me the free-time bandwidth and full stack reach to attempt to contribute a small part to a more equitable society, so over the past several months I have developed CollectivvsA.<p>The concept is simple: it is a space for employees with a confirmed company account to chat and test the waters for collective action without fear of being singled out. Joining a group starts with a flyer with the join code handed in person or displayed in common spaces. The target case is the very first stage when people may be reluctant to engage publicly, it doesn't replace face-to-face conversations, and if there is enough interest in forming a union, the authorization card signing and NLRB filings happen outside the app.<p>Users prove once that they have an account at the employer. The method that leaves the least trace, alas not the smoothest experience, is sending an email from work to a personal email containing 4 random words (from a category) provided by the app. After uploading the received email (.eml) the app checks the employer's DKIM signature and presence of the words. Alternatives are a code sent to the work email or Google/Microsoft SSO. The work email / ID is never kept, only its one-way HMAC fingerprint made with the per-group key is used for rejecting the same person creating multiple accounts. A group can also allow people to join with the invite code alone, without workplace confirmation, losing the one account per employee guarantee.<p>What users write is end-to-end encrypted in the browser with Web Crypto (ECDH P-256, HKDF, AES-256-GCM). After a new user proves they belong to the group (invite code plus 5 invite words created in the group creator's browser and kept only e2ee sealed on the server), the group's e2ee key is sent from an existing member's browser sealed to the new member's key. The user content is further encrypted on the server with a per-group key held in GCP Secret Manager.<p>Upon the group's closure, either by the organizer or after 2 weeks of organizer team inactivity (so a dead initiative doesn't linger), the data is erased and the keys are destroyed making the encrypted content unreadable even from stray copies. Not every data field is double-encrypted, some are encrypted only on the server side (we need to read &quot;Contact us&quot; messages so no e2ee layer) and some fields are not encrypted at all (post timestamps, etc.). The &quot;Data&quot; tab lists every stored field, its encryption (double, just server, none) and who can access it.<p>The app is free and the code is open source (AGPL-3.0) at <a href=\"https://github.com/collectivvsa/collectivvsa\" rel=\"nofollow\">https://github.com/collectivvsa/collectivvsa</a> (exceptions: the main visual theme's code is view-only, while theme images, tests and dev tools are excluded for now). A script in the repo downloads the theme images and rebuilds the web app. Each release lists the SHA-256 of every file the site serves, so anyone can compare what collectivvsa.com serves with the build from public code.<p>Without creating an account you can check the walkthrough at <a href=\"https://collectivvsa.com/tutorial\" rel=\"nofollow\">https://collectivvsa.com/tutorial</a> and log in to a demo initiative at <a href=\"https://collectivvsa.com/demo\" rel=\"nofollow\">https://collectivvsa.com/demo</a> (app's <em>frontend</em> with pre-recorded server responses played back in the browser). To try the real thing without an email, create an initiative with the &quot;Invite code + in-person vouch&quot; option.<p>Right now I don't have spare funds for a professional pentest, at least not until I'm sure people will actually use it. I did run a couple of automated pentest scans (<a href=\"https://turbopentest.com/\" rel=\"nofollow\">https://turbopentest.com/</a>) with smaller issues found and fixed. I would really appreciate any feedback from the HN community, with extra gratitude for crypto/security experts willing to poke holes in the code. \nThank you for reading! I'm ready to be grilled and happy to answer your questions!"
+            "value": "The idea started from Chrome Music Lab, which was addictive and satisfying. I felt it could be that fun and easy to put down musical ideas and hear them grow into something more. Simple at first, but with progressively more depth if the player wants to go there. That was the seed, and it spiraled from there into RJam.<p>You start by filling in for a drummer at a live gig, from there you meet musicians, write music and get a record deal.<p>The audio code is Rust/WASM running in a worklet. This is the part I had prior experience in, and it's been fun getting that into a browser. The instruments are decent and the signal chains hold their own. The <em>front end</em> and render are agent-driven designs.<p>The UI is normal typescript, the renderer is three.js, with assets designed then baked offline using Blender. The optimization work there was interesting because of how busy the UI gets and how many elements come into view. I focused on measuring React renders per interaction, instruction counts for the audio engine, load times and frame times. The result is something that runs decently even on a phone.<p>The multiplayer side is simple. Each studio is a Cloudflare Durable Object that holds the song. Players connect to it over a WebSocket and send small actions (add a note, turn a knob). The object applies each action, stores the result and sends the updated session to anyone else in the room. This simple setup allows collaborative music making out of the gate, even though it's not the game's main focus (yet).<p>This is a beta: feedback, comments and criticisms are all welcome. You can get into the game with no signup, and if you want to save your progress you'll be prompted to enter an email address."
           },
           "title": {
             "matchLevel": "none",
             "matchedWords": [],
-            "value": "Show HN: CollectivvsA, an open-source E2EE tool for early workplace organizing"
+            "value": "Show HN: A music game where you play gigs, make a record, earn gear"
           },
           "url": {
             "matchLevel": "none",
             "matchedWords": [],
-            "value": "https://collectivvsa.com/"
+            "value": "https://rjam.app"
           }
         },
         "_tags": [
           "story",
-          "author_bojanm07",
-          "story_50928922",
+          "author_garrinm",
+          "story_50929056",
           "show_hn"
         ],
-        "author": "bojanm07",
-        "created_at": "2026-12-17T01:06:30Z",
-        "created_at_i": 1797469590,
+        "author": "garrinm",
+        "created_at": "2026-12-17T01:17:37Z",
+        "created_at_i": 1797470257,
         "num_comments": 0,
-        "objectID": "50928922",
-        "points": 2,
-        "story_id": 50928922,
-        "story_text": "Hi HN, I built CollectivvsA, a web tool for facilitating the initial phase of workplace organizing. About me: research engineer based in the Bay Area, working in a science facility. With all its drawbacks, this LLM coding era gave me the free-time bandwidth and full stack reach to attempt to contribute a small part to a more equitable society, so over the past several months I have developed CollectivvsA.<p>The concept is simple: it is a space for employees with a confirmed company account to chat and test the waters for collective action without fear of being singled out. Joining a group starts with a flyer with the join code handed in person or displayed in common spaces. The target case is the very first stage when people may be reluctant to engage publicly, it doesn&#x27;t replace face-to-face conversations, and if there is enough interest in forming a union, the authorization card signing and NLRB filings happen outside the app.<p>Users prove once that they have an account at the employer. The method that leaves the least trace, alas not the smoothest experience, is sending an email from work to a personal email containing 4 random words (from a category) provided by the app. After uploading the received email (.eml) the app checks the employer&#x27;s DKIM signature and presence of the words. Alternatives are a code sent to the work email or Google&#x2F;Microsoft SSO. The work email &#x2F; ID is never kept, only its one-way HMAC fingerprint made with the per-group key is used for rejecting the same person creating multiple accounts. A group can also allow people to join with the invite code alone, without workplace confirmation, losing the one account per employee guarantee.<p>What users write is end-to-end encrypted in the browser with Web Crypto (ECDH P-256, HKDF, AES-256-GCM). After a new user proves they belong to the group (invite code plus 5 invite words created in the group creator&#x27;s browser and kept only e2ee sealed on the server), the group&#x27;s e2ee key is sent from an existing member&#x27;s browser sealed to the new member&#x27;s key. The user content is further encrypted on the server with a per-group key held in GCP Secret Manager.<p>Upon the group&#x27;s closure, either by the organizer or after 2 weeks of organizer team inactivity (so a dead initiative doesn&#x27;t linger), the data is erased and the keys are destroyed making the encrypted content unreadable even from stray copies. Not every data field is double-encrypted, some are encrypted only on the server side (we need to read &quot;Contact us&quot; messages so no e2ee layer) and some fields are not encrypted at all (post timestamps, etc.). The &quot;Data&quot; tab lists every stored field, its encryption (double, just server, none) and who can access it.<p>The app is free and the code is open source (AGPL-3.0) at <a href=\"https:&#x2F;&#x2F;github.com&#x2F;collectivvsa&#x2F;collectivvsa\" rel=\"nofollow\">https:&#x2F;&#x2F;github.com&#x2F;collectivvsa&#x2F;collectivvsa</a> (exceptions: the main visual theme&#x27;s code is view-only, while theme images, tests and dev tools are excluded for now). A script in the repo downloads the theme images and rebuilds the web app. Each release lists the SHA-256 of every file the site serves, so anyone can compare what collectivvsa.com serves with the build from public code.<p>Without creating an account you can check the walkthrough at <a href=\"https:&#x2F;&#x2F;collectivvsa.com&#x2F;tutorial\" rel=\"nofollow\">https:&#x2F;&#x2F;collectivvsa.com&#x2F;tutorial</a> and log in to a demo initiative at <a href=\"https:&#x2F;&#x2F;collectivvsa.com&#x2F;demo\" rel=\"nofollow\">https:&#x2F;&#x2F;collectivvsa.com&#x2F;demo</a> (app&#x27;s frontend with pre-recorded server responses played back in the browser). To try the real thing without an email, create an initiative with the &quot;Invite code + in-person vouch&quot; option.<p>Right now I don&#x27;t have spare funds for a professional pentest, at least not until I&#x27;m sure people will actually use it. I did run a couple of automated pentest scans (<a href=\"https:&#x2F;&#x2F;turbopentest.com&#x2F;\" rel=\"nofollow\">https:&#x2F;&#x2F;turbopentest.com&#x2F;</a>) with smaller issues found and fixed. I would really appreciate any feedback from the HN community, with extra gratitude for crypto&#x2F;security experts willing to poke holes in the code. \nThank you for reading! I&#x27;m ready to be grilled and happy to answer your questions!",
-        "title": "Show HN: CollectivvsA, an open-source E2EE tool for early workplace organizing",
-        "updated_at": "2026-12-17T01:27:28Z",
-        "url": "https://collectivvsa.com/"
+        "objectID": "50929056",
+        "points": 1,
+        "story_id": 50929056,
+        "story_text": "The idea started from Chrome Music Lab, which was addictive and satisfying. I felt it could be that fun and easy to put down musical ideas and hear them grow into something more. Simple at first, but with progressively more depth if the player wants to go there. That was the seed, and it spiraled from there into RJam.<p>You start by filling in for a drummer at a live gig, from there you meet musicians, write music and get a record deal.<p>The audio code is Rust&#x2F;WASM running in a worklet. This is the part I had prior experience in, and it&#x27;s been fun getting that into a browser. The instruments are decent and the signal chains hold their own. The front end and render are agent-driven designs.<p>The UI is normal typescript, the renderer is three.js, with assets designed then baked offline using Blender. The optimization work there was interesting because of how busy the UI gets and how many elements come into view. I focused on measuring React renders per interaction, instruction counts for the audio engine, load times and frame times. The result is something that runs decently even on a phone.<p>The multiplayer side is simple. Each studio is a Cloudflare Durable Object that holds the song. Players connect to it over a WebSocket and send small actions (add a note, turn a knob). The object applies each action, stores the result and sends the updated session to anyone else in the room. This simple setup allows collaborative music making out of the gate, even though it&#x27;s not the game&#x27;s main focus (yet).<p>This is a beta: feedback, comments and criticisms are all welcome. You can get into the game with no signup, and if you want to save your progress you&#x27;ll be prompted to enter an email address.",
+        "title": "Show HN: A music game where you play gigs, make a record, earn gear",
+        "updated_at": "2026-12-17T01:20:28Z",
+        "url": "https://rjam.app"
       },
       "source": "hackernews",
-      "summary": "Hi HN, I built CollectivvsA, a web tool for facilitating the initial phase of workplace organizing. About me: research engineer based in the Bay Area, working in a science facility. With all its drawbacks, this LLM coding era gave me the free-time bandwidth and full stack reach to attempt to contribute a small part to a more equitable society, so over the past several months I have developed CollectivvsA.<p>The concept is simple: it is a space for employees with a confirmed company account to chat and test the waters for collective action without fear of being singled out. Joining a group starts with a flyer with the join code handed in person or displayed in common spaces. The target case is the very first stage when people may be reluctant to engage publicly, it doesn&#x27;t replace face-to-face conversations, and if there is enough interest in forming a union, the authorization card signing and NLRB filings happen outside the app.<p>Users prove once that they have an account at the employer. The method that leaves the least trace, alas not the smoothest experience, is sending an email from work to a personal email containing 4 random words (from a category) provided by the app. After uploading the received email (.eml) the app checks the employer&#x27;s DKIM signature and presence of the words. Alternatives are a code sent to the work email or Google&#x2F;Microsoft SSO. The work email &#x2F; ID is never kept, only its one-way HMAC fingerprint made with the per-group key is used for rejecting the same person creating multiple accounts. A group can also allow people to join with the invite code alone, without workplace confirmation, losing the one account per employee guarantee.<p>What users write is end-to-end encrypted in the browser with Web Crypto (ECDH P-256, HKDF, AES-256-GCM). After a new user proves they belong to the group (invite code plus 5 invite words created in the group creator&#x27;s browser and kept only e2ee sealed on the server), the group&#x27;s e2ee key is sent from an existing member&#x27;s browser sealed to the new member&#x27;s key. The user content is further encrypted on the server with a per-group key held in GCP Secret Manager.<p>Upon the group&#x27;s closure, either by the organizer or after 2 weeks of organizer team inactivity (so a dead initiative doesn&#x27;t linger), the data is erased and the keys are destroyed making the encrypted content unreadable even from stray copies. Not every data field is double-encrypted, some are encrypted only on the server side (we need to read &quot;Contact us&quot; messages so no e2ee layer) and some fields are not encrypted at all (post timestamps, etc.). The &quot;Data&quot; tab lists every stored field, its encryption (double, just server, none) and who can access it.<p>The app is free and the code is open source (AGPL-3.0) at <a href=\"https:&#x2F;&#x2F;github.com&#x2F;collectivvsa&#x2F;collectivvsa\" rel=\"nofollow\">https:&#x2F;&#x2F;github.com&#x2F;collectivvsa&#x2F;collectivvsa</a> (exceptions: the main visual theme&#x27;s code is view-only, while theme images, tests and dev tools are excluded for now). A script in the repo downloads the theme images and rebuilds the web app. Each release lists the SHA-256 of every file the site serves, so anyone can compare what collectivvsa.com serves with the build from public code.<p>Without creating an account you can check the walkthrough at <a href=\"https:&#x2F;&#x2F;collectivvsa.com&#x2F;tutorial\" rel=\"nofollow\">https:&#x2F;&#x2F;collectivvsa.com&#x2F;tutorial</a> and log in to a demo initiative at <a href=\"https:&#x2F;&#x2F;collectivvsa.com&#x2F;demo\" rel=\"nofollow\">https:&#x2F;&#x2F;collectivvsa.com&#x2F;demo</a> (app&#x27;s frontend with pre-recorded server responses played back in the browser). To try the real thing without an email, create an initiative with the &quot;Invite code + in-person vouch&quot; option.<p>Right now I don&#x27;t have spare funds for a professional pentest, at least not until I&#x27;m sure people will actually use it. I did run a couple of automated pentest scans (<a href=\"https:&#x2F;&#x2F;turbopentest.com&#x2F;\" rel=\"nofollow\">https:&#x2F;&#x2F;turbopentest.com&#x2F;</a>) with smaller issues found and fixed. I would really appreciate any feedback from the HN community, with extra gratitude for crypto&#x2F;security experts willing to poke holes in the code. \nThank you for reading! I&#x27;m ready to be grilled and happy to answer your questions!",
-      "title": "Show HN: CollectivvsA, an open-source E2EE tool for early workplace organizing",
-      "url": "https://collectivvsa.com/"
+      "summary": "The idea started from Chrome Music Lab, which was addictive and satisfying. I felt it could be that fun and easy to put down musical ideas and hear them grow into something more. Simple at first, but with progressively more depth if the player wants to go there. That was the seed, and it spiraled from there into RJam.<p>You start by filling in for a drummer at a live gig, from there you meet musicians, write music and get a record deal.<p>The audio code is Rust&#x2F;WASM running in a worklet. This is the part I had prior experience in, and it&#x27;s been fun getting that into a browser. The instruments are decent and the signal chains hold their own. The front end and render are agent-driven designs.<p>The UI is normal typescript, the renderer is three.js, with assets designed then baked offline using Blender. The optimization work there was interesting because of how busy the UI gets and how many elements come into view. I focused on measuring React renders per interaction, instruction counts for the audio engine, load times and frame times. The result is something that runs decently even on a phone.<p>The multiplayer side is simple. Each studio is a Cloudflare Durable Object that holds the song. Players connect to it over a WebSocket and send small actions (add a note, turn a knob). The object applies each action, stores the result and sends the updated session to anyone else in the room. This simple setup allows collaborative music making out of the gate, even though it&#x27;s not the game&#x27;s main focus (yet).<p>This is a beta: feedback, comments and criticisms are all welcome. You can get into the game with no signup, and if you want to save your progress you&#x27;ll be prompted to enter an email address.",
+      "title": "Show HN: A music game where you play gigs, make a record, earn gear",
+      "url": "https://rjam.app"
     },
     {
       "analysis": {
-        "error": "Model returned invalid JSON: Expecting property name enclosed in double quotes: line 145 column 6 (char 6452)",
-        "status": "error"
+        "category": "web_technology",
+        "recommendation": "пропустить",
+        "relevance_score": 0,
+        "status": "ok",
+        "summary": "Show HN: mib – A 300KiB Vim-Style Markdown Scratchpad for Linux / Wayland",
+        "tags": [
+          "mib",
+          "code-review",
+          "code-approval"
+        ],
+        "why_it_matters": "mib is a tool for code review"
       },
       "id": "hackernews:50456803",
       "metadata": {
@@ -746,8 +854,17 @@
     },
     {
       "analysis": {
-        "error": "Model returned invalid JSON: Expecting property name enclosed in double quotes: line 145 column 6 (char 6452)",
-        "status": "error"
+        "category": "other",
+        "recommendation": "пропустить",
+        "relevance_score": 0,
+        "status": "ok",
+        "summary": "What's the best JavaScript table library",
+        "tags": [
+          "javascript",
+          "table",
+          "library"
+        ],
+        "why_it_matters": "other"
       },
       "id": "hackernews:50646030",
       "metadata": {
@@ -808,26 +925,35 @@
     },
     {
       "analysis": {
-        "error": "Model returned invalid JSON: Expecting property name enclosed in double quotes: line 145 column 6 (char 6452)",
-        "status": "error"
+        "category": "web_technology",
+        "recommendation": "пропустить",
+        "relevance_score": 0,
+        "status": "ok",
+        "summary": "Show HN: TasteLab, iterative UI design with agents",
+        "tags": [
+          "taste-lab",
+          "code-review",
+          "code-approval"
+        ],
+        "why_it_matters": "TasteLab is a tool for code review"
       },
-      "id": "hackernews:50921223",
+      "id": "hackernews:50922646",
       "metadata": {
-        "author": "quirino",
+        "author": "cerol",
         "comments": 0,
-        "hn_url": "https://news.ycombinator.com/item?id=50921223",
-        "points": 2,
+        "hn_url": "https://news.ycombinator.com/item?id=50922646",
+        "points": 3,
         "topics": [
           "css_tools"
         ]
       },
-      "published_at": "2026-12-16T15:39:07Z",
+      "published_at": "2026-12-16T17:21:26Z",
       "raw": {
         "_highlightResult": {
           "author": {
             "matchLevel": "none",
             "matchedWords": [],
-            "value": "quirino"
+            "value": "cerol"
           },
           "story_text": {
             "fullyHighlighted": false,
@@ -836,50 +962,59 @@
               "css",
               "tool"
             ],
-            "value": "A few weeks ago I went down a domain search rabbit hole and bought more domains than I'm interested in renewing. Rather than just listing them for sale, I built a small interactive shop with a demo for each domain.<p>Some are quite simple visualizations. Others are more elaborate challenges. I tried to polish them a good bit. I think it's a pretty neat collection. They're all canonical .com domains for various <em>CS</em>, Math and Physics concepts and artifacts.<p>Some highlights include PerlinNoise.com, <em>Topol</em>ogicalSort.com, PenroseTiling.com and ShannonEntropy.com. There are 11 domains for sale.<p>I recommend playing through &quot;Solved Game&quot; and trying out &quot;Shannon Entropy&quot;.<p>I tried to keep the prices modest. Most of the domains are in the $32–$64 range. The rest are priced at higher powers of two. It's definitely a one-off thing. I won't be making any changes to the catalogue. Ask your agent if they're good deals :P<p>Purchases and transfers are handled through Porkbun."
+            "value": "I've been doing a lot of UI work at PostHog, and I've built this little <em>tool</em> to help me quickly explore and develop creative ideas for designing UIs.<p>Instead of asking agents for edits, you can create &quot;taste rounds&quot;. Let's say you're designing a data table. It will give you a couple of high level designs for it, and you can choose the one you like the most. It will then do another round based on that. If you explain why you didn't like something, it will take into consideration for the next round. If you decide you've gone too far and you want to start from scratch, you can just &quot;zoom out&quot;.<p>It generates each round on demand, and it only stops when you tell it to build it. It renders things with pure HTML/<em>CSS</em>/JS, so don't expect it to follow your brand pixel-perfect. It's pretty good to just iterate on ideas quickly."
           },
           "title": {
             "matchLevel": "none",
             "matchedWords": [],
-            "value": "Show HN: Stanfordbunny.com – a little interactive pop-up shop for nerdy domains"
+            "value": "Show HN: TasteLab, iterative UI design with agents"
           },
           "url": {
             "matchLevel": "none",
             "matchedWords": [],
-            "value": "https://stanfordbunny.com/"
+            "value": "https://github.com/posthog/tastelab"
           }
         },
         "_tags": [
           "story",
-          "author_quirino",
-          "story_50921223",
+          "author_cerol",
+          "story_50922646",
           "show_hn"
         ],
-        "author": "quirino",
+        "author": "cerol",
         "children": [
-          50929991,
-          50921913
+          50928565,
+          50922820
         ],
-        "created_at": "2026-12-16T15:39:07Z",
-        "created_at_i": 1797435547,
+        "created_at": "2026-12-16T17:21:26Z",
+        "created_at_i": 1797441686,
         "num_comments": 0,
-        "objectID": "50921223",
-        "points": 2,
-        "story_id": 50921223,
-        "story_text": "A few weeks ago I went down a domain search rabbit hole and bought more domains than I&#x27;m interested in renewing. Rather than just listing them for sale, I built a small interactive shop with a demo for each domain.<p>Some are quite simple visualizations. Others are more elaborate challenges. I tried to polish them a good bit. I think it&#x27;s a pretty neat collection. They&#x27;re all canonical .com domains for various CS, Math and Physics concepts and artifacts.<p>Some highlights include PerlinNoise.com, TopologicalSort.com, PenroseTiling.com and ShannonEntropy.com. There are 11 domains for sale.<p>I recommend playing through &quot;Solved Game&quot; and trying out &quot;Shannon Entropy&quot;.<p>I tried to keep the prices modest. Most of the domains are in the $32–$64 range. The rest are priced at higher powers of two. It&#x27;s definitely a one-off thing. I won&#x27;t be making any changes to the catalogue. Ask your agent if they&#x27;re good deals :P<p>Purchases and transfers are handled through Porkbun.",
-        "title": "Show HN: Stanfordbunny.com – a little interactive pop-up shop for nerdy domains",
-        "updated_at": "2026-12-17T03:01:43Z",
-        "url": "https://stanfordbunny.com/"
+        "objectID": "50922646",
+        "points": 3,
+        "story_id": 50922646,
+        "story_text": "I&#x27;ve been doing a lot of UI work at PostHog, and I&#x27;ve built this little tool to help me quickly explore and develop creative ideas for designing UIs.<p>Instead of asking agents for edits, you can create &quot;taste rounds&quot;. Let&#x27;s say you&#x27;re designing a data table. It will give you a couple of high level designs for it, and you can choose the one you like the most. It will then do another round based on that. If you explain why you didn&#x27;t like something, it will take into consideration for the next round. If you decide you&#x27;ve gone too far and you want to start from scratch, you can just &quot;zoom out&quot;.<p>It generates each round on demand, and it only stops when you tell it to build it. It renders things with pure HTML&#x2F;CSS&#x2F;JS, so don&#x27;t expect it to follow your brand pixel-perfect. It&#x27;s pretty good to just iterate on ideas quickly.",
+        "title": "Show HN: TasteLab, iterative UI design with agents",
+        "updated_at": "2026-12-17T12:56:44Z",
+        "url": "https://github.com/posthog/tastelab"
       },
       "source": "hackernews",
-      "summary": "A few weeks ago I went down a domain search rabbit hole and bought more domains than I&#x27;m interested in renewing. Rather than just listing them for sale, I built a small interactive shop with a demo for each domain.<p>Some are quite simple visualizations. Others are more elaborate challenges. I tried to polish them a good bit. I think it&#x27;s a pretty neat collection. They&#x27;re all canonical .com domains for various CS, Math and Physics concepts and artifacts.<p>Some highlights include PerlinNoise.com, TopologicalSort.com, PenroseTiling.com and ShannonEntropy.com. There are 11 domains for sale.<p>I recommend playing through &quot;Solved Game&quot; and trying out &quot;Shannon Entropy&quot;.<p>I tried to keep the prices modest. Most of the domains are in the $32–$64 range. The rest are priced at higher powers of two. It&#x27;s definitely a one-off thing. I won&#x27;t be making any changes to the catalogue. Ask your agent if they&#x27;re good deals :P<p>Purchases and transfers are handled through Porkbun.",
-      "title": "Show HN: Stanfordbunny.com – a little interactive pop-up shop for nerdy domains",
-      "url": "https://stanfordbunny.com/"
+      "summary": "I&#x27;ve been doing a lot of UI work at PostHog, and I&#x27;ve built this little tool to help me quickly explore and develop creative ideas for designing UIs.<p>Instead of asking agents for edits, you can create &quot;taste rounds&quot;. Let&#x27;s say you&#x27;re designing a data table. It will give you a couple of high level designs for it, and you can choose the one you like the most. It will then do another round based on that. If you explain why you didn&#x27;t like something, it will take into consideration for the next round. If you decide you&#x27;ve gone too far and you want to start from scratch, you can just &quot;zoom out&quot;.<p>It generates each round on demand, and it only stops when you tell it to build it. It renders things with pure HTML&#x2F;CSS&#x2F;JS, so don&#x27;t expect it to follow your brand pixel-perfect. It&#x27;s pretty good to just iterate on ideas quickly.",
+      "title": "Show HN: TasteLab, iterative UI design with agents",
+      "url": "https://github.com/posthog/tastelab"
     },
     {
       "analysis": {
-        "error": "Model returned invalid JSON: Expecting property name enclosed in double quotes: line 145 column 6 (char 6452)",
-        "status": "error"
+        "category": "web_technology",
+        "recommendation": "пропустить",
+        "relevance_score": 0,
+        "status": "ok",
+        "summary": "Show HN: Kerf – a CSS framework that fails the build on accessibility errors",
+        "tags": [
+          "kerf",
+          "code-review",
+          "code-approval"
+        ],
+        "why_it_matters": "Kerf is a tool for code review"
       },
       "id": "hackernews:50795839",
       "metadata": {
@@ -942,26 +1077,35 @@
     },
     {
       "analysis": {
-        "error": "Model returned invalid JSON: Expecting property name enclosed in double quotes: line 145 column 6 (char 6452)",
-        "status": "error"
+        "category": "web_technology",
+        "recommendation": "пропустить",
+        "relevance_score": 0,
+        "status": "ok",
+        "summary": "Show HN: CollectivvsA, an open-source E2EE tool for early workplace organizing",
+        "tags": [
+          "collectivvsa",
+          "code-review",
+          "code-approval"
+        ],
+        "why_it_matters": "CollectivvsA is a tool for code review"
       },
-      "id": "hackernews:50923452",
+      "id": "hackernews:50928922",
       "metadata": {
-        "author": "boscovn",
-        "comments": 0,
-        "hn_url": "https://news.ycombinator.com/item?id=50923452",
+        "author": "bojanm07",
+        "comments": 1,
+        "hn_url": "https://news.ycombinator.com/item?id=50928922",
         "points": 2,
         "topics": [
           "web_technologies"
         ]
       },
-      "published_at": "2026-12-16T18:12:32Z",
+      "published_at": "2026-12-17T01:06:30Z",
       "raw": {
         "_highlightResult": {
           "author": {
             "matchLevel": "none",
             "matchedWords": [],
-            "value": "boscovn"
+            "value": "bojanm07"
           },
           "story_text": {
             "fullyHighlighted": false,
@@ -969,46 +1113,58 @@
             "matchedWords": [
               "frontend"
             ],
-            "value": "Mediarr is an alternative to radarr, sonarr and seerr in a single binary.\nIt uses prowlarr for indexing.\nUsing the traditional arr stack became too cumbersome for me, since I have to manage configs for different services that do largely the same and its configuration is handled by clicking UI elements instead of a config file that can be used for recreating the setup and version controlled.\nMine wasn't the first project to attempt this, it heavily borrows (to put it lightly) from <a href=\"https://github.com/maxdorninger/MediaManager\" rel=\"nofollow\">https://github.com/maxdorninger/MediaManager</a> \nThere were, however, some issues I found with it:\n- Setup is so convoluted they actually ship docker compose files and it's tricky to run it on bear metal\n- It has a hard requirement on postgresql while I use sqlite, I find that for its use case nothing else is needed\n- The application itself is a bit on the heavy side on resources, mine aims to be lighter\n- It uses a full blown webapp from the <em>fronted</em> with Svelte, I wanted my setup simple so I went with SSR via topcoat UI components<p>Mine, however was heavily LLM assisted (vibe slopped if you will). I still lack some features such as usenet client integrations (I never used it so I figured I can put it in the back burner for now)\nHappy to hear from the community and open for pointers\nThanks"
+            "value": "Hi HN, I built CollectivvsA, a web tool for facilitating the initial phase of workplace organizing. About me: research engineer based in the Bay Area, working in a science facility. With all its drawbacks, this LLM coding era gave me the free-time bandwidth and full stack reach to attempt to contribute a small part to a more equitable society, so over the past several months I have developed CollectivvsA.<p>The concept is simple: it is a space for employees with a confirmed company account to chat and test the waters for collective action without fear of being singled out. Joining a group starts with a flyer with the join code handed in person or displayed in common spaces. The target case is the very first stage when people may be reluctant to engage publicly, it doesn't replace face-to-face conversations, and if there is enough interest in forming a union, the authorization card signing and NLRB filings happen outside the app.<p>Users prove once that they have an account at the employer. The method that leaves the least trace, alas not the smoothest experience, is sending an email from work to a personal email containing 4 random words (from a category) provided by the app. After uploading the received email (.eml) the app checks the employer's DKIM signature and presence of the words. Alternatives are a code sent to the work email or Google/Microsoft SSO. The work email / ID is never kept, only its one-way HMAC fingerprint made with the per-group key is used for rejecting the same person creating multiple accounts. A group can also allow people to join with the invite code alone, without workplace confirmation, losing the one account per employee guarantee.<p>What users write is end-to-end encrypted in the browser with Web Crypto (ECDH P-256, HKDF, AES-256-GCM). After a new user proves they belong to the group (invite code plus 5 invite words created in the group creator's browser and kept only e2ee sealed on the server), the group's e2ee key is sent from an existing member's browser sealed to the new member's key. The user content is further encrypted on the server with a per-group key held in GCP Secret Manager.<p>Upon the group's closure, either by the organizer or after 2 weeks of organizer team inactivity (so a dead initiative doesn't linger), the data is erased and the keys are destroyed making the encrypted content unreadable even from stray copies. Not every data field is double-encrypted, some are encrypted only on the server side (we need to read &quot;Contact us&quot; messages so no e2ee layer) and some fields are not encrypted at all (post timestamps, etc.). The &quot;Data&quot; tab lists every stored field, its encryption (double, just server, none) and who can access it.<p>The app is free and the code is open source (AGPL-3.0) at <a href=\"https://github.com/collectivvsa/collectivvsa\" rel=\"nofollow\">https://github.com/collectivvsa/collectivvsa</a> (exceptions: the main visual theme's code is view-only, while theme images, tests and dev tools are excluded for now). A script in the repo downloads the theme images and rebuilds the web app. Each release lists the SHA-256 of every file the site serves, so anyone can compare what collectivvsa.com serves with the build from public code.<p>Without creating an account you can check the walkthrough at <a href=\"https://collectivvsa.com/tutorial\" rel=\"nofollow\">https://collectivvsa.com/tutorial</a> and log in to a demo initiative at <a href=\"https://collectivvsa.com/demo\" rel=\"nofollow\">https://collectivvsa.com/demo</a> (app's <em>frontend</em> with pre-recorded server responses played back in the browser). To try the real thing without an email, create an initiative with the &quot;Invite code + in-person vouch&quot; option.<p>Right now I don't have spare funds for a professional pentest, at least not until I'm sure people will actually use it. I did run a couple of automated pentest scans (<a href=\"https://turbopentest.com/\" rel=\"nofollow\">https://turbopentest.com/</a>) with smaller issues found and fixed. I would really appreciate any feedback from the HN community, with extra gratitude for crypto/security experts willing to poke holes in the code. \nThank you for reading! I'm ready to be grilled and happy to answer your questions!"
           },
           "title": {
             "matchLevel": "none",
             "matchedWords": [],
-            "value": "Show HN: Mediarr, Manage TV shows, movies and requests"
+            "value": "Show HN: CollectivvsA, an open-source E2EE tool for early workplace organizing"
           },
           "url": {
             "matchLevel": "none",
             "matchedWords": [],
-            "value": "https://github.com/boscovn/mediarr"
+            "value": "https://collectivvsa.com/"
           }
         },
         "_tags": [
           "story",
-          "author_boscovn",
-          "story_50923452",
+          "author_bojanm07",
+          "story_50928922",
           "show_hn"
         ],
-        "author": "boscovn",
-        "created_at": "2026-12-16T18:12:32Z",
-        "created_at_i": 1797444752,
-        "num_comments": 0,
-        "objectID": "50923452",
+        "author": "bojanm07",
+        "children": [
+          50941149
+        ],
+        "created_at": "2026-12-17T01:06:30Z",
+        "created_at_i": 1797469590,
+        "num_comments": 1,
+        "objectID": "50928922",
         "points": 2,
-        "story_id": 50923452,
-        "story_text": "Mediarr is an alternative to radarr, sonarr and seerr in a single binary.\nIt uses prowlarr for indexing.\nUsing the traditional arr stack became too cumbersome for me, since I have to manage configs for different services that do largely the same and its configuration is handled by clicking UI elements instead of a config file that can be used for recreating the setup and version controlled.\nMine wasn&#x27;t the first project to attempt this, it heavily borrows (to put it lightly) from <a href=\"https:&#x2F;&#x2F;github.com&#x2F;maxdorninger&#x2F;MediaManager\" rel=\"nofollow\">https:&#x2F;&#x2F;github.com&#x2F;maxdorninger&#x2F;MediaManager</a> \nThere were, however, some issues I found with it:\n- Setup is so convoluted they actually ship docker compose files and it&#x27;s tricky to run it on bear metal\n- It has a hard requirement on postgresql while I use sqlite, I find that for its use case nothing else is needed\n- The application itself is a bit on the heavy side on resources, mine aims to be lighter\n- It uses a full blown webapp from the fronted with Svelte, I wanted my setup simple so I went with SSR via topcoat UI components<p>Mine, however was heavily LLM assisted (vibe slopped if you will). I still lack some features such as usenet client integrations (I never used it so I figured I can put it in the back burner for now)\nHappy to hear from the community and open for pointers\nThanks",
-        "title": "Show HN: Mediarr, Manage TV shows, movies and requests",
-        "updated_at": "2026-12-16T18:15:43Z",
-        "url": "https://github.com/boscovn/mediarr"
+        "story_id": 50928922,
+        "story_text": "Hi HN, I built CollectivvsA, a web tool for facilitating the initial phase of workplace organizing. About me: research engineer based in the Bay Area, working in a science facility. With all its drawbacks, this LLM coding era gave me the free-time bandwidth and full stack reach to attempt to contribute a small part to a more equitable society, so over the past several months I have developed CollectivvsA.<p>The concept is simple: it is a space for employees with a confirmed company account to chat and test the waters for collective action without fear of being singled out. Joining a group starts with a flyer with the join code handed in person or displayed in common spaces. The target case is the very first stage when people may be reluctant to engage publicly, it doesn&#x27;t replace face-to-face conversations, and if there is enough interest in forming a union, the authorization card signing and NLRB filings happen outside the app.<p>Users prove once that they have an account at the employer. The method that leaves the least trace, alas not the smoothest experience, is sending an email from work to a personal email containing 4 random words (from a category) provided by the app. After uploading the received email (.eml) the app checks the employer&#x27;s DKIM signature and presence of the words. Alternatives are a code sent to the work email or Google&#x2F;Microsoft SSO. The work email &#x2F; ID is never kept, only its one-way HMAC fingerprint made with the per-group key is used for rejecting the same person creating multiple accounts. A group can also allow people to join with the invite code alone, without workplace confirmation, losing the one account per employee guarantee.<p>What users write is end-to-end encrypted in the browser with Web Crypto (ECDH P-256, HKDF, AES-256-GCM). After a new user proves they belong to the group (invite code plus 5 invite words created in the group creator&#x27;s browser and kept only e2ee sealed on the server), the group&#x27;s e2ee key is sent from an existing member&#x27;s browser sealed to the new member&#x27;s key. The user content is further encrypted on the server with a per-group key held in GCP Secret Manager.<p>Upon the group&#x27;s closure, either by the organizer or after 2 weeks of organizer team inactivity (so a dead initiative doesn&#x27;t linger), the data is erased and the keys are destroyed making the encrypted content unreadable even from stray copies. Not every data field is double-encrypted, some are encrypted only on the server side (we need to read &quot;Contact us&quot; messages so no e2ee layer) and some fields are not encrypted at all (post timestamps, etc.). The &quot;Data&quot; tab lists every stored field, its encryption (double, just server, none) and who can access it.<p>The app is free and the code is open source (AGPL-3.0) at <a href=\"https:&#x2F;&#x2F;github.com&#x2F;collectivvsa&#x2F;collectivvsa\" rel=\"nofollow\">https:&#x2F;&#x2F;github.com&#x2F;collectivvsa&#x2F;collectivvsa</a> (exceptions: the main visual theme&#x27;s code is view-only, while theme images, tests and dev tools are excluded for now). A script in the repo downloads the theme images and rebuilds the web app. Each release lists the SHA-256 of every file the site serves, so anyone can compare what collectivvsa.com serves with the build from public code.<p>Without creating an account you can check the walkthrough at <a href=\"https:&#x2F;&#x2F;collectivvsa.com&#x2F;tutorial\" rel=\"nofollow\">https:&#x2F;&#x2F;collectivvsa.com&#x2F;tutorial</a> and log in to a demo initiative at <a href=\"https:&#x2F;&#x2F;collectivvsa.com&#x2F;demo\" rel=\"nofollow\">https:&#x2F;&#x2F;collectivvsa.com&#x2F;demo</a> (app&#x27;s frontend with pre-recorded server responses played back in the browser). To try the real thing without an email, create an initiative with the &quot;Invite code + in-person vouch&quot; option.<p>Right now I don&#x27;t have spare funds for a professional pentest, at least not until I&#x27;m sure people will actually use it. I did run a couple of automated pentest scans (<a href=\"https:&#x2F;&#x2F;turbopentest.com&#x2F;\" rel=\"nofollow\">https:&#x2F;&#x2F;turbopentest.com&#x2F;</a>) with smaller issues found and fixed. I would really appreciate any feedback from the HN community, with extra gratitude for crypto&#x2F;security experts willing to poke holes in the code. \nThank you for reading! I&#x27;m ready to be grilled and happy to answer your questions!",
+        "title": "Show HN: CollectivvsA, an open-source E2EE tool for early workplace organizing",
+        "updated_at": "2026-12-17T19:33:00Z",
+        "url": "https://collectivvsa.com/"
       },
       "source": "hackernews",
-      "summary": "Mediarr is an alternative to radarr, sonarr and seerr in a single binary.\nIt uses prowlarr for indexing.\nUsing the traditional arr stack became too cumbersome for me, since I have to manage configs for different services that do largely the same and its configuration is handled by clicking UI elements instead of a config file that can be used for recreating the setup and version controlled.\nMine wasn&#x27;t the first project to attempt this, it heavily borrows (to put it lightly) from <a href=\"https:&#x2F;&#x2F;github.com&#x2F;maxdorninger&#x2F;MediaManager\" rel=\"nofollow\">https:&#x2F;&#x2F;github.com&#x2F;maxdorninger&#x2F;MediaManager</a> \nThere were, however, some issues I found with it:\n- Setup is so convoluted they actually ship docker compose files and it&#x27;s tricky to run it on bear metal\n- It has a hard requirement on postgresql while I use sqlite, I find that for its use case nothing else is needed\n- The application itself is a bit on the heavy side on resources, mine aims to be lighter\n- It uses a full blown webapp from the fronted with Svelte, I wanted my setup simple so I went with SSR via topcoat UI components<p>Mine, however was heavily LLM assisted (vibe slopped if you will). I still lack some features such as usenet client integrations (I never used it so I figured I can put it in the back burner for now)\nHappy to hear from the community and open for pointers\nThanks",
-      "title": "Show HN: Mediarr, Manage TV shows, movies and requests",
-      "url": "https://github.com/boscovn/mediarr"
+      "summary": "Hi HN, I built CollectivvsA, a web tool for facilitating the initial phase of workplace organizing. About me: research engineer based in the Bay Area, working in a science facility. With all its drawbacks, this LLM coding era gave me the free-time bandwidth and full stack reach to attempt to contribute a small part to a more equitable society, so over the past several months I have developed CollectivvsA.<p>The concept is simple: it is a space for employees with a confirmed company account to chat and test the waters for collective action without fear of being singled out. Joining a group starts with a flyer with the join code handed in person or displayed in common spaces. The target case is the very first stage when people may be reluctant to engage publicly, it doesn&#x27;t replace face-to-face conversations, and if there is enough interest in forming a union, the authorization card signing and NLRB filings happen outside the app.<p>Users prove once that they have an account at the employer. The method that leaves the least trace, alas not the smoothest experience, is sending an email from work to a personal email containing 4 random words (from a category) provided by the app. After uploading the received email (.eml) the app checks the employer&#x27;s DKIM signature and presence of the words. Alternatives are a code sent to the work email or Google&#x2F;Microsoft SSO. The work email &#x2F; ID is never kept, only its one-way HMAC fingerprint made with the per-group key is used for rejecting the same person creating multiple accounts. A group can also allow people to join with the invite code alone, without workplace confirmation, losing the one account per employee guarantee.<p>What users write is end-to-end encrypted in the browser with Web Crypto (ECDH P-256, HKDF, AES-256-GCM). After a new user proves they belong to the group (invite code plus 5 invite words created in the group creator&#x27;s browser and kept only e2ee sealed on the server), the group&#x27;s e2ee key is sent from an existing member&#x27;s browser sealed to the new member&#x27;s key. The user content is further encrypted on the server with a per-group key held in GCP Secret Manager.<p>Upon the group&#x27;s closure, either by the organizer or after 2 weeks of organizer team inactivity (so a dead initiative doesn&#x27;t linger), the data is erased and the keys are destroyed making the encrypted content unreadable even from stray copies. Not every data field is double-encrypted, some are encrypted only on the server side (we need to read &quot;Contact us&quot; messages so no e2ee layer) and some fields are not encrypted at all (post timestamps, etc.). The &quot;Data&quot; tab lists every stored field, its encryption (double, just server, none) and who can access it.<p>The app is free and the code is open source (AGPL-3.0) at <a href=\"https:&#x2F;&#x2F;github.com&#x2F;collectivvsa&#x2F;collectivvsa\" rel=\"nofollow\">https:&#x2F;&#x2F;github.com&#x2F;collectivvsa&#x2F;collectivvsa</a> (exceptions: the main visual theme&#x27;s code is view-only, while theme images, tests and dev tools are excluded for now). A script in the repo downloads the theme images and rebuilds the web app. Each release lists the SHA-256 of every file the site serves, so anyone can compare what collectivvsa.com serves with the build from public code.<p>Without creating an account you can check the walkthrough at <a href=\"https:&#x2F;&#x2F;collectivvsa.com&#x2F;tutorial\" rel=\"nofollow\">https:&#x2F;&#x2F;collectivvsa.com&#x2F;tutorial</a> and log in to a demo initiative at <a href=\"https:&#x2F;&#x2F;collectivvsa.com&#x2F;demo\" rel=\"nofollow\">https:&#x2F;&#x2F;collectivvsa.com&#x2F;demo</a> (app&#x27;s frontend with pre-recorded server responses played back in the browser). To try the real thing without an email, create an initiative with the &quot;Invite code + in-person vouch&quot; option.<p>Right now I don&#x27;t have spare funds for a professional pentest, at least not until I&#x27;m sure people will actually use it. I did run a couple of automated pentest scans (<a href=\"https:&#x2F;&#x2F;turbopentest.com&#x2F;\" rel=\"nofollow\">https:&#x2F;&#x2F;turbopentest.com&#x2F;</a>) with smaller issues found and fixed. I would really appreciate any feedback from the HN community, with extra gratitude for crypto&#x2F;security experts willing to poke holes in the code. \nThank you for reading! I&#x27;m ready to be grilled and happy to answer your questions!",
+      "title": "Show HN: CollectivvsA, an open-source E2EE tool for early workplace organizing",
+      "url": "https://collectivvsa.com/"
     },
     {
       "analysis": {
-        "error": "Model returned invalid JSON: Expecting property name enclosed in double quotes: line 145 column 6 (char 6452)",
-        "status": "error"
+        "category": "web_technology",
+        "recommendation": "пропустить",
+        "relevance_score": 0,
+        "status": "ok",
+        "summary": "Tinkering with reveal.js: a slick, JavaScript-based, FOSS presentation framework",
+        "tags": [
+          "reveal-js",
+          "code-review",
+          "code-approval"
+        ],
+        "why_it_matters": "reveal.js is a tool for code review"
       },
       "id": "hackernews:50428858",
       "metadata": {
@@ -1070,8 +1226,17 @@
     },
     {
       "analysis": {
-        "error": "Model returned invalid JSON: Expecting property name enclosed in double quotes: line 145 column 6 (char 6452)",
-        "status": "error"
+        "category": "web_technology",
+        "recommendation": "пропустить",
+        "relevance_score": 0,
+        "status": "ok",
+        "summary": "Show HN: Retro 3D library, a small game",
+        "tags": [
+          "retro-3d",
+          "code-review",
+          "code-approval"
+        ],
+        "why_it_matters": "Retro 3D is a tool for code review"
       },
       "id": "hackernews:50599285",
       "metadata": {
@@ -1141,8 +1306,90 @@
     },
     {
       "analysis": {
-        "error": "Model returned invalid JSON: Expecting property name enclosed in double quotes: line 145 column 6 (char 6452)",
-        "status": "error"
+        "category": "web_technology",
+        "recommendation": "пропустить",
+        "relevance_score": 0,
+        "status": "ok",
+        "summary": "Show HN: Python tools for reproducible data research",
+        "tags": [
+          "python",
+          "data-analysis",
+          "data-research"
+        ],
+        "why_it_matters": "Python is a powerful tool for data analysis"
+      },
+      "id": "hackernews:50922534",
+      "metadata": {
+        "author": "kristianalberty",
+        "comments": 1,
+        "hn_url": "https://news.ycombinator.com/item?id=50922534",
+        "points": 2,
+        "topics": [
+          "css_tools"
+        ]
+      },
+      "published_at": "2026-12-16T17:14:00Z",
+      "raw": {
+        "_highlightResult": {
+          "author": {
+            "matchLevel": "none",
+            "matchedWords": [],
+            "value": "kristianalberty"
+          },
+          "title": {
+            "fullyHighlighted": false,
+            "matchLevel": "partial",
+            "matchedWords": [
+              "tool"
+            ],
+            "value": "Python <em>tools</em> for reproducible data research"
+          },
+          "url": {
+            "fullyHighlighted": false,
+            "matchLevel": "partial",
+            "matchedWords": [
+              "css"
+            ],
+            "value": "https://github.com/kristianalbertyn-svg/ectolink-dataguard-<em>oss</em>/tree/main/examples/research-pipeline"
+          }
+        },
+        "_tags": [
+          "story",
+          "author_kristianalberty",
+          "story_50922534"
+        ],
+        "author": "kristianalberty",
+        "children": [
+          50922535
+        ],
+        "created_at": "2026-12-16T17:14:00Z",
+        "created_at_i": 1797441240,
+        "num_comments": 1,
+        "objectID": "50922534",
+        "points": 2,
+        "story_id": 50922534,
+        "title": "Python tools for reproducible data research",
+        "updated_at": "2026-12-16T23:17:28Z",
+        "url": "https://github.com/kristianalbertyn-svg/ectolink-dataguard-oss/tree/main/examples/research-pipeline"
+      },
+      "source": "hackernews",
+      "summary": "",
+      "title": "Python tools for reproducible data research",
+      "url": "https://github.com/kristianalbertyn-svg/ectolink-dataguard-oss/tree/main/examples/research-pipeline"
+    },
+    {
+      "analysis": {
+        "category": "web_technology",
+        "recommendation": "пропустить",
+        "relevance_score": 0,
+        "status": "ok",
+        "summary": "Show HN: Dex by SuperDurable – Lightweight Durable Execution Zero Dependencies",
+        "tags": [
+          "dex",
+          "code-review",
+          "code-approval"
+        ],
+        "why_it_matters": "Dex is a tool for code review"
       },
       "id": "hackernews:50767278",
       "metadata": {
@@ -1229,26 +1476,35 @@
     },
     {
       "analysis": {
-        "error": "Model returned invalid JSON: Expecting property name enclosed in double quotes: line 145 column 6 (char 6452)",
-        "status": "error"
+        "category": "web_technology",
+        "recommendation": "пропустить",
+        "relevance_score": 0,
+        "status": "ok",
+        "summary": "Show HN: Mediarr, Manage TV shows, movies and requests",
+        "tags": [
+          "mediarr",
+          "code-review",
+          "code-approval"
+        ],
+        "why_it_matters": "Mediarr is a tool for code review"
       },
-      "id": "hackernews:50910578",
+      "id": "hackernews:50923452",
       "metadata": {
-        "author": "abedelez",
+        "author": "boscovn",
         "comments": 0,
-        "hn_url": "https://news.ycombinator.com/item?id=50910578",
+        "hn_url": "https://news.ycombinator.com/item?id=50923452",
         "points": 2,
         "topics": [
           "web_technologies"
         ]
       },
-      "published_at": "2026-12-15T20:54:00Z",
+      "published_at": "2026-12-16T18:12:32Z",
       "raw": {
         "_highlightResult": {
           "author": {
             "matchLevel": "none",
             "matchedWords": [],
-            "value": "abedelez"
+            "value": "boscovn"
           },
           "story_text": {
             "fullyHighlighted": false,
@@ -1256,110 +1512,44 @@
             "matchedWords": [
               "frontend"
             ],
-            "value": "As someone that's been doing web scraping for years, I have an aresenal of tools that I constantly juggle, so I built this benchmark and live tester to make it easy to track what's performing best and test against specific URLs.<p>Open Scraping Benchmark is an open-source project that scrapes 150 sites every day using 20 fully or partially open-source web scraping tools.<p>There's also a live test tool that visitors can use to test 18 of the 20 tools (the other two ship closed-source binaries) across any URL.<p>Each <em>contend</em>er runs in it's own container, using a unique IP per scrape job. Anytime someone submits a URL, it starts all containers in parallel which uses a lot of ram and CPU. So I had to build a queueing system to keep my server from catching on fire.<p>Some interesting findings so far:<p>- Plain Chrome controlled via CDP beats 15 of the 20 tools, only 4 tools have a higher success rate.\n- Non-browser tools such as curl_cffi or wreq are able to successfully scrape 54-58% of the sites in ~2 seconds while browser-based tools need ~15 seconds.<p>I plan to maintain this for a while and keep it free with no signup required, so I'd appreciate feedback."
+            "value": "Mediarr is an alternative to radarr, sonarr and seerr in a single binary.\nIt uses prowlarr for indexing.\nUsing the traditional arr stack became too cumbersome for me, since I have to manage configs for different services that do largely the same and its configuration is handled by clicking UI elements instead of a config file that can be used for recreating the setup and version controlled.\nMine wasn't the first project to attempt this, it heavily borrows (to put it lightly) from <a href=\"https://github.com/maxdorninger/MediaManager\" rel=\"nofollow\">https://github.com/maxdorninger/MediaManager</a> \nThere were, however, some issues I found with it:\n- Setup is so convoluted they actually ship docker compose files and it's tricky to run it on bear metal\n- It has a hard requirement on postgresql while I use sqlite, I find that for its use case nothing else is needed\n- The application itself is a bit on the heavy side on resources, mine aims to be lighter\n- It uses a full blown webapp from the <em>fronted</em> with Svelte, I wanted my setup simple so I went with SSR via topcoat UI components<p>Mine, however was heavily LLM assisted (vibe slopped if you will). I still lack some features such as usenet client integrations (I never used it so I figured I can put it in the back burner for now)\nHappy to hear from the community and open for pointers\nThanks"
           },
           "title": {
             "matchLevel": "none",
             "matchedWords": [],
-            "value": "Show HN: Open Scraping Benchmark – 20 scraping tools vs. 150 real sites, daily"
+            "value": "Show HN: Mediarr, Manage TV shows, movies and requests"
           },
           "url": {
             "matchLevel": "none",
             "matchedWords": [],
-            "value": "https://proxier.com/benchmarks/open-scraping"
+            "value": "https://github.com/boscovn/mediarr"
           }
         },
         "_tags": [
           "story",
-          "author_abedelez",
-          "story_50910578",
+          "author_boscovn",
+          "story_50923452",
           "show_hn"
         ],
-        "author": "abedelez",
-        "children": [
-          50921097
-        ],
-        "created_at": "2026-12-15T20:54:00Z",
-        "created_at_i": 1797368040,
+        "author": "boscovn",
+        "created_at": "2026-12-16T18:12:32Z",
+        "created_at_i": 1797444752,
         "num_comments": 0,
-        "objectID": "50910578",
+        "objectID": "50923452",
         "points": 2,
-        "story_id": 50910578,
-        "story_text": "As someone that&#x27;s been doing web scraping for years, I have an aresenal of tools that I constantly juggle, so I built this benchmark and live tester to make it easy to track what&#x27;s performing best and test against specific URLs.<p>Open Scraping Benchmark is an open-source project that scrapes 150 sites every day using 20 fully or partially open-source web scraping tools.<p>There&#x27;s also a live test tool that visitors can use to test 18 of the 20 tools (the other two ship closed-source binaries) across any URL.<p>Each contender runs in it&#x27;s own container, using a unique IP per scrape job. Anytime someone submits a URL, it starts all containers in parallel which uses a lot of ram and CPU. So I had to build a queueing system to keep my server from catching on fire.<p>Some interesting findings so far:<p>- Plain Chrome controlled via CDP beats 15 of the 20 tools, only 4 tools have a higher success rate.\n- Non-browser tools such as curl_cffi or wreq are able to successfully scrape 54-58% of the sites in ~2 seconds while browser-based tools need ~15 seconds.<p>I plan to maintain this for a while and keep it free with no signup required, so I&#x27;d appreciate feedback.",
-        "title": "Show HN: Open Scraping Benchmark – 20 scraping tools vs. 150 real sites, daily",
-        "updated_at": "2026-12-16T15:32:12Z",
-        "url": "https://proxier.com/benchmarks/open-scraping"
+        "story_id": 50923452,
+        "story_text": "Mediarr is an alternative to radarr, sonarr and seerr in a single binary.\nIt uses prowlarr for indexing.\nUsing the traditional arr stack became too cumbersome for me, since I have to manage configs for different services that do largely the same and its configuration is handled by clicking UI elements instead of a config file that can be used for recreating the setup and version controlled.\nMine wasn&#x27;t the first project to attempt this, it heavily borrows (to put it lightly) from <a href=\"https:&#x2F;&#x2F;github.com&#x2F;maxdorninger&#x2F;MediaManager\" rel=\"nofollow\">https:&#x2F;&#x2F;github.com&#x2F;maxdorninger&#x2F;MediaManager</a> \nThere were, however, some issues I found with it:\n- Setup is so convoluted they actually ship docker compose files and it&#x27;s tricky to run it on bear metal\n- It has a hard requirement on postgresql while I use sqlite, I find that for its use case nothing else is needed\n- The application itself is a bit on the heavy side on resources, mine aims to be lighter\n- It uses a full blown webapp from the fronted with Svelte, I wanted my setup simple so I went with SSR via topcoat UI components<p>Mine, however was heavily LLM assisted (vibe slopped if you will). I still lack some features such as usenet client integrations (I never used it so I figured I can put it in the back burner for now)\nHappy to hear from the community and open for pointers\nThanks",
+        "title": "Show HN: Mediarr, Manage TV shows, movies and requests",
+        "updated_at": "2026-12-16T18:15:43Z",
+        "url": "https://github.com/boscovn/mediarr"
       },
       "source": "hackernews",
-      "summary": "As someone that&#x27;s been doing web scraping for years, I have an aresenal of tools that I constantly juggle, so I built this benchmark and live tester to make it easy to track what&#x27;s performing best and test against specific URLs.<p>Open Scraping Benchmark is an open-source project that scrapes 150 sites every day using 20 fully or partially open-source web scraping tools.<p>There&#x27;s also a live test tool that visitors can use to test 18 of the 20 tools (the other two ship closed-source binaries) across any URL.<p>Each contender runs in it&#x27;s own container, using a unique IP per scrape job. Anytime someone submits a URL, it starts all containers in parallel which uses a lot of ram and CPU. So I had to build a queueing system to keep my server from catching on fire.<p>Some interesting findings so far:<p>- Plain Chrome controlled via CDP beats 15 of the 20 tools, only 4 tools have a higher success rate.\n- Non-browser tools such as curl_cffi or wreq are able to successfully scrape 54-58% of the sites in ~2 seconds while browser-based tools need ~15 seconds.<p>I plan to maintain this for a while and keep it free with no signup required, so I&#x27;d appreciate feedback.",
-      "title": "Show HN: Open Scraping Benchmark – 20 scraping tools vs. 150 real sites, daily",
-      "url": "https://proxier.com/benchmarks/open-scraping"
-    },
-    {
-      "analysis": {
-        "error": "Model returned invalid JSON: Expecting property name enclosed in double quotes: line 145 column 6 (char 6452)",
-        "status": "error"
-      },
-      "id": "hackernews:50406924",
-      "metadata": {
-        "author": "Bluestein",
-        "comments": 0,
-        "hn_url": "https://news.ycombinator.com/item?id=50406924",
-        "points": 1,
-        "topics": [
-          "javascript_frameworks"
-        ]
-      },
-      "published_at": "2026-11-07T18:49:00Z",
-      "raw": {
-        "_highlightResult": {
-          "author": {
-            "matchLevel": "none",
-            "matchedWords": [],
-            "value": "Bluestein"
-          },
-          "title": {
-            "fullyHighlighted": false,
-            "matchLevel": "full",
-            "matchedWords": [
-              "javascript",
-              "framework"
-            ],
-            "value": "reveal.js: a slick, <em>JavaScript</em>-based, FOSS presentation <em>framework</em>"
-          },
-          "url": {
-            "fullyHighlighted": false,
-            "matchLevel": "full",
-            "matchedWords": [
-              "javascript",
-              "framework"
-            ],
-            "value": "https://neilzone.co.uk/2022/05/tinkering-with-revealjs-a-slick-<em>javascript</em>-based-foss-presentation-<em>framework</em>/"
-          }
-        },
-        "_tags": [
-          "story",
-          "author_Bluestein",
-          "story_50406924"
-        ],
-        "author": "Bluestein",
-        "created_at": "2026-11-07T18:49:00Z",
-        "created_at_i": 1794077340,
-        "num_comments": 0,
-        "objectID": "50406924",
-        "points": 1,
-        "story_id": 50406924,
-        "title": "reveal.js: a slick, JavaScript-based, FOSS presentation framework",
-        "updated_at": "2026-11-07T18:53:45Z",
-        "url": "https://neilzone.co.uk/2022/05/tinkering-with-revealjs-a-slick-javascript-based-foss-presentation-framework/"
-      },
-      "source": "hackernews",
-      "summary": "",
-      "title": "reveal.js: a slick, JavaScript-based, FOSS presentation framework",
-      "url": "https://neilzone.co.uk/2022/05/tinkering-with-revealjs-a-slick-javascript-based-foss-presentation-framework/"
+      "summary": "Mediarr is an alternative to radarr, sonarr and seerr in a single binary.\nIt uses prowlarr for indexing.\nUsing the traditional arr stack became too cumbersome for me, since I have to manage configs for different services that do largely the same and its configuration is handled by clicking UI elements instead of a config file that can be used for recreating the setup and version controlled.\nMine wasn&#x27;t the first project to attempt this, it heavily borrows (to put it lightly) from <a href=\"https:&#x2F;&#x2F;github.com&#x2F;maxdorninger&#x2F;MediaManager\" rel=\"nofollow\">https:&#x2F;&#x2F;github.com&#x2F;maxdorninger&#x2F;MediaManager</a> \nThere were, however, some issues I found with it:\n- Setup is so convoluted they actually ship docker compose files and it&#x27;s tricky to run it on bear metal\n- It has a hard requirement on postgresql while I use sqlite, I find that for its use case nothing else is needed\n- The application itself is a bit on the heavy side on resources, mine aims to be lighter\n- It uses a full blown webapp from the fronted with Svelte, I wanted my setup simple so I went with SSR via topcoat UI components<p>Mine, however was heavily LLM assisted (vibe slopped if you will). I still lack some features such as usenet client integrations (I never used it so I figured I can put it in the back burner for now)\nHappy to hear from the community and open for pointers\nThanks",
+      "title": "Show HN: Mediarr, Manage TV shows, movies and requests",
+      "url": "https://github.com/boscovn/mediarr"
     }
   ],
-  "generated_at": "2026-12-17T12:51:22.148505+00:00",
+  "generated_at": "2026-12-17T19:41:57.677145+00:00",
   "schema_version": 1,
   "sources": {
     "css_frameworks": {

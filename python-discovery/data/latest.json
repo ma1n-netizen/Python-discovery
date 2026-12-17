@@ -1,25 +1,16 @@
 {
   "analyzer": {
-    "error": null,
+    "error": "Model returned invalid JSON: Expecting property name enclosed in double quotes: line 145 column 6 (char 6452)",
     "model": "qwen2.5:0.5b",
     "provider": "ollama",
-    "status": "ok"
+    "status": "error"
   },
   "finding_count": 20,
   "findings": [
     {
       "analysis": {
-        "category": "javascript_framework",
-        "recommendation": "пропустить",
-        "relevance_score": 0,
-        "status": "ok",
-        "summary": "Why build another JavaScript framework when we have React, Vue, and Angular?",
-        "tags": [
-          "react",
-          "vue",
-          "angular"
-        ],
-        "why_it_matters": "React, Vue, and Angular are popular JavaScript frameworks that offer a lot of features and libraries"
+        "error": "Model returned invalid JSON: Expecting property name enclosed in double quotes: line 145 column 6 (char 6452)",
+        "status": "error"
       },
       "id": "hackernews:50898411",
       "metadata": {
@@ -80,17 +71,8 @@
     },
     {
       "analysis": {
-        "category": "javascript_library",
-        "recommendation": "пропустить",
-        "relevance_score": 0,
-        "status": "ok",
-        "summary": "Show HN: Python, NumPy, C++/WASM, SIMD, GPU in one editable browser benchmark",
-        "tags": [
-          "python",
-          "numpy",
-          "cppwasm"
-        ],
-        "why_it_matters": "Python, NumPy, C++/WASM, SIMD, GPU are important libraries for web development"
+        "error": "Model returned invalid JSON: Expecting property name enclosed in double quotes: line 145 column 6 (char 6452)",
+        "status": "error"
       },
       "id": "hackernews:50907484",
       "metadata": {
@@ -158,16 +140,8 @@
     },
     {
       "analysis": {
-        "category": "css_tool",
-        "recommendation": "пропустить",
-        "relevance_score": 0,
-        "status": "ok",
-        "summary": "Show HN: TasteLab, iterative UI design with agents",
-        "tags": [
-          "taste",
-          "agent"
-        ],
-        "why_it_matters": "TasteLab is a tool for UI design with agents"
+        "error": "Model returned invalid JSON: Expecting property name enclosed in double quotes: line 145 column 6 (char 6452)",
+        "status": "error"
       },
       "id": "hackernews:50922646",
       "metadata": {
@@ -215,8 +189,8 @@
         ],
         "author": "cerol",
         "children": [
-          50928565,
-          50922820
+          50922820,
+          50928565
         ],
         "created_at": "2026-12-16T17:21:26Z",
         "created_at_i": 1797441686,
@@ -226,7 +200,7 @@
         "story_id": 50922646,
         "story_text": "I&#x27;ve been doing a lot of UI work at PostHog, and I&#x27;ve built this little tool to help me quickly explore and develop creative ideas for designing UIs.<p>Instead of asking agents for edits, you can create &quot;taste rounds&quot;. Let&#x27;s say you&#x27;re designing a data table. It will give you a couple of high level designs for it, and you can choose the one you like the most. It will then do another round based on that. If you explain why you didn&#x27;t like something, it will take into consideration for the next round. If you decide you&#x27;ve gone too far and you want to start from scratch, you can just &quot;zoom out&quot;.<p>It generates each round on demand, and it only stops when you tell it to build it. It renders things with pure HTML&#x2F;CSS&#x2F;JS, so don&#x27;t expect it to follow your brand pixel-perfect. It&#x27;s pretty good to just iterate on ideas quickly.",
         "title": "Show HN: TasteLab, iterative UI design with agents",
-        "updated_at": "2026-12-17T00:36:28Z",
+        "updated_at": "2026-12-17T07:05:29Z",
         "url": "https://github.com/posthog/tastelab"
       },
       "source": "hackernews",
@@ -236,17 +210,8 @@
     },
     {
       "analysis": {
-        "category": "web_technology",
-        "recommendation": "пропустить",
-        "relevance_score": 0,
-        "status": "ok",
-        "summary": "Show HN: Universal Code Maker, QR and barcode generators with labels and guides",
-        "tags": [
-          "universal_code_maker",
-          "qr",
-          "barcode"
-        ],
-        "why_it_matters": "Universal Code Maker is a tool for generating code"
+        "error": "Model returned invalid JSON: Expecting property name enclosed in double quotes: line 145 column 6 (char 6452)",
+        "status": "error"
       },
       "id": "hackernews:50906378",
       "metadata": {
@@ -312,17 +277,8 @@
     },
     {
       "analysis": {
-        "category": "web_technology",
-        "recommendation": "пропустить",
-        "relevance_score": 0,
-        "status": "ok",
-        "summary": "Show HN: A music game where you play gigs, make a record, earn gear",
-        "tags": [
-          "music_game",
-          "music_player",
-          "music_library"
-        ],
-        "why_it_matters": "A music game is a popular genre that requires a music player and a music library"
+        "error": "Model returned invalid JSON: Expecting property name enclosed in double quotes: line 145 column 6 (char 6452)",
+        "status": "error"
       },
       "id": "hackernews:50929056",
       "metadata": {
@@ -386,17 +342,8 @@
     },
     {
       "analysis": {
-        "category": "web_technology",
-        "recommendation": "пропустить",
-        "relevance_score": 0,
-        "status": "ok",
-        "summary": "Show HN: Graphvein – Trace calls to handlers and tables across repos, no LLM",
-        "tags": [
-          "graphvein",
-          "call_trace",
-          "repo"
-        ],
-        "why_it_matters": "Graphvein is a tool for tracing calls to handlers and tables in a repository"
+        "error": "Model returned invalid JSON: Expecting property name enclosed in double quotes: line 145 column 6 (char 6452)",
+        "status": "error"
       },
       "id": "hackernews:50656925",
       "metadata": {
@@ -466,17 +413,8 @@
     },
     {
       "analysis": {
-        "category": "web_technology",
-        "recommendation": "пропустить",
-        "relevance_score": 0,
-        "status": "ok",
-        "summary": "Show HN: Quark – native apps with react. no webview or Chromium",
-        "tags": [
-          "quark",
-          "native_apps",
-          "react"
-        ],
-        "why_it_matters": "Quark is a tool for building native apps with React"
+        "error": "Model returned invalid JSON: Expecting property name enclosed in double quotes: line 145 column 6 (char 6452)",
+        "status": "error"
       },
       "id": "hackernews:50678367",
       "metadata": {
@@ -547,17 +485,8 @@
     },
     {
       "analysis": {
-        "category": "web_technology",
-        "recommendation": "пропустить",
-        "relevance_score": 0,
-        "status": "ok",
-        "summary": "Python tools for reproducible data research",
-        "tags": [
-          "python",
-          "data_analysis",
-          "research"
-        ],
-        "why_it_matters": "Python is a popular programming language that is used for data analysis and research"
+        "error": "Model returned invalid JSON: Expecting property name enclosed in double quotes: line 145 column 6 (char 6452)",
+        "status": "error"
       },
       "id": "hackernews:50922534",
       "metadata": {
@@ -620,17 +549,8 @@
     },
     {
       "analysis": {
-        "category": "web_technology",
-        "recommendation": "пропустить",
-        "relevance_score": 0,
-        "status": "ok",
-        "summary": "Show HN: Surveil.watch – Magic: The Gathering Meta Viewer (Node.js, SQLite)",
-        "tags": [
-          "surveil",
-          "meta_viewer",
-          "magic_t_gathering"
-        ],
-        "why_it_matters": "Surveil.watch is a tool for viewing Magic: The Gathering meta data"
+        "error": "Model returned invalid JSON: Expecting property name enclosed in double quotes: line 145 column 6 (char 6452)",
+        "status": "error"
       },
       "id": "hackernews:50867547",
       "metadata": {
@@ -695,17 +615,8 @@
     },
     {
       "analysis": {
-        "category": "web_technology",
-        "recommendation": "пропустить",
-        "relevance_score": 0,
-        "status": "ok",
-        "summary": "Show HN: CollectivvsA, an open-source E2EE tool for early workplace organizing",
-        "tags": [
-          "collectivvsa",
-          "e2ee_tool",
-          "early_workplace_组织"
-        ],
-        "why_it_matters": "CollectivvsA is a tool for early workplace organizing"
+        "error": "Model returned invalid JSON: Expecting property name enclosed in double quotes: line 145 column 6 (char 6452)",
+        "status": "error"
       },
       "id": "hackernews:50928922",
       "metadata": {
@@ -769,17 +680,8 @@
     },
     {
       "analysis": {
-        "category": "web_technology",
-        "recommendation": "пропустить",
-        "relevance_score": 0,
-        "status": "ok",
-        "summary": "Show HN: mib – A 300KiB Vim-Style Markdown Scratchpad for Linux / Wayland",
-        "tags": [
-          "mib",
-          "vim_style",
-          "markdown"
-        ],
-        "why_it_matters": "mib is a tool for writing and editing Markdown files"
+        "error": "Model returned invalid JSON: Expecting property name enclosed in double quotes: line 145 column 6 (char 6452)",
+        "status": "error"
       },
       "id": "hackernews:50456803",
       "metadata": {
@@ -844,17 +746,8 @@
     },
     {
       "analysis": {
-        "category": "web_technology",
-        "recommendation": "пропустить",
-        "relevance_score": 0,
-        "status": "ok",
-        "summary": "Show HN: Mediarr, Manage TV shows, movies and requests",
-        "tags": [
-          "mediarr",
-          "tv_requests",
-          "tv_show"
-        ],
-        "why_it_matters": "Mediarr is a tool for managing TV shows, movies, and requests"
+        "error": "Model returned invalid JSON: Expecting property name enclosed in double quotes: line 145 column 6 (char 6452)",
+        "status": "error"
       },
       "id": "hackernews:50646030",
       "metadata": {
@@ -915,17 +808,8 @@
     },
     {
       "analysis": {
-        "category": "javascript_framework",
-        "recommendation": "наблюдать",
-        "relevance_score": 0,
-        "status": "ok",
-        "summary": "Show HN: Stanfordbunny.com – a little interactive pop-up shop for nerdy domains",
-        "tags": [
-          "javascript",
-          "framework",
-          "interactive"
-        ],
-        "why_it_matters": "This is a blog post about a website called Stanfordbunny.com, which offers a small interactive popup"
+        "error": "Model returned invalid JSON: Expecting property name enclosed in double quotes: line 145 column 6 (char 6452)",
+        "status": "error"
       },
       "id": "hackernews:50921223",
       "metadata": {
@@ -994,17 +878,8 @@
     },
     {
       "analysis": {
-        "category": "css_framework",
-        "recommendation": "наблюдать",
-        "relevance_score": 0,
-        "status": "ok",
-        "summary": "Show HN: Kerf – a CSS framework that fails the build on accessibility errors",
-        "tags": [
-          "css",
-          "framework",
-          "errors"
-        ],
-        "why_it_matters": "This is a blog post about a CSS framework called Kerf, which fails the build on accessibility errors"
+        "error": "Model returned invalid JSON: Expecting property name enclosed in double quotes: line 145 column 6 (char 6452)",
+        "status": "error"
       },
       "id": "hackernews:50795839",
       "metadata": {
@@ -1067,17 +942,8 @@
     },
     {
       "analysis": {
-        "category": "web_technology",
-        "recommendation": "наблюдать",
-        "relevance_score": 0,
-        "status": "ok",
-        "summary": "Show HN: Mediarr, Manage TV shows, movies and requests",
-        "tags": [
-          "web",
-          "framework",
-          "requests"
-        ],
-        "why_it_matters": "This is a blog post about a framework called Mediarr, which manages TV shows, movies, and requests"
+        "error": "Model returned invalid JSON: Expecting property name enclosed in double quotes: line 145 column 6 (char 6452)",
+        "status": "error"
       },
       "id": "hackernews:50923452",
       "metadata": {
@@ -1141,17 +1007,8 @@
     },
     {
       "analysis": {
-        "category": "web_technology",
-        "recommendation": "пропустить",
-        "relevance_score": 0,
-        "status": "ok",
-        "summary": "Show HN: Tinkering with reveal.js: a slick, JavaScript-based, FOSS presentation framework",
-        "tags": [
-          "reveal_js",
-          "presentation",
-          "framework"
-        ],
-        "why_it_matters": "reveal.js is a JavaScript-based presentation framework"
+        "error": "Model returned invalid JSON: Expecting property name enclosed in double quotes: line 145 column 6 (char 6452)",
+        "status": "error"
       },
       "id": "hackernews:50428858",
       "metadata": {
@@ -1213,17 +1070,8 @@
     },
     {
       "analysis": {
-        "category": "web_technology",
-        "recommendation": "пропустить",
-        "relevance_score": 0,
-        "status": "ok",
-        "summary": "Show HN: Retro 3D library, a small game",
-        "tags": [
-          "retro_3d",
-          "game",
-          "small_game"
-        ],
-        "why_it_matters": "Retro 3D library is a small game"
+        "error": "Model returned invalid JSON: Expecting property name enclosed in double quotes: line 145 column 6 (char 6452)",
+        "status": "error"
       },
       "id": "hackernews:50599285",
       "metadata": {
@@ -1293,17 +1141,8 @@
     },
     {
       "analysis": {
-        "category": "web_technology",
-        "recommendation": "пропустить",
-        "relevance_score": 0,
-        "status": "ok",
-        "summary": "Show HN: Dex by SuperDurable – Lightweight Durable Execution Zero Dependencies",
-        "tags": [
-          "dex",
-          "durable_exec",
-          "execution_zero"
-        ],
-        "why_it_matters": "Dex is a lightweight Durable Execution Zero Dependencies tool"
+        "error": "Model returned invalid JSON: Expecting property name enclosed in double quotes: line 145 column 6 (char 6452)",
+        "status": "error"
       },
       "id": "hackernews:50767278",
       "metadata": {
@@ -1390,17 +1229,8 @@
     },
     {
       "analysis": {
-        "category": "web_technology",
-        "recommendation": "пропустить",
-        "relevance_score": 0,
-        "status": "ok",
-        "summary": "Show HN: Open Scraping Benchmark – 20 scraping tools vs. 150 real sites, daily",
-        "tags": [
-          "open_scraping_bench",
-          "scraping_tools",
-          "daily"
-        ],
-        "why_it_matters": "Open Scraping Benchmark is a tool for benchmarking scraping tools"
+        "error": "Model returned invalid JSON: Expecting property name enclosed in double quotes: line 145 column 6 (char 6452)",
+        "status": "error"
       },
       "id": "hackernews:50910578",
       "metadata": {
@@ -1467,17 +1297,8 @@
     },
     {
       "analysis": {
-        "category": "javascript_framework",
-        "recommendation": "наблюдать",
-        "relevance_score": 0,
-        "status": "ok",
-        "summary": "reveal.js: a slick, JavaScript-based, FOSS presentation framework",
-        "tags": [
-          "javascript",
-          "framework",
-          "presentation"
-        ],
-        "why_it_matters": "This is a blog post about a JavaScript-based framework called reveal.js"
+        "error": "Model returned invalid JSON: Expecting property name enclosed in double quotes: line 145 column 6 (char 6452)",
+        "status": "error"
       },
       "id": "hackernews:50406924",
       "metadata": {
@@ -1538,7 +1359,7 @@
       "url": "https://neilzone.co.uk/2022/05/tinkering-with-revealjs-a-slick-javascript-based-foss-presentation-framework/"
     }
   ],
-  "generated_at": "2026-12-17T05:37:10.563920+00:00",
+  "generated_at": "2026-12-17T12:51:22.148505+00:00",
   "schema_version": 1,
   "sources": {
     "css_frameworks": {

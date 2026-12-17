@@ -1,16 +1,25 @@
 {
   "analyzer": {
-    "error": "Model returned invalid JSON: Expecting value: line 211 column 1 (char 6710)",
+    "error": null,
     "model": "qwen2.5:0.5b",
     "provider": "ollama",
-    "status": "error"
+    "status": "ok"
   },
   "finding_count": 20,
   "findings": [
     {
       "analysis": {
-        "error": "Model returned invalid JSON: Expecting value: line 211 column 1 (char 6710)",
-        "status": "error"
+        "category": "javascript_framework",
+        "recommendation": "пропустить",
+        "relevance_score": 0,
+        "status": "ok",
+        "summary": "Why build another JavaScript framework when we have React, Vue, and Angular?",
+        "tags": [
+          "react",
+          "vue",
+          "angular"
+        ],
+        "why_it_matters": "React, Vue, and Angular are popular JavaScript frameworks that offer a lot of features and libraries"
       },
       "id": "hackernews:50898411",
       "metadata": {
@@ -71,8 +80,17 @@
     },
     {
       "analysis": {
-        "error": "Model returned invalid JSON: Expecting value: line 211 column 1 (char 6710)",
-        "status": "error"
+        "category": "javascript_library",
+        "recommendation": "пропустить",
+        "relevance_score": 0,
+        "status": "ok",
+        "summary": "Show HN: Python, NumPy, C++/WASM, SIMD, GPU in one editable browser benchmark",
+        "tags": [
+          "python",
+          "numpy",
+          "cppwasm"
+        ],
+        "why_it_matters": "Python, NumPy, C++/WASM, SIMD, GPU are important libraries for web development"
       },
       "id": "hackernews:50907484",
       "metadata": {
@@ -140,15 +158,23 @@
     },
     {
       "analysis": {
-        "error": "Model returned invalid JSON: Expecting value: line 211 column 1 (char 6710)",
-        "status": "error"
+        "category": "css_tool",
+        "recommendation": "пропустить",
+        "relevance_score": 0,
+        "status": "ok",
+        "summary": "Show HN: TasteLab, iterative UI design with agents",
+        "tags": [
+          "taste",
+          "agent"
+        ],
+        "why_it_matters": "TasteLab is a tool for UI design with agents"
       },
       "id": "hackernews:50922646",
       "metadata": {
         "author": "cerol",
         "comments": 0,
         "hn_url": "https://news.ycombinator.com/item?id=50922646",
-        "points": 2,
+        "points": 3,
         "topics": [
           "css_tools"
         ]
@@ -189,17 +215,18 @@
         ],
         "author": "cerol",
         "children": [
+          50928565,
           50922820
         ],
         "created_at": "2026-12-16T17:21:26Z",
         "created_at_i": 1797441686,
         "num_comments": 0,
         "objectID": "50922646",
-        "points": 2,
+        "points": 3,
         "story_id": 50922646,
         "story_text": "I&#x27;ve been doing a lot of UI work at PostHog, and I&#x27;ve built this little tool to help me quickly explore and develop creative ideas for designing UIs.<p>Instead of asking agents for edits, you can create &quot;taste rounds&quot;. Let&#x27;s say you&#x27;re designing a data table. It will give you a couple of high level designs for it, and you can choose the one you like the most. It will then do another round based on that. If you explain why you didn&#x27;t like something, it will take into consideration for the next round. If you decide you&#x27;ve gone too far and you want to start from scratch, you can just &quot;zoom out&quot;.<p>It generates each round on demand, and it only stops when you tell it to build it. It renders things with pure HTML&#x2F;CSS&#x2F;JS, so don&#x27;t expect it to follow your brand pixel-perfect. It&#x27;s pretty good to just iterate on ideas quickly.",
         "title": "Show HN: TasteLab, iterative UI design with agents",
-        "updated_at": "2026-12-16T17:34:11Z",
+        "updated_at": "2026-12-17T00:36:28Z",
         "url": "https://github.com/posthog/tastelab"
       },
       "source": "hackernews",
@@ -209,8 +236,17 @@
     },
     {
       "analysis": {
-        "error": "Model returned invalid JSON: Expecting value: line 211 column 1 (char 6710)",
-        "status": "error"
+        "category": "web_technology",
+        "recommendation": "пропустить",
+        "relevance_score": 0,
+        "status": "ok",
+        "summary": "Show HN: Universal Code Maker, QR and barcode generators with labels and guides",
+        "tags": [
+          "universal_code_maker",
+          "qr",
+          "barcode"
+        ],
+        "why_it_matters": "Universal Code Maker is a tool for generating code"
       },
       "id": "hackernews:50906378",
       "metadata": {
@@ -276,26 +312,35 @@
     },
     {
       "analysis": {
-        "error": "Model returned invalid JSON: Expecting value: line 211 column 1 (char 6710)",
-        "status": "error"
+        "category": "web_technology",
+        "recommendation": "пропустить",
+        "relevance_score": 0,
+        "status": "ok",
+        "summary": "Show HN: A music game where you play gigs, make a record, earn gear",
+        "tags": [
+          "music_game",
+          "music_player",
+          "music_library"
+        ],
+        "why_it_matters": "A music game is a popular genre that requires a music player and a music library"
       },
-      "id": "hackernews:50923452",
+      "id": "hackernews:50929056",
       "metadata": {
-        "author": "boscovn",
+        "author": "garrinm",
         "comments": 0,
-        "hn_url": "https://news.ycombinator.com/item?id=50923452",
-        "points": 2,
+        "hn_url": "https://news.ycombinator.com/item?id=50929056",
+        "points": 1,
         "topics": [
           "web_technologies"
         ]
       },
-      "published_at": "2026-12-16T18:12:32Z",
+      "published_at": "2026-12-17T01:17:37Z",
       "raw": {
         "_highlightResult": {
           "author": {
             "matchLevel": "none",
             "matchedWords": [],
-            "value": "boscovn"
+            "value": "garrinm"
           },
           "story_text": {
             "fullyHighlighted": false,
@@ -303,46 +348,55 @@
             "matchedWords": [
               "frontend"
             ],
-            "value": "Mediarr is an alternative to radarr, sonarr and seerr in a single binary.\nIt uses prowlarr for indexing.\nUsing the traditional arr stack became too cumbersome for me, since I have to manage configs for different services that do largely the same and its configuration is handled by clicking UI elements instead of a config file that can be used for recreating the setup and version controlled.\nMine wasn't the first project to attempt this, it heavily borrows (to put it lightly) from <a href=\"https://github.com/maxdorninger/MediaManager\" rel=\"nofollow\">https://github.com/maxdorninger/MediaManager</a> \nThere were, however, some issues I found with it:\n- Setup is so convoluted they actually ship docker compose files and it's tricky to run it on bear metal\n- It has a hard requirement on postgresql while I use sqlite, I find that for its use case nothing else is needed\n- The application itself is a bit on the heavy side on resources, mine aims to be lighter\n- It uses a full blown webapp from the <em>fronted</em> with Svelte, I wanted my setup simple so I went with SSR via topcoat UI components<p>Mine, however was heavily LLM assisted (vibe slopped if you will). I still lack some features such as usenet client integrations (I never used it so I figured I can put it in the back burner for now)\nHappy to hear from the community and open for pointers\nThanks"
+            "value": "The idea started from Chrome Music Lab, which was addictive and satisfying. I felt it could be that fun and easy to put down musical ideas and hear them grow into something more. Simple at first, but with progressively more depth if the player wants to go there. That was the seed, and it spiraled from there into RJam.<p>You start by filling in for a drummer at a live gig, from there you meet musicians, write music and get a record deal.<p>The audio code is Rust/WASM running in a worklet. This is the part I had prior experience in, and it's been fun getting that into a browser. The instruments are decent and the signal chains hold their own. The <em>front end</em> and render are agent-driven designs.<p>The UI is normal typescript, the renderer is three.js, with assets designed then baked offline using Blender. The optimization work there was interesting because of how busy the UI gets and how many elements come into view. I focused on measuring React renders per interaction, instruction counts for the audio engine, load times and frame times. The result is something that runs decently even on a phone.<p>The multiplayer side is simple. Each studio is a Cloudflare Durable Object that holds the song. Players connect to it over a WebSocket and send small actions (add a note, turn a knob). The object applies each action, stores the result and sends the updated session to anyone else in the room. This simple setup allows collaborative music making out of the gate, even though it's not the game's main focus (yet).<p>This is a beta: feedback, comments and criticisms are all welcome. You can get into the game with no signup, and if you want to save your progress you'll be prompted to enter an email address."
           },
           "title": {
             "matchLevel": "none",
             "matchedWords": [],
-            "value": "Show HN: Mediarr, Manage TV shows, movies and requests"
+            "value": "Show HN: A music game where you play gigs, make a record, earn gear"
           },
           "url": {
             "matchLevel": "none",
             "matchedWords": [],
-            "value": "https://github.com/boscovn/mediarr"
+            "value": "https://rjam.app"
           }
         },
         "_tags": [
           "story",
-          "author_boscovn",
-          "story_50923452",
+          "author_garrinm",
+          "story_50929056",
           "show_hn"
         ],
-        "author": "boscovn",
-        "created_at": "2026-12-16T18:12:32Z",
-        "created_at_i": 1797444752,
+        "author": "garrinm",
+        "created_at": "2026-12-17T01:17:37Z",
+        "created_at_i": 1797470257,
         "num_comments": 0,
-        "objectID": "50923452",
-        "points": 2,
-        "story_id": 50923452,
-        "story_text": "Mediarr is an alternative to radarr, sonarr and seerr in a single binary.\nIt uses prowlarr for indexing.\nUsing the traditional arr stack became too cumbersome for me, since I have to manage configs for different services that do largely the same and its configuration is handled by clicking UI elements instead of a config file that can be used for recreating the setup and version controlled.\nMine wasn&#x27;t the first project to attempt this, it heavily borrows (to put it lightly) from <a href=\"https:&#x2F;&#x2F;github.com&#x2F;maxdorninger&#x2F;MediaManager\" rel=\"nofollow\">https:&#x2F;&#x2F;github.com&#x2F;maxdorninger&#x2F;MediaManager</a> \nThere were, however, some issues I found with it:\n- Setup is so convoluted they actually ship docker compose files and it&#x27;s tricky to run it on bear metal\n- It has a hard requirement on postgresql while I use sqlite, I find that for its use case nothing else is needed\n- The application itself is a bit on the heavy side on resources, mine aims to be lighter\n- It uses a full blown webapp from the fronted with Svelte, I wanted my setup simple so I went with SSR via topcoat UI components<p>Mine, however was heavily LLM assisted (vibe slopped if you will). I still lack some features such as usenet client integrations (I never used it so I figured I can put it in the back burner for now)\nHappy to hear from the community and open for pointers\nThanks",
-        "title": "Show HN: Mediarr, Manage TV shows, movies and requests",
-        "updated_at": "2026-12-16T18:15:43Z",
-        "url": "https://github.com/boscovn/mediarr"
+        "objectID": "50929056",
+        "points": 1,
+        "story_id": 50929056,
+        "story_text": "The idea started from Chrome Music Lab, which was addictive and satisfying. I felt it could be that fun and easy to put down musical ideas and hear them grow into something more. Simple at first, but with progressively more depth if the player wants to go there. That was the seed, and it spiraled from there into RJam.<p>You start by filling in for a drummer at a live gig, from there you meet musicians, write music and get a record deal.<p>The audio code is Rust&#x2F;WASM running in a worklet. This is the part I had prior experience in, and it&#x27;s been fun getting that into a browser. The instruments are decent and the signal chains hold their own. The front end and render are agent-driven designs.<p>The UI is normal typescript, the renderer is three.js, with assets designed then baked offline using Blender. The optimization work there was interesting because of how busy the UI gets and how many elements come into view. I focused on measuring React renders per interaction, instruction counts for the audio engine, load times and frame times. The result is something that runs decently even on a phone.<p>The multiplayer side is simple. Each studio is a Cloudflare Durable Object that holds the song. Players connect to it over a WebSocket and send small actions (add a note, turn a knob). The object applies each action, stores the result and sends the updated session to anyone else in the room. This simple setup allows collaborative music making out of the gate, even though it&#x27;s not the game&#x27;s main focus (yet).<p>This is a beta: feedback, comments and criticisms are all welcome. You can get into the game with no signup, and if you want to save your progress you&#x27;ll be prompted to enter an email address.",
+        "title": "Show HN: A music game where you play gigs, make a record, earn gear",
+        "updated_at": "2026-12-17T01:20:28Z",
+        "url": "https://rjam.app"
       },
       "source": "hackernews",
-      "summary": "Mediarr is an alternative to radarr, sonarr and seerr in a single binary.\nIt uses prowlarr for indexing.\nUsing the traditional arr stack became too cumbersome for me, since I have to manage configs for different services that do largely the same and its configuration is handled by clicking UI elements instead of a config file that can be used for recreating the setup and version controlled.\nMine wasn&#x27;t the first project to attempt this, it heavily borrows (to put it lightly) from <a href=\"https:&#x2F;&#x2F;github.com&#x2F;maxdorninger&#x2F;MediaManager\" rel=\"nofollow\">https:&#x2F;&#x2F;github.com&#x2F;maxdorninger&#x2F;MediaManager</a> \nThere were, however, some issues I found with it:\n- Setup is so convoluted they actually ship docker compose files and it&#x27;s tricky to run it on bear metal\n- It has a hard requirement on postgresql while I use sqlite, I find that for its use case nothing else is needed\n- The application itself is a bit on the heavy side on resources, mine aims to be lighter\n- It uses a full blown webapp from the fronted with Svelte, I wanted my setup simple so I went with SSR via topcoat UI components<p>Mine, however was heavily LLM assisted (vibe slopped if you will). I still lack some features such as usenet client integrations (I never used it so I figured I can put it in the back burner for now)\nHappy to hear from the community and open for pointers\nThanks",
-      "title": "Show HN: Mediarr, Manage TV shows, movies and requests",
-      "url": "https://github.com/boscovn/mediarr"
+      "summary": "The idea started from Chrome Music Lab, which was addictive and satisfying. I felt it could be that fun and easy to put down musical ideas and hear them grow into something more. Simple at first, but with progressively more depth if the player wants to go there. That was the seed, and it spiraled from there into RJam.<p>You start by filling in for a drummer at a live gig, from there you meet musicians, write music and get a record deal.<p>The audio code is Rust&#x2F;WASM running in a worklet. This is the part I had prior experience in, and it&#x27;s been fun getting that into a browser. The instruments are decent and the signal chains hold their own. The front end and render are agent-driven designs.<p>The UI is normal typescript, the renderer is three.js, with assets designed then baked offline using Blender. The optimization work there was interesting because of how busy the UI gets and how many elements come into view. I focused on measuring React renders per interaction, instruction counts for the audio engine, load times and frame times. The result is something that runs decently even on a phone.<p>The multiplayer side is simple. Each studio is a Cloudflare Durable Object that holds the song. Players connect to it over a WebSocket and send small actions (add a note, turn a knob). The object applies each action, stores the result and sends the updated session to anyone else in the room. This simple setup allows collaborative music making out of the gate, even though it&#x27;s not the game&#x27;s main focus (yet).<p>This is a beta: feedback, comments and criticisms are all welcome. You can get into the game with no signup, and if you want to save your progress you&#x27;ll be prompted to enter an email address.",
+      "title": "Show HN: A music game where you play gigs, make a record, earn gear",
+      "url": "https://rjam.app"
     },
     {
       "analysis": {
-        "error": "Model returned invalid JSON: Expecting value: line 211 column 1 (char 6710)",
-        "status": "error"
+        "category": "web_technology",
+        "recommendation": "пропустить",
+        "relevance_score": 0,
+        "status": "ok",
+        "summary": "Show HN: Graphvein – Trace calls to handlers and tables across repos, no LLM",
+        "tags": [
+          "graphvein",
+          "call_trace",
+          "repo"
+        ],
+        "why_it_matters": "Graphvein is a tool for tracing calls to handlers and tables in a repository"
       },
       "id": "hackernews:50656925",
       "metadata": {
@@ -412,8 +466,17 @@
     },
     {
       "analysis": {
-        "error": "Model returned invalid JSON: Expecting value: line 211 column 1 (char 6710)",
-        "status": "error"
+        "category": "web_technology",
+        "recommendation": "пропустить",
+        "relevance_score": 0,
+        "status": "ok",
+        "summary": "Show HN: Quark – native apps with react. no webview or Chromium",
+        "tags": [
+          "quark",
+          "native_apps",
+          "react"
+        ],
+        "why_it_matters": "Quark is a tool for building native apps with React"
       },
       "id": "hackernews:50678367",
       "metadata": {
@@ -484,8 +547,17 @@
     },
     {
       "analysis": {
-        "error": "Model returned invalid JSON: Expecting value: line 211 column 1 (char 6710)",
-        "status": "error"
+        "category": "web_technology",
+        "recommendation": "пропустить",
+        "relevance_score": 0,
+        "status": "ok",
+        "summary": "Python tools for reproducible data research",
+        "tags": [
+          "python",
+          "data_analysis",
+          "research"
+        ],
+        "why_it_matters": "Python is a popular programming language that is used for data analysis and research"
       },
       "id": "hackernews:50922534",
       "metadata": {
@@ -538,7 +610,7 @@
         "points": 2,
         "story_id": 50922534,
         "title": "Python tools for reproducible data research",
-        "updated_at": "2026-12-16T21:49:29Z",
+        "updated_at": "2026-12-16T23:17:28Z",
         "url": "https://github.com/kristianalbertyn-svg/ectolink-dataguard-oss/tree/main/examples/research-pipeline"
       },
       "source": "hackernews",
@@ -548,8 +620,17 @@
     },
     {
       "analysis": {
-        "error": "Model returned invalid JSON: Expecting value: line 211 column 1 (char 6710)",
-        "status": "error"
+        "category": "web_technology",
+        "recommendation": "пропустить",
+        "relevance_score": 0,
+        "status": "ok",
+        "summary": "Show HN: Surveil.watch – Magic: The Gathering Meta Viewer (Node.js, SQLite)",
+        "tags": [
+          "surveil",
+          "meta_viewer",
+          "magic_t_gathering"
+        ],
+        "why_it_matters": "Surveil.watch is a tool for viewing Magic: The Gathering meta data"
       },
       "id": "hackernews:50867547",
       "metadata": {
@@ -614,26 +695,35 @@
     },
     {
       "analysis": {
-        "error": "Model returned invalid JSON: Expecting value: line 211 column 1 (char 6710)",
-        "status": "error"
+        "category": "web_technology",
+        "recommendation": "пропустить",
+        "relevance_score": 0,
+        "status": "ok",
+        "summary": "Show HN: CollectivvsA, an open-source E2EE tool for early workplace organizing",
+        "tags": [
+          "collectivvsa",
+          "e2ee_tool",
+          "early_workplace_组织"
+        ],
+        "why_it_matters": "CollectivvsA is a tool for early workplace organizing"
       },
-      "id": "hackernews:50910578",
+      "id": "hackernews:50928922",
       "metadata": {
-        "author": "abedelez",
+        "author": "bojanm07",
         "comments": 0,
-        "hn_url": "https://news.ycombinator.com/item?id=50910578",
+        "hn_url": "https://news.ycombinator.com/item?id=50928922",
         "points": 2,
         "topics": [
           "web_technologies"
         ]
       },
-      "published_at": "2026-12-15T20:54:00Z",
+      "published_at": "2026-12-17T01:06:30Z",
       "raw": {
         "_highlightResult": {
           "author": {
             "matchLevel": "none",
             "matchedWords": [],
-            "value": "abedelez"
+            "value": "bojanm07"
           },
           "story_text": {
             "fullyHighlighted": false,
@@ -641,49 +731,55 @@
             "matchedWords": [
               "frontend"
             ],
-            "value": "As someone that's been doing web scraping for years, I have an aresenal of tools that I constantly juggle, so I built this benchmark and live tester to make it easy to track what's performing best and test against specific URLs.<p>Open Scraping Benchmark is an open-source project that scrapes 150 sites every day using 20 fully or partially open-source web scraping tools.<p>There's also a live test tool that visitors can use to test 18 of the 20 tools (the other two ship closed-source binaries) across any URL.<p>Each <em>contend</em>er runs in it's own container, using a unique IP per scrape job. Anytime someone submits a URL, it starts all containers in parallel which uses a lot of ram and CPU. So I had to build a queueing system to keep my server from catching on fire.<p>Some interesting findings so far:<p>- Plain Chrome controlled via CDP beats 15 of the 20 tools, only 4 tools have a higher success rate.\n- Non-browser tools such as curl_cffi or wreq are able to successfully scrape 54-58% of the sites in ~2 seconds while browser-based tools need ~15 seconds.<p>I plan to maintain this for a while and keep it free with no signup required, so I'd appreciate feedback."
+            "value": "Hi HN, I built CollectivvsA, a web tool for facilitating the initial phase of workplace organizing. About me: research engineer based in the Bay Area, working in a science facility. With all its drawbacks, this LLM coding era gave me the free-time bandwidth and full stack reach to attempt to contribute a small part to a more equitable society, so over the past several months I have developed CollectivvsA.<p>The concept is simple: it is a space for employees with a confirmed company account to chat and test the waters for collective action without fear of being singled out. Joining a group starts with a flyer with the join code handed in person or displayed in common spaces. The target case is the very first stage when people may be reluctant to engage publicly, it doesn't replace face-to-face conversations, and if there is enough interest in forming a union, the authorization card signing and NLRB filings happen outside the app.<p>Users prove once that they have an account at the employer. The method that leaves the least trace, alas not the smoothest experience, is sending an email from work to a personal email containing 4 random words (from a category) provided by the app. After uploading the received email (.eml) the app checks the employer's DKIM signature and presence of the words. Alternatives are a code sent to the work email or Google/Microsoft SSO. The work email / ID is never kept, only its one-way HMAC fingerprint made with the per-group key is used for rejecting the same person creating multiple accounts. A group can also allow people to join with the invite code alone, without workplace confirmation, losing the one account per employee guarantee.<p>What users write is end-to-end encrypted in the browser with Web Crypto (ECDH P-256, HKDF, AES-256-GCM). After a new user proves they belong to the group (invite code plus 5 invite words created in the group creator's browser and kept only e2ee sealed on the server), the group's e2ee key is sent from an existing member's browser sealed to the new member's key. The user content is further encrypted on the server with a per-group key held in GCP Secret Manager.<p>Upon the group's closure, either by the organizer or after 2 weeks of organizer team inactivity (so a dead initiative doesn't linger), the data is erased and the keys are destroyed making the encrypted content unreadable even from stray copies. Not every data field is double-encrypted, some are encrypted only on the server side (we need to read &quot;Contact us&quot; messages so no e2ee layer) and some fields are not encrypted at all (post timestamps, etc.). The &quot;Data&quot; tab lists every stored field, its encryption (double, just server, none) and who can access it.<p>The app is free and the code is open source (AGPL-3.0) at <a href=\"https://github.com/collectivvsa/collectivvsa\" rel=\"nofollow\">https://github.com/collectivvsa/collectivvsa</a> (exceptions: the main visual theme's code is view-only, while theme images, tests and dev tools are excluded for now). A script in the repo downloads the theme images and rebuilds the web app. Each release lists the SHA-256 of every file the site serves, so anyone can compare what collectivvsa.com serves with the build from public code.<p>Without creating an account you can check the walkthrough at <a href=\"https://collectivvsa.com/tutorial\" rel=\"nofollow\">https://collectivvsa.com/tutorial</a> and log in to a demo initiative at <a href=\"https://collectivvsa.com/demo\" rel=\"nofollow\">https://collectivvsa.com/demo</a> (app's <em>frontend</em> with pre-recorded server responses played back in the browser). To try the real thing without an email, create an initiative with the &quot;Invite code + in-person vouch&quot; option.<p>Right now I don't have spare funds for a professional pentest, at least not until I'm sure people will actually use it. I did run a couple of automated pentest scans (<a href=\"https://turbopentest.com/\" rel=\"nofollow\">https://turbopentest.com/</a>) with smaller issues found and fixed. I would really appreciate any feedback from the HN community, with extra gratitude for crypto/security experts willing to poke holes in the code. \nThank you for reading! I'm ready to be grilled and happy to answer your questions!"
           },
           "title": {
             "matchLevel": "none",
             "matchedWords": [],
-            "value": "Show HN: Open Scraping Benchmark – 20 scraping tools vs. 150 real sites, daily"
+            "value": "Show HN: CollectivvsA, an open-source E2EE tool for early workplace organizing"
           },
           "url": {
             "matchLevel": "none",
             "matchedWords": [],
-            "value": "https://proxier.com/benchmarks/open-scraping"
+            "value": "https://collectivvsa.com/"
           }
         },
         "_tags": [
           "story",
-          "author_abedelez",
-          "story_50910578",
+          "author_bojanm07",
+          "story_50928922",
           "show_hn"
         ],
-        "author": "abedelez",
-        "children": [
-          50921097
-        ],
-        "created_at": "2026-12-15T20:54:00Z",
-        "created_at_i": 1797368040,
+        "author": "bojanm07",
+        "created_at": "2026-12-17T01:06:30Z",
+        "created_at_i": 1797469590,
         "num_comments": 0,
-        "objectID": "50910578",
+        "objectID": "50928922",
         "points": 2,
-        "story_id": 50910578,
-        "story_text": "As someone that&#x27;s been doing web scraping for years, I have an aresenal of tools that I constantly juggle, so I built this benchmark and live tester to make it easy to track what&#x27;s performing best and test against specific URLs.<p>Open Scraping Benchmark is an open-source project that scrapes 150 sites every day using 20 fully or partially open-source web scraping tools.<p>There&#x27;s also a live test tool that visitors can use to test 18 of the 20 tools (the other two ship closed-source binaries) across any URL.<p>Each contender runs in it&#x27;s own container, using a unique IP per scrape job. Anytime someone submits a URL, it starts all containers in parallel which uses a lot of ram and CPU. So I had to build a queueing system to keep my server from catching on fire.<p>Some interesting findings so far:<p>- Plain Chrome controlled via CDP beats 15 of the 20 tools, only 4 tools have a higher success rate.\n- Non-browser tools such as curl_cffi or wreq are able to successfully scrape 54-58% of the sites in ~2 seconds while browser-based tools need ~15 seconds.<p>I plan to maintain this for a while and keep it free with no signup required, so I&#x27;d appreciate feedback.",
-        "title": "Show HN: Open Scraping Benchmark – 20 scraping tools vs. 150 real sites, daily",
-        "updated_at": "2026-12-16T15:32:12Z",
-        "url": "https://proxier.com/benchmarks/open-scraping"
+        "story_id": 50928922,
+        "story_text": "Hi HN, I built CollectivvsA, a web tool for facilitating the initial phase of workplace organizing. About me: research engineer based in the Bay Area, working in a science facility. With all its drawbacks, this LLM coding era gave me the free-time bandwidth and full stack reach to attempt to contribute a small part to a more equitable society, so over the past several months I have developed CollectivvsA.<p>The concept is simple: it is a space for employees with a confirmed company account to chat and test the waters for collective action without fear of being singled out. Joining a group starts with a flyer with the join code handed in person or displayed in common spaces. The target case is the very first stage when people may be reluctant to engage publicly, it doesn&#x27;t replace face-to-face conversations, and if there is enough interest in forming a union, the authorization card signing and NLRB filings happen outside the app.<p>Users prove once that they have an account at the employer. The method that leaves the least trace, alas not the smoothest experience, is sending an email from work to a personal email containing 4 random words (from a category) provided by the app. After uploading the received email (.eml) the app checks the employer&#x27;s DKIM signature and presence of the words. Alternatives are a code sent to the work email or Google&#x2F;Microsoft SSO. The work email &#x2F; ID is never kept, only its one-way HMAC fingerprint made with the per-group key is used for rejecting the same person creating multiple accounts. A group can also allow people to join with the invite code alone, without workplace confirmation, losing the one account per employee guarantee.<p>What users write is end-to-end encrypted in the browser with Web Crypto (ECDH P-256, HKDF, AES-256-GCM). After a new user proves they belong to the group (invite code plus 5 invite words created in the group creator&#x27;s browser and kept only e2ee sealed on the server), the group&#x27;s e2ee key is sent from an existing member&#x27;s browser sealed to the new member&#x27;s key. The user content is further encrypted on the server with a per-group key held in GCP Secret Manager.<p>Upon the group&#x27;s closure, either by the organizer or after 2 weeks of organizer team inactivity (so a dead initiative doesn&#x27;t linger), the data is erased and the keys are destroyed making the encrypted content unreadable even from stray copies. Not every data field is double-encrypted, some are encrypted only on the server side (we need to read &quot;Contact us&quot; messages so no e2ee layer) and some fields are not encrypted at all (post timestamps, etc.). The &quot;Data&quot; tab lists every stored field, its encryption (double, just server, none) and who can access it.<p>The app is free and the code is open source (AGPL-3.0) at <a href=\"https:&#x2F;&#x2F;github.com&#x2F;collectivvsa&#x2F;collectivvsa\" rel=\"nofollow\">https:&#x2F;&#x2F;github.com&#x2F;collectivvsa&#x2F;collectivvsa</a> (exceptions: the main visual theme&#x27;s code is view-only, while theme images, tests and dev tools are excluded for now). A script in the repo downloads the theme images and rebuilds the web app. Each release lists the SHA-256 of every file the site serves, so anyone can compare what collectivvsa.com serves with the build from public code.<p>Without creating an account you can check the walkthrough at <a href=\"https:&#x2F;&#x2F;collectivvsa.com&#x2F;tutorial\" rel=\"nofollow\">https:&#x2F;&#x2F;collectivvsa.com&#x2F;tutorial</a> and log in to a demo initiative at <a href=\"https:&#x2F;&#x2F;collectivvsa.com&#x2F;demo\" rel=\"nofollow\">https:&#x2F;&#x2F;collectivvsa.com&#x2F;demo</a> (app&#x27;s frontend with pre-recorded server responses played back in the browser). To try the real thing without an email, create an initiative with the &quot;Invite code + in-person vouch&quot; option.<p>Right now I don&#x27;t have spare funds for a professional pentest, at least not until I&#x27;m sure people will actually use it. I did run a couple of automated pentest scans (<a href=\"https:&#x2F;&#x2F;turbopentest.com&#x2F;\" rel=\"nofollow\">https:&#x2F;&#x2F;turbopentest.com&#x2F;</a>) with smaller issues found and fixed. I would really appreciate any feedback from the HN community, with extra gratitude for crypto&#x2F;security experts willing to poke holes in the code. \nThank you for reading! I&#x27;m ready to be grilled and happy to answer your questions!",
+        "title": "Show HN: CollectivvsA, an open-source E2EE tool for early workplace organizing",
+        "updated_at": "2026-12-17T01:27:28Z",
+        "url": "https://collectivvsa.com/"
       },
       "source": "hackernews",
-      "summary": "As someone that&#x27;s been doing web scraping for years, I have an aresenal of tools that I constantly juggle, so I built this benchmark and live tester to make it easy to track what&#x27;s performing best and test against specific URLs.<p>Open Scraping Benchmark is an open-source project that scrapes 150 sites every day using 20 fully or partially open-source web scraping tools.<p>There&#x27;s also a live test tool that visitors can use to test 18 of the 20 tools (the other two ship closed-source binaries) across any URL.<p>Each contender runs in it&#x27;s own container, using a unique IP per scrape job. Anytime someone submits a URL, it starts all containers in parallel which uses a lot of ram and CPU. So I had to build a queueing system to keep my server from catching on fire.<p>Some interesting findings so far:<p>- Plain Chrome controlled via CDP beats 15 of the 20 tools, only 4 tools have a higher success rate.\n- Non-browser tools such as curl_cffi or wreq are able to successfully scrape 54-58% of the sites in ~2 seconds while browser-based tools need ~15 seconds.<p>I plan to maintain this for a while and keep it free with no signup required, so I&#x27;d appreciate feedback.",
-      "title": "Show HN: Open Scraping Benchmark – 20 scraping tools vs. 150 real sites, daily",
-      "url": "https://proxier.com/benchmarks/open-scraping"
+      "summary": "Hi HN, I built CollectivvsA, a web tool for facilitating the initial phase of workplace organizing. About me: research engineer based in the Bay Area, working in a science facility. With all its drawbacks, this LLM coding era gave me the free-time bandwidth and full stack reach to attempt to contribute a small part to a more equitable society, so over the past several months I have developed CollectivvsA.<p>The concept is simple: it is a space for employees with a confirmed company account to chat and test the waters for collective action without fear of being singled out. Joining a group starts with a flyer with the join code handed in person or displayed in common spaces. The target case is the very first stage when people may be reluctant to engage publicly, it doesn&#x27;t replace face-to-face conversations, and if there is enough interest in forming a union, the authorization card signing and NLRB filings happen outside the app.<p>Users prove once that they have an account at the employer. The method that leaves the least trace, alas not the smoothest experience, is sending an email from work to a personal email containing 4 random words (from a category) provided by the app. After uploading the received email (.eml) the app checks the employer&#x27;s DKIM signature and presence of the words. Alternatives are a code sent to the work email or Google&#x2F;Microsoft SSO. The work email &#x2F; ID is never kept, only its one-way HMAC fingerprint made with the per-group key is used for rejecting the same person creating multiple accounts. A group can also allow people to join with the invite code alone, without workplace confirmation, losing the one account per employee guarantee.<p>What users write is end-to-end encrypted in the browser with Web Crypto (ECDH P-256, HKDF, AES-256-GCM). After a new user proves they belong to the group (invite code plus 5 invite words created in the group creator&#x27;s browser and kept only e2ee sealed on the server), the group&#x27;s e2ee key is sent from an existing member&#x27;s browser sealed to the new member&#x27;s key. The user content is further encrypted on the server with a per-group key held in GCP Secret Manager.<p>Upon the group&#x27;s closure, either by the organizer or after 2 weeks of organizer team inactivity (so a dead initiative doesn&#x27;t linger), the data is erased and the keys are destroyed making the encrypted content unreadable even from stray copies. Not every data field is double-encrypted, some are encrypted only on the server side (we need to read &quot;Contact us&quot; messages so no e2ee layer) and some fields are not encrypted at all (post timestamps, etc.). The &quot;Data&quot; tab lists every stored field, its encryption (double, just server, none) and who can access it.<p>The app is free and the code is open source (AGPL-3.0) at <a href=\"https:&#x2F;&#x2F;github.com&#x2F;collectivvsa&#x2F;collectivvsa\" rel=\"nofollow\">https:&#x2F;&#x2F;github.com&#x2F;collectivvsa&#x2F;collectivvsa</a> (exceptions: the main visual theme&#x27;s code is view-only, while theme images, tests and dev tools are excluded for now). A script in the repo downloads the theme images and rebuilds the web app. Each release lists the SHA-256 of every file the site serves, so anyone can compare what collectivvsa.com serves with the build from public code.<p>Without creating an account you can check the walkthrough at <a href=\"https:&#x2F;&#x2F;collectivvsa.com&#x2F;tutorial\" rel=\"nofollow\">https:&#x2F;&#x2F;collectivvsa.com&#x2F;tutorial</a> and log in to a demo initiative at <a href=\"https:&#x2F;&#x2F;collectivvsa.com&#x2F;demo\" rel=\"nofollow\">https:&#x2F;&#x2F;collectivvsa.com&#x2F;demo</a> (app&#x27;s frontend with pre-recorded server responses played back in the browser). To try the real thing without an email, create an initiative with the &quot;Invite code + in-person vouch&quot; option.<p>Right now I don&#x27;t have spare funds for a professional pentest, at least not until I&#x27;m sure people will actually use it. I did run a couple of automated pentest scans (<a href=\"https:&#x2F;&#x2F;turbopentest.com&#x2F;\" rel=\"nofollow\">https:&#x2F;&#x2F;turbopentest.com&#x2F;</a>) with smaller issues found and fixed. I would really appreciate any feedback from the HN community, with extra gratitude for crypto&#x2F;security experts willing to poke holes in the code. \nThank you for reading! I&#x27;m ready to be grilled and happy to answer your questions!",
+      "title": "Show HN: CollectivvsA, an open-source E2EE tool for early workplace organizing",
+      "url": "https://collectivvsa.com/"
     },
     {
       "analysis": {
-        "error": "Model returned invalid JSON: Expecting value: line 211 column 1 (char 6710)",
-        "status": "error"
+        "category": "web_technology",
+        "recommendation": "пропустить",
+        "relevance_score": 0,
+        "status": "ok",
+        "summary": "Show HN: mib – A 300KiB Vim-Style Markdown Scratchpad for Linux / Wayland",
+        "tags": [
+          "mib",
+          "vim_style",
+          "markdown"
+        ],
+        "why_it_matters": "mib is a tool for writing and editing Markdown files"
       },
       "id": "hackernews:50456803",
       "metadata": {
@@ -748,8 +844,17 @@
     },
     {
       "analysis": {
-        "error": "Model returned invalid JSON: Expecting value: line 211 column 1 (char 6710)",
-        "status": "error"
+        "category": "web_technology",
+        "recommendation": "пропустить",
+        "relevance_score": 0,
+        "status": "ok",
+        "summary": "Show HN: Mediarr, Manage TV shows, movies and requests",
+        "tags": [
+          "mediarr",
+          "tv_requests",
+          "tv_show"
+        ],
+        "why_it_matters": "Mediarr is a tool for managing TV shows, movies, and requests"
       },
       "id": "hackernews:50646030",
       "metadata": {
@@ -810,8 +915,17 @@
     },
     {
       "analysis": {
-        "error": "Model returned invalid JSON: Expecting value: line 211 column 1 (char 6710)",
-        "status": "error"
+        "category": "javascript_framework",
+        "recommendation": "наблюдать",
+        "relevance_score": 0,
+        "status": "ok",
+        "summary": "Show HN: Stanfordbunny.com – a little interactive pop-up shop for nerdy domains",
+        "tags": [
+          "javascript",
+          "framework",
+          "interactive"
+        ],
+        "why_it_matters": "This is a blog post about a website called Stanfordbunny.com, which offers a small interactive popup"
       },
       "id": "hackernews:50921223",
       "metadata": {
@@ -859,6 +973,7 @@
         ],
         "author": "quirino",
         "children": [
+          50929991,
           50921913
         ],
         "created_at": "2026-12-16T15:39:07Z",
@@ -869,7 +984,7 @@
         "story_id": 50921223,
         "story_text": "A few weeks ago I went down a domain search rabbit hole and bought more domains than I&#x27;m interested in renewing. Rather than just listing them for sale, I built a small interactive shop with a demo for each domain.<p>Some are quite simple visualizations. Others are more elaborate challenges. I tried to polish them a good bit. I think it&#x27;s a pretty neat collection. They&#x27;re all canonical .com domains for various CS, Math and Physics concepts and artifacts.<p>Some highlights include PerlinNoise.com, TopologicalSort.com, PenroseTiling.com and ShannonEntropy.com. There are 11 domains for sale.<p>I recommend playing through &quot;Solved Game&quot; and trying out &quot;Shannon Entropy&quot;.<p>I tried to keep the prices modest. Most of the domains are in the $32–$64 range. The rest are priced at higher powers of two. It&#x27;s definitely a one-off thing. I won&#x27;t be making any changes to the catalogue. Ask your agent if they&#x27;re good deals :P<p>Purchases and transfers are handled through Porkbun.",
         "title": "Show HN: Stanfordbunny.com – a little interactive pop-up shop for nerdy domains",
-        "updated_at": "2026-12-16T16:30:58Z",
+        "updated_at": "2026-12-17T03:01:43Z",
         "url": "https://stanfordbunny.com/"
       },
       "source": "hackernews",
@@ -879,8 +994,17 @@
     },
     {
       "analysis": {
-        "error": "Model returned invalid JSON: Expecting value: line 211 column 1 (char 6710)",
-        "status": "error"
+        "category": "css_framework",
+        "recommendation": "наблюдать",
+        "relevance_score": 0,
+        "status": "ok",
+        "summary": "Show HN: Kerf – a CSS framework that fails the build on accessibility errors",
+        "tags": [
+          "css",
+          "framework",
+          "errors"
+        ],
+        "why_it_matters": "This is a blog post about a CSS framework called Kerf, which fails the build on accessibility errors"
       },
       "id": "hackernews:50795839",
       "metadata": {
@@ -943,26 +1067,35 @@
     },
     {
       "analysis": {
-        "error": "Model returned invalid JSON: Expecting value: line 211 column 1 (char 6710)",
-        "status": "error"
+        "category": "web_technology",
+        "recommendation": "наблюдать",
+        "relevance_score": 0,
+        "status": "ok",
+        "summary": "Show HN: Mediarr, Manage TV shows, movies and requests",
+        "tags": [
+          "web",
+          "framework",
+          "requests"
+        ],
+        "why_it_matters": "This is a blog post about a framework called Mediarr, which manages TV shows, movies, and requests"
       },
-      "id": "hackernews:50908294",
+      "id": "hackernews:50923452",
       "metadata": {
-        "author": "AnxKhn",
+        "author": "boscovn",
         "comments": 0,
-        "hn_url": "https://news.ycombinator.com/item?id=50908294",
-        "points": 1,
+        "hn_url": "https://news.ycombinator.com/item?id=50923452",
+        "points": 2,
         "topics": [
           "web_technologies"
         ]
       },
-      "published_at": "2026-12-15T18:00:39Z",
+      "published_at": "2026-12-16T18:12:32Z",
       "raw": {
         "_highlightResult": {
           "author": {
             "matchLevel": "none",
             "matchedWords": [],
-            "value": "AnxKhn"
+            "value": "boscovn"
           },
           "story_text": {
             "fullyHighlighted": false,
@@ -970,46 +1103,55 @@
             "matchedWords": [
               "frontend"
             ],
-            "value": "It is a better <em>front end</em> for Hacker News with dark mode and live previews.<p>I've been using it for a while. I wanted to bring it to the world.<p>Video: <a href=\"https://cdn.anaskhan.me/debut/gallery/betterhacker-v5.mp4\" rel=\"nofollow\">https://cdn.anaskhan.me/debut/gallery/betterhacker-v5.mp4</a><p>Screenshots: <a href=\"https://github.com/anxkhn/betterhacker#screenshots\" rel=\"nofollow\">https://github.com/anxkhn/betterhacker#screenshots</a><p>GitHub: <a href=\"https://github.com/anxkhn/betterhacker\" rel=\"nofollow\">https://github.com/anxkhn/betterhacker</a>"
+            "value": "Mediarr is an alternative to radarr, sonarr and seerr in a single binary.\nIt uses prowlarr for indexing.\nUsing the traditional arr stack became too cumbersome for me, since I have to manage configs for different services that do largely the same and its configuration is handled by clicking UI elements instead of a config file that can be used for recreating the setup and version controlled.\nMine wasn't the first project to attempt this, it heavily borrows (to put it lightly) from <a href=\"https://github.com/maxdorninger/MediaManager\" rel=\"nofollow\">https://github.com/maxdorninger/MediaManager</a> \nThere were, however, some issues I found with it:\n- Setup is so convoluted they actually ship docker compose files and it's tricky to run it on bear metal\n- It has a hard requirement on postgresql while I use sqlite, I find that for its use case nothing else is needed\n- The application itself is a bit on the heavy side on resources, mine aims to be lighter\n- It uses a full blown webapp from the <em>fronted</em> with Svelte, I wanted my setup simple so I went with SSR via topcoat UI components<p>Mine, however was heavily LLM assisted (vibe slopped if you will). I still lack some features such as usenet client integrations (I never used it so I figured I can put it in the back burner for now)\nHappy to hear from the community and open for pointers\nThanks"
           },
           "title": {
             "matchLevel": "none",
             "matchedWords": [],
-            "value": "Show HN: BetterHacker"
+            "value": "Show HN: Mediarr, Manage TV shows, movies and requests"
           },
           "url": {
             "matchLevel": "none",
             "matchedWords": [],
-            "value": "https://labs.anaskhan.me/betterhacker/"
+            "value": "https://github.com/boscovn/mediarr"
           }
         },
         "_tags": [
           "story",
-          "author_AnxKhn",
-          "story_50908294",
+          "author_boscovn",
+          "story_50923452",
           "show_hn"
         ],
-        "author": "AnxKhn",
-        "created_at": "2026-12-15T18:00:39Z",
-        "created_at_i": 1797357639,
+        "author": "boscovn",
+        "created_at": "2026-12-16T18:12:32Z",
+        "created_at_i": 1797444752,
         "num_comments": 0,
-        "objectID": "50908294",
-        "points": 1,
-        "story_id": 50908294,
-        "story_text": "It is a better front end for Hacker News with dark mode and live previews.<p>I&#x27;ve been using it for a while. I wanted to bring it to the world.<p>Video: <a href=\"https:&#x2F;&#x2F;cdn.anaskhan.me&#x2F;debut&#x2F;gallery&#x2F;betterhacker-v5.mp4\" rel=\"nofollow\">https:&#x2F;&#x2F;cdn.anaskhan.me&#x2F;debut&#x2F;gallery&#x2F;betterhacker-v5.mp4</a><p>Screenshots: <a href=\"https:&#x2F;&#x2F;github.com&#x2F;anxkhn&#x2F;betterhacker#screenshots\" rel=\"nofollow\">https:&#x2F;&#x2F;github.com&#x2F;anxkhn&#x2F;betterhacker#screenshots</a><p>GitHub: <a href=\"https:&#x2F;&#x2F;github.com&#x2F;anxkhn&#x2F;betterhacker\" rel=\"nofollow\">https:&#x2F;&#x2F;github.com&#x2F;anxkhn&#x2F;betterhacker</a>",
-        "title": "Show HN: BetterHacker",
-        "updated_at": "2026-12-15T18:04:41Z",
-        "url": "https://labs.anaskhan.me/betterhacker/"
+        "objectID": "50923452",
+        "points": 2,
+        "story_id": 50923452,
+        "story_text": "Mediarr is an alternative to radarr, sonarr and seerr in a single binary.\nIt uses prowlarr for indexing.\nUsing the traditional arr stack became too cumbersome for me, since I have to manage configs for different services that do largely the same and its configuration is handled by clicking UI elements instead of a config file that can be used for recreating the setup and version controlled.\nMine wasn&#x27;t the first project to attempt this, it heavily borrows (to put it lightly) from <a href=\"https:&#x2F;&#x2F;github.com&#x2F;maxdorninger&#x2F;MediaManager\" rel=\"nofollow\">https:&#x2F;&#x2F;github.com&#x2F;maxdorninger&#x2F;MediaManager</a> \nThere were, however, some issues I found with it:\n- Setup is so convoluted they actually ship docker compose files and it&#x27;s tricky to run it on bear metal\n- It has a hard requirement on postgresql while I use sqlite, I find that for its use case nothing else is needed\n- The application itself is a bit on the heavy side on resources, mine aims to be lighter\n- It uses a full blown webapp from the fronted with Svelte, I wanted my setup simple so I went with SSR via topcoat UI components<p>Mine, however was heavily LLM assisted (vibe slopped if you will). I still lack some features such as usenet client integrations (I never used it so I figured I can put it in the back burner for now)\nHappy to hear from the community and open for pointers\nThanks",
+        "title": "Show HN: Mediarr, Manage TV shows, movies and requests",
+        "updated_at": "2026-12-16T18:15:43Z",
+        "url": "https://github.com/boscovn/mediarr"
       },
       "source": "hackernews",
-      "summary": "It is a better front end for Hacker News with dark mode and live previews.<p>I&#x27;ve been using it for a while. I wanted to bring it to the world.<p>Video: <a href=\"https:&#x2F;&#x2F;cdn.anaskhan.me&#x2F;debut&#x2F;gallery&#x2F;betterhacker-v5.mp4\" rel=\"nofollow\">https:&#x2F;&#x2F;cdn.anaskhan.me&#x2F;debut&#x2F;gallery&#x2F;betterhacker-v5.mp4</a><p>Screenshots: <a href=\"https:&#x2F;&#x2F;github.com&#x2F;anxkhn&#x2F;betterhacker#screenshots\" rel=\"nofollow\">https:&#x2F;&#x2F;github.com&#x2F;anxkhn&#x2F;betterhacker#screenshots</a><p>GitHub: <a href=\"https:&#x2F;&#x2F;github.com&#x2F;anxkhn&#x2F;betterhacker\" rel=\"nofollow\">https:&#x2F;&#x2F;github.com&#x2F;anxkhn&#x2F;betterhacker</a>",
-      "title": "Show HN: BetterHacker",
-      "url": "https://labs.anaskhan.me/betterhacker/"
+      "summary": "Mediarr is an alternative to radarr, sonarr and seerr in a single binary.\nIt uses prowlarr for indexing.\nUsing the traditional arr stack became too cumbersome for me, since I have to manage configs for different services that do largely the same and its configuration is handled by clicking UI elements instead of a config file that can be used for recreating the setup and version controlled.\nMine wasn&#x27;t the first project to attempt this, it heavily borrows (to put it lightly) from <a href=\"https:&#x2F;&#x2F;github.com&#x2F;maxdorninger&#x2F;MediaManager\" rel=\"nofollow\">https:&#x2F;&#x2F;github.com&#x2F;maxdorninger&#x2F;MediaManager</a> \nThere were, however, some issues I found with it:\n- Setup is so convoluted they actually ship docker compose files and it&#x27;s tricky to run it on bear metal\n- It has a hard requirement on postgresql while I use sqlite, I find that for its use case nothing else is needed\n- The application itself is a bit on the heavy side on resources, mine aims to be lighter\n- It uses a full blown webapp from the fronted with Svelte, I wanted my setup simple so I went with SSR via topcoat UI components<p>Mine, however was heavily LLM assisted (vibe slopped if you will). I still lack some features such as usenet client integrations (I never used it so I figured I can put it in the back burner for now)\nHappy to hear from the community and open for pointers\nThanks",
+      "title": "Show HN: Mediarr, Manage TV shows, movies and requests",
+      "url": "https://github.com/boscovn/mediarr"
     },
     {
       "analysis": {
-        "error": "Model returned invalid JSON: Expecting value: line 211 column 1 (char 6710)",
-        "status": "error"
+        "category": "web_technology",
+        "recommendation": "пропустить",
+        "relevance_score": 0,
+        "status": "ok",
+        "summary": "Show HN: Tinkering with reveal.js: a slick, JavaScript-based, FOSS presentation framework",
+        "tags": [
+          "reveal_js",
+          "presentation",
+          "framework"
+        ],
+        "why_it_matters": "reveal.js is a JavaScript-based presentation framework"
       },
       "id": "hackernews:50428858",
       "metadata": {
@@ -1071,8 +1213,17 @@
     },
     {
       "analysis": {
-        "error": "Model returned invalid JSON: Expecting value: line 211 column 1 (char 6710)",
-        "status": "error"
+        "category": "web_technology",
+        "recommendation": "пропустить",
+        "relevance_score": 0,
+        "status": "ok",
+        "summary": "Show HN: Retro 3D library, a small game",
+        "tags": [
+          "retro_3d",
+          "game",
+          "small_game"
+        ],
+        "why_it_matters": "Retro 3D library is a small game"
       },
       "id": "hackernews:50599285",
       "metadata": {
@@ -1142,8 +1293,17 @@
     },
     {
       "analysis": {
-        "error": "Model returned invalid JSON: Expecting value: line 211 column 1 (char 6710)",
-        "status": "error"
+        "category": "web_technology",
+        "recommendation": "пропустить",
+        "relevance_score": 0,
+        "status": "ok",
+        "summary": "Show HN: Dex by SuperDurable – Lightweight Durable Execution Zero Dependencies",
+        "tags": [
+          "dex",
+          "durable_exec",
+          "execution_zero"
+        ],
+        "why_it_matters": "Dex is a lightweight Durable Execution Zero Dependencies tool"
       },
       "id": "hackernews:50767278",
       "metadata": {
@@ -1230,26 +1390,35 @@
     },
     {
       "analysis": {
-        "error": "Model returned invalid JSON: Expecting value: line 211 column 1 (char 6710)",
-        "status": "error"
+        "category": "web_technology",
+        "recommendation": "пропустить",
+        "relevance_score": 0,
+        "status": "ok",
+        "summary": "Show HN: Open Scraping Benchmark – 20 scraping tools vs. 150 real sites, daily",
+        "tags": [
+          "open_scraping_bench",
+          "scraping_tools",
+          "daily"
+        ],
+        "why_it_matters": "Open Scraping Benchmark is a tool for benchmarking scraping tools"
       },
-      "id": "hackernews:50903875",
+      "id": "hackernews:50910578",
       "metadata": {
-        "author": "oblo_mov",
-        "comments": 1,
-        "hn_url": "https://news.ycombinator.com/item?id=50903875",
+        "author": "abedelez",
+        "comments": 0,
+        "hn_url": "https://news.ycombinator.com/item?id=50910578",
         "points": 2,
         "topics": [
           "web_technologies"
         ]
       },
-      "published_at": "2026-12-15T12:17:12Z",
+      "published_at": "2026-12-15T20:54:00Z",
       "raw": {
         "_highlightResult": {
           "author": {
             "matchLevel": "none",
             "matchedWords": [],
-            "value": "oblo_mov"
+            "value": "abedelez"
           },
           "story_text": {
             "fullyHighlighted": false,
@@ -1257,50 +1426,58 @@
             "matchedWords": [
               "frontend"
             ],
-            "value": "Hey HN:<p>I have built Dark Agents, by-weekly logic deduction puzzles think Mimesweeper/Murdoko/Murdle/Clues by Sam set in an misaligned AI agent context.<p>It's got zero-guess &amp; no answer-leaking, mathematically verified solution, static <em>frontend</em>, no accounts, no cookies, no tracking scripts, local progress only.<p>I have found playing these rather entertaining. Would appreciate your thoughts and feedback.<p>Thank you!"
+            "value": "As someone that's been doing web scraping for years, I have an aresenal of tools that I constantly juggle, so I built this benchmark and live tester to make it easy to track what's performing best and test against specific URLs.<p>Open Scraping Benchmark is an open-source project that scrapes 150 sites every day using 20 fully or partially open-source web scraping tools.<p>There's also a live test tool that visitors can use to test 18 of the 20 tools (the other two ship closed-source binaries) across any URL.<p>Each <em>contend</em>er runs in it's own container, using a unique IP per scrape job. Anytime someone submits a URL, it starts all containers in parallel which uses a lot of ram and CPU. So I had to build a queueing system to keep my server from catching on fire.<p>Some interesting findings so far:<p>- Plain Chrome controlled via CDP beats 15 of the 20 tools, only 4 tools have a higher success rate.\n- Non-browser tools such as curl_cffi or wreq are able to successfully scrape 54-58% of the sites in ~2 seconds while browser-based tools need ~15 seconds.<p>I plan to maintain this for a while and keep it free with no signup required, so I'd appreciate feedback."
           },
           "title": {
             "matchLevel": "none",
             "matchedWords": [],
-            "value": "Show HN: Dark Agents – Logic deduction puzzles"
+            "value": "Show HN: Open Scraping Benchmark – 20 scraping tools vs. 150 real sites, daily"
           },
           "url": {
             "matchLevel": "none",
             "matchedWords": [],
-            "value": "https://playdarkagents.com/"
+            "value": "https://proxier.com/benchmarks/open-scraping"
           }
         },
         "_tags": [
           "story",
-          "author_oblo_mov",
-          "story_50903875",
+          "author_abedelez",
+          "story_50910578",
           "show_hn"
         ],
-        "author": "oblo_mov",
+        "author": "abedelez",
         "children": [
-          50923082,
-          50922926
+          50921097
         ],
-        "created_at": "2026-12-15T12:17:12Z",
-        "created_at_i": 1797337032,
-        "num_comments": 1,
-        "objectID": "50903875",
+        "created_at": "2026-12-15T20:54:00Z",
+        "created_at_i": 1797368040,
+        "num_comments": 0,
+        "objectID": "50910578",
         "points": 2,
-        "story_id": 50903875,
-        "story_text": "Hey HN:<p>I have built Dark Agents, by-weekly logic deduction puzzles think Mimesweeper&#x2F;Murdoko&#x2F;Murdle&#x2F;Clues by Sam set in an misaligned AI agent context.<p>It&#x27;s got zero-guess &amp; no answer-leaking, mathematically verified solution, static frontend, no accounts, no cookies, no tracking scripts, local progress only.<p>I have found playing these rather entertaining. Would appreciate your thoughts and feedback.<p>Thank you!",
-        "title": "Show HN: Dark Agents – Logic deduction puzzles",
-        "updated_at": "2026-12-16T17:50:26Z",
-        "url": "https://playdarkagents.com/"
+        "story_id": 50910578,
+        "story_text": "As someone that&#x27;s been doing web scraping for years, I have an aresenal of tools that I constantly juggle, so I built this benchmark and live tester to make it easy to track what&#x27;s performing best and test against specific URLs.<p>Open Scraping Benchmark is an open-source project that scrapes 150 sites every day using 20 fully or partially open-source web scraping tools.<p>There&#x27;s also a live test tool that visitors can use to test 18 of the 20 tools (the other two ship closed-source binaries) across any URL.<p>Each contender runs in it&#x27;s own container, using a unique IP per scrape job. Anytime someone submits a URL, it starts all containers in parallel which uses a lot of ram and CPU. So I had to build a queueing system to keep my server from catching on fire.<p>Some interesting findings so far:<p>- Plain Chrome controlled via CDP beats 15 of the 20 tools, only 4 tools have a higher success rate.\n- Non-browser tools such as curl_cffi or wreq are able to successfully scrape 54-58% of the sites in ~2 seconds while browser-based tools need ~15 seconds.<p>I plan to maintain this for a while and keep it free with no signup required, so I&#x27;d appreciate feedback.",
+        "title": "Show HN: Open Scraping Benchmark – 20 scraping tools vs. 150 real sites, daily",
+        "updated_at": "2026-12-16T15:32:12Z",
+        "url": "https://proxier.com/benchmarks/open-scraping"
       },
       "source": "hackernews",
-      "summary": "Hey HN:<p>I have built Dark Agents, by-weekly logic deduction puzzles think Mimesweeper&#x2F;Murdoko&#x2F;Murdle&#x2F;Clues by Sam set in an misaligned AI agent context.<p>It&#x27;s got zero-guess &amp; no answer-leaking, mathematically verified solution, static frontend, no accounts, no cookies, no tracking scripts, local progress only.<p>I have found playing these rather entertaining. Would appreciate your thoughts and feedback.<p>Thank you!",
-      "title": "Show HN: Dark Agents – Logic deduction puzzles",
-      "url": "https://playdarkagents.com/"
+      "summary": "As someone that&#x27;s been doing web scraping for years, I have an aresenal of tools that I constantly juggle, so I built this benchmark and live tester to make it easy to track what&#x27;s performing best and test against specific URLs.<p>Open Scraping Benchmark is an open-source project that scrapes 150 sites every day using 20 fully or partially open-source web scraping tools.<p>There&#x27;s also a live test tool that visitors can use to test 18 of the 20 tools (the other two ship closed-source binaries) across any URL.<p>Each contender runs in it&#x27;s own container, using a unique IP per scrape job. Anytime someone submits a URL, it starts all containers in parallel which uses a lot of ram and CPU. So I had to build a queueing system to keep my server from catching on fire.<p>Some interesting findings so far:<p>- Plain Chrome controlled via CDP beats 15 of the 20 tools, only 4 tools have a higher success rate.\n- Non-browser tools such as curl_cffi or wreq are able to successfully scrape 54-58% of the sites in ~2 seconds while browser-based tools need ~15 seconds.<p>I plan to maintain this for a while and keep it free with no signup required, so I&#x27;d appreciate feedback.",
+      "title": "Show HN: Open Scraping Benchmark – 20 scraping tools vs. 150 real sites, daily",
+      "url": "https://proxier.com/benchmarks/open-scraping"
     },
     {
       "analysis": {
-        "error": "Model returned invalid JSON: Expecting value: line 211 column 1 (char 6710)",
-        "status": "error"
+        "category": "javascript_framework",
+        "recommendation": "наблюдать",
+        "relevance_score": 0,
+        "status": "ok",
+        "summary": "reveal.js: a slick, JavaScript-based, FOSS presentation framework",
+        "tags": [
+          "javascript",
+          "framework",
+          "presentation"
+        ],
+        "why_it_matters": "This is a blog post about a JavaScript-based framework called reveal.js"
       },
       "id": "hackernews:50406924",
       "metadata": {
@@ -1361,7 +1538,7 @@
       "url": "https://neilzone.co.uk/2022/05/tinkering-with-revealjs-a-slick-javascript-based-foss-presentation-framework/"
     }
   ],
-  "generated_at": "2026-12-16T22:37:06.260265+00:00",
+  "generated_at": "2026-12-17T05:37:10.563920+00:00",
   "schema_version": 1,
   "sources": {
     "css_frameworks": {

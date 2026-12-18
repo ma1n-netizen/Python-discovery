@@ -75,10 +75,11 @@ jobs:
           git commit -m "Update web development scout report"
           git push
 
-          - name: Send report to Telegram
-          if: always()
-           env:
-          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
-          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
-          run: python scripts-discovery.py
+
+      - name: Send report to Telegram
+      if: always()
+     env:
+        TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+        TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+      run: python scripts/notify_telegram.py
 

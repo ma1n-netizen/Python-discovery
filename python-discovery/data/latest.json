@@ -15,11 +15,11 @@
         "status": "ok",
         "summary": "Why build another JavaScript framework when we have React, Vue, and Angular?",
         "tags": [
-          "react",
-          "vue",
-          "angular"
+          "javascript",
+          "framework",
+          "reactjs"
         ],
-        "why_it_matters": "The article discusses the advantages of using React, Vue, and Angular over other JavaScript-based UI"
+        "why_it_matters": "The question of whether to build a new JavaScript framework is a common one in the web development. "
       },
       "id": "hackernews:50898411",
       "metadata": {
@@ -86,11 +86,11 @@
         "status": "ok",
         "summary": "Show HN: SQLite's canonical JavaScript/WASM now builds without Emscripten",
         "tags": [
-          "sqlite",
-          "emscripten",
-          "javascript"
+          "javascript",
+          "library",
+          "sqlite"
         ],
-        "why_it_matters": "The article discusses the benefits of using SQLite's canonical JavaScript/WASM instead of Emscripten"
+        "why_it_matters": "SQLite is a popular database management system that has been used in various web applications.  It's"
       },
       "id": "hackernews:50947108",
       "metadata": {
@@ -166,11 +166,11 @@
         "status": "ok",
         "summary": "Show HN: Fold.page – Turn HTML/CSS/JS into 3D web pages",
         "tags": [
-          "fold",
-          "3d",
-          "web"
+          "css",
+          "tool",
+          "3d-rendering"
         ],
-        "why_it_matters": "The article discusses the advantages of using Fold.page for 3D web pages"
+        "why_it_matters": "Fold.page is a 3D rendering system for standard web pages.  It's a great tool for developers who are"
       },
       "id": "hackernews:50937787",
       "metadata": {
@@ -249,11 +249,11 @@
         "status": "ok",
         "summary": "Show HN: Universal Code Maker, QR and barcode generators with labels and guides",
         "tags": [
-          "universal_code_maker",
-          "qr",
-          "barcode"
+          "web",
+          "tool",
+          "code-generation"
         ],
-        "why_it_matters": "The article discusses the advantages of using Universal Code Maker for QR and barcode generators"
+        "why_it_matters": "Universal Code Maker is a free tool that generates QR codes, barcodes, and labels for web pages.  It"
       },
       "id": "hackernews:50906378",
       "metadata": {
@@ -325,11 +325,11 @@
         "status": "ok",
         "summary": "Show HN: I made a daily game where the answer is alphabetically between 2 words",
         "tags": [
-          "daily_game",
-          "alphabetical_answer",
-          "javascript"
+          "javascript",
+          "framework",
+          "game"
         ],
-        "why_it_matters": "The article discusses the advantages of using a daily game where the answer is alphabetically"
+        "why_it_matters": "The daily game is a fun way to practice and improve your coding skills.  It's a great tool for"
       },
       "id": "hackernews:50943180",
       "metadata": {
@@ -400,10 +400,10 @@
         "summary": "Show HN: Graphvein – Trace calls to handlers and tables across repos, no LLM",
         "tags": [
           "graphvein",
-          "trace calls",
-          "libraries"
+          "tracing",
+          "repos"
         ],
-        "why_it_matters": "This is a JavaScript library that allows developers to trace calls to handlers and tables across a仓库"
+        "why_it_matters": "This is a JavaScript library that allows you to trace calls to handlers and tables across your repos"
       },
       "id": "hackernews:50656925",
       "metadata": {
@@ -473,17 +473,17 @@
     },
     {
       "analysis": {
-        "category": "javascript_library",
+        "category": "javascript_framework",
         "recommendation": "пропустить",
         "relevance_score": 0,
         "status": "ok",
         "summary": "Show HN: Python, NumPy, C++/WASM, SIMD, GPU in one editable browser benchmark",
         "tags": [
+          "benchmark",
           "python",
-          "numPy",
-          "c++/wasm/gleam/gleam"
+          "numpy"
         ],
-        "why_it_matters": "This is a JavaScript library that allows developers to compare the performance of different Python, "
+        "why_it_matters": "This is a JavaScript library that allows you to benchmark Python, NumPy, C++/WASM, SIMD, and GPU"
       },
       "id": "hackernews:50907484",
       "metadata": {
@@ -558,10 +558,10 @@
         "summary": "Show HN: GTFS.media – Open-source live displays, maps, and schedules, from GTFS",
         "tags": [
           "gtfs",
-          "gtfs.media",
-          "maps"
+          "live",
+          "display"
         ],
-        "why_it_matters": "This is a JavaScript library that allows developers to display real-time data from the GTFS (Global "
+        "why_it_matters": "This is a JavaScript library that allows you to display live GTFS data"
       },
       "id": "hackernews:50936750",
       "metadata": {
@@ -635,11 +635,11 @@
         "status": "ok",
         "summary": "Show HN: Surveil.watch – Magic: The Gathering Meta Viewer (Node.js, SQLite)",
         "tags": [
-          "surveil.watch",
           "meta_viewer",
-          "magic_the Gathering"
+          "magic",
+          "the_gathering"
         ],
-        "why_it_matters": "This is a JavaScript library that allows developers to view the Meta Viewer for Magic: The Gathering"
+        "why_it_matters": "This is a JavaScript library that allows you to view Magic: The Gathering Meta Viewer"
       },
       "id": "hackernews:50867547",
       "metadata": {
@@ -710,18 +710,18 @@
         "status": "ok",
         "summary": "Show HN: Whiteboard (YC W26) – code review for the 10k-line PR",
         "tags": [
-          "whiteboard",
           "code_review",
-          "code_review_tool"
+          "whiteboard",
+          "code"
         ],
-        "why_it_matters": "This is a JavaScript library that allows developers to review code changes"
+        "why_it_matters": "This is a JavaScript library that allows you to code review pull requests"
       },
       "id": "hackernews:50941287",
       "metadata": {
         "author": "sidharthkmenon",
-        "comments": 19,
+        "comments": 20,
         "hn_url": "https://news.ycombinator.com/item?id=50941287",
-        "points": 50,
+        "points": 52,
         "topics": [
           "web_technologies"
         ]
@@ -761,35 +761,36 @@
         ],
         "author": "sidharthkmenon",
         "children": [
+          50949682,
           50946904,
           50946977,
           50944357,
           50947465,
           50944105,
           50943656,
-          50944730,
           50943835,
+          50944730,
           50941962,
           50949063,
+          50947912,
           50947508,
           50947702,
-          50947912,
           50946523,
           50946146,
-          50948416,
           50945520,
-          50946768,
-          50943403
+          50948416,
+          50943403,
+          50946768
         ],
         "created_at": "2026-12-17T19:35:30Z",
         "created_at_i": 1797536130,
-        "num_comments": 19,
+        "num_comments": 20,
         "objectID": "50941287",
-        "points": 50,
+        "points": 52,
         "story_id": 50941287,
         "story_text": "Hello, we&#x27;re the co-founders of Whiteboard, a tool which turns pull requests into visually rich, interactive RFCs. It&#x27;s similar to internal code review tools at Anthropic [1].<p>Each Whiteboard starts with videos and diagrams focusing on software architecture. You can click each diagram to zoom down to the actual line-by-line diff, like you might do on a map. Since it&#x27;s quite a visual tool, our website has a bunch of examples you can peruse: <a href=\"https:&#x2F;&#x2F;whiteboard.build\" rel=\"nofollow\">https:&#x2F;&#x2F;whiteboard.build</a>.<p>We built Whiteboard for ourselves. Despite using AI coding and code review tools, like CodeRabbit or Greptile, we still found it difficult to pass Mitchell Hashimoto&#x27;s &quot;whiteboard test&quot;: could you sit down, whiteboard out your system, and defend its design decisions [2]?<p>To solve this problem, we previously built an open-source desktop app [3] to help developers understand their AI-generated code. We discovered that a lot of folks were using it to understand their coworker&#x27;s changes instead, including changes from less technical teammates like FDEs and PMs. So we rebuilt Whiteboard as a multiplayer tool in the cloud.<p>Instead of a vanilla &#x27;git push&#x27;, your agent uses the whiteboard CLI or MCP to push up agent traces and verification evidence alongside code. Then, you can watch your agent use our APIs to sketch out an interactive walkthrough to describe its work, or you can use our hosted agent to build the walkthrough for you. There are a few rules that govern this process:<p>1. When agents create diagrams and animations in Whiteboard, they must link it to the code underneath<p>2. when making claims about requirements or design decisions, agents need to link sources of evidence, like the specific instructions you gave them in a session<p>Developers at companies like Brilliant and Fieldguide are using Whiteboard where traditional code review processes don&#x27;t scale (in our experience). Here are some examples:<p>1. <i>connecting user impact to code</i>: you can scrub through a video of a user interacting with your app and follow the corresponding codepaths through your codebase, from frontend to backend [4]<p>2. <i>process contributions from non-technical teammates</i>: as PMs, FDEs, and sales start shipping code, engineers use Whiteboard to understand what changed and why.<p>3. <i>stay on top of changes to your codebase as it evolves quickly</i>: some folks use Whiteboards as living documentation. Others periodically generate a Whiteboard “digest” covering everything that&#x27;s changed in their codebase since they last looked<p>Try it out! It&#x27;s a work in progress, so any feedback is appreciated. You can sign in to Whiteboard with Github and it supports all of the usual flows you&#x27;re used to (commenting, approving, etc.). It supports auth via Github app or via individual token, so you can still use Whiteboard even if your team doesn&#x27;t yet.<p>To get it working on your own repo, start at our website (<a href=\"https:&#x2F;&#x2F;whiteboard.build\" rel=\"nofollow\">https:&#x2F;&#x2F;whiteboard.build</a>) or quickstart (<a href=\"https:&#x2F;&#x2F;docs.whiteboard.build&#x2F;quick-start\" rel=\"nofollow\">https:&#x2F;&#x2F;docs.whiteboard.build&#x2F;quick-start</a>). Looking forward to your comments and thoughts!<p>[1] <a href=\"https:&#x2F;&#x2F;www.anthropic.com&#x2F;research&#x2F;redesigning-source-control\" rel=\"nofollow\">https:&#x2F;&#x2F;www.anthropic.com&#x2F;research&#x2F;redesigning-source-contro...</a> (specifically &#x27;Antique&#x27;)<p>[2] <a href=\"https:&#x2F;&#x2F;x.com&#x2F;mitchellh&#x2F;status&#x2F;2100249348345057389?a=nbbrCAgrzYBf-hW0ycU&amp;s=20\" rel=\"nofollow\">https:&#x2F;&#x2F;x.com&#x2F;mitchellh&#x2F;status&#x2F;2100249348345057389?a=nbbrCAg...</a><p>[3] <a href=\"https:&#x2F;&#x2F;news.ycombinator.com&#x2F;item?id=49833867\">https:&#x2F;&#x2F;news.ycombinator.com&#x2F;item?id=49833867</a> + <a href=\"https:&#x2F;&#x2F;github.com&#x2F;devdotfast&#x2F;whiteboard\" rel=\"nofollow\">https:&#x2F;&#x2F;github.com&#x2F;devdotfast&#x2F;whiteboard</a><p>[4] <a href=\"https:&#x2F;&#x2F;whiteboard.build&#x2F;#features&#x2F;verification\" rel=\"nofollow\">https:&#x2F;&#x2F;whiteboard.build&#x2F;#features&#x2F;verification</a>",
         "title": "Show HN: Whiteboard (YC W26) – code review for the 10k-line PR",
-        "updated_at": "2026-12-18T10:11:32Z",
+        "updated_at": "2026-12-18T11:04:02Z",
         "url": "https://whiteboard.build/"
       },
       "source": "hackernews",
@@ -809,7 +810,7 @@
           "markdown",
           "scratchpad"
         ],
-        "why_it_matters": "This is a 300KiB Vim-Style Markdown Scratchpad for Linux / Wayland, which is a popular open-source V"
+        "why_it_matters": "This is a 300KiB Vim-Style Markdown Scratchpad for Linux / Wayland, which is a 300KiB Vim-Style HTML"
       },
       "id": "hackernews:50456803",
       "metadata": {
@@ -880,11 +881,11 @@
         "status": "ok",
         "summary": "Show HN: Quark – native apps with react. no webview or Chromium",
         "tags": [
+          "electron",
           "react",
-          "native apps",
-          "quark"
+          "native_apps"
         ],
-        "why_it_matters": "This is a native apps with react. no webview or Chromium, which is a popular open-source framework"
+        "why_it_matters": "This is a native apps with react. no webview or Chromium, which is a 4 or 5 Electron processes for a"
       },
       "id": "hackernews:50678367",
       "metadata": {
@@ -955,7 +956,7 @@
     },
     {
       "analysis": {
-        "category": "javascript_framework",
+        "category": "css_tool",
         "recommendation": "наблюдать",
         "relevance_score": 0,
         "status": "ok",
@@ -965,7 +966,7 @@
           "design",
           "agents"
         ],
-        "why_it_matters": "TasteLab, iterative UI design with agents, which is a popular open-source framework"
+        "why_it_matters": "This is a TasteLab, iterative UI design with agents, which is a 3 for "
       },
       "id": "hackernews:50922646",
       "metadata": {
@@ -1041,10 +1042,9 @@
         "summary": "Show HN: Kerf – a CSS framework that fails the build on accessibility errors",
         "tags": [
           "css",
-          "framework",
-          "build"
+          "framework"
         ],
-        "why_it_matters": "Kerf – a CSS framework that fails the build on accessibility errors, which is a popular open-source"
+        "why_it_matters": "This is a CSS framework that fails the build on accessibility errors, which is a 3 for "
       },
       "id": "hackernews:50795839",
       "metadata": {
@@ -1115,9 +1115,9 @@
         "tags": [
           "music",
           "game",
-          "framework"
+          "record"
         ],
-        "why_it_matters": "A music game where you play gigs, make a record, earn gear, which is a popular open-source framework"
+        "why_it_matters": "This is a music game where you play gigs, make a record, earn gear, which is a 3 for "
       },
       "id": "hackernews:50929056",
       "metadata": {
@@ -1188,10 +1188,10 @@
         "summary": "Tinkering with reveal.js: a slick, JavaScript-based, FOSS presentation framework",
         "tags": [
           "reveal.js",
-          "presentation",
+          "JavaScript",
           "FOSS framework"
         ],
-        "why_it_matters": "JavaScript-based, FOSS framework for creating presentations"
+        "why_it_matters": "JavaScript-based, FOSS framework for creating slick, presentation-friendly HTML5 applications"
       },
       "id": "hackernews:50428858",
       "metadata": {
@@ -1263,7 +1263,7 @@
           "table",
           "library"
         ],
-        "why_it_matters": "best JavaScript table library"
+        "why_it_matters": "Best JavaScript table library"
       },
       "id": "hackernews:50646030",
       "metadata": {
@@ -1404,10 +1404,10 @@
         "summary": "Show HN: Dex by SuperDurable – Lightweight Durable Execution Zero Dependencies",
         "tags": [
           "Dex",
-          "lightweight",
-          "durable execution"
+          "SuperDurable",
+          "lightweight"
         ],
-        "why_it_matters": "Lightweight Durable Execution Zero Dependencies"
+        "why_it_matters": "Show HN: Dex by SuperDurable – Lightweight Durable Execution Zero Dependencies"
       },
       "id": "hackernews:50767278",
       "metadata": {
@@ -1504,7 +1504,7 @@
           "open-source",
           "tool"
         ],
-        "why_it_matters": "open-source E2EE tool for early workplace organizing"
+        "why_it_matters": "Show HN: CollectivvsA, an open-source E2EE tool for early workplace organizing"
       },
       "id": "hackernews:50928922",
       "metadata": {
@@ -1570,7 +1570,7 @@
       "url": "https://collectivvsa.com/"
     }
   ],
-  "generated_at": "2026-12-18T10:15:12.713636+00:00",
+  "generated_at": "2026-12-18T11:23:50.415861+00:00",
   "schema_version": 1,
   "sources": {
     "css_frameworks": {

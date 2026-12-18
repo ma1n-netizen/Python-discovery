@@ -1,0 +1,47 @@
+import json
+import os
+import urllib.request
+
+from pathlib import Path
+token = os.environ["TELEGRAM_BOT_TOKEN"]
+chat_id = os.environ["TELEGRAM_CHAT_ID"]
+report_path = Path("data/latest.json")
+
+if not report_path.exists():
+    text = "⚠️ Scout: файл data/latest.json не найден."
+else:
+    data = json.loads(report_path.read_text(encoding="utf-8"))
+    if isinstance(data, list):
+        items = data
+    elif isinstance(data, dict):
+        items = data.get("findings") or data.get("items") or []
+    else:
+        items = []
+
+    lines = [f"🛰 *Python Discovery Scout* — находок: {len(items)}"]
+    for item in items[:10]:
+        if isinstance(item, dict):
+            title = item.get("name") or item.get("title") or "Без названия"
+            cat = item.get("category") or ""
+            lines.append(f"• {title}" + (f" ({cat})" if cat else ""))
+        else:
+            lines.append(f"• {item}")
+
+    text = "\n".join(lines)[:4000]
+
+url = f"https://api.telegram.org/bot{token}/sendMessage"
+payload = json.dumps({
+    "chat_id": chat_id,
+    "text": text,
+    "parse_mode": "Markdown",
+    "disable_web_page_preview": True,
+}).encode("utf-8")
+
+req = urllib.request.Request(
+    url,
+    data=payload,
+    headers={"Content-Type": "application/json"},
+    method="POST",
+)
+with urllib.request.urlopen(req, timeout=30) as resp:
+    print("Telegram status:", resp.status)

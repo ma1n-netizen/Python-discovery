@@ -54,9 +54,11 @@ Workflow `.github/workflows/python-discovery.yml` запускается каж�
 (UTC) и вручную через `workflow_dispatch`. GitHub Actions устанавливает Ollama,
 загружает `qwen2.5:0.5b`, выполняет поиск, анализирует находки и создаёт
 `data/latest.json`. Отчёт загружается как artifact и коммитится обратно в
-репозиторий. Для публикации workflow требуется разрешение `contents: write`,
-которое задаётся в самом workflow; расписание может запускаться GitHub Actions
-с задержкой.
+репозиторий, затем его краткая сводка отправляется через Telegram Bot API.
+Workflow использует GitHub Secrets `TELEGRAM_BOT_TOKEN` и `TELEGRAM_CHAT_ID`;
+если отчёт отсутствует или пуст, в Telegram отправляется предупреждение. Для
+публикации workflow требуется разрешение `contents: write`, которое задаётся в
+самом workflow; расписание может запускаться GitHub Actions с задержкой.
 
 ## Тесты
 

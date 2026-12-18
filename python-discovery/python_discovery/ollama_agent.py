@@ -75,7 +75,7 @@ class OllamaAgent:
         self,
         model: str = "qwen2.5:0.5b",
         base_url: str = "http://127.0.0.1:11434",
-        timeout: float = 240,
+        timeout: float = 90,
     ) -> None:
         self.model = model
         self.base_url = base_url.rstrip("/")
@@ -88,20 +88,57 @@ class OllamaAgent:
         results: dict[str, dict[str, Any]] = {}
         for start in range(0, len(findings), ANALYSIS_BATCH_SIZE):
             batch = findings[start : start + ANALYSIS_BATCH_SIZE]
-            batch_results = self._analyze_batch(batch, require_all=False)
+            try:
+                batch_results = self._analyze_batch(batch, require_all=False)
+            except OllamaError:
+                try:
+                    batch_results = self._analyze_batch(batch, require_all=False)
+                except OllamaError as exc:
+                    results.update(self._fallback_analyses(batch, str(exc)))
+                    continue
+
             missing = [finding for finding in batch if finding.id not in batch_results]
             if missing:
-                batch_results.update(self._analyze_batch(missing, require_all=False))
+                try:
+                    batch_results.update(
+                        self._analyze_batch(missing, require_all=False)
+                    )
+                except OllamaError as exc:
+                    batch_results.update(self._fallback_analyses(missing, str(exc)))
+
             unresolved = [
                 finding for finding in batch if finding.id not in batch_results
             ]
             if unresolved:
-                raise OllamaError(
-                    f"Model omitted or returned invalid analysis for "
-                    f"{len(unresolved)} finding(s) after retry."
+                batch_results.update(
+                    self._fallback_analyses(
+                        unresolved,
+                        f"Model omitted or returned invalid analysis for "
+                        f"{len(unresolved)} finding(s) after retry.",
+                    )
                 )
             results.update(batch_results)
         return results
+
+    @staticmethod
+    def _fallback_analyses(
+        findings: list[Finding], error: str
+    ) -> dict[str, dict[str, Any]]:
+        return {
+            finding.id: {
+                "status": "fallback",
+                "summary": (finding.summary or finding.title)[:100],
+                "why_it_matters": (
+                    "AI analysis unavailable; review the original source."
+                ),
+                "category": "other",
+                "tags": [],
+                "relevance_score": 0,
+                "recommendation": "наблюдать",
+                "error": error,
+            }
+            for finding in findings
+        }
 
     def _analyze_batch(
         self, findings: list[Finding], *, require_all: bool = True

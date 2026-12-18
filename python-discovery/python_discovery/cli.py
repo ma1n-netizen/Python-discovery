@@ -73,7 +73,14 @@ def main() -> int:
                     "error": analysis_error,
                 }
         else:
-            analysis_status = "ok"
+            fallback_count = sum(
+                result["status"] == "fallback" for result in analyses.values()
+            )
+            analysis_status = "partial" if fallback_count else "ok"
+            if fallback_count:
+                analysis_error = (
+                    f"Used fallback analysis for {fallback_count} finding(s)."
+                )
             for finding in findings:
                 finding.analysis = analyses[finding.id]
 
@@ -94,6 +101,8 @@ def main() -> int:
         f"Saved {len(findings)} finding(s) to {args.output} "
         f"(analysis: {analysis_status})."
     )
+    if analysis_error:
+        print(analysis_error, file=sys.stderr)
     for source_name, source_report in source_reports.items():
         print(
             f"- {source_name}: {source_report['status']} "
@@ -102,7 +111,7 @@ def main() -> int:
         if source_report["error"]:
             print(f"  {source_report['error']}", file=sys.stderr)
 
-    return 1 if analysis_status == "error" else 0
+    return 0
 
 
 if __name__ == "__main__":

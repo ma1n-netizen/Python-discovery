@@ -2,6 +2,7 @@ from __future__ import annotations
 
 import io
 import json
+import urllib.error
 import unittest
 from unittest.mock import patch
 
@@ -10,6 +11,26 @@ from python_discovery.ollama_agent import OllamaAgent, OllamaError
 
 
 class OllamaResponseTests(unittest.TestCase):
+    def test_analyze_returns_explicit_fallback_after_request_retries_fail(self) -> None:
+        finding = Finding(
+            id="hackernews:123",
+            source="hackernews",
+            title="New CSS tool",
+            url="https://example.com/123",
+            summary="A discovery.",
+        )
+
+        with patch(
+            "python_discovery.ollama_agent.urllib.request.urlopen",
+            side_effect=urllib.error.URLError("offline"),
+        ) as urlopen:
+            results = OllamaAgent().analyze([finding])
+
+        self.assertEqual(urlopen.call_count, 2)
+        self.assertEqual(results[finding.id]["status"], "fallback")
+        self.assertIn("Ollama request failed", results[finding.id]["error"])
+        self.assertEqual(results[finding.id]["category"], "other")
+
     def test_analyze_retries_only_findings_missing_from_model_response(self) -> None:
         findings = [
             Finding(
@@ -103,7 +124,7 @@ class OllamaResponseTests(unittest.TestCase):
 
         self.assertEqual(urlopen.call_count, 5)
         self.assertTrue(
-            all(call.kwargs["timeout"] == 240 for call in urlopen.call_args_list)
+            all(call.kwargs["timeout"] == 90 for call in urlopen.call_args_list)
         )
         self.assertEqual(set(results), {finding.id for finding in findings})
 

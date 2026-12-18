@@ -1,6 +1,6 @@
 {
   "analyzer": {
-    "error": "Model returned invalid JSON: Unterminated string starting at: line 225 column 7 (char 6702)",
+    "error": "Model returned invalid JSON: Unterminated string starting at: line 209 column 18 (char 6944)",
     "model": "qwen2.5:0.5b",
     "provider": "ollama",
     "status": "error"
@@ -9,7 +9,7 @@
   "findings": [
     {
       "analysis": {
-        "error": "Model returned invalid JSON: Unterminated string starting at: line 225 column 7 (char 6702)",
+        "error": "Model returned invalid JSON: Unterminated string starting at: line 209 column 18 (char 6944)",
         "status": "error"
       },
       "id": "hackernews:50898411",
@@ -71,76 +71,78 @@
     },
     {
       "analysis": {
-        "error": "Model returned invalid JSON: Unterminated string starting at: line 225 column 7 (char 6702)",
+        "error": "Model returned invalid JSON: Unterminated string starting at: line 209 column 18 (char 6944)",
         "status": "error"
       },
-      "id": "hackernews:50907484",
+      "id": "hackernews:50947108",
       "metadata": {
-        "author": "pstomi",
+        "author": "sgbeal",
         "comments": 0,
-        "hn_url": "https://news.ycombinator.com/item?id=50907484",
+        "hn_url": "https://news.ycombinator.com/item?id=50947108",
         "points": 4,
         "topics": [
           "javascript_libraries"
         ]
       },
-      "published_at": "2026-12-15T17:05:56Z",
+      "published_at": "2026-12-18T04:48:50Z",
       "raw": {
         "_highlightResult": {
           "author": {
             "matchLevel": "none",
             "matchedWords": [],
-            "value": "pstomi"
+            "value": "sgbeal"
           },
           "story_text": {
             "fullyHighlighted": false,
-            "matchLevel": "full",
+            "matchLevel": "partial",
             "matchedWords": [
-              "javascript",
               "library"
             ],
-            "value": "Hi HN, I'm Pascal, the author.<p>Mandelbench computes one Mandelbrot picture seven ways, all from Python in your browser: plain Python, NumPy, <em>JavaScript</em>, C++ compiled to WebAssembly (on one core, on all cores, and tuned with SIMD), and a GPU shader.<p>It runs on Pyodide and Dear ImGui Bundle, a <em>library</em> I wrote and maintain. An AI wrote most of the code, under my direction.<p>If you feel like it, open the &quot;Your turn&quot; tab and try to make it faster with your own code. The page checks that every pixel still matches.<p>For those interested, I wrote a short article about what I discovered along the way:<p><a href=\"https://codeballads.studio/how-fast-can-python-and-your-computer-be/\" rel=\"nofollow\">https://codeballads.studio/how-fast-can-python-and-your-comp...</a><p>And if you have a minute or two, I'd love to see your results, especially from machines I don't have (AMD GPUs, Android phones): the Compare tab lets you share your run. Nothing is sent until you click."
+            "value": "As the maintainer of sqlite.org/wasm and its related code, it brings me great pleasure to have reached a 4.5-year-old milestone in the project:<p>The project's canonical JS/WASM build no longer requires Emscripten. It can build with any clang capable of generating WASM (including the WASI-SDK). This removes a third-party tool from our build chain, speeds up the build _drastically_[^build-speed], and cuts the sizes of both the WASM and JS files significantly (wasm -46kb, js -155kb(!) at the point of the feature merge)<p>The one outlier is the fiddle app, which hasn't yet been worth the trouble of applying this to it because it makes active use of Emscripten capabilities (whereas the <em>library</em> never has). It will, however, eventually be ported because doing so will cut my average build time from 6s to sub-1s. (That adds up quickly when one compiles this thing 50+ times a day.)<p>Much sweat, blood, and tears have been expended the past 4.5 years bending the JS and build process in uncomfortable, unsightly, and sometimes difficult-to-justify ways to get it to a point where it had only a single connection to Emscripten: the part where it hands us the WASM imports. That long-time brick wall but has finally be eliminated.<p>The tree can still be built with Emscripten, but it requires explicitly running &quot;make toolchain=emcc&quot; from the ext/wasm subdirectory. By default it uses whatever clang Emscripten bundles (just without all of the Emscripten tooling). That is considered a stopgap fallback measure and will not be supported long-term because a primary motivation for this change was to _not_ have to adapt on-the-fly to intermittent Emscripten regressions.<p>[^build-speed]: Emscripten necessarily builds JS/WASM files in conjoined pairs, so every update to any JS file causes a rebuild of six variants (vanilla, esm, and node, each in 32- and 64-bit varieties). Now we only need to rebuild the JS for 99% of changes (edits to the C files are rare in day-to-day maintenance) and only need to build 2 wasm files for the <em>library</em>: vanilla/esm/node all share the same WASM file and build in both 32-/64-bit forms (we neither test nor support the node build but the downstream npm folks take that part on)."
           },
           "title": {
-            "matchLevel": "none",
-            "matchedWords": [],
-            "value": "Show HN: Python, NumPy, C++/WASM, SIMD, GPU in one editable browser benchmark"
+            "fullyHighlighted": false,
+            "matchLevel": "partial",
+            "matchedWords": [
+              "javascript"
+            ],
+            "value": "Show HN: SQLite's canonical <em>JavaScript</em>/WASM now builds without Emscripten"
           },
           "url": {
             "matchLevel": "none",
             "matchedWords": [],
-            "value": "https://codeballads.studio/mandelbench/"
+            "value": "https://sqlite.org/forum/forumpost/3609795cdc8d"
           }
         },
         "_tags": [
           "story",
-          "author_pstomi",
-          "story_50907484",
+          "author_sgbeal",
+          "story_50947108",
           "show_hn"
         ],
-        "author": "pstomi",
+        "author": "sgbeal",
         "children": [
-          50917042
+          50947414
         ],
-        "created_at": "2026-12-15T17:05:56Z",
-        "created_at_i": 1797354356,
+        "created_at": "2026-12-18T04:48:50Z",
+        "created_at_i": 1797569330,
         "num_comments": 0,
-        "objectID": "50907484",
+        "objectID": "50947108",
         "points": 4,
-        "story_id": 50907484,
-        "story_text": "Hi HN, I&#x27;m Pascal, the author.<p>Mandelbench computes one Mandelbrot picture seven ways, all from Python in your browser: plain Python, NumPy, JavaScript, C++ compiled to WebAssembly (on one core, on all cores, and tuned with SIMD), and a GPU shader.<p>It runs on Pyodide and Dear ImGui Bundle, a library I wrote and maintain. An AI wrote most of the code, under my direction.<p>If you feel like it, open the &quot;Your turn&quot; tab and try to make it faster with your own code. The page checks that every pixel still matches.<p>For those interested, I wrote a short article about what I discovered along the way:<p><a href=\"https:&#x2F;&#x2F;codeballads.studio&#x2F;how-fast-can-python-and-your-computer-be&#x2F;\" rel=\"nofollow\">https:&#x2F;&#x2F;codeballads.studio&#x2F;how-fast-can-python-and-your-comp...</a><p>And if you have a minute or two, I&#x27;d love to see your results, especially from machines I don&#x27;t have (AMD GPUs, Android phones): the Compare tab lets you share your run. Nothing is sent until you click.",
-        "title": "Show HN: Python, NumPy, C++/WASM, SIMD, GPU in one editable browser benchmark",
-        "updated_at": "2026-12-16T16:45:27Z",
-        "url": "https://codeballads.studio/mandelbench/"
+        "story_id": 50947108,
+        "story_text": "As the maintainer of sqlite.org&#x2F;wasm and its related code, it brings me great pleasure to have reached a 4.5-year-old milestone in the project:<p>The project&#x27;s canonical JS&#x2F;WASM build no longer requires Emscripten. It can build with any clang capable of generating WASM (including the WASI-SDK). This removes a third-party tool from our build chain, speeds up the build _drastically_[^build-speed], and cuts the sizes of both the WASM and JS files significantly (wasm -46kb, js -155kb(!) at the point of the feature merge)<p>The one outlier is the fiddle app, which hasn&#x27;t yet been worth the trouble of applying this to it because it makes active use of Emscripten capabilities (whereas the library never has). It will, however, eventually be ported because doing so will cut my average build time from 6s to sub-1s. (That adds up quickly when one compiles this thing 50+ times a day.)<p>Much sweat, blood, and tears have been expended the past 4.5 years bending the JS and build process in uncomfortable, unsightly, and sometimes difficult-to-justify ways to get it to a point where it had only a single connection to Emscripten: the part where it hands us the WASM imports. That long-time brick wall but has finally be eliminated.<p>The tree can still be built with Emscripten, but it requires explicitly running &quot;make toolchain=emcc&quot; from the ext&#x2F;wasm subdirectory. By default it uses whatever clang Emscripten bundles (just without all of the Emscripten tooling). That is considered a stopgap fallback measure and will not be supported long-term because a primary motivation for this change was to _not_ have to adapt on-the-fly to intermittent Emscripten regressions.<p>[^build-speed]: Emscripten necessarily builds JS&#x2F;WASM files in conjoined pairs, so every update to any JS file causes a rebuild of six variants (vanilla, esm, and node, each in 32- and 64-bit varieties). Now we only need to rebuild the JS for 99% of changes (edits to the C files are rare in day-to-day maintenance) and only need to build 2 wasm files for the library: vanilla&#x2F;esm&#x2F;node all share the same WASM file and build in both 32-&#x2F;64-bit forms (we neither test nor support the node build but the downstream npm folks take that part on).",
+        "title": "Show HN: SQLite's canonical JavaScript/WASM now builds without Emscripten",
+        "updated_at": "2026-12-18T07:18:32Z",
+        "url": "https://sqlite.org/forum/forumpost/3609795cdc8d"
       },
       "source": "hackernews",
-      "summary": "Hi HN, I&#x27;m Pascal, the author.<p>Mandelbench computes one Mandelbrot picture seven ways, all from Python in your browser: plain Python, NumPy, JavaScript, C++ compiled to WebAssembly (on one core, on all cores, and tuned with SIMD), and a GPU shader.<p>It runs on Pyodide and Dear ImGui Bundle, a library I wrote and maintain. An AI wrote most of the code, under my direction.<p>If you feel like it, open the &quot;Your turn&quot; tab and try to make it faster with your own code. The page checks that every pixel still matches.<p>For those interested, I wrote a short article about what I discovered along the way:<p><a href=\"https:&#x2F;&#x2F;codeballads.studio&#x2F;how-fast-can-python-and-your-computer-be&#x2F;\" rel=\"nofollow\">https:&#x2F;&#x2F;codeballads.studio&#x2F;how-fast-can-python-and-your-comp...</a><p>And if you have a minute or two, I&#x27;d love to see your results, especially from machines I don&#x27;t have (AMD GPUs, Android phones): the Compare tab lets you share your run. Nothing is sent until you click.",
-      "title": "Show HN: Python, NumPy, C++/WASM, SIMD, GPU in one editable browser benchmark",
-      "url": "https://codeballads.studio/mandelbench/"
+      "summary": "As the maintainer of sqlite.org&#x2F;wasm and its related code, it brings me great pleasure to have reached a 4.5-year-old milestone in the project:<p>The project&#x27;s canonical JS&#x2F;WASM build no longer requires Emscripten. It can build with any clang capable of generating WASM (including the WASI-SDK). This removes a third-party tool from our build chain, speeds up the build _drastically_[^build-speed], and cuts the sizes of both the WASM and JS files significantly (wasm -46kb, js -155kb(!) at the point of the feature merge)<p>The one outlier is the fiddle app, which hasn&#x27;t yet been worth the trouble of applying this to it because it makes active use of Emscripten capabilities (whereas the library never has). It will, however, eventually be ported because doing so will cut my average build time from 6s to sub-1s. (That adds up quickly when one compiles this thing 50+ times a day.)<p>Much sweat, blood, and tears have been expended the past 4.5 years bending the JS and build process in uncomfortable, unsightly, and sometimes difficult-to-justify ways to get it to a point where it had only a single connection to Emscripten: the part where it hands us the WASM imports. That long-time brick wall but has finally be eliminated.<p>The tree can still be built with Emscripten, but it requires explicitly running &quot;make toolchain=emcc&quot; from the ext&#x2F;wasm subdirectory. By default it uses whatever clang Emscripten bundles (just without all of the Emscripten tooling). That is considered a stopgap fallback measure and will not be supported long-term because a primary motivation for this change was to _not_ have to adapt on-the-fly to intermittent Emscripten regressions.<p>[^build-speed]: Emscripten necessarily builds JS&#x2F;WASM files in conjoined pairs, so every update to any JS file causes a rebuild of six variants (vanilla, esm, and node, each in 32- and 64-bit varieties). Now we only need to rebuild the JS for 99% of changes (edits to the C files are rare in day-to-day maintenance) and only need to build 2 wasm files for the library: vanilla&#x2F;esm&#x2F;node all share the same WASM file and build in both 32-&#x2F;64-bit forms (we neither test nor support the node build but the downstream npm folks take that part on).",
+      "title": "Show HN: SQLite's canonical JavaScript/WASM now builds without Emscripten",
+      "url": "https://sqlite.org/forum/forumpost/3609795cdc8d"
     },
     {
       "analysis": {
-        "error": "Model returned invalid JSON: Unterminated string starting at: line 225 column 7 (char 6702)",
+        "error": "Model returned invalid JSON: Unterminated string starting at: line 209 column 18 (char 6944)",
         "status": "error"
       },
       "id": "hackernews:50937787",
@@ -214,7 +216,7 @@
     },
     {
       "analysis": {
-        "error": "Model returned invalid JSON: Unterminated string starting at: line 225 column 7 (char 6702)",
+        "error": "Model returned invalid JSON: Unterminated string starting at: line 209 column 18 (char 6944)",
         "status": "error"
       },
       "id": "hackernews:50906378",
@@ -281,7 +283,7 @@
     },
     {
       "analysis": {
-        "error": "Model returned invalid JSON: Unterminated string starting at: line 225 column 7 (char 6702)",
+        "error": "Model returned invalid JSON: Unterminated string starting at: line 209 column 18 (char 6944)",
         "status": "error"
       },
       "id": "hackernews:50943180",
@@ -346,7 +348,7 @@
     },
     {
       "analysis": {
-        "error": "Model returned invalid JSON: Unterminated string starting at: line 225 column 7 (char 6702)",
+        "error": "Model returned invalid JSON: Unterminated string starting at: line 209 column 18 (char 6944)",
         "status": "error"
       },
       "id": "hackernews:50656925",
@@ -417,7 +419,362 @@
     },
     {
       "analysis": {
-        "error": "Model returned invalid JSON: Unterminated string starting at: line 225 column 7 (char 6702)",
+        "error": "Model returned invalid JSON: Unterminated string starting at: line 209 column 18 (char 6944)",
+        "status": "error"
+      },
+      "id": "hackernews:50907484",
+      "metadata": {
+        "author": "pstomi",
+        "comments": 0,
+        "hn_url": "https://news.ycombinator.com/item?id=50907484",
+        "points": 4,
+        "topics": [
+          "javascript_libraries"
+        ]
+      },
+      "published_at": "2026-12-15T17:05:56Z",
+      "raw": {
+        "_highlightResult": {
+          "author": {
+            "matchLevel": "none",
+            "matchedWords": [],
+            "value": "pstomi"
+          },
+          "story_text": {
+            "fullyHighlighted": false,
+            "matchLevel": "full",
+            "matchedWords": [
+              "javascript",
+              "library"
+            ],
+            "value": "Hi HN, I'm Pascal, the author.<p>Mandelbench computes one Mandelbrot picture seven ways, all from Python in your browser: plain Python, NumPy, <em>JavaScript</em>, C++ compiled to WebAssembly (on one core, on all cores, and tuned with SIMD), and a GPU shader.<p>It runs on Pyodide and Dear ImGui Bundle, a <em>library</em> I wrote and maintain. An AI wrote most of the code, under my direction.<p>If you feel like it, open the &quot;Your turn&quot; tab and try to make it faster with your own code. The page checks that every pixel still matches.<p>For those interested, I wrote a short article about what I discovered along the way:<p><a href=\"https://codeballads.studio/how-fast-can-python-and-your-computer-be/\" rel=\"nofollow\">https://codeballads.studio/how-fast-can-python-and-your-comp...</a><p>And if you have a minute or two, I'd love to see your results, especially from machines I don't have (AMD GPUs, Android phones): the Compare tab lets you share your run. Nothing is sent until you click."
+          },
+          "title": {
+            "matchLevel": "none",
+            "matchedWords": [],
+            "value": "Show HN: Python, NumPy, C++/WASM, SIMD, GPU in one editable browser benchmark"
+          },
+          "url": {
+            "matchLevel": "none",
+            "matchedWords": [],
+            "value": "https://codeballads.studio/mandelbench/"
+          }
+        },
+        "_tags": [
+          "story",
+          "author_pstomi",
+          "story_50907484",
+          "show_hn"
+        ],
+        "author": "pstomi",
+        "children": [
+          50917042
+        ],
+        "created_at": "2026-12-15T17:05:56Z",
+        "created_at_i": 1797354356,
+        "num_comments": 0,
+        "objectID": "50907484",
+        "points": 4,
+        "story_id": 50907484,
+        "story_text": "Hi HN, I&#x27;m Pascal, the author.<p>Mandelbench computes one Mandelbrot picture seven ways, all from Python in your browser: plain Python, NumPy, JavaScript, C++ compiled to WebAssembly (on one core, on all cores, and tuned with SIMD), and a GPU shader.<p>It runs on Pyodide and Dear ImGui Bundle, a library I wrote and maintain. An AI wrote most of the code, under my direction.<p>If you feel like it, open the &quot;Your turn&quot; tab and try to make it faster with your own code. The page checks that every pixel still matches.<p>For those interested, I wrote a short article about what I discovered along the way:<p><a href=\"https:&#x2F;&#x2F;codeballads.studio&#x2F;how-fast-can-python-and-your-computer-be&#x2F;\" rel=\"nofollow\">https:&#x2F;&#x2F;codeballads.studio&#x2F;how-fast-can-python-and-your-comp...</a><p>And if you have a minute or two, I&#x27;d love to see your results, especially from machines I don&#x27;t have (AMD GPUs, Android phones): the Compare tab lets you share your run. Nothing is sent until you click.",
+        "title": "Show HN: Python, NumPy, C++/WASM, SIMD, GPU in one editable browser benchmark",
+        "updated_at": "2026-12-16T16:45:27Z",
+        "url": "https://codeballads.studio/mandelbench/"
+      },
+      "source": "hackernews",
+      "summary": "Hi HN, I&#x27;m Pascal, the author.<p>Mandelbench computes one Mandelbrot picture seven ways, all from Python in your browser: plain Python, NumPy, JavaScript, C++ compiled to WebAssembly (on one core, on all cores, and tuned with SIMD), and a GPU shader.<p>It runs on Pyodide and Dear ImGui Bundle, a library I wrote and maintain. An AI wrote most of the code, under my direction.<p>If you feel like it, open the &quot;Your turn&quot; tab and try to make it faster with your own code. The page checks that every pixel still matches.<p>For those interested, I wrote a short article about what I discovered along the way:<p><a href=\"https:&#x2F;&#x2F;codeballads.studio&#x2F;how-fast-can-python-and-your-computer-be&#x2F;\" rel=\"nofollow\">https:&#x2F;&#x2F;codeballads.studio&#x2F;how-fast-can-python-and-your-comp...</a><p>And if you have a minute or two, I&#x27;d love to see your results, especially from machines I don&#x27;t have (AMD GPUs, Android phones): the Compare tab lets you share your run. Nothing is sent until you click.",
+      "title": "Show HN: Python, NumPy, C++/WASM, SIMD, GPU in one editable browser benchmark",
+      "url": "https://codeballads.studio/mandelbench/"
+    },
+    {
+      "analysis": {
+        "error": "Model returned invalid JSON: Unterminated string starting at: line 209 column 18 (char 6944)",
+        "status": "error"
+      },
+      "id": "hackernews:50936750",
+      "metadata": {
+        "author": "tylershuster",
+        "comments": 0,
+        "hn_url": "https://news.ycombinator.com/item?id=50936750",
+        "points": 3,
+        "topics": [
+          "css_tools"
+        ]
+      },
+      "published_at": "2026-12-17T15:00:54Z",
+      "raw": {
+        "_highlightResult": {
+          "author": {
+            "matchLevel": "none",
+            "matchedWords": [],
+            "value": "tylershuster"
+          },
+          "story_text": {
+            "fullyHighlighted": false,
+            "matchLevel": "full",
+            "matchedWords": [
+              "css",
+              "tool"
+            ],
+            "value": "Hi HN,<p>For those unfamiliar, GTFS, and GTFS-RT, the realtime equivalent, are the file formats that transit agencies use to distribute their routes, stops, departures, and other information to Google/Apple Maps. Pretty much every transit agency already produces them from their planning software. The GTFS format is basically just a ZIP of <em>CSV</em> files and GTFS-RT a protocol buffer for realtime transit data (eg. bus positions), so they resist any kind of programmatic access without a layer of interpretation.<p>Eight years ago SFMTA* (Muni) asked us to make a web page to get realtime transit displays running in the new Salesforce Transit Center, because their existing vendor was taking too long. We are a web shop that works on very large sets of content (SFMTA's website has more than 30,000 pages), and we are pretty allergic to over-built application solutions where a simple webpage will do. We saw an opportunity to solve our client's problem and create a general-purpose solution with the <em>tool</em> we already love using to manage large sets of content.<p>We built a custom module that imports GTFS feeds into Drupal, which allows them to be fielded with annotations, such as &quot;This stop is closed from X to Y&quot; or to have different &quot;skins&quot; applied to stops at different locations. Over time, this one module grew into several as SFMTA wanted to add realtime data to their website's stop pages, and custom maps. We then developed Caltrain and SMCTD's websites using the same tools (all open-sourced as Drupal modules).<p>GTFS.media now gives transit agencies the tools to leverage their existing GTFS data to solve problems that have been handled manually for years: Instead of hand-entering times into schedule tables, they can automatically generate them. Instead of manually drawing print maps in Illustrator, they can use their own branded map styles to create them from data. Instead of hiring another vendor to manage software running on their shelter displays, they can just point the display's browser at their own webpage. The list goes on, and these are built from actual use cases, not imagined ones.<p>The whole suite is free and open-source, and if an agency is already running Drupal (many are), it integrates into their existing site. It can also be run on its own and exposes data via a permissioned API to select consumers (or the whole world). It's solved a lot of problems for us and our clients, and we hope that it can be used for a lot more use cases we've never considered before. We strongly believe in the open-source ideology and community, and if you're working for a transit agency and have ideas, we would love to hear from you.<p>Oh, and the transit center displays are still running the suite, eight years later.<p>Check it out at <a href=\"https://gtfs.media\" rel=\"nofollow\">https://gtfs.media</a><p>* Mention of SFMTA, Caltrain, or SMCTD  does not imply endorsement"
+          },
+          "title": {
+            "matchLevel": "none",
+            "matchedWords": [],
+            "value": "Show HN: GTFS.media – Open-source live displays, maps, and schedules, from GTFS"
+          },
+          "url": {
+            "matchLevel": "none",
+            "matchedWords": [],
+            "value": "https://gtfs.media/"
+          }
+        },
+        "_tags": [
+          "story",
+          "author_tylershuster",
+          "story_50936750",
+          "show_hn"
+        ],
+        "author": "tylershuster",
+        "children": [
+          50938627
+        ],
+        "created_at": "2026-12-17T15:00:54Z",
+        "created_at_i": 1797519654,
+        "num_comments": 0,
+        "objectID": "50936750",
+        "points": 3,
+        "story_id": 50936750,
+        "story_text": "Hi HN,<p>For those unfamiliar, GTFS, and GTFS-RT, the realtime equivalent, are the file formats that transit agencies use to distribute their routes, stops, departures, and other information to Google&#x2F;Apple Maps. Pretty much every transit agency already produces them from their planning software. The GTFS format is basically just a ZIP of CSV files and GTFS-RT a protocol buffer for realtime transit data (eg. bus positions), so they resist any kind of programmatic access without a layer of interpretation.<p>Eight years ago SFMTA* (Muni) asked us to make a web page to get realtime transit displays running in the new Salesforce Transit Center, because their existing vendor was taking too long. We are a web shop that works on very large sets of content (SFMTA&#x27;s website has more than 30,000 pages), and we are pretty allergic to over-built application solutions where a simple webpage will do. We saw an opportunity to solve our client&#x27;s problem and create a general-purpose solution with the tool we already love using to manage large sets of content.<p>We built a custom module that imports GTFS feeds into Drupal, which allows them to be fielded with annotations, such as &quot;This stop is closed from X to Y&quot; or to have different &quot;skins&quot; applied to stops at different locations. Over time, this one module grew into several as SFMTA wanted to add realtime data to their website&#x27;s stop pages, and custom maps. We then developed Caltrain and SMCTD&#x27;s websites using the same tools (all open-sourced as Drupal modules).<p>GTFS.media now gives transit agencies the tools to leverage their existing GTFS data to solve problems that have been handled manually for years: Instead of hand-entering times into schedule tables, they can automatically generate them. Instead of manually drawing print maps in Illustrator, they can use their own branded map styles to create them from data. Instead of hiring another vendor to manage software running on their shelter displays, they can just point the display&#x27;s browser at their own webpage. The list goes on, and these are built from actual use cases, not imagined ones.<p>The whole suite is free and open-source, and if an agency is already running Drupal (many are), it integrates into their existing site. It can also be run on its own and exposes data via a permissioned API to select consumers (or the whole world). It&#x27;s solved a lot of problems for us and our clients, and we hope that it can be used for a lot more use cases we&#x27;ve never considered before. We strongly believe in the open-source ideology and community, and if you&#x27;re working for a transit agency and have ideas, we would love to hear from you.<p>Oh, and the transit center displays are still running the suite, eight years later.<p>Check it out at <a href=\"https:&#x2F;&#x2F;gtfs.media\" rel=\"nofollow\">https:&#x2F;&#x2F;gtfs.media</a><p>* Mention of SFMTA, Caltrain, or SMCTD  does not imply endorsement",
+        "title": "Show HN: GTFS.media – Open-source live displays, maps, and schedules, from GTFS",
+        "updated_at": "2026-12-17T20:23:31Z",
+        "url": "https://gtfs.media/"
+      },
+      "source": "hackernews",
+      "summary": "Hi HN,<p>For those unfamiliar, GTFS, and GTFS-RT, the realtime equivalent, are the file formats that transit agencies use to distribute their routes, stops, departures, and other information to Google&#x2F;Apple Maps. Pretty much every transit agency already produces them from their planning software. The GTFS format is basically just a ZIP of CSV files and GTFS-RT a protocol buffer for realtime transit data (eg. bus positions), so they resist any kind of programmatic access without a layer of interpretation.<p>Eight years ago SFMTA* (Muni) asked us to make a web page to get realtime transit displays running in the new Salesforce Transit Center, because their existing vendor was taking too long. We are a web shop that works on very large sets of content (SFMTA&#x27;s website has more than 30,000 pages), and we are pretty allergic to over-built application solutions where a simple webpage will do. We saw an opportunity to solve our client&#x27;s problem and create a general-purpose solution with the tool we already love using to manage large sets of content.<p>We built a custom module that imports GTFS feeds into Drupal, which allows them to be fielded with annotations, such as &quot;This stop is closed from X to Y&quot; or to have different &quot;skins&quot; applied to stops at different locations. Over time, this one module grew into several as SFMTA wanted to add realtime data to their website&#x27;s stop pages, and custom maps. We then developed Caltrain and SMCTD&#x27;s websites using the same tools (all open-sourced as Drupal modules).<p>GTFS.media now gives transit agencies the tools to leverage their existing GTFS data to solve problems that have been handled manually for years: Instead of hand-entering times into schedule tables, they can automatically generate them. Instead of manually drawing print maps in Illustrator, they can use their own branded map styles to create them from data. Instead of hiring another vendor to manage software running on their shelter displays, they can just point the display&#x27;s browser at their own webpage. The list goes on, and these are built from actual use cases, not imagined ones.<p>The whole suite is free and open-source, and if an agency is already running Drupal (many are), it integrates into their existing site. It can also be run on its own and exposes data via a permissioned API to select consumers (or the whole world). It&#x27;s solved a lot of problems for us and our clients, and we hope that it can be used for a lot more use cases we&#x27;ve never considered before. We strongly believe in the open-source ideology and community, and if you&#x27;re working for a transit agency and have ideas, we would love to hear from you.<p>Oh, and the transit center displays are still running the suite, eight years later.<p>Check it out at <a href=\"https:&#x2F;&#x2F;gtfs.media\" rel=\"nofollow\">https:&#x2F;&#x2F;gtfs.media</a><p>* Mention of SFMTA, Caltrain, or SMCTD  does not imply endorsement",
+      "title": "Show HN: GTFS.media – Open-source live displays, maps, and schedules, from GTFS",
+      "url": "https://gtfs.media/"
+    },
+    {
+      "analysis": {
+        "error": "Model returned invalid JSON: Unterminated string starting at: line 209 column 18 (char 6944)",
+        "status": "error"
+      },
+      "id": "hackernews:50867547",
+      "metadata": {
+        "author": "Otman77",
+        "comments": 0,
+        "hn_url": "https://news.ycombinator.com/item?id=50867547",
+        "points": 2,
+        "topics": [
+          "css_frameworks"
+        ]
+      },
+      "published_at": "2026-12-12T17:39:26Z",
+      "raw": {
+        "_highlightResult": {
+          "author": {
+            "matchLevel": "none",
+            "matchedWords": [],
+            "value": "Otman77"
+          },
+          "story_text": {
+            "fullyHighlighted": false,
+            "matchLevel": "full",
+            "matchedWords": [
+              "css",
+              "framework"
+            ],
+            "value": "Hello, I'm Otman.<p>I've made a website about Magic: The Gathering and I wanted to share it to get feedback and such.<p>I've done it because I enjoy MTG and I do programming as a hobbyist. I tried to do a scraper that I published on NPM like two or three years ago (mtg-scraper2), and after abandoning it at some point, I thought of making a website directly.<p>My goal is to have a simple and direct website about the metagame of MTG, and adding more features over time. Also I wanted it to be fast.<p>My tech stack is: Node.js (26+), Zod, Fastify, EtaJS, SQLite (node:sqlite) and as few deps as possible outside of that (mostly fastify plugins).<p>I also use BunnyNet for CDN/DNS and main storage, Ionos for VPS because it is cheap (Tho I hesitate for moving on Hetzner or OVH) with Debian on it, Porkbun for the domain. I also have Google Cloud for &quot;Archive Cloud storage&quot; and I plan to use more stuff there (I want to learn to use data stuff more, and Vertex too).<p>The views are pure HTML/<em>CSS</em> because I don't need a JS <em>framework</em> nor <em>CSS</em> <em>framework</em>, I wrote most of the HTML but I let Gemini deal with the <em>CSS</em> mostly. (It is hard for me to &quot;see things&quot; and I tend to do the bare minimum)<p>For the website in itself I have tried to make the archetypes as correct as possible but I'm not into certain formats so it will be enhanced over time, there are probably a few bugs here and there but I'm happy with the overall result.<p>At the moment the data comes from Magic Online mostly, but I want to expand to IRL events.<p>I made a prototype the past summer about the website and decided to give it a real go late September and first published late October. Gemini helped a lot on which indexes in the DB and explaining concepts to me I was not even aware of (for the FTS-ish thing for the card search, as an example).<p>It is a lot of fun to experiment and do that thing really and I plan to make more stuff.<p>Happy to get feedback about the project if you're interested."
+          },
+          "title": {
+            "matchLevel": "none",
+            "matchedWords": [],
+            "value": "Show HN: Surveil.watch – Magic: The Gathering Meta Viewer (Node.js, SQLite)"
+          },
+          "url": {
+            "matchLevel": "none",
+            "matchedWords": [],
+            "value": "https://surveil.watch/"
+          }
+        },
+        "_tags": [
+          "story",
+          "author_Otman77",
+          "story_50867547",
+          "show_hn"
+        ],
+        "author": "Otman77",
+        "created_at": "2026-12-12T17:39:26Z",
+        "created_at_i": 1797097166,
+        "num_comments": 0,
+        "objectID": "50867547",
+        "points": 2,
+        "story_id": 50867547,
+        "story_text": "Hello, I&#x27;m Otman.<p>I&#x27;ve made a website about Magic: The Gathering and I wanted to share it to get feedback and such.<p>I&#x27;ve done it because I enjoy MTG and I do programming as a hobbyist. I tried to do a scraper that I published on NPM like two or three years ago (mtg-scraper2), and after abandoning it at some point, I thought of making a website directly.<p>My goal is to have a simple and direct website about the metagame of MTG, and adding more features over time. Also I wanted it to be fast.<p>My tech stack is: Node.js (26+), Zod, Fastify, EtaJS, SQLite (node:sqlite) and as few deps as possible outside of that (mostly fastify plugins).<p>I also use BunnyNet for CDN&#x2F;DNS and main storage, Ionos for VPS because it is cheap (Tho I hesitate for moving on Hetzner or OVH) with Debian on it, Porkbun for the domain. I also have Google Cloud for &quot;Archive Cloud storage&quot; and I plan to use more stuff there (I want to learn to use data stuff more, and Vertex too).<p>The views are pure HTML&#x2F;CSS because I don&#x27;t need a JS framework nor CSS framework, I wrote most of the HTML but I let Gemini deal with the CSS mostly. (It is hard for me to &quot;see things&quot; and I tend to do the bare minimum)<p>For the website in itself I have tried to make the archetypes as correct as possible but I&#x27;m not into certain formats so it will be enhanced over time, there are probably a few bugs here and there but I&#x27;m happy with the overall result.<p>At the moment the data comes from Magic Online mostly, but I want to expand to IRL events.<p>I made a prototype the past summer about the website and decided to give it a real go late September and first published late October. Gemini helped a lot on which indexes in the DB and explaining concepts to me I was not even aware of (for the FTS-ish thing for the card search, as an example).<p>It is a lot of fun to experiment and do that thing really and I plan to make more stuff.<p>Happy to get feedback about the project if you&#x27;re interested.",
+        "title": "Show HN: Surveil.watch – Magic: The Gathering Meta Viewer (Node.js, SQLite)",
+        "updated_at": "2026-12-12T21:50:30Z",
+        "url": "https://surveil.watch/"
+      },
+      "source": "hackernews",
+      "summary": "Hello, I&#x27;m Otman.<p>I&#x27;ve made a website about Magic: The Gathering and I wanted to share it to get feedback and such.<p>I&#x27;ve done it because I enjoy MTG and I do programming as a hobbyist. I tried to do a scraper that I published on NPM like two or three years ago (mtg-scraper2), and after abandoning it at some point, I thought of making a website directly.<p>My goal is to have a simple and direct website about the metagame of MTG, and adding more features over time. Also I wanted it to be fast.<p>My tech stack is: Node.js (26+), Zod, Fastify, EtaJS, SQLite (node:sqlite) and as few deps as possible outside of that (mostly fastify plugins).<p>I also use BunnyNet for CDN&#x2F;DNS and main storage, Ionos for VPS because it is cheap (Tho I hesitate for moving on Hetzner or OVH) with Debian on it, Porkbun for the domain. I also have Google Cloud for &quot;Archive Cloud storage&quot; and I plan to use more stuff there (I want to learn to use data stuff more, and Vertex too).<p>The views are pure HTML&#x2F;CSS because I don&#x27;t need a JS framework nor CSS framework, I wrote most of the HTML but I let Gemini deal with the CSS mostly. (It is hard for me to &quot;see things&quot; and I tend to do the bare minimum)<p>For the website in itself I have tried to make the archetypes as correct as possible but I&#x27;m not into certain formats so it will be enhanced over time, there are probably a few bugs here and there but I&#x27;m happy with the overall result.<p>At the moment the data comes from Magic Online mostly, but I want to expand to IRL events.<p>I made a prototype the past summer about the website and decided to give it a real go late September and first published late October. Gemini helped a lot on which indexes in the DB and explaining concepts to me I was not even aware of (for the FTS-ish thing for the card search, as an example).<p>It is a lot of fun to experiment and do that thing really and I plan to make more stuff.<p>Happy to get feedback about the project if you&#x27;re interested.",
+      "title": "Show HN: Surveil.watch – Magic: The Gathering Meta Viewer (Node.js, SQLite)",
+      "url": "https://surveil.watch/"
+    },
+    {
+      "analysis": {
+        "error": "Model returned invalid JSON: Unterminated string starting at: line 209 column 18 (char 6944)",
+        "status": "error"
+      },
+      "id": "hackernews:50941287",
+      "metadata": {
+        "author": "sidharthkmenon",
+        "comments": 19,
+        "hn_url": "https://news.ycombinator.com/item?id=50941287",
+        "points": 49,
+        "topics": [
+          "web_technologies"
+        ]
+      },
+      "published_at": "2026-12-17T19:35:30Z",
+      "raw": {
+        "_highlightResult": {
+          "author": {
+            "matchLevel": "none",
+            "matchedWords": [],
+            "value": "sidharthkmenon"
+          },
+          "story_text": {
+            "fullyHighlighted": false,
+            "matchLevel": "full",
+            "matchedWords": [
+              "frontend"
+            ],
+            "value": "Hello, we're the co-founders of Whiteboard, a tool which turns pull requests into visually rich, interactive RFCs. It's similar to internal code review tools at Anthropic [1].<p>Each Whiteboard starts with videos and diagrams focusing on software architecture. You can click each diagram to zoom down to the actual line-by-line diff, like you might do on a map. Since it's quite a visual tool, our website has a bunch of examples you can peruse: <a href=\"https://whiteboard.build\" rel=\"nofollow\">https://whiteboard.build</a>.<p>We built Whiteboard for ourselves. Despite using AI coding and code review tools, like CodeRabbit or Greptile, we still found it difficult to pass Mitchell Hashimoto's &quot;whiteboard test&quot;: could you sit down, whiteboard out your system, and defend its design decisions [2]?<p>To solve this problem, we previously built an open-source desktop app [3] to help developers understand their AI-generated code. We discovered that a lot of folks were using it to understand their coworker's changes instead, including changes from less technical teammates like FDEs and PMs. So we rebuilt Whiteboard as a multiplayer tool in the cloud.<p>Instead of a vanilla 'git push', your agent uses the whiteboard CLI or MCP to push up agent traces and verification evidence alongside code. Then, you can watch your agent use our APIs to sketch out an interactive walkthrough to describe its work, or you can use our hosted agent to build the walkthrough for you. There are a few rules that govern this process:<p>1. When agents create diagrams and animations in Whiteboard, they must link it to the code underneath<p>2. when making claims about requirements or design decisions, agents need to link sources of evidence, like the specific instructions you gave them in a session<p>Developers at companies like Brilliant and Fieldguide are using Whiteboard where traditional code review processes don't scale (in our experience). Here are some examples:<p>1. <i>connecting user impact to code</i>: you can scrub through a video of a user interacting with your app and follow the corresponding codepaths through your codebase, from <em>frontend</em> to backend [4]<p>2. <i>process contributions from non-technical teammates</i>: as PMs, FDEs, and sales start shipping code, engineers use Whiteboard to understand what changed and why.<p>3. <i>stay on top of changes to your codebase as it evolves quickly</i>: some folks use Whiteboards as living documentation. Others periodically generate a Whiteboard “digest” covering everything that's changed in their codebase since they last looked<p>Try it out! It's a work in progress, so any feedback is appreciated. You can sign in to Whiteboard with Github and it supports all of the usual flows you're used to (commenting, approving, etc.). It supports auth via Github app or via individual token, so you can still use Whiteboard even if your team doesn't yet.<p>To get it working on your own repo, start at our website (<a href=\"https://whiteboard.build\" rel=\"nofollow\">https://whiteboard.build</a>) or quickstart (<a href=\"https://docs.whiteboard.build/quick-start\" rel=\"nofollow\">https://docs.whiteboard.build/quick-start</a>). Looking forward to your comments and thoughts!<p>[1] <a href=\"https://www.anthropic.com/research/redesigning-source-control\" rel=\"nofollow\">https://www.anthropic.com/research/redesigning-source-contro...</a> (specifically 'Antique')<p>[2] <a href=\"https://x.com/mitchellh/status/2100249348345057389?a=nbbrCAgrzYBf-hW0ycU&amp;s=20\" rel=\"nofollow\">https://x.com/mitchellh/status/2100249348345057389?a=nbbrCAg...</a><p>[3] <a href=\"https://news.ycombinator.com/item?id=49833867\">https://news.ycombinator.com/item?id=49833867</a> + <a href=\"https://github.com/devdotfast/whiteboard\" rel=\"nofollow\">https://github.com/devdotfast/whiteboard</a><p>[4] <a href=\"https://whiteboard.build/#features/verification\" rel=\"nofollow\">https://whiteboard.build/#features/verification</a>"
+          },
+          "title": {
+            "matchLevel": "none",
+            "matchedWords": [],
+            "value": "Show HN: Whiteboard (YC W26) – code review for the 10k-line PR"
+          },
+          "url": {
+            "matchLevel": "none",
+            "matchedWords": [],
+            "value": "https://whiteboard.build/"
+          }
+        },
+        "_tags": [
+          "story",
+          "author_sidharthkmenon",
+          "story_50941287",
+          "show_hn"
+        ],
+        "author": "sidharthkmenon",
+        "children": [
+          50946904,
+          50946977,
+          50947465,
+          50944357,
+          50944105,
+          50943656,
+          50944730,
+          50943835,
+          50941962,
+          50947508,
+          50947702,
+          50947912,
+          50946523,
+          50946146,
+          50948416,
+          50945520,
+          50946768,
+          50943403
+        ],
+        "created_at": "2026-12-17T19:35:30Z",
+        "created_at_i": 1797536130,
+        "num_comments": 19,
+        "objectID": "50941287",
+        "points": 49,
+        "story_id": 50941287,
+        "story_text": "Hello, we&#x27;re the co-founders of Whiteboard, a tool which turns pull requests into visually rich, interactive RFCs. It&#x27;s similar to internal code review tools at Anthropic [1].<p>Each Whiteboard starts with videos and diagrams focusing on software architecture. You can click each diagram to zoom down to the actual line-by-line diff, like you might do on a map. Since it&#x27;s quite a visual tool, our website has a bunch of examples you can peruse: <a href=\"https:&#x2F;&#x2F;whiteboard.build\" rel=\"nofollow\">https:&#x2F;&#x2F;whiteboard.build</a>.<p>We built Whiteboard for ourselves. Despite using AI coding and code review tools, like CodeRabbit or Greptile, we still found it difficult to pass Mitchell Hashimoto&#x27;s &quot;whiteboard test&quot;: could you sit down, whiteboard out your system, and defend its design decisions [2]?<p>To solve this problem, we previously built an open-source desktop app [3] to help developers understand their AI-generated code. We discovered that a lot of folks were using it to understand their coworker&#x27;s changes instead, including changes from less technical teammates like FDEs and PMs. So we rebuilt Whiteboard as a multiplayer tool in the cloud.<p>Instead of a vanilla &#x27;git push&#x27;, your agent uses the whiteboard CLI or MCP to push up agent traces and verification evidence alongside code. Then, you can watch your agent use our APIs to sketch out an interactive walkthrough to describe its work, or you can use our hosted agent to build the walkthrough for you. There are a few rules that govern this process:<p>1. When agents create diagrams and animations in Whiteboard, they must link it to the code underneath<p>2. when making claims about requirements or design decisions, agents need to link sources of evidence, like the specific instructions you gave them in a session<p>Developers at companies like Brilliant and Fieldguide are using Whiteboard where traditional code review processes don&#x27;t scale (in our experience). Here are some examples:<p>1. <i>connecting user impact to code</i>: you can scrub through a video of a user interacting with your app and follow the corresponding codepaths through your codebase, from frontend to backend [4]<p>2. <i>process contributions from non-technical teammates</i>: as PMs, FDEs, and sales start shipping code, engineers use Whiteboard to understand what changed and why.<p>3. <i>stay on top of changes to your codebase as it evolves quickly</i>: some folks use Whiteboards as living documentation. Others periodically generate a Whiteboard “digest” covering everything that&#x27;s changed in their codebase since they last looked<p>Try it out! It&#x27;s a work in progress, so any feedback is appreciated. You can sign in to Whiteboard with Github and it supports all of the usual flows you&#x27;re used to (commenting, approving, etc.). It supports auth via Github app or via individual token, so you can still use Whiteboard even if your team doesn&#x27;t yet.<p>To get it working on your own repo, start at our website (<a href=\"https:&#x2F;&#x2F;whiteboard.build\" rel=\"nofollow\">https:&#x2F;&#x2F;whiteboard.build</a>) or quickstart (<a href=\"https:&#x2F;&#x2F;docs.whiteboard.build&#x2F;quick-start\" rel=\"nofollow\">https:&#x2F;&#x2F;docs.whiteboard.build&#x2F;quick-start</a>). Looking forward to your comments and thoughts!<p>[1] <a href=\"https:&#x2F;&#x2F;www.anthropic.com&#x2F;research&#x2F;redesigning-source-control\" rel=\"nofollow\">https:&#x2F;&#x2F;www.anthropic.com&#x2F;research&#x2F;redesigning-source-contro...</a> (specifically &#x27;Antique&#x27;)<p>[2] <a href=\"https:&#x2F;&#x2F;x.com&#x2F;mitchellh&#x2F;status&#x2F;2100249348345057389?a=nbbrCAgrzYBf-hW0ycU&amp;s=20\" rel=\"nofollow\">https:&#x2F;&#x2F;x.com&#x2F;mitchellh&#x2F;status&#x2F;2100249348345057389?a=nbbrCAg...</a><p>[3] <a href=\"https:&#x2F;&#x2F;news.ycombinator.com&#x2F;item?id=49833867\">https:&#x2F;&#x2F;news.ycombinator.com&#x2F;item?id=49833867</a> + <a href=\"https:&#x2F;&#x2F;github.com&#x2F;devdotfast&#x2F;whiteboard\" rel=\"nofollow\">https:&#x2F;&#x2F;github.com&#x2F;devdotfast&#x2F;whiteboard</a><p>[4] <a href=\"https:&#x2F;&#x2F;whiteboard.build&#x2F;#features&#x2F;verification\" rel=\"nofollow\">https:&#x2F;&#x2F;whiteboard.build&#x2F;#features&#x2F;verification</a>",
+        "title": "Show HN: Whiteboard (YC W26) – code review for the 10k-line PR",
+        "updated_at": "2026-12-18T09:14:47Z",
+        "url": "https://whiteboard.build/"
+      },
+      "source": "hackernews",
+      "summary": "Hello, we&#x27;re the co-founders of Whiteboard, a tool which turns pull requests into visually rich, interactive RFCs. It&#x27;s similar to internal code review tools at Anthropic [1].<p>Each Whiteboard starts with videos and diagrams focusing on software architecture. You can click each diagram to zoom down to the actual line-by-line diff, like you might do on a map. Since it&#x27;s quite a visual tool, our website has a bunch of examples you can peruse: <a href=\"https:&#x2F;&#x2F;whiteboard.build\" rel=\"nofollow\">https:&#x2F;&#x2F;whiteboard.build</a>.<p>We built Whiteboard for ourselves. Despite using AI coding and code review tools, like CodeRabbit or Greptile, we still found it difficult to pass Mitchell Hashimoto&#x27;s &quot;whiteboard test&quot;: could you sit down, whiteboard out your system, and defend its design decisions [2]?<p>To solve this problem, we previously built an open-source desktop app [3] to help developers understand their AI-generated code. We discovered that a lot of folks were using it to understand their coworker&#x27;s changes instead, including changes from less technical teammates like FDEs and PMs. So we rebuilt Whiteboard as a multiplayer tool in the cloud.<p>Instead of a vanilla &#x27;git push&#x27;, your agent uses the whiteboard CLI or MCP to push up agent traces and verification evidence alongside code. Then, you can watch your agent use our APIs to sketch out an interactive walkthrough to describe its work, or you can use our hosted agent to build the walkthrough for you. There are a few rules that govern this process:<p>1. When agents create diagrams and animations in Whiteboard, they must link it to the code underneath<p>2. when making claims about requirements or design decisions, agents need to link sources of evidence, like the specific instructions you gave them in a session<p>Developers at companies like Brilliant and Fieldguide are using Whiteboard where traditional code review processes don&#x27;t scale (in our experience). Here are some examples:<p>1. <i>connecting user impact to code</i>: you can scrub through a video of a user interacting with your app and follow the corresponding codepaths through your codebase, from frontend to backend [4]<p>2. <i>process contributions from non-technical teammates</i>: as PMs, FDEs, and sales start shipping code, engineers use Whiteboard to understand what changed and why.<p>3. <i>stay on top of changes to your codebase as it evolves quickly</i>: some folks use Whiteboards as living documentation. Others periodically generate a Whiteboard “digest” covering everything that&#x27;s changed in their codebase since they last looked<p>Try it out! It&#x27;s a work in progress, so any feedback is appreciated. You can sign in to Whiteboard with Github and it supports all of the usual flows you&#x27;re used to (commenting, approving, etc.). It supports auth via Github app or via individual token, so you can still use Whiteboard even if your team doesn&#x27;t yet.<p>To get it working on your own repo, start at our website (<a href=\"https:&#x2F;&#x2F;whiteboard.build\" rel=\"nofollow\">https:&#x2F;&#x2F;whiteboard.build</a>) or quickstart (<a href=\"https:&#x2F;&#x2F;docs.whiteboard.build&#x2F;quick-start\" rel=\"nofollow\">https:&#x2F;&#x2F;docs.whiteboard.build&#x2F;quick-start</a>). Looking forward to your comments and thoughts!<p>[1] <a href=\"https:&#x2F;&#x2F;www.anthropic.com&#x2F;research&#x2F;redesigning-source-control\" rel=\"nofollow\">https:&#x2F;&#x2F;www.anthropic.com&#x2F;research&#x2F;redesigning-source-contro...</a> (specifically &#x27;Antique&#x27;)<p>[2] <a href=\"https:&#x2F;&#x2F;x.com&#x2F;mitchellh&#x2F;status&#x2F;2100249348345057389?a=nbbrCAgrzYBf-hW0ycU&amp;s=20\" rel=\"nofollow\">https:&#x2F;&#x2F;x.com&#x2F;mitchellh&#x2F;status&#x2F;2100249348345057389?a=nbbrCAg...</a><p>[3] <a href=\"https:&#x2F;&#x2F;news.ycombinator.com&#x2F;item?id=49833867\">https:&#x2F;&#x2F;news.ycombinator.com&#x2F;item?id=49833867</a> + <a href=\"https:&#x2F;&#x2F;github.com&#x2F;devdotfast&#x2F;whiteboard\" rel=\"nofollow\">https:&#x2F;&#x2F;github.com&#x2F;devdotfast&#x2F;whiteboard</a><p>[4] <a href=\"https:&#x2F;&#x2F;whiteboard.build&#x2F;#features&#x2F;verification\" rel=\"nofollow\">https:&#x2F;&#x2F;whiteboard.build&#x2F;#features&#x2F;verification</a>",
+      "title": "Show HN: Whiteboard (YC W26) – code review for the 10k-line PR",
+      "url": "https://whiteboard.build/"
+    },
+    {
+      "analysis": {
+        "error": "Model returned invalid JSON: Unterminated string starting at: line 209 column 18 (char 6944)",
+        "status": "error"
+      },
+      "id": "hackernews:50456803",
+      "metadata": {
+        "author": "osigurdson",
+        "comments": 0,
+        "hn_url": "https://news.ycombinator.com/item?id=50456803",
+        "points": 4,
+        "topics": [
+          "javascript_frameworks"
+        ]
+      },
+      "published_at": "2026-11-11T18:33:24Z",
+      "raw": {
+        "_highlightResult": {
+          "author": {
+            "matchLevel": "none",
+            "matchedWords": [],
+            "value": "osigurdson"
+          },
+          "story_text": {
+            "fullyHighlighted": false,
+            "matchLevel": "full",
+            "matchedWords": [
+              "javascript",
+              "framework"
+            ],
+            "value": "I tend to make a lot of scratch notes as a way to help me think. These usually don't last very long and what does survive usually ends up in a git repo, a wiki or (most often) just gets thrown away.<p>I was using Obsidian for this, but gosh, 4 or 5 Electron processes just for throwaway notes seemed like overkill. Neovim is a better fit but I like it just the way it is for coding and didn't want to install any image plug-ins for that.<p>mib is a bit like a basic Vim editor, with a few Obsidian features cherry-picked and a workflow optimized around scratch notes (with just 9 glorious pages - no files or folders to organize).<p>It's called &quot;mib&quot; because it is, and always will be under 1MiB (currently &lt; 300KiB). Its a fully local, native app that is smaller than some <em>JavaScript</em> <em>frameworks</em>.<p>Disclosure: I still write a lot of code by hand but this project is 100% AI generated (Claude and Codex). I was a tough taskmaster though - we worked through a lot of approaches to arrive at something this small."
+          },
+          "title": {
+            "matchLevel": "none",
+            "matchedWords": [],
+            "value": "Show HN: mib – A 300KiB Vim-Style Markdown Scratchpad for Linux / Wayland"
+          },
+          "url": {
+            "matchLevel": "none",
+            "matchedWords": [],
+            "value": "https://github.com/osigurdson/mib"
+          }
+        },
+        "_tags": [
+          "story",
+          "author_osigurdson",
+          "story_50456803",
+          "show_hn"
+        ],
+        "author": "osigurdson",
+        "created_at": "2026-11-11T18:33:24Z",
+        "created_at_i": 1794422004,
+        "num_comments": 0,
+        "objectID": "50456803",
+        "points": 4,
+        "story_id": 50456803,
+        "story_text": "I tend to make a lot of scratch notes as a way to help me think. These usually don&#x27;t last very long and what does survive usually ends up in a git repo, a wiki or (most often) just gets thrown away.<p>I was using Obsidian for this, but gosh, 4 or 5 Electron processes just for throwaway notes seemed like overkill. Neovim is a better fit but I like it just the way it is for coding and didn&#x27;t want to install any image plug-ins for that.<p>mib is a bit like a basic Vim editor, with a few Obsidian features cherry-picked and a workflow optimized around scratch notes (with just 9 glorious pages - no files or folders to organize).<p>It&#x27;s called &quot;mib&quot; because it is, and always will be under 1MiB (currently &lt; 300KiB). Its a fully local, native app that is smaller than some JavaScript frameworks.<p>Disclosure: I still write a lot of code by hand but this project is 100% AI generated (Claude and Codex). I was a tough taskmaster though - we worked through a lot of approaches to arrive at something this small.",
+        "title": "Show HN: mib – A 300KiB Vim-Style Markdown Scratchpad for Linux / Wayland",
+        "updated_at": "2026-11-27T01:35:13Z",
+        "url": "https://github.com/osigurdson/mib"
+      },
+      "source": "hackernews",
+      "summary": "I tend to make a lot of scratch notes as a way to help me think. These usually don&#x27;t last very long and what does survive usually ends up in a git repo, a wiki or (most often) just gets thrown away.<p>I was using Obsidian for this, but gosh, 4 or 5 Electron processes just for throwaway notes seemed like overkill. Neovim is a better fit but I like it just the way it is for coding and didn&#x27;t want to install any image plug-ins for that.<p>mib is a bit like a basic Vim editor, with a few Obsidian features cherry-picked and a workflow optimized around scratch notes (with just 9 glorious pages - no files or folders to organize).<p>It&#x27;s called &quot;mib&quot; because it is, and always will be under 1MiB (currently &lt; 300KiB). Its a fully local, native app that is smaller than some JavaScript frameworks.<p>Disclosure: I still write a lot of code by hand but this project is 100% AI generated (Claude and Codex). I was a tough taskmaster though - we worked through a lot of approaches to arrive at something this small.",
+      "title": "Show HN: mib – A 300KiB Vim-Style Markdown Scratchpad for Linux / Wayland",
+      "url": "https://github.com/osigurdson/mib"
+    },
+    {
+      "analysis": {
+        "error": "Model returned invalid JSON: Unterminated string starting at: line 209 column 18 (char 6944)",
         "status": "error"
       },
       "id": "hackernews:50678367",
@@ -489,344 +846,7 @@
     },
     {
       "analysis": {
-        "error": "Model returned invalid JSON: Unterminated string starting at: line 225 column 7 (char 6702)",
-        "status": "error"
-      },
-      "id": "hackernews:50936750",
-      "metadata": {
-        "author": "tylershuster",
-        "comments": 0,
-        "hn_url": "https://news.ycombinator.com/item?id=50936750",
-        "points": 3,
-        "topics": [
-          "css_tools"
-        ]
-      },
-      "published_at": "2026-12-17T15:00:54Z",
-      "raw": {
-        "_highlightResult": {
-          "author": {
-            "matchLevel": "none",
-            "matchedWords": [],
-            "value": "tylershuster"
-          },
-          "story_text": {
-            "fullyHighlighted": false,
-            "matchLevel": "full",
-            "matchedWords": [
-              "css",
-              "tool"
-            ],
-            "value": "Hi HN,<p>For those unfamiliar, GTFS, and GTFS-RT, the realtime equivalent, are the file formats that transit agencies use to distribute their routes, stops, departures, and other information to Google/Apple Maps. Pretty much every transit agency already produces them from their planning software. The GTFS format is basically just a ZIP of <em>CSV</em> files and GTFS-RT a protocol buffer for realtime transit data (eg. bus positions), so they resist any kind of programmatic access without a layer of interpretation.<p>Eight years ago SFMTA* (Muni) asked us to make a web page to get realtime transit displays running in the new Salesforce Transit Center, because their existing vendor was taking too long. We are a web shop that works on very large sets of content (SFMTA's website has more than 30,000 pages), and we are pretty allergic to over-built application solutions where a simple webpage will do. We saw an opportunity to solve our client's problem and create a general-purpose solution with the <em>tool</em> we already love using to manage large sets of content.<p>We built a custom module that imports GTFS feeds into Drupal, which allows them to be fielded with annotations, such as &quot;This stop is closed from X to Y&quot; or to have different &quot;skins&quot; applied to stops at different locations. Over time, this one module grew into several as SFMTA wanted to add realtime data to their website's stop pages, and custom maps. We then developed Caltrain and SMCTD's websites using the same tools (all open-sourced as Drupal modules).<p>GTFS.media now gives transit agencies the tools to leverage their existing GTFS data to solve problems that have been handled manually for years: Instead of hand-entering times into schedule tables, they can automatically generate them. Instead of manually drawing print maps in Illustrator, they can use their own branded map styles to create them from data. Instead of hiring another vendor to manage software running on their shelter displays, they can just point the display's browser at their own webpage. The list goes on, and these are built from actual use cases, not imagined ones.<p>The whole suite is free and open-source, and if an agency is already running Drupal (many are), it integrates into their existing site. It can also be run on its own and exposes data via a permissioned API to select consumers (or the whole world). It's solved a lot of problems for us and our clients, and we hope that it can be used for a lot more use cases we've never considered before. We strongly believe in the open-source ideology and community, and if you're working for a transit agency and have ideas, we would love to hear from you.<p>Oh, and the transit center displays are still running the suite, eight years later.<p>Check it out at <a href=\"https://gtfs.media\" rel=\"nofollow\">https://gtfs.media</a><p>* Mention of SFMTA, Caltrain, or SMCTD  does not imply endorsement"
-          },
-          "title": {
-            "matchLevel": "none",
-            "matchedWords": [],
-            "value": "Show HN: GTFS.media – Open-source live displays, maps, and schedules, from GTFS"
-          },
-          "url": {
-            "matchLevel": "none",
-            "matchedWords": [],
-            "value": "https://gtfs.media/"
-          }
-        },
-        "_tags": [
-          "story",
-          "author_tylershuster",
-          "story_50936750",
-          "show_hn"
-        ],
-        "author": "tylershuster",
-        "children": [
-          50938627
-        ],
-        "created_at": "2026-12-17T15:00:54Z",
-        "created_at_i": 1797519654,
-        "num_comments": 0,
-        "objectID": "50936750",
-        "points": 3,
-        "story_id": 50936750,
-        "story_text": "Hi HN,<p>For those unfamiliar, GTFS, and GTFS-RT, the realtime equivalent, are the file formats that transit agencies use to distribute their routes, stops, departures, and other information to Google&#x2F;Apple Maps. Pretty much every transit agency already produces them from their planning software. The GTFS format is basically just a ZIP of CSV files and GTFS-RT a protocol buffer for realtime transit data (eg. bus positions), so they resist any kind of programmatic access without a layer of interpretation.<p>Eight years ago SFMTA* (Muni) asked us to make a web page to get realtime transit displays running in the new Salesforce Transit Center, because their existing vendor was taking too long. We are a web shop that works on very large sets of content (SFMTA&#x27;s website has more than 30,000 pages), and we are pretty allergic to over-built application solutions where a simple webpage will do. We saw an opportunity to solve our client&#x27;s problem and create a general-purpose solution with the tool we already love using to manage large sets of content.<p>We built a custom module that imports GTFS feeds into Drupal, which allows them to be fielded with annotations, such as &quot;This stop is closed from X to Y&quot; or to have different &quot;skins&quot; applied to stops at different locations. Over time, this one module grew into several as SFMTA wanted to add realtime data to their website&#x27;s stop pages, and custom maps. We then developed Caltrain and SMCTD&#x27;s websites using the same tools (all open-sourced as Drupal modules).<p>GTFS.media now gives transit agencies the tools to leverage their existing GTFS data to solve problems that have been handled manually for years: Instead of hand-entering times into schedule tables, they can automatically generate them. Instead of manually drawing print maps in Illustrator, they can use their own branded map styles to create them from data. Instead of hiring another vendor to manage software running on their shelter displays, they can just point the display&#x27;s browser at their own webpage. The list goes on, and these are built from actual use cases, not imagined ones.<p>The whole suite is free and open-source, and if an agency is already running Drupal (many are), it integrates into their existing site. It can also be run on its own and exposes data via a permissioned API to select consumers (or the whole world). It&#x27;s solved a lot of problems for us and our clients, and we hope that it can be used for a lot more use cases we&#x27;ve never considered before. We strongly believe in the open-source ideology and community, and if you&#x27;re working for a transit agency and have ideas, we would love to hear from you.<p>Oh, and the transit center displays are still running the suite, eight years later.<p>Check it out at <a href=\"https:&#x2F;&#x2F;gtfs.media\" rel=\"nofollow\">https:&#x2F;&#x2F;gtfs.media</a><p>* Mention of SFMTA, Caltrain, or SMCTD  does not imply endorsement",
-        "title": "Show HN: GTFS.media – Open-source live displays, maps, and schedules, from GTFS",
-        "updated_at": "2026-12-17T20:23:31Z",
-        "url": "https://gtfs.media/"
-      },
-      "source": "hackernews",
-      "summary": "Hi HN,<p>For those unfamiliar, GTFS, and GTFS-RT, the realtime equivalent, are the file formats that transit agencies use to distribute their routes, stops, departures, and other information to Google&#x2F;Apple Maps. Pretty much every transit agency already produces them from their planning software. The GTFS format is basically just a ZIP of CSV files and GTFS-RT a protocol buffer for realtime transit data (eg. bus positions), so they resist any kind of programmatic access without a layer of interpretation.<p>Eight years ago SFMTA* (Muni) asked us to make a web page to get realtime transit displays running in the new Salesforce Transit Center, because their existing vendor was taking too long. We are a web shop that works on very large sets of content (SFMTA&#x27;s website has more than 30,000 pages), and we are pretty allergic to over-built application solutions where a simple webpage will do. We saw an opportunity to solve our client&#x27;s problem and create a general-purpose solution with the tool we already love using to manage large sets of content.<p>We built a custom module that imports GTFS feeds into Drupal, which allows them to be fielded with annotations, such as &quot;This stop is closed from X to Y&quot; or to have different &quot;skins&quot; applied to stops at different locations. Over time, this one module grew into several as SFMTA wanted to add realtime data to their website&#x27;s stop pages, and custom maps. We then developed Caltrain and SMCTD&#x27;s websites using the same tools (all open-sourced as Drupal modules).<p>GTFS.media now gives transit agencies the tools to leverage their existing GTFS data to solve problems that have been handled manually for years: Instead of hand-entering times into schedule tables, they can automatically generate them. Instead of manually drawing print maps in Illustrator, they can use their own branded map styles to create them from data. Instead of hiring another vendor to manage software running on their shelter displays, they can just point the display&#x27;s browser at their own webpage. The list goes on, and these are built from actual use cases, not imagined ones.<p>The whole suite is free and open-source, and if an agency is already running Drupal (many are), it integrates into their existing site. It can also be run on its own and exposes data via a permissioned API to select consumers (or the whole world). It&#x27;s solved a lot of problems for us and our clients, and we hope that it can be used for a lot more use cases we&#x27;ve never considered before. We strongly believe in the open-source ideology and community, and if you&#x27;re working for a transit agency and have ideas, we would love to hear from you.<p>Oh, and the transit center displays are still running the suite, eight years later.<p>Check it out at <a href=\"https:&#x2F;&#x2F;gtfs.media\" rel=\"nofollow\">https:&#x2F;&#x2F;gtfs.media</a><p>* Mention of SFMTA, Caltrain, or SMCTD  does not imply endorsement",
-      "title": "Show HN: GTFS.media – Open-source live displays, maps, and schedules, from GTFS",
-      "url": "https://gtfs.media/"
-    },
-    {
-      "analysis": {
-        "error": "Model returned invalid JSON: Unterminated string starting at: line 225 column 7 (char 6702)",
-        "status": "error"
-      },
-      "id": "hackernews:50867547",
-      "metadata": {
-        "author": "Otman77",
-        "comments": 0,
-        "hn_url": "https://news.ycombinator.com/item?id=50867547",
-        "points": 2,
-        "topics": [
-          "css_frameworks"
-        ]
-      },
-      "published_at": "2026-12-12T17:39:26Z",
-      "raw": {
-        "_highlightResult": {
-          "author": {
-            "matchLevel": "none",
-            "matchedWords": [],
-            "value": "Otman77"
-          },
-          "story_text": {
-            "fullyHighlighted": false,
-            "matchLevel": "full",
-            "matchedWords": [
-              "css",
-              "framework"
-            ],
-            "value": "Hello, I'm Otman.<p>I've made a website about Magic: The Gathering and I wanted to share it to get feedback and such.<p>I've done it because I enjoy MTG and I do programming as a hobbyist. I tried to do a scraper that I published on NPM like two or three years ago (mtg-scraper2), and after abandoning it at some point, I thought of making a website directly.<p>My goal is to have a simple and direct website about the metagame of MTG, and adding more features over time. Also I wanted it to be fast.<p>My tech stack is: Node.js (26+), Zod, Fastify, EtaJS, SQLite (node:sqlite) and as few deps as possible outside of that (mostly fastify plugins).<p>I also use BunnyNet for CDN/DNS and main storage, Ionos for VPS because it is cheap (Tho I hesitate for moving on Hetzner or OVH) with Debian on it, Porkbun for the domain. I also have Google Cloud for &quot;Archive Cloud storage&quot; and I plan to use more stuff there (I want to learn to use data stuff more, and Vertex too).<p>The views are pure HTML/<em>CSS</em> because I don't need a JS <em>framework</em> nor <em>CSS</em> <em>framework</em>, I wrote most of the HTML but I let Gemini deal with the <em>CSS</em> mostly. (It is hard for me to &quot;see things&quot; and I tend to do the bare minimum)<p>For the website in itself I have tried to make the archetypes as correct as possible but I'm not into certain formats so it will be enhanced over time, there are probably a few bugs here and there but I'm happy with the overall result.<p>At the moment the data comes from Magic Online mostly, but I want to expand to IRL events.<p>I made a prototype the past summer about the website and decided to give it a real go late September and first published late October. Gemini helped a lot on which indexes in the DB and explaining concepts to me I was not even aware of (for the FTS-ish thing for the card search, as an example).<p>It is a lot of fun to experiment and do that thing really and I plan to make more stuff.<p>Happy to get feedback about the project if you're interested."
-          },
-          "title": {
-            "matchLevel": "none",
-            "matchedWords": [],
-            "value": "Show HN: Surveil.watch – Magic: The Gathering Meta Viewer (Node.js, SQLite)"
-          },
-          "url": {
-            "matchLevel": "none",
-            "matchedWords": [],
-            "value": "https://surveil.watch/"
-          }
-        },
-        "_tags": [
-          "story",
-          "author_Otman77",
-          "story_50867547",
-          "show_hn"
-        ],
-        "author": "Otman77",
-        "created_at": "2026-12-12T17:39:26Z",
-        "created_at_i": 1797097166,
-        "num_comments": 0,
-        "objectID": "50867547",
-        "points": 2,
-        "story_id": 50867547,
-        "story_text": "Hello, I&#x27;m Otman.<p>I&#x27;ve made a website about Magic: The Gathering and I wanted to share it to get feedback and such.<p>I&#x27;ve done it because I enjoy MTG and I do programming as a hobbyist. I tried to do a scraper that I published on NPM like two or three years ago (mtg-scraper2), and after abandoning it at some point, I thought of making a website directly.<p>My goal is to have a simple and direct website about the metagame of MTG, and adding more features over time. Also I wanted it to be fast.<p>My tech stack is: Node.js (26+), Zod, Fastify, EtaJS, SQLite (node:sqlite) and as few deps as possible outside of that (mostly fastify plugins).<p>I also use BunnyNet for CDN&#x2F;DNS and main storage, Ionos for VPS because it is cheap (Tho I hesitate for moving on Hetzner or OVH) with Debian on it, Porkbun for the domain. I also have Google Cloud for &quot;Archive Cloud storage&quot; and I plan to use more stuff there (I want to learn to use data stuff more, and Vertex too).<p>The views are pure HTML&#x2F;CSS because I don&#x27;t need a JS framework nor CSS framework, I wrote most of the HTML but I let Gemini deal with the CSS mostly. (It is hard for me to &quot;see things&quot; and I tend to do the bare minimum)<p>For the website in itself I have tried to make the archetypes as correct as possible but I&#x27;m not into certain formats so it will be enhanced over time, there are probably a few bugs here and there but I&#x27;m happy with the overall result.<p>At the moment the data comes from Magic Online mostly, but I want to expand to IRL events.<p>I made a prototype the past summer about the website and decided to give it a real go late September and first published late October. Gemini helped a lot on which indexes in the DB and explaining concepts to me I was not even aware of (for the FTS-ish thing for the card search, as an example).<p>It is a lot of fun to experiment and do that thing really and I plan to make more stuff.<p>Happy to get feedback about the project if you&#x27;re interested.",
-        "title": "Show HN: Surveil.watch – Magic: The Gathering Meta Viewer (Node.js, SQLite)",
-        "updated_at": "2026-12-12T21:50:30Z",
-        "url": "https://surveil.watch/"
-      },
-      "source": "hackernews",
-      "summary": "Hello, I&#x27;m Otman.<p>I&#x27;ve made a website about Magic: The Gathering and I wanted to share it to get feedback and such.<p>I&#x27;ve done it because I enjoy MTG and I do programming as a hobbyist. I tried to do a scraper that I published on NPM like two or three years ago (mtg-scraper2), and after abandoning it at some point, I thought of making a website directly.<p>My goal is to have a simple and direct website about the metagame of MTG, and adding more features over time. Also I wanted it to be fast.<p>My tech stack is: Node.js (26+), Zod, Fastify, EtaJS, SQLite (node:sqlite) and as few deps as possible outside of that (mostly fastify plugins).<p>I also use BunnyNet for CDN&#x2F;DNS and main storage, Ionos for VPS because it is cheap (Tho I hesitate for moving on Hetzner or OVH) with Debian on it, Porkbun for the domain. I also have Google Cloud for &quot;Archive Cloud storage&quot; and I plan to use more stuff there (I want to learn to use data stuff more, and Vertex too).<p>The views are pure HTML&#x2F;CSS because I don&#x27;t need a JS framework nor CSS framework, I wrote most of the HTML but I let Gemini deal with the CSS mostly. (It is hard for me to &quot;see things&quot; and I tend to do the bare minimum)<p>For the website in itself I have tried to make the archetypes as correct as possible but I&#x27;m not into certain formats so it will be enhanced over time, there are probably a few bugs here and there but I&#x27;m happy with the overall result.<p>At the moment the data comes from Magic Online mostly, but I want to expand to IRL events.<p>I made a prototype the past summer about the website and decided to give it a real go late September and first published late October. Gemini helped a lot on which indexes in the DB and explaining concepts to me I was not even aware of (for the FTS-ish thing for the card search, as an example).<p>It is a lot of fun to experiment and do that thing really and I plan to make more stuff.<p>Happy to get feedback about the project if you&#x27;re interested.",
-      "title": "Show HN: Surveil.watch – Magic: The Gathering Meta Viewer (Node.js, SQLite)",
-      "url": "https://surveil.watch/"
-    },
-    {
-      "analysis": {
-        "error": "Model returned invalid JSON: Unterminated string starting at: line 225 column 7 (char 6702)",
-        "status": "error"
-      },
-      "id": "hackernews:50941287",
-      "metadata": {
-        "author": "sidharthkmenon",
-        "comments": 12,
-        "hn_url": "https://news.ycombinator.com/item?id=50941287",
-        "points": 29,
-        "topics": [
-          "web_technologies"
-        ]
-      },
-      "published_at": "2026-12-17T19:35:30Z",
-      "raw": {
-        "_highlightResult": {
-          "author": {
-            "matchLevel": "none",
-            "matchedWords": [],
-            "value": "sidharthkmenon"
-          },
-          "story_text": {
-            "fullyHighlighted": false,
-            "matchLevel": "full",
-            "matchedWords": [
-              "frontend"
-            ],
-            "value": "Hello, we're the co-founders of Whiteboard, a tool which turns pull requests into visually rich, interactive RFCs. It's similar to internal code review tools at Anthropic [1].<p>Each Whiteboard starts with videos and diagrams focusing on software architecture. You can click each diagram to zoom down to the actual line-by-line diff, like you might do on a map. Since it's quite a visual tool, our website has a bunch of examples you can peruse: <a href=\"https://whiteboard.build\" rel=\"nofollow\">https://whiteboard.build</a>.<p>We built Whiteboard for ourselves. Despite using AI coding and code review tools, like CodeRabbit or Greptile, we still found it difficult to pass Mitchell Hashimoto's &quot;whiteboard test&quot;: could you sit down, whiteboard out your system, and defend its design decisions [2]?<p>To solve this problem, we previously built an open-source desktop app [3] to help developers understand their AI-generated code. We discovered that a lot of folks were using it to understand their coworker's changes instead, including changes from less technical teammates like FDEs and PMs. So we rebuilt Whiteboard as a multiplayer tool in the cloud.<p>Instead of a vanilla 'git push', your agent uses the whiteboard CLI or MCP to push up agent traces and verification evidence alongside code. Then, you can watch your agent use our APIs to sketch out an interactive walkthrough to describe its work, or you can use our hosted agent to build the walkthrough for you. There are a few rules that govern this process:<p>1. When agents create diagrams and animations in Whiteboard, they must link it to the code underneath<p>2. when making claims about requirements or design decisions, agents need to link sources of evidence, like the specific instructions you gave them in a session<p>Developers at companies like Brilliant and Fieldguide are using Whiteboard where traditional code review processes don't scale (in our experience). Here are some examples:<p>1. <i>connecting user impact to code</i>: you can scrub through a video of a user interacting with your app and follow the corresponding codepaths through your codebase, from <em>frontend</em> to backend [4]<p>2. <i>process contributions from non-technical teammates</i>: as PMs, FDEs, and sales start shipping code, engineers use Whiteboard to understand what changed and why.<p>3. <i>stay on top of changes to your codebase as it evolves quickly</i>: some folks use Whiteboards as living documentation. Others periodically generate a Whiteboard “digest” covering everything that's changed in their codebase since they last looked<p>Try it out! It's a work in progress, so any feedback is appreciated. You can sign in to Whiteboard with Github and it supports all of the usual flows you're used to (commenting, approving, etc.). It supports auth via Github app or via individual token, so you can still use Whiteboard even if your team doesn't yet.<p>To get it working on your own repo, start at our website (<a href=\"https://whiteboard.build\" rel=\"nofollow\">https://whiteboard.build</a>) or quickstart (<a href=\"https://docs.whiteboard.build/quick-start\" rel=\"nofollow\">https://docs.whiteboard.build/quick-start</a>). Looking forward to your comments and thoughts!<p>[1] <a href=\"https://www.anthropic.com/research/redesigning-source-control\" rel=\"nofollow\">https://www.anthropic.com/research/redesigning-source-contro...</a> (specifically 'Antique')<p>[2] <a href=\"https://x.com/mitchellh/status/2100249348345057389?a=nbbrCAgrzYBf-hW0ycU&amp;s=20\" rel=\"nofollow\">https://x.com/mitchellh/status/2100249348345057389?a=nbbrCAg...</a><p>[3] <a href=\"https://news.ycombinator.com/item?id=49833867\">https://news.ycombinator.com/item?id=49833867</a> + <a href=\"https://github.com/devdotfast/whiteboard\" rel=\"nofollow\">https://github.com/devdotfast/whiteboard</a><p>[4] <a href=\"https://whiteboard.build/#features/verification\" rel=\"nofollow\">https://whiteboard.build/#features/verification</a>"
-          },
-          "title": {
-            "matchLevel": "none",
-            "matchedWords": [],
-            "value": "Show HN: Whiteboard (YC W26) – code review for the 10k-line PR"
-          },
-          "url": {
-            "matchLevel": "none",
-            "matchedWords": [],
-            "value": "https://whiteboard.build/"
-          }
-        },
-        "_tags": [
-          "story",
-          "author_sidharthkmenon",
-          "story_50941287",
-          "show_hn"
-        ],
-        "author": "sidharthkmenon",
-        "children": [
-          50944357,
-          50944105,
-          50944730,
-          50943656,
-          50943835,
-          50941962,
-          50943403
-        ],
-        "created_at": "2026-12-17T19:35:30Z",
-        "created_at_i": 1797536130,
-        "num_comments": 12,
-        "objectID": "50941287",
-        "points": 29,
-        "story_id": 50941287,
-        "story_text": "Hello, we&#x27;re the co-founders of Whiteboard, a tool which turns pull requests into visually rich, interactive RFCs. It&#x27;s similar to internal code review tools at Anthropic [1].<p>Each Whiteboard starts with videos and diagrams focusing on software architecture. You can click each diagram to zoom down to the actual line-by-line diff, like you might do on a map. Since it&#x27;s quite a visual tool, our website has a bunch of examples you can peruse: <a href=\"https:&#x2F;&#x2F;whiteboard.build\" rel=\"nofollow\">https:&#x2F;&#x2F;whiteboard.build</a>.<p>We built Whiteboard for ourselves. Despite using AI coding and code review tools, like CodeRabbit or Greptile, we still found it difficult to pass Mitchell Hashimoto&#x27;s &quot;whiteboard test&quot;: could you sit down, whiteboard out your system, and defend its design decisions [2]?<p>To solve this problem, we previously built an open-source desktop app [3] to help developers understand their AI-generated code. We discovered that a lot of folks were using it to understand their coworker&#x27;s changes instead, including changes from less technical teammates like FDEs and PMs. So we rebuilt Whiteboard as a multiplayer tool in the cloud.<p>Instead of a vanilla &#x27;git push&#x27;, your agent uses the whiteboard CLI or MCP to push up agent traces and verification evidence alongside code. Then, you can watch your agent use our APIs to sketch out an interactive walkthrough to describe its work, or you can use our hosted agent to build the walkthrough for you. There are a few rules that govern this process:<p>1. When agents create diagrams and animations in Whiteboard, they must link it to the code underneath<p>2. when making claims about requirements or design decisions, agents need to link sources of evidence, like the specific instructions you gave them in a session<p>Developers at companies like Brilliant and Fieldguide are using Whiteboard where traditional code review processes don&#x27;t scale (in our experience). Here are some examples:<p>1. <i>connecting user impact to code</i>: you can scrub through a video of a user interacting with your app and follow the corresponding codepaths through your codebase, from frontend to backend [4]<p>2. <i>process contributions from non-technical teammates</i>: as PMs, FDEs, and sales start shipping code, engineers use Whiteboard to understand what changed and why.<p>3. <i>stay on top of changes to your codebase as it evolves quickly</i>: some folks use Whiteboards as living documentation. Others periodically generate a Whiteboard “digest” covering everything that&#x27;s changed in their codebase since they last looked<p>Try it out! It&#x27;s a work in progress, so any feedback is appreciated. You can sign in to Whiteboard with Github and it supports all of the usual flows you&#x27;re used to (commenting, approving, etc.). It supports auth via Github app or via individual token, so you can still use Whiteboard even if your team doesn&#x27;t yet.<p>To get it working on your own repo, start at our website (<a href=\"https:&#x2F;&#x2F;whiteboard.build\" rel=\"nofollow\">https:&#x2F;&#x2F;whiteboard.build</a>) or quickstart (<a href=\"https:&#x2F;&#x2F;docs.whiteboard.build&#x2F;quick-start\" rel=\"nofollow\">https:&#x2F;&#x2F;docs.whiteboard.build&#x2F;quick-start</a>). Looking forward to your comments and thoughts!<p>[1] <a href=\"https:&#x2F;&#x2F;www.anthropic.com&#x2F;research&#x2F;redesigning-source-control\" rel=\"nofollow\">https:&#x2F;&#x2F;www.anthropic.com&#x2F;research&#x2F;redesigning-source-contro...</a> (specifically &#x27;Antique&#x27;)<p>[2] <a href=\"https:&#x2F;&#x2F;x.com&#x2F;mitchellh&#x2F;status&#x2F;2100249348345057389?a=nbbrCAgrzYBf-hW0ycU&amp;s=20\" rel=\"nofollow\">https:&#x2F;&#x2F;x.com&#x2F;mitchellh&#x2F;status&#x2F;2100249348345057389?a=nbbrCAg...</a><p>[3] <a href=\"https:&#x2F;&#x2F;news.ycombinator.com&#x2F;item?id=49833867\">https:&#x2F;&#x2F;news.ycombinator.com&#x2F;item?id=49833867</a> + <a href=\"https:&#x2F;&#x2F;github.com&#x2F;devdotfast&#x2F;whiteboard\" rel=\"nofollow\">https:&#x2F;&#x2F;github.com&#x2F;devdotfast&#x2F;whiteboard</a><p>[4] <a href=\"https:&#x2F;&#x2F;whiteboard.build&#x2F;#features&#x2F;verification\" rel=\"nofollow\">https:&#x2F;&#x2F;whiteboard.build&#x2F;#features&#x2F;verification</a>",
-        "title": "Show HN: Whiteboard (YC W26) – code review for the 10k-line PR",
-        "updated_at": "2026-12-18T00:02:17Z",
-        "url": "https://whiteboard.build/"
-      },
-      "source": "hackernews",
-      "summary": "Hello, we&#x27;re the co-founders of Whiteboard, a tool which turns pull requests into visually rich, interactive RFCs. It&#x27;s similar to internal code review tools at Anthropic [1].<p>Each Whiteboard starts with videos and diagrams focusing on software architecture. You can click each diagram to zoom down to the actual line-by-line diff, like you might do on a map. Since it&#x27;s quite a visual tool, our website has a bunch of examples you can peruse: <a href=\"https:&#x2F;&#x2F;whiteboard.build\" rel=\"nofollow\">https:&#x2F;&#x2F;whiteboard.build</a>.<p>We built Whiteboard for ourselves. Despite using AI coding and code review tools, like CodeRabbit or Greptile, we still found it difficult to pass Mitchell Hashimoto&#x27;s &quot;whiteboard test&quot;: could you sit down, whiteboard out your system, and defend its design decisions [2]?<p>To solve this problem, we previously built an open-source desktop app [3] to help developers understand their AI-generated code. We discovered that a lot of folks were using it to understand their coworker&#x27;s changes instead, including changes from less technical teammates like FDEs and PMs. So we rebuilt Whiteboard as a multiplayer tool in the cloud.<p>Instead of a vanilla &#x27;git push&#x27;, your agent uses the whiteboard CLI or MCP to push up agent traces and verification evidence alongside code. Then, you can watch your agent use our APIs to sketch out an interactive walkthrough to describe its work, or you can use our hosted agent to build the walkthrough for you. There are a few rules that govern this process:<p>1. When agents create diagrams and animations in Whiteboard, they must link it to the code underneath<p>2. when making claims about requirements or design decisions, agents need to link sources of evidence, like the specific instructions you gave them in a session<p>Developers at companies like Brilliant and Fieldguide are using Whiteboard where traditional code review processes don&#x27;t scale (in our experience). Here are some examples:<p>1. <i>connecting user impact to code</i>: you can scrub through a video of a user interacting with your app and follow the corresponding codepaths through your codebase, from frontend to backend [4]<p>2. <i>process contributions from non-technical teammates</i>: as PMs, FDEs, and sales start shipping code, engineers use Whiteboard to understand what changed and why.<p>3. <i>stay on top of changes to your codebase as it evolves quickly</i>: some folks use Whiteboards as living documentation. Others periodically generate a Whiteboard “digest” covering everything that&#x27;s changed in their codebase since they last looked<p>Try it out! It&#x27;s a work in progress, so any feedback is appreciated. You can sign in to Whiteboard with Github and it supports all of the usual flows you&#x27;re used to (commenting, approving, etc.). It supports auth via Github app or via individual token, so you can still use Whiteboard even if your team doesn&#x27;t yet.<p>To get it working on your own repo, start at our website (<a href=\"https:&#x2F;&#x2F;whiteboard.build\" rel=\"nofollow\">https:&#x2F;&#x2F;whiteboard.build</a>) or quickstart (<a href=\"https:&#x2F;&#x2F;docs.whiteboard.build&#x2F;quick-start\" rel=\"nofollow\">https:&#x2F;&#x2F;docs.whiteboard.build&#x2F;quick-start</a>). Looking forward to your comments and thoughts!<p>[1] <a href=\"https:&#x2F;&#x2F;www.anthropic.com&#x2F;research&#x2F;redesigning-source-control\" rel=\"nofollow\">https:&#x2F;&#x2F;www.anthropic.com&#x2F;research&#x2F;redesigning-source-contro...</a> (specifically &#x27;Antique&#x27;)<p>[2] <a href=\"https:&#x2F;&#x2F;x.com&#x2F;mitchellh&#x2F;status&#x2F;2100249348345057389?a=nbbrCAgrzYBf-hW0ycU&amp;s=20\" rel=\"nofollow\">https:&#x2F;&#x2F;x.com&#x2F;mitchellh&#x2F;status&#x2F;2100249348345057389?a=nbbrCAg...</a><p>[3] <a href=\"https:&#x2F;&#x2F;news.ycombinator.com&#x2F;item?id=49833867\">https:&#x2F;&#x2F;news.ycombinator.com&#x2F;item?id=49833867</a> + <a href=\"https:&#x2F;&#x2F;github.com&#x2F;devdotfast&#x2F;whiteboard\" rel=\"nofollow\">https:&#x2F;&#x2F;github.com&#x2F;devdotfast&#x2F;whiteboard</a><p>[4] <a href=\"https:&#x2F;&#x2F;whiteboard.build&#x2F;#features&#x2F;verification\" rel=\"nofollow\">https:&#x2F;&#x2F;whiteboard.build&#x2F;#features&#x2F;verification</a>",
-      "title": "Show HN: Whiteboard (YC W26) – code review for the 10k-line PR",
-      "url": "https://whiteboard.build/"
-    },
-    {
-      "analysis": {
-        "error": "Model returned invalid JSON: Unterminated string starting at: line 225 column 7 (char 6702)",
-        "status": "error"
-      },
-      "id": "hackernews:50456803",
-      "metadata": {
-        "author": "osigurdson",
-        "comments": 0,
-        "hn_url": "https://news.ycombinator.com/item?id=50456803",
-        "points": 4,
-        "topics": [
-          "javascript_frameworks"
-        ]
-      },
-      "published_at": "2026-11-11T18:33:24Z",
-      "raw": {
-        "_highlightResult": {
-          "author": {
-            "matchLevel": "none",
-            "matchedWords": [],
-            "value": "osigurdson"
-          },
-          "story_text": {
-            "fullyHighlighted": false,
-            "matchLevel": "full",
-            "matchedWords": [
-              "javascript",
-              "framework"
-            ],
-            "value": "I tend to make a lot of scratch notes as a way to help me think. These usually don't last very long and what does survive usually ends up in a git repo, a wiki or (most often) just gets thrown away.<p>I was using Obsidian for this, but gosh, 4 or 5 Electron processes just for throwaway notes seemed like overkill. Neovim is a better fit but I like it just the way it is for coding and didn't want to install any image plug-ins for that.<p>mib is a bit like a basic Vim editor, with a few Obsidian features cherry-picked and a workflow optimized around scratch notes (with just 9 glorious pages - no files or folders to organize).<p>It's called &quot;mib&quot; because it is, and always will be under 1MiB (currently &lt; 300KiB). Its a fully local, native app that is smaller than some <em>JavaScript</em> <em>frameworks</em>.<p>Disclosure: I still write a lot of code by hand but this project is 100% AI generated (Claude and Codex). I was a tough taskmaster though - we worked through a lot of approaches to arrive at something this small."
-          },
-          "title": {
-            "matchLevel": "none",
-            "matchedWords": [],
-            "value": "Show HN: mib – A 300KiB Vim-Style Markdown Scratchpad for Linux / Wayland"
-          },
-          "url": {
-            "matchLevel": "none",
-            "matchedWords": [],
-            "value": "https://github.com/osigurdson/mib"
-          }
-        },
-        "_tags": [
-          "story",
-          "author_osigurdson",
-          "story_50456803",
-          "show_hn"
-        ],
-        "author": "osigurdson",
-        "created_at": "2026-11-11T18:33:24Z",
-        "created_at_i": 1794422004,
-        "num_comments": 0,
-        "objectID": "50456803",
-        "points": 4,
-        "story_id": 50456803,
-        "story_text": "I tend to make a lot of scratch notes as a way to help me think. These usually don&#x27;t last very long and what does survive usually ends up in a git repo, a wiki or (most often) just gets thrown away.<p>I was using Obsidian for this, but gosh, 4 or 5 Electron processes just for throwaway notes seemed like overkill. Neovim is a better fit but I like it just the way it is for coding and didn&#x27;t want to install any image plug-ins for that.<p>mib is a bit like a basic Vim editor, with a few Obsidian features cherry-picked and a workflow optimized around scratch notes (with just 9 glorious pages - no files or folders to organize).<p>It&#x27;s called &quot;mib&quot; because it is, and always will be under 1MiB (currently &lt; 300KiB). Its a fully local, native app that is smaller than some JavaScript frameworks.<p>Disclosure: I still write a lot of code by hand but this project is 100% AI generated (Claude and Codex). I was a tough taskmaster though - we worked through a lot of approaches to arrive at something this small.",
-        "title": "Show HN: mib – A 300KiB Vim-Style Markdown Scratchpad for Linux / Wayland",
-        "updated_at": "2026-11-27T01:35:13Z",
-        "url": "https://github.com/osigurdson/mib"
-      },
-      "source": "hackernews",
-      "summary": "I tend to make a lot of scratch notes as a way to help me think. These usually don&#x27;t last very long and what does survive usually ends up in a git repo, a wiki or (most often) just gets thrown away.<p>I was using Obsidian for this, but gosh, 4 or 5 Electron processes just for throwaway notes seemed like overkill. Neovim is a better fit but I like it just the way it is for coding and didn&#x27;t want to install any image plug-ins for that.<p>mib is a bit like a basic Vim editor, with a few Obsidian features cherry-picked and a workflow optimized around scratch notes (with just 9 glorious pages - no files or folders to organize).<p>It&#x27;s called &quot;mib&quot; because it is, and always will be under 1MiB (currently &lt; 300KiB). Its a fully local, native app that is smaller than some JavaScript frameworks.<p>Disclosure: I still write a lot of code by hand but this project is 100% AI generated (Claude and Codex). I was a tough taskmaster though - we worked through a lot of approaches to arrive at something this small.",
-      "title": "Show HN: mib – A 300KiB Vim-Style Markdown Scratchpad for Linux / Wayland",
-      "url": "https://github.com/osigurdson/mib"
-    },
-    {
-      "analysis": {
-        "error": "Model returned invalid JSON: Unterminated string starting at: line 225 column 7 (char 6702)",
-        "status": "error"
-      },
-      "id": "hackernews:50646030",
-      "metadata": {
-        "author": "rufuspollock",
-        "comments": 1,
-        "hn_url": "https://news.ycombinator.com/item?id=50646030",
-        "points": 7,
-        "topics": [
-          "javascript_libraries"
-        ]
-      },
-      "published_at": "2026-11-25T19:04:01Z",
-      "raw": {
-        "_highlightResult": {
-          "author": {
-            "matchLevel": "none",
-            "matchedWords": [],
-            "value": "rufuspollock"
-          },
-          "title": {
-            "fullyHighlighted": false,
-            "matchLevel": "full",
-            "matchedWords": [
-              "javascript",
-              "library"
-            ],
-            "value": "What's the best <em>JavaScript</em> table <em>library</em>"
-          },
-          "url": {
-            "matchLevel": "none",
-            "matchedWords": [],
-            "value": "https://tables.datahub.io/"
-          }
-        },
-        "_tags": [
-          "story",
-          "author_rufuspollock",
-          "story_50646030"
-        ],
-        "author": "rufuspollock",
-        "children": [
-          50647054
-        ],
-        "created_at": "2026-11-25T19:04:01Z",
-        "created_at_i": 1795633441,
-        "num_comments": 1,
-        "objectID": "50646030",
-        "points": 7,
-        "story_id": 50646030,
-        "title": "What's the best JavaScript table library",
-        "updated_at": "2026-11-26T14:06:43Z",
-        "url": "https://tables.datahub.io/"
-      },
-      "source": "hackernews",
-      "summary": "",
-      "title": "What's the best JavaScript table library",
-      "url": "https://tables.datahub.io/"
-    },
-    {
-      "analysis": {
-        "error": "Model returned invalid JSON: Unterminated string starting at: line 225 column 7 (char 6702)",
+        "error": "Model returned invalid JSON: Unterminated string starting at: line 209 column 18 (char 6944)",
         "status": "error"
       },
       "id": "hackernews:50922646",
@@ -896,7 +916,7 @@
     },
     {
       "analysis": {
-        "error": "Model returned invalid JSON: Unterminated string starting at: line 225 column 7 (char 6702)",
+        "error": "Model returned invalid JSON: Unterminated string starting at: line 209 column 18 (char 6944)",
         "status": "error"
       },
       "id": "hackernews:50795839",
@@ -960,7 +980,7 @@
     },
     {
       "analysis": {
-        "error": "Model returned invalid JSON: Unterminated string starting at: line 225 column 7 (char 6702)",
+        "error": "Model returned invalid JSON: Unterminated string starting at: line 209 column 18 (char 6944)",
         "status": "error"
       },
       "id": "hackernews:50929056",
@@ -1025,7 +1045,7 @@
     },
     {
       "analysis": {
-        "error": "Model returned invalid JSON: Unterminated string starting at: line 225 column 7 (char 6702)",
+        "error": "Model returned invalid JSON: Unterminated string starting at: line 209 column 18 (char 6944)",
         "status": "error"
       },
       "id": "hackernews:50428858",
@@ -1088,78 +1108,69 @@
     },
     {
       "analysis": {
-        "error": "Model returned invalid JSON: Unterminated string starting at: line 225 column 7 (char 6702)",
+        "error": "Model returned invalid JSON: Unterminated string starting at: line 209 column 18 (char 6944)",
         "status": "error"
       },
-      "id": "hackernews:50599285",
+      "id": "hackernews:50646030",
       "metadata": {
-        "author": "JKCalhoun",
+        "author": "rufuspollock",
         "comments": 1,
-        "hn_url": "https://news.ycombinator.com/item?id=50599285",
-        "points": 4,
+        "hn_url": "https://news.ycombinator.com/item?id=50646030",
+        "points": 7,
         "topics": [
           "javascript_libraries"
         ]
       },
-      "published_at": "2026-11-22T12:56:23Z",
+      "published_at": "2026-11-25T19:04:01Z",
       "raw": {
         "_highlightResult": {
           "author": {
             "matchLevel": "none",
             "matchedWords": [],
-            "value": "JKCalhoun"
-          },
-          "story_text": {
-            "fullyHighlighted": false,
-            "matchLevel": "partial",
-            "matchedWords": [
-              "javascript"
-            ],
-            "value": "Some years back I wrote a little 3D engine (Phosphor3D, [1]) in <em>Javascript</em> using the HTML5 Canvas as the buffer. Real 80's flight-sim stuff.<p>Yesterday, I vibe-coded [2] a little game with it.<p>[1] <a href=\"https://github.com/EngineersNeedArt/Phosphor3D\" rel=\"nofollow\">https://github.com/EngineersNeedArt/Phosphor3D</a><p>[2] <a href=\"https://github.com/EngineersNeedArt/Gunport\" rel=\"nofollow\">https://github.com/EngineersNeedArt/Gunport</a>"
+            "value": "rufuspollock"
           },
           "title": {
             "fullyHighlighted": false,
-            "matchLevel": "partial",
+            "matchLevel": "full",
             "matchedWords": [
+              "javascript",
               "library"
             ],
-            "value": "Show HN: Retro 3D <em>library</em>, a small game"
+            "value": "What's the best <em>JavaScript</em> table <em>library</em>"
           },
           "url": {
             "matchLevel": "none",
             "matchedWords": [],
-            "value": "https://engineersneedart.com/gunport/"
+            "value": "https://tables.datahub.io/"
           }
         },
         "_tags": [
           "story",
-          "author_JKCalhoun",
-          "story_50599285",
-          "show_hn"
+          "author_rufuspollock",
+          "story_50646030"
         ],
-        "author": "JKCalhoun",
+        "author": "rufuspollock",
         "children": [
-          50606832
+          50647054
         ],
-        "created_at": "2026-11-22T12:56:23Z",
-        "created_at_i": 1795352183,
+        "created_at": "2026-11-25T19:04:01Z",
+        "created_at_i": 1795633441,
         "num_comments": 1,
-        "objectID": "50599285",
-        "points": 4,
-        "story_id": 50599285,
-        "story_text": "Some years back I wrote a little 3D engine (Phosphor3D, [1]) in Javascript using the HTML5 Canvas as the buffer. Real 80&#x27;s flight-sim stuff.<p>Yesterday, I vibe-coded [2] a little game with it.<p>[1] <a href=\"https:&#x2F;&#x2F;github.com&#x2F;EngineersNeedArt&#x2F;Phosphor3D\" rel=\"nofollow\">https:&#x2F;&#x2F;github.com&#x2F;EngineersNeedArt&#x2F;Phosphor3D</a><p>[2] <a href=\"https:&#x2F;&#x2F;github.com&#x2F;EngineersNeedArt&#x2F;Gunport\" rel=\"nofollow\">https:&#x2F;&#x2F;github.com&#x2F;EngineersNeedArt&#x2F;Gunport</a>",
-        "title": "Show HN: Retro 3D library, a small game",
-        "updated_at": "2026-11-24T14:11:06Z",
-        "url": "https://engineersneedart.com/gunport/"
+        "objectID": "50646030",
+        "points": 7,
+        "story_id": 50646030,
+        "title": "What's the best JavaScript table library",
+        "updated_at": "2026-11-26T14:06:43Z",
+        "url": "https://tables.datahub.io/"
       },
       "source": "hackernews",
-      "summary": "Some years back I wrote a little 3D engine (Phosphor3D, [1]) in Javascript using the HTML5 Canvas as the buffer. Real 80&#x27;s flight-sim stuff.<p>Yesterday, I vibe-coded [2] a little game with it.<p>[1] <a href=\"https:&#x2F;&#x2F;github.com&#x2F;EngineersNeedArt&#x2F;Phosphor3D\" rel=\"nofollow\">https:&#x2F;&#x2F;github.com&#x2F;EngineersNeedArt&#x2F;Phosphor3D</a><p>[2] <a href=\"https:&#x2F;&#x2F;github.com&#x2F;EngineersNeedArt&#x2F;Gunport\" rel=\"nofollow\">https:&#x2F;&#x2F;github.com&#x2F;EngineersNeedArt&#x2F;Gunport</a>",
-      "title": "Show HN: Retro 3D library, a small game",
-      "url": "https://engineersneedart.com/gunport/"
+      "summary": "",
+      "title": "What's the best JavaScript table library",
+      "url": "https://tables.datahub.io/"
     },
     {
       "analysis": {
-        "error": "Model returned invalid JSON: Unterminated string starting at: line 225 column 7 (char 6702)",
+        "error": "Model returned invalid JSON: Unterminated string starting at: line 209 column 18 (char 6944)",
         "status": "error"
       },
       "id": "hackernews:50922534",
@@ -1223,7 +1234,7 @@
     },
     {
       "analysis": {
-        "error": "Model returned invalid JSON: Unterminated string starting at: line 225 column 7 (char 6702)",
+        "error": "Model returned invalid JSON: Unterminated string starting at: line 209 column 18 (char 6944)",
         "status": "error"
       },
       "id": "hackernews:50767278",
@@ -1311,7 +1322,7 @@
     },
     {
       "analysis": {
-        "error": "Model returned invalid JSON: Unterminated string starting at: line 225 column 7 (char 6702)",
+        "error": "Model returned invalid JSON: Unterminated string starting at: line 209 column 18 (char 6944)",
         "status": "error"
       },
       "id": "hackernews:50928922",
@@ -1378,7 +1389,7 @@
       "url": "https://collectivvsa.com/"
     }
   ],
-  "generated_at": "2026-12-18T00:24:38.132432+00:00",
+  "generated_at": "2026-12-18T09:26:02.031679+00:00",
   "schema_version": 1,
   "sources": {
     "css_frameworks": {

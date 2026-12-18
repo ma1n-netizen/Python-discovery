@@ -70,14 +70,14 @@ class OllamaResponseTests(unittest.TestCase):
 
         def respond(request, timeout):
             payload = json.loads(request.data)
-            self.assertEqual(payload["options"]["num_predict"], 2048)
+            self.assertEqual(payload["options"]["num_predict"], 1024)
             schema = payload["format"]["properties"]["analyses"]["items"][
                 "properties"
             ]
             self.assertEqual(schema["summary"]["maxLength"], 100)
             self.assertEqual(schema["tags"]["maxItems"], 3)
             submitted = json.loads(payload["messages"][1]["content"])["findings"]
-            self.assertLessEqual(len(submitted), 20)
+            self.assertLessEqual(len(submitted), 5)
             analyses = [
                 {
                     "id": finding["id"],
@@ -101,7 +101,7 @@ class OllamaResponseTests(unittest.TestCase):
         ) as urlopen:
             results = OllamaAgent().analyze(findings)
 
-        self.assertEqual(urlopen.call_count, 2)
+        self.assertEqual(urlopen.call_count, 5)
         self.assertTrue(
             all(call.kwargs["timeout"] == 240 for call in urlopen.call_args_list)
         )

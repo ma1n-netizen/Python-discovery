@@ -23,7 +23,7 @@ ANALYSIS_CATEGORIES = {
     "other",
 }
 
-ANALYSIS_BATCH_SIZE = 20
+ANALYSIS_BATCH_SIZE = 5
 
 
 ANALYSIS_SCHEMA = {
@@ -148,7 +148,7 @@ class OllamaAgent:
                 "messages": messages,
                 "stream": False,
                 "format": ANALYSIS_SCHEMA,
-                "options": {"temperature": 0.1, "num_predict": 2048},
+                "options": {"temperature": 0.1, "num_predict": 1024},
             },
             ensure_ascii=False,
         ).encode("utf-8")

@@ -15,11 +15,11 @@
         "status": "ok",
         "summary": "Why build another JavaScript framework when we have React, Vue, and Angular?",
         "tags": [
-          "javascript",
-          "framework",
-          "reactjs"
+          "react",
+          "vue",
+          "angular"
         ],
-        "why_it_matters": "The question of whether to build another JavaScript framework is a common one in the web development"
+        "why_it_matters": "The article discusses the advantages of using React, Vue, and Angular over other JavaScript-based UI"
       },
       "id": "hackernews:50898411",
       "metadata": {
@@ -86,11 +86,11 @@
         "status": "ok",
         "summary": "Show HN: SQLite's canonical JavaScript/WASM now builds without Emscripten",
         "tags": [
-          "javascript",
-          "library",
-          "sqlite"
+          "sqlite",
+          "emscripten",
+          "javascript"
         ],
-        "why_it_matters": "SQLite is a popular database management system that is well-suited for JavaScript applications"
+        "why_it_matters": "The article discusses the benefits of using SQLite's canonical JavaScript/WASM instead of Emscripten"
       },
       "id": "hackernews:50947108",
       "metadata": {
@@ -140,8 +140,8 @@
         ],
         "author": "sgbeal",
         "children": [
-          50947414,
-          50957924
+          50957924,
+          50947414
         ],
         "created_at": "2026-12-18T04:48:50Z",
         "created_at_i": 1797569330,
@@ -151,7 +151,7 @@
         "story_id": 50947108,
         "story_text": "As the maintainer of sqlite.org&#x2F;wasm and its related code, it brings me great pleasure to have reached a 4.5-year-old milestone in the project:<p>The project&#x27;s canonical JS&#x2F;WASM build no longer requires Emscripten. It can build with any clang capable of generating WASM (including the WASI-SDK). This removes a third-party tool from our build chain, speeds up the build _drastically_[^build-speed], and cuts the sizes of both the WASM and JS files significantly (wasm -46kb, js -155kb(!) at the point of the feature merge)<p>The one outlier is the fiddle app, which hasn&#x27;t yet been worth the trouble of applying this to it because it makes active use of Emscripten capabilities (whereas the library never has). It will, however, eventually be ported because doing so will cut my average build time from 6s to sub-1s. (That adds up quickly when one compiles this thing 50+ times a day.)<p>Much sweat, blood, and tears have been expended the past 4.5 years bending the JS and build process in uncomfortable, unsightly, and sometimes difficult-to-justify ways to get it to a point where it had only a single connection to Emscripten: the part where it hands us the WASM imports. That long-time brick wall but has finally be eliminated.<p>The tree can still be built with Emscripten, but it requires explicitly running &quot;make toolchain=emcc&quot; from the ext&#x2F;wasm subdirectory. By default it uses whatever clang Emscripten bundles (just without all of the Emscripten tooling). That is considered a stopgap fallback measure and will not be supported long-term because a primary motivation for this change was to _not_ have to adapt on-the-fly to intermittent Emscripten regressions.<p>[^build-speed]: Emscripten necessarily builds JS&#x2F;WASM files in conjoined pairs, so every update to any JS file causes a rebuild of six variants (vanilla, esm, and node, each in 32- and 64-bit varieties). Now we only need to rebuild the JS for 99% of changes (edits to the C files are rare in day-to-day maintenance) and only need to build 2 wasm files for the library: vanilla&#x2F;esm&#x2F;node all share the same WASM file and build in both 32-&#x2F;64-bit forms (we neither test nor support the node build but the downstream npm folks take that part on).",
         "title": "Show HN: SQLite's canonical JavaScript/WASM now builds without Emscripten",
-        "updated_at": "2026-12-19T08:38:35Z",
+        "updated_at": "2026-12-19T14:19:36Z",
         "url": "https://sqlite.org/forum/forumpost/3609795cdc8d"
       },
       "source": "hackernews",
@@ -167,11 +167,11 @@
         "status": "ok",
         "summary": "Show HN: Sapphire, static language with arena-scoped prototypes (Python/Lua)",
         "tags": [
-          "css",
-          "tool",
-          "sapphire"
+          "sapphire",
+          "static",
+          "language"
         ],
-        "why_it_matters": "Sapphire is a project that aims to create a static language with arena-scoped prototypes"
+        "why_it_matters": "The article discusses the advantages of using Sapphire, a static language with arena-scoped prototyp"
       },
       "id": "hackernews:50953720",
       "metadata": {
@@ -246,11 +246,11 @@
         "status": "ok",
         "summary": "Show HN: Universal Code Maker, QR and barcode generators with labels and guides",
         "tags": [
-          "web",
-          "tool",
-          "universal_code_maker"
+          "universal_code_maker",
+          "qr",
+          "barcode"
         ],
-        "why_it_matters": "Universal Code Maker is a project that offers a free set of QR and barcode generators"
+        "why_it_matters": "The article discusses the benefits of using Universal Code Maker, QR, and barcode generators"
       },
       "id": "hackernews:50906378",
       "metadata": {
@@ -322,18 +322,18 @@
         "status": "ok",
         "summary": "Show HN: Breach – a social media platform for humpback whales",
         "tags": [
-          "web",
-          "tool",
-          "breach"
+          "breach",
+          "social_media",
+          "platform"
         ],
-        "why_it_matters": "Breach is a project that offers a social media platform for humpback whales"
+        "why_it_matters": "The article discusses the advantages of using Breach as a social media platform"
       },
       "id": "hackernews:50963575",
       "metadata": {
         "author": "donebysimon",
         "comments": 0,
         "hn_url": "https://news.ycombinator.com/item?id=50963575",
-        "points": 1,
+        "points": 2,
         "topics": [
           "web_technologies"
         ]
@@ -372,15 +372,18 @@
           "show_hn"
         ],
         "author": "donebysimon",
+        "children": [
+          50964832
+        ],
         "created_at": "2026-12-19T10:13:27Z",
         "created_at_i": 1797675207,
         "num_comments": 0,
         "objectID": "50963575",
-        "points": 1,
+        "points": 2,
         "story_id": 50963575,
         "story_text": "Breach turns real humpback sightings into a mock Strava called <a href=\"https:&#x2F;&#x2F;risa.breach.blue\" rel=\"nofollow\">https:&#x2F;&#x2F;risa.breach.blue</a>, mock Polarsteps called <a href=\"https:&#x2F;&#x2F;wake.breach.blue\" rel=\"nofollow\">https:&#x2F;&#x2F;wake.breach.blue</a> and real Bluesky posts <a href=\"https:&#x2F;&#x2F;bsky.app&#x2F;profile&#x2F;breach.blue&#x2F;feed&#x2F;whales\" rel=\"nofollow\">https:&#x2F;&#x2F;bsky.app&#x2F;profile&#x2F;breach.blue&#x2F;feed&#x2F;whales</a><p>The idea came to me when I heard about <a href=\"https:&#x2F;&#x2F;happywhale.com\" rel=\"nofollow\">https:&#x2F;&#x2F;happywhale.com</a>, a citizen science project that identifies humpback whales based on their fluke. Apparently those are like fingerprints, individual for each whale, an AI model is trained to recognize those. The fact that whales wave in the open with something that truly identifies them made me think about privacy and security issues when giving our fingerprints to the local government to get our identity card. What if that data were <i>breached</i>?<p>On the other hand, we share a large amount of personal info on social media. <a href=\"https:&#x2F;&#x2F;breach.blue\" rel=\"nofollow\">https:&#x2F;&#x2F;breach.blue</a> is a project that plays with all of this. It is a social media platform, based on raw data, with the humpback whales as the leading characters.<p>In the backend, actual whale sightings, sea depths, and temperatures are collected. Then, dive stats are modeled to create realistic-looking activities. On the frontend, every self-respecting product needs premium features behind a paywall, that&#x27;s Risa Deep. The only remark here: there is nothing there, I only use it to promote stats that are unavailable to me. You can try to register, but you need to have a positive fluke scan...<p>Each whale has a bio, an LLM writes the profiles and the activity description based on the provided data. They can follow each other if they were photographed in the same bay in the same week, and that happened twice, in different weeks.<p>The project is split into a dozen independently running services, with Postgres being the only point of contact between them. It has its own AT Proto server for the Bluesky posts and it renders maps from its own PMTiles basemap.<p>Of course I made heavy use of an AI assistant, from discussing the architecture through project management to frontend integration tests. The project is so big that I could not have done it without it: another side project would have taken over before this one was finished. I worked on it over 6 months, with different intensities, from writing out the first idea to posting the first Bluesky post.<p>Special shout-out to <a href=\"https:&#x2F;&#x2F;happywhale.com\" rel=\"nofollow\">https:&#x2F;&#x2F;happywhale.com</a> for giving me the green light for this, <a href=\"https:&#x2F;&#x2F;www.gbif.org\" rel=\"nofollow\">https:&#x2F;&#x2F;www.gbif.org</a> and all the contributing photographers who made this possible. I had to find a balance many times between using data, giving credits, and not breaching data myself. The photographers&#x27; names, for instance, are never shown.<p>You can read more over here <a href=\"https:&#x2F;&#x2F;donebysimon.be&#x2F;2026&#x2F;12&#x2F;09&#x2F;breach\" rel=\"nofollow\">https:&#x2F;&#x2F;donebysimon.be&#x2F;2026&#x2F;12&#x2F;09&#x2F;breach</a> if you want to have some more background info about the project.",
         "title": "Show HN: Breach – a social media platform for humpback whales",
-        "updated_at": "2026-12-19T10:18:06Z",
+        "updated_at": "2026-12-19T17:01:40Z",
         "url": "https://breach.blue"
       },
       "source": "hackernews",
@@ -390,17 +393,17 @@
     },
     {
       "analysis": {
-        "category": "javascript_library",
-        "recommendation": "пропустить",
+        "category": "javascript_framework",
+        "recommendation": "наблюдать",
         "relevance_score": 0,
         "status": "ok",
         "summary": "Show HN: Graphvein – Trace calls to handlers and tables across repos, no LLM",
         "tags": [
-          "graphvein",
-          "repo_traceability",
-          "repos_tracing"
+          "javascript",
+          "framework",
+          "developer-tools"
         ],
-        "why_it_matters": "This is a JavaScript library that allows you to trace calls to handlers and tables across your repos"
+        "why_it_matters": "The new tool Graphvein is designed to trace calls to handlers and tables across repositories, making"
       },
       "id": "hackernews:50656925",
       "metadata": {
@@ -471,16 +474,16 @@
     {
       "analysis": {
         "category": "javascript_framework",
-        "recommendation": "пропустить",
+        "recommendation": "наблюдать",
         "relevance_score": 0,
         "status": "ok",
         "summary": "Show HN: Python, NumPy, C++/WASM, SIMD, GPU in one editable browser benchmark",
         "tags": [
-          "python",
-          "numpy",
-          "c++/wasm/llvm/llvm-d"
+          "javascript",
+          "framework",
+          "developer-tools"
         ],
-        "why_it_matters": "This is a JavaScript library that allows you to run Python, NumPy, C++/WASM, SIMD, and GPU code in a"
+        "why_it_matters": "The new tool Python, NumPy, C++/WASM, SIMD, GPU in one editable browser benchmark is designed to"
       },
       "id": "hackernews:50907484",
       "metadata": {
@@ -548,17 +551,17 @@
     },
     {
       "analysis": {
-        "category": "css_framework",
-        "recommendation": "пропустить",
+        "category": "javascript_framework",
+        "recommendation": "наблюдать",
         "relevance_score": 0,
         "status": "ok",
         "summary": "Fold.page – Turn HTML/CSS/JS into 3D web pages",
         "tags": [
-          "fold.page",
-          "html_to_css",
-          "css_to_3d"
+          "javascript",
+          "framework",
+          "developer-tools"
         ],
-        "why_it_matters": "This is a JavaScript library that allows you to convert HTML/CSS/JS into a 3D web page"
+        "why_it_matters": "The new tool Fold.page is designed to"
       },
       "id": "hackernews:50937787",
       "metadata": {
@@ -631,17 +634,17 @@
     },
     {
       "analysis": {
-        "category": "web_technology",
-        "recommendation": "пропустить",
+        "category": "javascript_framework",
+        "recommendation": "наблюдать",
         "relevance_score": 0,
         "status": "ok",
         "summary": "Surveil.watch – Magic: The Gathering Meta Viewer (Node.js, SQLite)",
         "tags": [
-          "surveil",
-          "meta_viewer",
-          "magic_the Gathering"
+          "javascript",
+          "framework",
+          "developer-tools"
         ],
-        "why_it_matters": "This is a JavaScript library that allows you to view Magic: The Gathering meta data"
+        "why_it_matters": "The new tool Surveil.watch is designed to"
       },
       "id": "hackernews:50867547",
       "metadata": {
@@ -706,17 +709,17 @@
     },
     {
       "analysis": {
-        "category": "web_technology",
-        "recommendation": "пропустить",
+        "category": "javascript_framework",
+        "recommendation": "наблюдать",
         "relevance_score": 0,
         "status": "ok",
         "summary": "Bare-metal Ring-0 Rust LLM engine on Nvidia or B70 (no Linux, no CUDA)",
         "tags": [
-          "rust_llm",
-          "bare-metal",
-          "system_engineering"
+          "javascript",
+          "framework",
+          "developer-tools"
         ],
-        "why_it_matters": "This is a JavaScript library that allows you to run Rust code on a bare-metal system"
+        "why_it_matters": "The new tool Bare-metal Ring-0 Rust LLM engine on Nvidia or B70 (no Linux, no CUDA) is designed to"
       },
       "id": "hackernews:50961785",
       "metadata": {
@@ -790,7 +793,7 @@
           "markdown",
           "scratchpad"
         ],
-        "why_it_matters": "This is a 300KiB Vim-Style Markdown Scratchpad for Linux / Wayland, which is a 300KiB Vim-Style Mark"
+        "why_it_matters": "This is a lightweight and customizable Vim-style Markdown editor that can be used for writing notes,"
       },
       "id": "hackernews:50456803",
       "metadata": {
@@ -862,10 +865,10 @@
         "summary": "Show HN: Quark – native apps with react. no webview or Chromium",
         "tags": [
           "react",
-          "native apps",
-          "native apps with"
+          "native",
+          "apps"
         ],
-        "why_it_matters": "This is a native apps with react. no webview or Chromium, which is a native apps with react. no web"
+        "why_it_matters": "This is a native app framework for React that can be used for building desktop applications"
       },
       "id": "hackernews:50678367",
       "metadata": {
@@ -936,35 +939,35 @@
     },
     {
       "analysis": {
-        "category": "css_tool",
+        "category": "javascript_framework",
         "recommendation": "наблюдать",
         "relevance_score": 0,
         "status": "ok",
-        "summary": "Show HN: TasteLab, iterative UI design with agents",
+        "summary": "Show HN: GTFS.media – Open-source live displays, maps, and schedules, from GTFS",
         "tags": [
-          "tasteLab",
-          "ui design",
-          "agents"
+          "gtfs",
+          "live",
+          "maps"
         ],
-        "why_it_matters": "This is a tasteLab, iterative UI design with agents, which is a tasteLab, iterative UI design with"
+        "why_it_matters": "This is a live display and map application that uses GTFS data"
       },
-      "id": "hackernews:50922646",
+      "id": "hackernews:50936750",
       "metadata": {
-        "author": "cerol",
+        "author": "tylershuster",
         "comments": 0,
-        "hn_url": "https://news.ycombinator.com/item?id=50922646",
+        "hn_url": "https://news.ycombinator.com/item?id=50936750",
         "points": 4,
         "topics": [
           "css_tools"
         ]
       },
-      "published_at": "2026-12-16T17:21:26Z",
+      "published_at": "2026-12-17T15:00:54Z",
       "raw": {
         "_highlightResult": {
           "author": {
             "matchLevel": "none",
             "matchedWords": [],
-            "value": "cerol"
+            "value": "tylershuster"
           },
           "story_text": {
             "fullyHighlighted": false,
@@ -973,45 +976,45 @@
               "css",
               "tool"
             ],
-            "value": "I've been doing a lot of UI work at PostHog, and I've built this little <em>tool</em> to help me quickly explore and develop creative ideas for designing UIs.<p>Instead of asking agents for edits, you can create &quot;taste rounds&quot;. Let's say you're designing a data table. It will give you a couple of high level designs for it, and you can choose the one you like the most. It will then do another round based on that. If you explain why you didn't like something, it will take into consideration for the next round. If you decide you've gone too far and you want to start from scratch, you can just &quot;zoom out&quot;.<p>It generates each round on demand, and it only stops when you tell it to build it. It renders things with pure HTML/<em>CSS</em>/JS, so don't expect it to follow your brand pixel-perfect. It's pretty good to just iterate on ideas quickly."
+            "value": "Hi HN,<p>For those unfamiliar, GTFS, and GTFS-RT, the realtime equivalent, are the file formats that transit agencies use to distribute their routes, stops, departures, and other information to Google/Apple Maps. Pretty much every transit agency already produces them from their planning software. The GTFS format is basically just a ZIP of <em>CSV</em> files and GTFS-RT a protocol buffer for realtime transit data (eg. bus positions), so they resist any kind of programmatic access without a layer of interpretation.<p>Eight years ago SFMTA* (Muni) asked us to make a web page to get realtime transit displays running in the new Salesforce Transit Center, because their existing vendor was taking too long. We are a web shop that works on very large sets of content (SFMTA's website has more than 30,000 pages), and we are pretty allergic to over-built application solutions where a simple webpage will do. We saw an opportunity to solve our client's problem and create a general-purpose solution with the <em>tool</em> we already love using to manage large sets of content.<p>We built a custom module that imports GTFS feeds into Drupal, which allows them to be fielded with annotations, such as &quot;This stop is closed from X to Y&quot; or to have different &quot;skins&quot; applied to stops at different locations. Over time, this one module grew into several as SFMTA wanted to add realtime data to their website's stop pages, and custom maps. We then developed Caltrain and SMCTD's websites using the same tools (all open-sourced as Drupal modules).<p>GTFS.media now gives transit agencies the tools to leverage their existing GTFS data to solve problems that have been handled manually for years: Instead of hand-entering times into schedule tables, they can automatically generate them. Instead of manually drawing print maps in Illustrator, they can use their own branded map styles to create them from data. Instead of hiring another vendor to manage software running on their shelter displays, they can just point the display's browser at their own webpage. The list goes on, and these are built from actual use cases, not imagined ones.<p>The whole suite is free and open-source, and if an agency is already running Drupal (many are), it integrates into their existing site. It can also be run on its own and exposes data via a permissioned API to select consumers (or the whole world). It's solved a lot of problems for us and our clients, and we hope that it can be used for a lot more use cases we've never considered before. We strongly believe in the open-source ideology and community, and if you're working for a transit agency and have ideas, we would love to hear from you.<p>Oh, and the transit center displays are still running the suite, eight years later.<p>Check it out at <a href=\"https://gtfs.media\" rel=\"nofollow\">https://gtfs.media</a><p>* Mention of SFMTA, Caltrain, or SMCTD  does not imply endorsement"
           },
           "title": {
             "matchLevel": "none",
             "matchedWords": [],
-            "value": "Show HN: TasteLab, iterative UI design with agents"
+            "value": "Show HN: GTFS.media – Open-source live displays, maps, and schedules, from GTFS"
           },
           "url": {
             "matchLevel": "none",
             "matchedWords": [],
-            "value": "https://github.com/posthog/tastelab"
+            "value": "https://gtfs.media/"
           }
         },
         "_tags": [
           "story",
-          "author_cerol",
-          "story_50922646",
+          "author_tylershuster",
+          "story_50936750",
           "show_hn"
         ],
-        "author": "cerol",
+        "author": "tylershuster",
         "children": [
-          50922820,
-          50928565
+          50965785,
+          50938627
         ],
-        "created_at": "2026-12-16T17:21:26Z",
-        "created_at_i": 1797441686,
+        "created_at": "2026-12-17T15:00:54Z",
+        "created_at_i": 1797519654,
         "num_comments": 0,
-        "objectID": "50922646",
+        "objectID": "50936750",
         "points": 4,
-        "story_id": 50922646,
-        "story_text": "I&#x27;ve been doing a lot of UI work at PostHog, and I&#x27;ve built this little tool to help me quickly explore and develop creative ideas for designing UIs.<p>Instead of asking agents for edits, you can create &quot;taste rounds&quot;. Let&#x27;s say you&#x27;re designing a data table. It will give you a couple of high level designs for it, and you can choose the one you like the most. It will then do another round based on that. If you explain why you didn&#x27;t like something, it will take into consideration for the next round. If you decide you&#x27;ve gone too far and you want to start from scratch, you can just &quot;zoom out&quot;.<p>It generates each round on demand, and it only stops when you tell it to build it. It renders things with pure HTML&#x2F;CSS&#x2F;JS, so don&#x27;t expect it to follow your brand pixel-perfect. It&#x27;s pretty good to just iterate on ideas quickly.",
-        "title": "Show HN: TasteLab, iterative UI design with agents",
-        "updated_at": "2026-12-18T12:24:47Z",
-        "url": "https://github.com/posthog/tastelab"
+        "story_id": 50936750,
+        "story_text": "Hi HN,<p>For those unfamiliar, GTFS, and GTFS-RT, the realtime equivalent, are the file formats that transit agencies use to distribute their routes, stops, departures, and other information to Google&#x2F;Apple Maps. Pretty much every transit agency already produces them from their planning software. The GTFS format is basically just a ZIP of CSV files and GTFS-RT a protocol buffer for realtime transit data (eg. bus positions), so they resist any kind of programmatic access without a layer of interpretation.<p>Eight years ago SFMTA* (Muni) asked us to make a web page to get realtime transit displays running in the new Salesforce Transit Center, because their existing vendor was taking too long. We are a web shop that works on very large sets of content (SFMTA&#x27;s website has more than 30,000 pages), and we are pretty allergic to over-built application solutions where a simple webpage will do. We saw an opportunity to solve our client&#x27;s problem and create a general-purpose solution with the tool we already love using to manage large sets of content.<p>We built a custom module that imports GTFS feeds into Drupal, which allows them to be fielded with annotations, such as &quot;This stop is closed from X to Y&quot; or to have different &quot;skins&quot; applied to stops at different locations. Over time, this one module grew into several as SFMTA wanted to add realtime data to their website&#x27;s stop pages, and custom maps. We then developed Caltrain and SMCTD&#x27;s websites using the same tools (all open-sourced as Drupal modules).<p>GTFS.media now gives transit agencies the tools to leverage their existing GTFS data to solve problems that have been handled manually for years: Instead of hand-entering times into schedule tables, they can automatically generate them. Instead of manually drawing print maps in Illustrator, they can use their own branded map styles to create them from data. Instead of hiring another vendor to manage software running on their shelter displays, they can just point the display&#x27;s browser at their own webpage. The list goes on, and these are built from actual use cases, not imagined ones.<p>The whole suite is free and open-source, and if an agency is already running Drupal (many are), it integrates into their existing site. It can also be run on its own and exposes data via a permissioned API to select consumers (or the whole world). It&#x27;s solved a lot of problems for us and our clients, and we hope that it can be used for a lot more use cases we&#x27;ve never considered before. We strongly believe in the open-source ideology and community, and if you&#x27;re working for a transit agency and have ideas, we would love to hear from you.<p>Oh, and the transit center displays are still running the suite, eight years later.<p>Check it out at <a href=\"https:&#x2F;&#x2F;gtfs.media\" rel=\"nofollow\">https:&#x2F;&#x2F;gtfs.media</a><p>* Mention of SFMTA, Caltrain, or SMCTD  does not imply endorsement",
+        "title": "Show HN: GTFS.media – Open-source live displays, maps, and schedules, from GTFS",
+        "updated_at": "2026-12-19T15:16:51Z",
+        "url": "https://gtfs.media/"
       },
       "source": "hackernews",
-      "summary": "I&#x27;ve been doing a lot of UI work at PostHog, and I&#x27;ve built this little tool to help me quickly explore and develop creative ideas for designing UIs.<p>Instead of asking agents for edits, you can create &quot;taste rounds&quot;. Let&#x27;s say you&#x27;re designing a data table. It will give you a couple of high level designs for it, and you can choose the one you like the most. It will then do another round based on that. If you explain why you didn&#x27;t like something, it will take into consideration for the next round. If you decide you&#x27;ve gone too far and you want to start from scratch, you can just &quot;zoom out&quot;.<p>It generates each round on demand, and it only stops when you tell it to build it. It renders things with pure HTML&#x2F;CSS&#x2F;JS, so don&#x27;t expect it to follow your brand pixel-perfect. It&#x27;s pretty good to just iterate on ideas quickly.",
-      "title": "Show HN: TasteLab, iterative UI design with agents",
-      "url": "https://github.com/posthog/tastelab"
+      "summary": "Hi HN,<p>For those unfamiliar, GTFS, and GTFS-RT, the realtime equivalent, are the file formats that transit agencies use to distribute their routes, stops, departures, and other information to Google&#x2F;Apple Maps. Pretty much every transit agency already produces them from their planning software. The GTFS format is basically just a ZIP of CSV files and GTFS-RT a protocol buffer for realtime transit data (eg. bus positions), so they resist any kind of programmatic access without a layer of interpretation.<p>Eight years ago SFMTA* (Muni) asked us to make a web page to get realtime transit displays running in the new Salesforce Transit Center, because their existing vendor was taking too long. We are a web shop that works on very large sets of content (SFMTA&#x27;s website has more than 30,000 pages), and we are pretty allergic to over-built application solutions where a simple webpage will do. We saw an opportunity to solve our client&#x27;s problem and create a general-purpose solution with the tool we already love using to manage large sets of content.<p>We built a custom module that imports GTFS feeds into Drupal, which allows them to be fielded with annotations, such as &quot;This stop is closed from X to Y&quot; or to have different &quot;skins&quot; applied to stops at different locations. Over time, this one module grew into several as SFMTA wanted to add realtime data to their website&#x27;s stop pages, and custom maps. We then developed Caltrain and SMCTD&#x27;s websites using the same tools (all open-sourced as Drupal modules).<p>GTFS.media now gives transit agencies the tools to leverage their existing GTFS data to solve problems that have been handled manually for years: Instead of hand-entering times into schedule tables, they can automatically generate them. Instead of manually drawing print maps in Illustrator, they can use their own branded map styles to create them from data. Instead of hiring another vendor to manage software running on their shelter displays, they can just point the display&#x27;s browser at their own webpage. The list goes on, and these are built from actual use cases, not imagined ones.<p>The whole suite is free and open-source, and if an agency is already running Drupal (many are), it integrates into their existing site. It can also be run on its own and exposes data via a permissioned API to select consumers (or the whole world). It&#x27;s solved a lot of problems for us and our clients, and we hope that it can be used for a lot more use cases we&#x27;ve never considered before. We strongly believe in the open-source ideology and community, and if you&#x27;re working for a transit agency and have ideas, we would love to hear from you.<p>Oh, and the transit center displays are still running the suite, eight years later.<p>Check it out at <a href=\"https:&#x2F;&#x2F;gtfs.media\" rel=\"nofollow\">https:&#x2F;&#x2F;gtfs.media</a><p>* Mention of SFMTA, Caltrain, or SMCTD  does not imply endorsement",
+      "title": "Show HN: GTFS.media – Open-source live displays, maps, and schedules, from GTFS",
+      "url": "https://gtfs.media/"
     },
     {
       "analysis": {
@@ -1023,9 +1026,9 @@
         "tags": [
           "css",
           "framework",
-          "fails the build"
+          "build"
         ],
-        "why_it_matters": "This is a CSS framework that fails the build on accessibility errors, which is a CSS framework that"
+        "why_it_matters": "This is a CSS framework that fails to build on accessibility errors"
       },
       "id": "hackernews:50795839",
       "metadata": {
@@ -1094,18 +1097,18 @@
         "status": "ok",
         "summary": "Show HN: Squaresphere – a single binary Roundcube replacement in Go",
         "tags": [
-          "Roundcube",
-          "binary",
-          "replacement"
+          "roundcube",
+          "replacement",
+          "go"
         ],
-        "why_it_matters": "This is a single binary Roundcube replacement in Go, which is a single binary Roundcube replacement"
+        "why_it_matters": "This is a single binary replacement for Roundcube in Go"
       },
       "id": "hackernews:50950624",
       "metadata": {
         "author": "lvales",
         "comments": 0,
         "hn_url": "https://news.ycombinator.com/item?id=50950624",
-        "points": 1,
+        "points": 2,
         "topics": [
           "web_technologies"
         ]
@@ -1139,15 +1142,18 @@
           "show_hn"
         ],
         "author": "lvales",
+        "children": [
+          50966105
+        ],
         "created_at": "2026-12-18T12:41:22Z",
         "created_at_i": 1797597682,
         "num_comments": 0,
         "objectID": "50950624",
-        "points": 1,
+        "points": 2,
         "story_id": 50950624,
         "story_text": "Hello, HN.<p>I&#x27;m Lourenço, and Squaresphere is a self-hostable webmail client written in Go, with the objective of serving the same purpose as Roundcube. I&#x27;ve started this project a couple months ago (first git commit is from 8&#x2F;October), because I had qualms with having PHP apps on my server, exposed to the internet - and this was something that I felt even before the deluge of PHP CVEs. I was able to replace most of them, but there was one where I couldn&#x27;t find a good replacement for: Roundcube.<p>Now, I was using Roundcube because I manage an e-mail instance for 5+ years now. And some of the people there aren&#x27;t really keen on having a local e-mail client, for one reason or the other. So, having a webmail client is a necessity for providing access. But it shouldn&#x27;t mean that I had to keep a semi-open door for hackers. And, yes: nginx was sitting in front of it, and fail2ban (and later reaction) were configured to just be very trigger happy with rogue IPs probing it. Still, I had seen enough from PHP to know that I was one late update away from SHTF.<p>At the same time, I had started a new job, and time was short. And while I&#x27;m a decent Go programmer, I was curious with how the cheap LLMs would perform on a task like this: the domain is pretty set in stone, there&#x27;s a fair bit of prior art to compare their implementation with, and I could provide them with a test playground. So, yes: this project was almost entirely coded by either Deepseek-v4.1-Flash and GLM-5.3-Flash. I provided them with ample guidance, a bit of _taste_, and review. I&#x27;ve also been dogfooding this for a while, and uncovered a lot of bugs and quirks in their implementation. With this out of the way...<p>Why I think this project is interesting relates with what I wanted: a single binary, to make deployments easy; frontend is written in HTMX with some small extra JS snippets, all imbued in the binary; it can run against Postgresql (preferably) or Sqlite; hardened systemd unit for that extra bit of protection by default. Squaresphere can also make use of external CardDAV and CalDAV servers that you, qua sysadmin, also host. I know I do, and that&#x27;s why it is built-in.<p>The reason why I&#x27;m sharing this is simple: this might be useful for other people in the same situation, i.e., small time sysadmins that are scared shitless of running PHP in prod. Now, I&#x27;ve tested this against a Dovecot+Postfix+Radicale stack, which is what I have; and while I tried to force adherence to the RFCs (with some deviations where I thought it made sense), I haven&#x27;t tested it against anything else - but be warned that this requires a &quot;modern&quot; IMAP server, with CONDSTORE and UIDPLUS. Also, the UI while functional, keyboard first, and accessible, could use some help (I suck at frontend, and it was the biggest issue with developing this project with LLMs).<p>This is, of course, open source (MIT), but realistically lol, who knows?\nCanonical repo is on my self-hosted Git forge: <a href=\"https:&#x2F;&#x2F;git.assilvestrar.club&#x2F;lourenco&#x2F;squaresphere\" rel=\"nofollow\">https:&#x2F;&#x2F;git.assilvestrar.club&#x2F;lourenco&#x2F;squaresphere</a>\nI also have a mirror on Github, if it makes it easier to report stuff: <a href=\"https:&#x2F;&#x2F;github.com&#x2F;lourencovales&#x2F;squaresphere\" rel=\"nofollow\">https:&#x2F;&#x2F;github.com&#x2F;lourencovales&#x2F;squaresphere</a><p>Thank you for coming to my TED tal-- Show HN. Cheers.",
         "title": "Show HN: Squaresphere – a single binary Roundcube replacement in Go",
-        "updated_at": "2026-12-18T12:44:48Z"
+        "updated_at": "2026-12-19T15:41:36Z"
       },
       "source": "hackernews",
       "summary": "Hello, HN.<p>I&#x27;m Lourenço, and Squaresphere is a self-hostable webmail client written in Go, with the objective of serving the same purpose as Roundcube. I&#x27;ve started this project a couple months ago (first git commit is from 8&#x2F;October), because I had qualms with having PHP apps on my server, exposed to the internet - and this was something that I felt even before the deluge of PHP CVEs. I was able to replace most of them, but there was one where I couldn&#x27;t find a good replacement for: Roundcube.<p>Now, I was using Roundcube because I manage an e-mail instance for 5+ years now. And some of the people there aren&#x27;t really keen on having a local e-mail client, for one reason or the other. So, having a webmail client is a necessity for providing access. But it shouldn&#x27;t mean that I had to keep a semi-open door for hackers. And, yes: nginx was sitting in front of it, and fail2ban (and later reaction) were configured to just be very trigger happy with rogue IPs probing it. Still, I had seen enough from PHP to know that I was one late update away from SHTF.<p>At the same time, I had started a new job, and time was short. And while I&#x27;m a decent Go programmer, I was curious with how the cheap LLMs would perform on a task like this: the domain is pretty set in stone, there&#x27;s a fair bit of prior art to compare their implementation with, and I could provide them with a test playground. So, yes: this project was almost entirely coded by either Deepseek-v4.1-Flash and GLM-5.3-Flash. I provided them with ample guidance, a bit of _taste_, and review. I&#x27;ve also been dogfooding this for a while, and uncovered a lot of bugs and quirks in their implementation. With this out of the way...<p>Why I think this project is interesting relates with what I wanted: a single binary, to make deployments easy; frontend is written in HTMX with some small extra JS snippets, all imbued in the binary; it can run against Postgresql (preferably) or Sqlite; hardened systemd unit for that extra bit of protection by default. Squaresphere can also make use of external CardDAV and CalDAV servers that you, qua sysadmin, also host. I know I do, and that&#x27;s why it is built-in.<p>The reason why I&#x27;m sharing this is simple: this might be useful for other people in the same situation, i.e., small time sysadmins that are scared shitless of running PHP in prod. Now, I&#x27;ve tested this against a Dovecot+Postfix+Radicale stack, which is what I have; and while I tried to force adherence to the RFCs (with some deviations where I thought it made sense), I haven&#x27;t tested it against anything else - but be warned that this requires a &quot;modern&quot; IMAP server, with CONDSTORE and UIDPLUS. Also, the UI while functional, keyboard first, and accessible, could use some help (I suck at frontend, and it was the biggest issue with developing this project with LLMs).<p>This is, of course, open source (MIT), but realistically lol, who knows?\nCanonical repo is on my self-hosted Git forge: <a href=\"https:&#x2F;&#x2F;git.assilvestrar.club&#x2F;lourenco&#x2F;squaresphere\" rel=\"nofollow\">https:&#x2F;&#x2F;git.assilvestrar.club&#x2F;lourenco&#x2F;squaresphere</a>\nI also have a mirror on Github, if it makes it easier to report stuff: <a href=\"https:&#x2F;&#x2F;github.com&#x2F;lourencovales&#x2F;squaresphere\" rel=\"nofollow\">https:&#x2F;&#x2F;github.com&#x2F;lourencovales&#x2F;squaresphere</a><p>Thank you for coming to my TED tal-- Show HN. Cheers.",
@@ -1163,10 +1169,10 @@
         "summary": "Tinkering with reveal.js: a slick, JavaScript-based, FOSS presentation framework",
         "tags": [
           "reveal.js",
-          "JavaScript",
+          "presentation",
           "FOSS framework"
         ],
-        "why_it_matters": "JavaScript-based, FOSS framework for creating interactive and visually appealing presentations"
+        "why_it_matters": "JavaScript-based, FOSS framework for creating slick, presentation-friendly HTML5 applications"
       },
       "id": "hackernews:50428858",
       "metadata": {
@@ -1238,7 +1244,7 @@
           "table",
           "library"
         ],
-        "why_it_matters": "best JavaScript table library"
+        "why_it_matters": "best JavaScript table library for developers"
       },
       "id": "hackernews:50646030",
       "metadata": {
@@ -1303,31 +1309,31 @@
         "recommendation": "пропустить",
         "relevance_score": 0,
         "status": "ok",
-        "summary": "Show HN: Stanfordbunny.com – a little interactive pop-up shop for nerdy domains",
+        "summary": "Show HN: TasteLab, iterative UI design with agents",
         "tags": [
-          "CSS",
-          "tool",
-          "pop-up shop"
+          "UI design",
+          "agents",
+          "TasteLab"
         ],
-        "why_it_matters": "interactive pop-up shop for nerdy domains"
+        "why_it_matters": "TasteLab for UI design with agents"
       },
-      "id": "hackernews:50921223",
+      "id": "hackernews:50922646",
       "metadata": {
-        "author": "quirino",
+        "author": "cerol",
         "comments": 0,
-        "hn_url": "https://news.ycombinator.com/item?id=50921223",
-        "points": 2,
+        "hn_url": "https://news.ycombinator.com/item?id=50922646",
+        "points": 4,
         "topics": [
           "css_tools"
         ]
       },
-      "published_at": "2026-12-16T15:39:07Z",
+      "published_at": "2026-12-16T17:21:26Z",
       "raw": {
         "_highlightResult": {
           "author": {
             "matchLevel": "none",
             "matchedWords": [],
-            "value": "quirino"
+            "value": "cerol"
           },
           "story_text": {
             "fullyHighlighted": false,
@@ -1336,45 +1342,45 @@
               "css",
               "tool"
             ],
-            "value": "A few weeks ago I went down a domain search rabbit hole and bought more domains than I'm interested in renewing. Rather than just listing them for sale, I built a small interactive shop with a demo for each domain.<p>Some are quite simple visualizations. Others are more elaborate challenges. I tried to polish them a good bit. I think it's a pretty neat collection. They're all canonical .com domains for various <em>CS</em>, Math and Physics concepts and artifacts.<p>Some highlights include PerlinNoise.com, <em>Topol</em>ogicalSort.com, PenroseTiling.com and ShannonEntropy.com. There are 11 domains for sale.<p>I recommend playing through &quot;Solved Game&quot; and trying out &quot;Shannon Entropy&quot;.<p>I tried to keep the prices modest. Most of the domains are in the $32–$64 range. The rest are priced at higher powers of two. It's definitely a one-off thing. I won't be making any changes to the catalogue. Ask your agent if they're good deals :P<p>Purchases and transfers are handled through Porkbun."
+            "value": "I've been doing a lot of UI work at PostHog, and I've built this little <em>tool</em> to help me quickly explore and develop creative ideas for designing UIs.<p>Instead of asking agents for edits, you can create &quot;taste rounds&quot;. Let's say you're designing a data table. It will give you a couple of high level designs for it, and you can choose the one you like the most. It will then do another round based on that. If you explain why you didn't like something, it will take into consideration for the next round. If you decide you've gone too far and you want to start from scratch, you can just &quot;zoom out&quot;.<p>It generates each round on demand, and it only stops when you tell it to build it. It renders things with pure HTML/<em>CSS</em>/JS, so don't expect it to follow your brand pixel-perfect. It's pretty good to just iterate on ideas quickly."
           },
           "title": {
             "matchLevel": "none",
             "matchedWords": [],
-            "value": "Show HN: Stanfordbunny.com – a little interactive pop-up shop for nerdy domains"
+            "value": "Show HN: TasteLab, iterative UI design with agents"
           },
           "url": {
             "matchLevel": "none",
             "matchedWords": [],
-            "value": "https://stanfordbunny.com/"
+            "value": "https://github.com/posthog/tastelab"
           }
         },
         "_tags": [
           "story",
-          "author_quirino",
-          "story_50921223",
+          "author_cerol",
+          "story_50922646",
           "show_hn"
         ],
-        "author": "quirino",
+        "author": "cerol",
         "children": [
-          50929991,
-          50921913
+          50922820,
+          50928565
         ],
-        "created_at": "2026-12-16T15:39:07Z",
-        "created_at_i": 1797435547,
+        "created_at": "2026-12-16T17:21:26Z",
+        "created_at_i": 1797441686,
         "num_comments": 0,
-        "objectID": "50921223",
-        "points": 2,
-        "story_id": 50921223,
-        "story_text": "A few weeks ago I went down a domain search rabbit hole and bought more domains than I&#x27;m interested in renewing. Rather than just listing them for sale, I built a small interactive shop with a demo for each domain.<p>Some are quite simple visualizations. Others are more elaborate challenges. I tried to polish them a good bit. I think it&#x27;s a pretty neat collection. They&#x27;re all canonical .com domains for various CS, Math and Physics concepts and artifacts.<p>Some highlights include PerlinNoise.com, TopologicalSort.com, PenroseTiling.com and ShannonEntropy.com. There are 11 domains for sale.<p>I recommend playing through &quot;Solved Game&quot; and trying out &quot;Shannon Entropy&quot;.<p>I tried to keep the prices modest. Most of the domains are in the $32–$64 range. The rest are priced at higher powers of two. It&#x27;s definitely a one-off thing. I won&#x27;t be making any changes to the catalogue. Ask your agent if they&#x27;re good deals :P<p>Purchases and transfers are handled through Porkbun.",
-        "title": "Show HN: Stanfordbunny.com – a little interactive pop-up shop for nerdy domains",
-        "updated_at": "2026-12-18T22:06:19Z",
-        "url": "https://stanfordbunny.com/"
+        "objectID": "50922646",
+        "points": 4,
+        "story_id": 50922646,
+        "story_text": "I&#x27;ve been doing a lot of UI work at PostHog, and I&#x27;ve built this little tool to help me quickly explore and develop creative ideas for designing UIs.<p>Instead of asking agents for edits, you can create &quot;taste rounds&quot;. Let&#x27;s say you&#x27;re designing a data table. It will give you a couple of high level designs for it, and you can choose the one you like the most. It will then do another round based on that. If you explain why you didn&#x27;t like something, it will take into consideration for the next round. If you decide you&#x27;ve gone too far and you want to start from scratch, you can just &quot;zoom out&quot;.<p>It generates each round on demand, and it only stops when you tell it to build it. It renders things with pure HTML&#x2F;CSS&#x2F;JS, so don&#x27;t expect it to follow your brand pixel-perfect. It&#x27;s pretty good to just iterate on ideas quickly.",
+        "title": "Show HN: TasteLab, iterative UI design with agents",
+        "updated_at": "2026-12-18T12:24:47Z",
+        "url": "https://github.com/posthog/tastelab"
       },
       "source": "hackernews",
-      "summary": "A few weeks ago I went down a domain search rabbit hole and bought more domains than I&#x27;m interested in renewing. Rather than just listing them for sale, I built a small interactive shop with a demo for each domain.<p>Some are quite simple visualizations. Others are more elaborate challenges. I tried to polish them a good bit. I think it&#x27;s a pretty neat collection. They&#x27;re all canonical .com domains for various CS, Math and Physics concepts and artifacts.<p>Some highlights include PerlinNoise.com, TopologicalSort.com, PenroseTiling.com and ShannonEntropy.com. There are 11 domains for sale.<p>I recommend playing through &quot;Solved Game&quot; and trying out &quot;Shannon Entropy&quot;.<p>I tried to keep the prices modest. Most of the domains are in the $32–$64 range. The rest are priced at higher powers of two. It&#x27;s definitely a one-off thing. I won&#x27;t be making any changes to the catalogue. Ask your agent if they&#x27;re good deals :P<p>Purchases and transfers are handled through Porkbun.",
-      "title": "Show HN: Stanfordbunny.com – a little interactive pop-up shop for nerdy domains",
-      "url": "https://stanfordbunny.com/"
+      "summary": "I&#x27;ve been doing a lot of UI work at PostHog, and I&#x27;ve built this little tool to help me quickly explore and develop creative ideas for designing UIs.<p>Instead of asking agents for edits, you can create &quot;taste rounds&quot;. Let&#x27;s say you&#x27;re designing a data table. It will give you a couple of high level designs for it, and you can choose the one you like the most. It will then do another round based on that. If you explain why you didn&#x27;t like something, it will take into consideration for the next round. If you decide you&#x27;ve gone too far and you want to start from scratch, you can just &quot;zoom out&quot;.<p>It generates each round on demand, and it only stops when you tell it to build it. It renders things with pure HTML&#x2F;CSS&#x2F;JS, so don&#x27;t expect it to follow your brand pixel-perfect. It&#x27;s pretty good to just iterate on ideas quickly.",
+      "title": "Show HN: TasteLab, iterative UI design with agents",
+      "url": "https://github.com/posthog/tastelab"
     },
     {
       "analysis": {
@@ -1384,11 +1390,11 @@
         "status": "ok",
         "summary": "Olive CSS: Utility class vanilla CSS framework, Lisp powered, Tailwind syntax",
         "tags": [
-          "Olive CSS",
           "CSS",
-          "vanilla CSS"
+          "vanilla",
+          "CSS framework"
         ],
-        "why_it_matters": "Olive CSS: Utility class vanilla CSS framework"
+        "why_it_matters": "Olive CSS for vanilla CSS"
       },
       "id": "hackernews:50757717",
       "metadata": {
@@ -1459,11 +1465,11 @@
         "status": "ok",
         "summary": "Show HN: I made a daily game where the answer is alphabetically between 2 words",
         "tags": [
-          "web",
-          "game",
-          "algorithm"
+          "JavaScript",
+          "algorithm",
+          "algorithmic game"
         ],
-        "why_it_matters": "daily game where the answer is alphabetically between 2 words"
+        "why_it_matters": "daily game for alphabetically sorted words"
       },
       "id": "hackernews:50943180",
       "metadata": {
@@ -1529,7 +1535,7 @@
       "url": "https://wordgap.app/"
     }
   ],
-  "generated_at": "2026-12-19T12:43:14.407331+00:00",
+  "generated_at": "2026-12-19T19:02:20.621030+00:00",
   "schema_version": 1,
   "sources": {
     "css_frameworks": {

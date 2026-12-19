@@ -10,7 +10,7 @@
     {
       "analysis": {
         "category": "javascript_framework",
-        "recommendation": "пропустить",
+        "recommendation": "наблюдать",
         "relevance_score": 0,
         "status": "ok",
         "summary": "Why build another JavaScript framework when we have React, Vue, and Angular?",
@@ -81,7 +81,7 @@
     {
       "analysis": {
         "category": "javascript_library",
-        "recommendation": "пропустить",
+        "recommendation": "наблюдать",
         "relevance_score": 0,
         "status": "ok",
         "summary": "Show HN: SQLite's canonical JavaScript/WASM now builds without Emscripten",
@@ -90,7 +90,7 @@
           "emscripten",
           "javascript"
         ],
-        "why_it_matters": "The article discusses the benefits of using SQLite's canonical JavaScript/WASM instead of Emscripten"
+        "why_it_matters": "The article explains the benefits of using SQLite's canonical JavaScript/WASM build without Emscript"
       },
       "id": "hackernews:50947108",
       "metadata": {
@@ -162,95 +162,93 @@
     {
       "analysis": {
         "category": "css_tool",
-        "recommendation": "пропустить",
+        "recommendation": "наблюдать",
         "relevance_score": 0,
         "status": "ok",
-        "summary": "Show HN: Sapphire, static language with arena-scoped prototypes (Python/Lua)",
+        "summary": "Show HN: GS-Base – high-performance data management tool with minimal footprint",
         "tags": [
-          "sapphire",
-          "static",
-          "language"
+          "gs-base",
+          "data management",
+          "minimal footprint"
         ],
-        "why_it_matters": "The article discusses the advantages of using Sapphire, a static language with arena-scoped prototyp"
+        "why_it_matters": "The article describes the GS-Base project and its features, highlighting its ability to build data-1"
       },
-      "id": "hackernews:50953720",
+      "id": "hackernews:50969626",
       "metadata": {
-        "author": "zziccardi",
-        "comments": 1,
-        "hn_url": "https://news.ycombinator.com/item?id=50953720",
-        "points": 5,
+        "author": "jpiech",
+        "comments": 0,
+        "hn_url": "https://news.ycombinator.com/item?id=50969626",
+        "points": 2,
         "topics": [
           "css_tools"
         ]
       },
-      "published_at": "2026-12-18T16:41:10Z",
+      "published_at": "2026-12-19T20:16:01Z",
       "raw": {
         "_highlightResult": {
           "author": {
             "matchLevel": "none",
             "matchedWords": [],
-            "value": "zziccardi"
+            "value": "jpiech"
           },
           "story_text": {
             "fullyHighlighted": false,
-            "matchLevel": "full",
+            "matchLevel": "partial",
             "matchedWords": [
-              "css",
-              "tool"
+              "css"
             ],
-            "value": "Current state: dual-backend transpiler targeting Python and Lua (zero-overhead interop). The idea was to quickly iterate on language semantics and see what felt right; once the spec was finalized I’d begin work on the native compiler.<p>I originally came up with the idea for Sapphire ~10 years ago when I was writing a lot of JS in Node. TypeScript hadn't yet become popular; ES6 was only just coming out. At that point Sapphire was a very different language – something like a mix of JS and Python (named args, default values, and other niceties from Python, plus fixing a lot of <em>JS's</em> pitfalls).<p>The more immediate impetus is my WIP tactical RPG, which I wrote in Lua with Love2D. This was great for initial experimentation, but as the game grew and I rewrote the engine repeatedly, there were obvious scaling issues: Mutable state everywhere, types/nullability enforced only by annotations, &amp; far too much time guarding against edge cases that shouldn’t be possible in the first place. This got me thinking about language design again.<p>These days I'm a professional SWE where I've written and read a lot of production C++, and like it quite a bit. Performance is a thing I think about all the time. Of course, C++ also has a large number of well-known footguns: UB, use-after-free, etc. I also immensely dislike large class hierarchies, virtual functions, and duck typing. Unsurprisingly, Sapphire has more recently taken on a good deal of Rust inspiration, but with some tweaks for the better I think.<p>Non-primitives pass by const reference by default (with `var` required for inout usage or mutating `self`), moves and expensive copies are explicit, and scope-bound exclusivity exists but without toilsome lifetime annotations.<p>I've intentionally kept some of the more ergonomic aspects of traditional OOP: There’s a `self` keyword and constructor syntax for enforcing invariants. Structural delegation exists in the form of syntax sugar for composition with auto-forwarding of fields/methods.<p>I also tried to stay true to some of the original ideas behind Sapphire: There are JS/Lua-style prototypes, but with CoW and mandatory upfront field declarations (no monkey-patching). Arenas are first-class and all prototypes must be allocated within them. They’re great for cyclical data structures (which Rust struggles with).<p>Perhaps more controversial is construction-contract encapsulation: Plain-data structs have a curly-brace initializer syntax and all fields are readable and writable (unless declared as constants). Structs that must protect their data use explicit constructors – writes outside the defining file require mutating methods (fields remain readable).<p>Proof this isn’t vaporware:<p>I’ve rewritten my entire game in Sapphire and used it to dogfood the compiler, ensuring various ideas made sense in nontrivial scenarios. The game is actually far more efficient now (&amp; much safer) than my handwritten Lua.<p>There’s a CLI, LSP server, and VSC extension, which provide clear errors + hints. The repo contains extensive sample code (incl. demos: a dungeon autobattler &amp; dialogue system), ~270 native Sapphire e2e tests that run across both backends, ~1600 unit tests, and benchmarks (LuaJIT is 4–11x faster than CPython in almost all cases).<p>Honest note on AI <em>tools</em>:<p>The language &amp; compiler pipeline design are fully mine. (I will upload a photo of my textbooks as needed.) I offloaded much of the grunt work to the machine.<p>Up until 6 months ago I was highly skeptical of LLMs. I’m still mourning the loss of our craft. But I’m a realist: This is something I always wanted to work on but was never feasible before.<p>Questions:<p>How do people feel about typed CoW prototypes in lexical arenas?<p>Is construction-contract encapsulation an acceptable tradeoff to avoid public/private everywhere?<p>Any other must-have features before I start working on the native compiler?<p>Thank you!"
+            "value": "GS-Base provides fast native editing of <em>CSV</em>, text, Excel, xBase, SQLite and MySQL data, including files of 4 GB and larger, opening and saving them directly without format conversion, while keeping all data in RAM.<p>Features added since the previous post:<p>* Comparing tables in many formats (up to 256 million rows in total), with timestamped, browsable reports and hyperlinks to the differences found for easy, instant editing.<p>* Generating disk and folder listings, and monitoring file changes with a searchable modification history.<p>* Finding duplicate files and similar photos, music and video files using EXIF and multimedia tags (e.g., MP3/MP4) and playing filtered MP3 lists.<p>* Mass renaming, copying and deleting of files based on filtered file listings.<p>* Significantly improved performance. You can edit <em>CSV</em>/text files natively. For example, a 5 GB file can be loaded into RAM, have its column data types parsed, and be displayed as a fully browsable table in under a minute on an old, low-end PC with an HDD and 16 GB of RAM.<p>* New, larger scalable icons - you can switch between 24×24 and 16×16.<p>* Redesigned toolbars; improved full dark mode for windows, controls, and dialog boxes.<p>Plus all the previous fast database and spreadsheet functions:\nduplicate detection, distinct values and counts, full-text and fuzzy searches, find-as-you-type queries, quartile analysis, random sampling, calculated fields and one-click statistical breakdowns. You can visualize trends with unlimited sparklines. You can analyze, query, calculate, merge and join datasets of up to 256 million rows, and summarize them with pivot tables that offer a wide range of pivot functions, while still running efficiently on older PCs.<p>No programming is needed, but you can extend GS-Base with Python integration and scripting."
           },
           "title": {
-            "matchLevel": "none",
-            "matchedWords": [],
-            "value": "Show HN: Sapphire, static language with arena-scoped prototypes (Python/Lua)"
+            "fullyHighlighted": false,
+            "matchLevel": "partial",
+            "matchedWords": [
+              "tool"
+            ],
+            "value": "Show HN: GS-Base – high-performance data management <em>tool</em> with minimal footprint"
           },
           "url": {
             "matchLevel": "none",
             "matchedWords": [],
-            "value": "https://sapphire-lang.org/playground/"
+            "value": "https://citadel5.com/gs-base.html"
           }
         },
         "_tags": [
           "story",
-          "author_zziccardi",
-          "story_50953720",
+          "author_jpiech",
+          "story_50969626",
           "show_hn"
         ],
-        "author": "zziccardi",
-        "children": [
-          50954543,
-          50953787
-        ],
-        "created_at": "2026-12-18T16:41:10Z",
-        "created_at_i": 1797612070,
-        "num_comments": 1,
-        "objectID": "50953720",
-        "points": 5,
-        "story_id": 50953720,
-        "story_text": "Current state: dual-backend transpiler targeting Python and Lua (zero-overhead interop). The idea was to quickly iterate on language semantics and see what felt right; once the spec was finalized I’d begin work on the native compiler.<p>I originally came up with the idea for Sapphire ~10 years ago when I was writing a lot of JS in Node. TypeScript hadn&#x27;t yet become popular; ES6 was only just coming out. At that point Sapphire was a very different language – something like a mix of JS and Python (named args, default values, and other niceties from Python, plus fixing a lot of JS&#x27;s pitfalls).<p>The more immediate impetus is my WIP tactical RPG, which I wrote in Lua with Love2D. This was great for initial experimentation, but as the game grew and I rewrote the engine repeatedly, there were obvious scaling issues: Mutable state everywhere, types&#x2F;nullability enforced only by annotations, &amp; far too much time guarding against edge cases that shouldn’t be possible in the first place. This got me thinking about language design again.<p>These days I&#x27;m a professional SWE where I&#x27;ve written and read a lot of production C++, and like it quite a bit. Performance is a thing I think about all the time. Of course, C++ also has a large number of well-known footguns: UB, use-after-free, etc. I also immensely dislike large class hierarchies, virtual functions, and duck typing. Unsurprisingly, Sapphire has more recently taken on a good deal of Rust inspiration, but with some tweaks for the better I think.<p>Non-primitives pass by const reference by default (with `var` required for inout usage or mutating `self`), moves and expensive copies are explicit, and scope-bound exclusivity exists but without toilsome lifetime annotations.<p>I&#x27;ve intentionally kept some of the more ergonomic aspects of traditional OOP: There’s a `self` keyword and constructor syntax for enforcing invariants. Structural delegation exists in the form of syntax sugar for composition with auto-forwarding of fields&#x2F;methods.<p>I also tried to stay true to some of the original ideas behind Sapphire: There are JS&#x2F;Lua-style prototypes, but with CoW and mandatory upfront field declarations (no monkey-patching). Arenas are first-class and all prototypes must be allocated within them. They’re great for cyclical data structures (which Rust struggles with).<p>Perhaps more controversial is construction-contract encapsulation: Plain-data structs have a curly-brace initializer syntax and all fields are readable and writable (unless declared as constants). Structs that must protect their data use explicit constructors – writes outside the defining file require mutating methods (fields remain readable).<p>Proof this isn’t vaporware:<p>I’ve rewritten my entire game in Sapphire and used it to dogfood the compiler, ensuring various ideas made sense in nontrivial scenarios. The game is actually far more efficient now (&amp; much safer) than my handwritten Lua.<p>There’s a CLI, LSP server, and VSC extension, which provide clear errors + hints. The repo contains extensive sample code (incl. demos: a dungeon autobattler &amp; dialogue system), ~270 native Sapphire e2e tests that run across both backends, ~1600 unit tests, and benchmarks (LuaJIT is 4–11x faster than CPython in almost all cases).<p>Honest note on AI tools:<p>The language &amp; compiler pipeline design are fully mine. (I will upload a photo of my textbooks as needed.) I offloaded much of the grunt work to the machine.<p>Up until 6 months ago I was highly skeptical of LLMs. I’m still mourning the loss of our craft. But I’m a realist: This is something I always wanted to work on but was never feasible before.<p>Questions:<p>How do people feel about typed CoW prototypes in lexical arenas?<p>Is construction-contract encapsulation an acceptable tradeoff to avoid public&#x2F;private everywhere?<p>Any other must-have features before I start working on the native compiler?<p>Thank you!",
-        "title": "Show HN: Sapphire, static language with arena-scoped prototypes (Python/Lua)",
-        "updated_at": "2026-12-18T22:53:03Z",
-        "url": "https://sapphire-lang.org/playground/"
+        "author": "jpiech",
+        "created_at": "2026-12-19T20:16:01Z",
+        "created_at_i": 1797711361,
+        "num_comments": 0,
+        "objectID": "50969626",
+        "points": 2,
+        "story_id": 50969626,
+        "story_text": "GS-Base provides fast native editing of CSV, text, Excel, xBase, SQLite and MySQL data, including files of 4 GB and larger, opening and saving them directly without format conversion, while keeping all data in RAM.<p>Features added since the previous post:<p>* Comparing tables in many formats (up to 256 million rows in total), with timestamped, browsable reports and hyperlinks to the differences found for easy, instant editing.<p>* Generating disk and folder listings, and monitoring file changes with a searchable modification history.<p>* Finding duplicate files and similar photos, music and video files using EXIF and multimedia tags (e.g., MP3&#x2F;MP4) and playing filtered MP3 lists.<p>* Mass renaming, copying and deleting of files based on filtered file listings.<p>* Significantly improved performance. You can edit CSV&#x2F;text files natively. For example, a 5 GB file can be loaded into RAM, have its column data types parsed, and be displayed as a fully browsable table in under a minute on an old, low-end PC with an HDD and 16 GB of RAM.<p>* New, larger scalable icons - you can switch between 24×24 and 16×16.<p>* Redesigned toolbars; improved full dark mode for windows, controls, and dialog boxes.<p>Plus all the previous fast database and spreadsheet functions:\nduplicate detection, distinct values and counts, full-text and fuzzy searches, find-as-you-type queries, quartile analysis, random sampling, calculated fields and one-click statistical breakdowns. You can visualize trends with unlimited sparklines. You can analyze, query, calculate, merge and join datasets of up to 256 million rows, and summarize them with pivot tables that offer a wide range of pivot functions, while still running efficiently on older PCs.<p>No programming is needed, but you can extend GS-Base with Python integration and scripting.",
+        "title": "Show HN: GS-Base – high-performance data management tool with minimal footprint",
+        "updated_at": "2026-12-19T20:23:21Z",
+        "url": "https://citadel5.com/gs-base.html"
       },
       "source": "hackernews",
-      "summary": "Current state: dual-backend transpiler targeting Python and Lua (zero-overhead interop). The idea was to quickly iterate on language semantics and see what felt right; once the spec was finalized I’d begin work on the native compiler.<p>I originally came up with the idea for Sapphire ~10 years ago when I was writing a lot of JS in Node. TypeScript hadn&#x27;t yet become popular; ES6 was only just coming out. At that point Sapphire was a very different language – something like a mix of JS and Python (named args, default values, and other niceties from Python, plus fixing a lot of JS&#x27;s pitfalls).<p>The more immediate impetus is my WIP tactical RPG, which I wrote in Lua with Love2D. This was great for initial experimentation, but as the game grew and I rewrote the engine repeatedly, there were obvious scaling issues: Mutable state everywhere, types&#x2F;nullability enforced only by annotations, &amp; far too much time guarding against edge cases that shouldn’t be possible in the first place. This got me thinking about language design again.<p>These days I&#x27;m a professional SWE where I&#x27;ve written and read a lot of production C++, and like it quite a bit. Performance is a thing I think about all the time. Of course, C++ also has a large number of well-known footguns: UB, use-after-free, etc. I also immensely dislike large class hierarchies, virtual functions, and duck typing. Unsurprisingly, Sapphire has more recently taken on a good deal of Rust inspiration, but with some tweaks for the better I think.<p>Non-primitives pass by const reference by default (with `var` required for inout usage or mutating `self`), moves and expensive copies are explicit, and scope-bound exclusivity exists but without toilsome lifetime annotations.<p>I&#x27;ve intentionally kept some of the more ergonomic aspects of traditional OOP: There’s a `self` keyword and constructor syntax for enforcing invariants. Structural delegation exists in the form of syntax sugar for composition with auto-forwarding of fields&#x2F;methods.<p>I also tried to stay true to some of the original ideas behind Sapphire: There are JS&#x2F;Lua-style prototypes, but with CoW and mandatory upfront field declarations (no monkey-patching). Arenas are first-class and all prototypes must be allocated within them. They’re great for cyclical data structures (which Rust struggles with).<p>Perhaps more controversial is construction-contract encapsulation: Plain-data structs have a curly-brace initializer syntax and all fields are readable and writable (unless declared as constants). Structs that must protect their data use explicit constructors – writes outside the defining file require mutating methods (fields remain readable).<p>Proof this isn’t vaporware:<p>I’ve rewritten my entire game in Sapphire and used it to dogfood the compiler, ensuring various ideas made sense in nontrivial scenarios. The game is actually far more efficient now (&amp; much safer) than my handwritten Lua.<p>There’s a CLI, LSP server, and VSC extension, which provide clear errors + hints. The repo contains extensive sample code (incl. demos: a dungeon autobattler &amp; dialogue system), ~270 native Sapphire e2e tests that run across both backends, ~1600 unit tests, and benchmarks (LuaJIT is 4–11x faster than CPython in almost all cases).<p>Honest note on AI tools:<p>The language &amp; compiler pipeline design are fully mine. (I will upload a photo of my textbooks as needed.) I offloaded much of the grunt work to the machine.<p>Up until 6 months ago I was highly skeptical of LLMs. I’m still mourning the loss of our craft. But I’m a realist: This is something I always wanted to work on but was never feasible before.<p>Questions:<p>How do people feel about typed CoW prototypes in lexical arenas?<p>Is construction-contract encapsulation an acceptable tradeoff to avoid public&#x2F;private everywhere?<p>Any other must-have features before I start working on the native compiler?<p>Thank you!",
-      "title": "Show HN: Sapphire, static language with arena-scoped prototypes (Python/Lua)",
-      "url": "https://sapphire-lang.org/playground/"
+      "summary": "GS-Base provides fast native editing of CSV, text, Excel, xBase, SQLite and MySQL data, including files of 4 GB and larger, opening and saving them directly without format conversion, while keeping all data in RAM.<p>Features added since the previous post:<p>* Comparing tables in many formats (up to 256 million rows in total), with timestamped, browsable reports and hyperlinks to the differences found for easy, instant editing.<p>* Generating disk and folder listings, and monitoring file changes with a searchable modification history.<p>* Finding duplicate files and similar photos, music and video files using EXIF and multimedia tags (e.g., MP3&#x2F;MP4) and playing filtered MP3 lists.<p>* Mass renaming, copying and deleting of files based on filtered file listings.<p>* Significantly improved performance. You can edit CSV&#x2F;text files natively. For example, a 5 GB file can be loaded into RAM, have its column data types parsed, and be displayed as a fully browsable table in under a minute on an old, low-end PC with an HDD and 16 GB of RAM.<p>* New, larger scalable icons - you can switch between 24×24 and 16×16.<p>* Redesigned toolbars; improved full dark mode for windows, controls, and dialog boxes.<p>Plus all the previous fast database and spreadsheet functions:\nduplicate detection, distinct values and counts, full-text and fuzzy searches, find-as-you-type queries, quartile analysis, random sampling, calculated fields and one-click statistical breakdowns. You can visualize trends with unlimited sparklines. You can analyze, query, calculate, merge and join datasets of up to 256 million rows, and summarize them with pivot tables that offer a wide range of pivot functions, while still running efficiently on older PCs.<p>No programming is needed, but you can extend GS-Base with Python integration and scripting.",
+      "title": "Show HN: GS-Base – high-performance data management tool with minimal footprint",
+      "url": "https://citadel5.com/gs-base.html"
     },
     {
       "analysis": {
         "category": "web_technology",
-        "recommendation": "пропустить",
+        "recommendation": "наблюдать",
         "relevance_score": 0,
         "status": "ok",
         "summary": "Show HN: Universal Code Maker, QR and barcode generators with labels and guides",
         "tags": [
-          "universal_code_maker",
+          "universal code maker",
           "qr",
           "barcode"
         ],
-        "why_it_matters": "The article discusses the benefits of using Universal Code Maker, QR, and barcode generators"
+        "why_it_matters": "The article describes the Universal Code Maker project and its features, including QR and barcode"
       },
       "id": "hackernews:50906378",
       "metadata": {
@@ -317,16 +315,16 @@
     {
       "analysis": {
         "category": "web_technology",
-        "recommendation": "пропустить",
+        "recommendation": "наблюдать",
         "relevance_score": 0,
         "status": "ok",
         "summary": "Show HN: Breach – a social media platform for humpback whales",
         "tags": [
           "breach",
-          "social_media",
+          "social media",
           "platform"
         ],
-        "why_it_matters": "The article discusses the advantages of using Breach as a social media platform"
+        "why_it_matters": "The article describes the Breach project and its features, including a social media platform"
       },
       "id": "hackernews:50963575",
       "metadata": {
@@ -393,17 +391,17 @@
     },
     {
       "analysis": {
-        "category": "javascript_framework",
-        "recommendation": "наблюдать",
+        "category": "javascript_library",
+        "recommendation": "пропустить",
         "relevance_score": 0,
         "status": "ok",
         "summary": "Show HN: Graphvein – Trace calls to handlers and tables across repos, no LLM",
         "tags": [
-          "javascript",
-          "framework",
-          "developer-tools"
+          "javascript_framework",
+          "javascript_library",
+          "web_technology"
         ],
-        "why_it_matters": "The new tool Graphvein is designed to trace calls to handlers and tables across repositories, making"
+        "why_it_matters": "This is a JavaScript library that allows developers to trace calls to handlers and tables across a仓库"
       },
       "id": "hackernews:50656925",
       "metadata": {
@@ -474,16 +472,16 @@
     {
       "analysis": {
         "category": "javascript_framework",
-        "recommendation": "наблюдать",
+        "recommendation": "пропустить",
         "relevance_score": 0,
         "status": "ok",
         "summary": "Show HN: Python, NumPy, C++/WASM, SIMD, GPU in one editable browser benchmark",
         "tags": [
-          "javascript",
-          "framework",
-          "developer-tools"
+          "javascript_framework",
+          "javascript_library",
+          "web_technology"
         ],
-        "why_it_matters": "The new tool Python, NumPy, C++/WASM, SIMD, GPU in one editable browser benchmark is designed to"
+        "why_it_matters": "This is a JavaScript library that allows developers to compare the performance of different Python, "
       },
       "id": "hackernews:50907484",
       "metadata": {
@@ -552,34 +550,34 @@
     {
       "analysis": {
         "category": "javascript_framework",
-        "recommendation": "наблюдать",
+        "recommendation": "пропустить",
         "relevance_score": 0,
         "status": "ok",
-        "summary": "Fold.page – Turn HTML/CSS/JS into 3D web pages",
+        "summary": "Show HN: Sapphire, static language with arena-scoped prototypes (Python/Lua)",
         "tags": [
-          "javascript",
-          "framework",
-          "developer-tools"
+          "javascript_framework",
+          "javascript_library",
+          "web_technology"
         ],
-        "why_it_matters": "The new tool Fold.page is designed to"
+        "why_it_matters": "This is a JavaScript library that allows developers to compare the performance of different Python, "
       },
-      "id": "hackernews:50937787",
+      "id": "hackernews:50953720",
       "metadata": {
-        "author": "folder",
-        "comments": 4,
-        "hn_url": "https://news.ycombinator.com/item?id=50937787",
-        "points": 3,
+        "author": "zziccardi",
+        "comments": 1,
+        "hn_url": "https://news.ycombinator.com/item?id=50953720",
+        "points": 5,
         "topics": [
           "css_tools"
         ]
       },
-      "published_at": "2026-12-17T15:56:55Z",
+      "published_at": "2026-12-18T16:41:10Z",
       "raw": {
         "_highlightResult": {
           "author": {
             "matchLevel": "none",
             "matchedWords": [],
-            "value": "folder"
+            "value": "zziccardi"
           },
           "story_text": {
             "fullyHighlighted": false,
@@ -588,63 +586,59 @@
               "css",
               "tool"
             ],
-            "value": "Today I'm proud to be showing Fold.page - A 3D rendering system for standard web pages. This JS UI library reads html/<em>css</em> and faithfully generates an interactive scene that looks and works like a web page. We're so confident in Fold.page we used it on our own web page. Check it out at: <a href=\"https://fold.page\" rel=\"nofollow\">https://fold.page</a><p>This project started with the goal of being able to make 3D web pages quickly without all the complexities that are usually required. The vision is a <em>tool</em>, nay a medium, that can run on any web page and progressively enhance a 3D and XR experience while keeping the DOM in place to leverage native browser features and keep the page highly accessible. We like to think what we've made is more than a &quot;novelty&quot; and something that has the potential to transform the web as we know it.<p>Think of Fold.page as a polyfill for the immersive web we deserve. Web standards are lagging behind spatial design needs, but the browser already has everything needed to make immersive web pages. We think our API is the right approach to extend 2D browser interfaces spatially using HTML and <em>CSS</em> as an API; we hope some of our concepts may even become standards in the future.<p>If you're making or own a web page - I challenge you to try Fold.page on it. With a few easy install steps and some 3D fine-tuning, you can have an immersive experience that enhances web pages. 3D capable phones are in our pockets and headsets/glasses are maturing - web pages need become responsive to another dimension.<p>Give Fold.page a try, we're confident we hit the mark on our <em>CSS</em> api and our current 1.0 release is bug free enough for large production sites. Explore the Demos and Docs to get familiar with some of the concepts.<p>Fold.page was started over two years ago, the old fashion way - as a sweat and tears web development project. It remains a hand curated project however AI has been used to move it from a limited use-case <em>tool</em> to a mature library that works on most web pages. Our small team could not of covered a majority of the html/<em>css</em> spec features in 3D without the use of AI."
+            "value": "Current state: dual-backend transpiler targeting Python and Lua (zero-overhead interop). The idea was to quickly iterate on language semantics and see what felt right; once the spec was finalized I’d begin work on the native compiler.<p>I originally came up with the idea for Sapphire ~10 years ago when I was writing a lot of JS in Node. TypeScript hadn't yet become popular; ES6 was only just coming out. At that point Sapphire was a very different language – something like a mix of JS and Python (named args, default values, and other niceties from Python, plus fixing a lot of <em>JS's</em> pitfalls).<p>The more immediate impetus is my WIP tactical RPG, which I wrote in Lua with Love2D. This was great for initial experimentation, but as the game grew and I rewrote the engine repeatedly, there were obvious scaling issues: Mutable state everywhere, types/nullability enforced only by annotations, &amp; far too much time guarding against edge cases that shouldn’t be possible in the first place. This got me thinking about language design again.<p>These days I'm a professional SWE where I've written and read a lot of production C++, and like it quite a bit. Performance is a thing I think about all the time. Of course, C++ also has a large number of well-known footguns: UB, use-after-free, etc. I also immensely dislike large class hierarchies, virtual functions, and duck typing. Unsurprisingly, Sapphire has more recently taken on a good deal of Rust inspiration, but with some tweaks for the better I think.<p>Non-primitives pass by const reference by default (with `var` required for inout usage or mutating `self`), moves and expensive copies are explicit, and scope-bound exclusivity exists but without toilsome lifetime annotations.<p>I've intentionally kept some of the more ergonomic aspects of traditional OOP: There’s a `self` keyword and constructor syntax for enforcing invariants. Structural delegation exists in the form of syntax sugar for composition with auto-forwarding of fields/methods.<p>I also tried to stay true to some of the original ideas behind Sapphire: There are JS/Lua-style prototypes, but with CoW and mandatory upfront field declarations (no monkey-patching). Arenas are first-class and all prototypes must be allocated within them. They’re great for cyclical data structures (which Rust struggles with).<p>Perhaps more controversial is construction-contract encapsulation: Plain-data structs have a curly-brace initializer syntax and all fields are readable and writable (unless declared as constants). Structs that must protect their data use explicit constructors – writes outside the defining file require mutating methods (fields remain readable).<p>Proof this isn’t vaporware:<p>I’ve rewritten my entire game in Sapphire and used it to dogfood the compiler, ensuring various ideas made sense in nontrivial scenarios. The game is actually far more efficient now (&amp; much safer) than my handwritten Lua.<p>There’s a CLI, LSP server, and VSC extension, which provide clear errors + hints. The repo contains extensive sample code (incl. demos: a dungeon autobattler &amp; dialogue system), ~270 native Sapphire e2e tests that run across both backends, ~1600 unit tests, and benchmarks (LuaJIT is 4–11x faster than CPython in almost all cases).<p>Honest note on AI <em>tools</em>:<p>The language &amp; compiler pipeline design are fully mine. (I will upload a photo of my textbooks as needed.) I offloaded much of the grunt work to the machine.<p>Up until 6 months ago I was highly skeptical of LLMs. I’m still mourning the loss of our craft. But I’m a realist: This is something I always wanted to work on but was never feasible before.<p>Questions:<p>How do people feel about typed CoW prototypes in lexical arenas?<p>Is construction-contract encapsulation an acceptable tradeoff to avoid public/private everywhere?<p>Any other must-have features before I start working on the native compiler?<p>Thank you!"
           },
           "title": {
-            "fullyHighlighted": false,
-            "matchLevel": "partial",
-            "matchedWords": [
-              "css"
-            ],
-            "value": "Show HN: Fold.page – Turn HTML/<em>CSS</em>/JS into 3D web pages"
+            "matchLevel": "none",
+            "matchedWords": [],
+            "value": "Show HN: Sapphire, static language with arena-scoped prototypes (Python/Lua)"
           },
           "url": {
             "matchLevel": "none",
             "matchedWords": [],
-            "value": "https://fold.page/"
+            "value": "https://sapphire-lang.org/playground/"
           }
         },
         "_tags": [
           "story",
-          "author_folder",
-          "story_50937787",
+          "author_zziccardi",
+          "story_50953720",
           "show_hn"
         ],
-        "author": "folder",
+        "author": "zziccardi",
         "children": [
-          50938584,
-          50937836,
-          50938074
+          50954543,
+          50953787
         ],
-        "created_at": "2026-12-17T15:56:55Z",
-        "created_at_i": 1797523015,
-        "num_comments": 4,
-        "objectID": "50937787",
-        "points": 3,
-        "story_id": 50937787,
-        "story_text": "Today I&#x27;m proud to be showing Fold.page - A 3D rendering system for standard web pages. This JS UI library reads html&#x2F;css and faithfully generates an interactive scene that looks and works like a web page. We&#x27;re so confident in Fold.page we used it on our own web page. Check it out at: <a href=\"https:&#x2F;&#x2F;fold.page\" rel=\"nofollow\">https:&#x2F;&#x2F;fold.page</a><p>This project started with the goal of being able to make 3D web pages quickly without all the complexities that are usually required. The vision is a tool, nay a medium, that can run on any web page and progressively enhance a 3D and XR experience while keeping the DOM in place to leverage native browser features and keep the page highly accessible. We like to think what we&#x27;ve made is more than a &quot;novelty&quot; and something that has the potential to transform the web as we know it.<p>Think of Fold.page as a polyfill for the immersive web we deserve. Web standards are lagging behind spatial design needs, but the browser already has everything needed to make immersive web pages. We think our API is the right approach to extend 2D browser interfaces spatially using HTML and CSS as an API; we hope some of our concepts may even become standards in the future.<p>If you&#x27;re making or own a web page - I challenge you to try Fold.page on it. With a few easy install steps and some 3D fine-tuning, you can have an immersive experience that enhances web pages. 3D capable phones are in our pockets and headsets&#x2F;glasses are maturing - web pages need become responsive to another dimension.<p>Give Fold.page a try, we&#x27;re confident we hit the mark on our CSS api and our current 1.0 release is bug free enough for large production sites. Explore the Demos and Docs to get familiar with some of the concepts.<p>Fold.page was started over two years ago, the old fashion way - as a sweat and tears web development project. It remains a hand curated project however AI has been used to move it from a limited use-case tool to a mature library that works on most web pages. Our small team could not of covered a majority of the html&#x2F;css spec features in 3D without the use of AI.",
-        "title": "Show HN: Fold.page – Turn HTML/CSS/JS into 3D web pages",
-        "updated_at": "2026-12-18T14:36:04Z",
-        "url": "https://fold.page/"
+        "created_at": "2026-12-18T16:41:10Z",
+        "created_at_i": 1797612070,
+        "num_comments": 1,
+        "objectID": "50953720",
+        "points": 5,
+        "story_id": 50953720,
+        "story_text": "Current state: dual-backend transpiler targeting Python and Lua (zero-overhead interop). The idea was to quickly iterate on language semantics and see what felt right; once the spec was finalized I’d begin work on the native compiler.<p>I originally came up with the idea for Sapphire ~10 years ago when I was writing a lot of JS in Node. TypeScript hadn&#x27;t yet become popular; ES6 was only just coming out. At that point Sapphire was a very different language – something like a mix of JS and Python (named args, default values, and other niceties from Python, plus fixing a lot of JS&#x27;s pitfalls).<p>The more immediate impetus is my WIP tactical RPG, which I wrote in Lua with Love2D. This was great for initial experimentation, but as the game grew and I rewrote the engine repeatedly, there were obvious scaling issues: Mutable state everywhere, types&#x2F;nullability enforced only by annotations, &amp; far too much time guarding against edge cases that shouldn’t be possible in the first place. This got me thinking about language design again.<p>These days I&#x27;m a professional SWE where I&#x27;ve written and read a lot of production C++, and like it quite a bit. Performance is a thing I think about all the time. Of course, C++ also has a large number of well-known footguns: UB, use-after-free, etc. I also immensely dislike large class hierarchies, virtual functions, and duck typing. Unsurprisingly, Sapphire has more recently taken on a good deal of Rust inspiration, but with some tweaks for the better I think.<p>Non-primitives pass by const reference by default (with `var` required for inout usage or mutating `self`), moves and expensive copies are explicit, and scope-bound exclusivity exists but without toilsome lifetime annotations.<p>I&#x27;ve intentionally kept some of the more ergonomic aspects of traditional OOP: There’s a `self` keyword and constructor syntax for enforcing invariants. Structural delegation exists in the form of syntax sugar for composition with auto-forwarding of fields&#x2F;methods.<p>I also tried to stay true to some of the original ideas behind Sapphire: There are JS&#x2F;Lua-style prototypes, but with CoW and mandatory upfront field declarations (no monkey-patching). Arenas are first-class and all prototypes must be allocated within them. They’re great for cyclical data structures (which Rust struggles with).<p>Perhaps more controversial is construction-contract encapsulation: Plain-data structs have a curly-brace initializer syntax and all fields are readable and writable (unless declared as constants). Structs that must protect their data use explicit constructors – writes outside the defining file require mutating methods (fields remain readable).<p>Proof this isn’t vaporware:<p>I’ve rewritten my entire game in Sapphire and used it to dogfood the compiler, ensuring various ideas made sense in nontrivial scenarios. The game is actually far more efficient now (&amp; much safer) than my handwritten Lua.<p>There’s a CLI, LSP server, and VSC extension, which provide clear errors + hints. The repo contains extensive sample code (incl. demos: a dungeon autobattler &amp; dialogue system), ~270 native Sapphire e2e tests that run across both backends, ~1600 unit tests, and benchmarks (LuaJIT is 4–11x faster than CPython in almost all cases).<p>Honest note on AI tools:<p>The language &amp; compiler pipeline design are fully mine. (I will upload a photo of my textbooks as needed.) I offloaded much of the grunt work to the machine.<p>Up until 6 months ago I was highly skeptical of LLMs. I’m still mourning the loss of our craft. But I’m a realist: This is something I always wanted to work on but was never feasible before.<p>Questions:<p>How do people feel about typed CoW prototypes in lexical arenas?<p>Is construction-contract encapsulation an acceptable tradeoff to avoid public&#x2F;private everywhere?<p>Any other must-have features before I start working on the native compiler?<p>Thank you!",
+        "title": "Show HN: Sapphire, static language with arena-scoped prototypes (Python/Lua)",
+        "updated_at": "2026-12-18T22:53:03Z",
+        "url": "https://sapphire-lang.org/playground/"
       },
       "source": "hackernews",
-      "summary": "Today I&#x27;m proud to be showing Fold.page - A 3D rendering system for standard web pages. This JS UI library reads html&#x2F;css and faithfully generates an interactive scene that looks and works like a web page. We&#x27;re so confident in Fold.page we used it on our own web page. Check it out at: <a href=\"https:&#x2F;&#x2F;fold.page\" rel=\"nofollow\">https:&#x2F;&#x2F;fold.page</a><p>This project started with the goal of being able to make 3D web pages quickly without all the complexities that are usually required. The vision is a tool, nay a medium, that can run on any web page and progressively enhance a 3D and XR experience while keeping the DOM in place to leverage native browser features and keep the page highly accessible. We like to think what we&#x27;ve made is more than a &quot;novelty&quot; and something that has the potential to transform the web as we know it.<p>Think of Fold.page as a polyfill for the immersive web we deserve. Web standards are lagging behind spatial design needs, but the browser already has everything needed to make immersive web pages. We think our API is the right approach to extend 2D browser interfaces spatially using HTML and CSS as an API; we hope some of our concepts may even become standards in the future.<p>If you&#x27;re making or own a web page - I challenge you to try Fold.page on it. With a few easy install steps and some 3D fine-tuning, you can have an immersive experience that enhances web pages. 3D capable phones are in our pockets and headsets&#x2F;glasses are maturing - web pages need become responsive to another dimension.<p>Give Fold.page a try, we&#x27;re confident we hit the mark on our CSS api and our current 1.0 release is bug free enough for large production sites. Explore the Demos and Docs to get familiar with some of the concepts.<p>Fold.page was started over two years ago, the old fashion way - as a sweat and tears web development project. It remains a hand curated project however AI has been used to move it from a limited use-case tool to a mature library that works on most web pages. Our small team could not of covered a majority of the html&#x2F;css spec features in 3D without the use of AI.",
-      "title": "Show HN: Fold.page – Turn HTML/CSS/JS into 3D web pages",
-      "url": "https://fold.page/"
+      "summary": "Current state: dual-backend transpiler targeting Python and Lua (zero-overhead interop). The idea was to quickly iterate on language semantics and see what felt right; once the spec was finalized I’d begin work on the native compiler.<p>I originally came up with the idea for Sapphire ~10 years ago when I was writing a lot of JS in Node. TypeScript hadn&#x27;t yet become popular; ES6 was only just coming out. At that point Sapphire was a very different language – something like a mix of JS and Python (named args, default values, and other niceties from Python, plus fixing a lot of JS&#x27;s pitfalls).<p>The more immediate impetus is my WIP tactical RPG, which I wrote in Lua with Love2D. This was great for initial experimentation, but as the game grew and I rewrote the engine repeatedly, there were obvious scaling issues: Mutable state everywhere, types&#x2F;nullability enforced only by annotations, &amp; far too much time guarding against edge cases that shouldn’t be possible in the first place. This got me thinking about language design again.<p>These days I&#x27;m a professional SWE where I&#x27;ve written and read a lot of production C++, and like it quite a bit. Performance is a thing I think about all the time. Of course, C++ also has a large number of well-known footguns: UB, use-after-free, etc. I also immensely dislike large class hierarchies, virtual functions, and duck typing. Unsurprisingly, Sapphire has more recently taken on a good deal of Rust inspiration, but with some tweaks for the better I think.<p>Non-primitives pass by const reference by default (with `var` required for inout usage or mutating `self`), moves and expensive copies are explicit, and scope-bound exclusivity exists but without toilsome lifetime annotations.<p>I&#x27;ve intentionally kept some of the more ergonomic aspects of traditional OOP: There’s a `self` keyword and constructor syntax for enforcing invariants. Structural delegation exists in the form of syntax sugar for composition with auto-forwarding of fields&#x2F;methods.<p>I also tried to stay true to some of the original ideas behind Sapphire: There are JS&#x2F;Lua-style prototypes, but with CoW and mandatory upfront field declarations (no monkey-patching). Arenas are first-class and all prototypes must be allocated within them. They’re great for cyclical data structures (which Rust struggles with).<p>Perhaps more controversial is construction-contract encapsulation: Plain-data structs have a curly-brace initializer syntax and all fields are readable and writable (unless declared as constants). Structs that must protect their data use explicit constructors – writes outside the defining file require mutating methods (fields remain readable).<p>Proof this isn’t vaporware:<p>I’ve rewritten my entire game in Sapphire and used it to dogfood the compiler, ensuring various ideas made sense in nontrivial scenarios. The game is actually far more efficient now (&amp; much safer) than my handwritten Lua.<p>There’s a CLI, LSP server, and VSC extension, which provide clear errors + hints. The repo contains extensive sample code (incl. demos: a dungeon autobattler &amp; dialogue system), ~270 native Sapphire e2e tests that run across both backends, ~1600 unit tests, and benchmarks (LuaJIT is 4–11x faster than CPython in almost all cases).<p>Honest note on AI tools:<p>The language &amp; compiler pipeline design are fully mine. (I will upload a photo of my textbooks as needed.) I offloaded much of the grunt work to the machine.<p>Up until 6 months ago I was highly skeptical of LLMs. I’m still mourning the loss of our craft. But I’m a realist: This is something I always wanted to work on but was never feasible before.<p>Questions:<p>How do people feel about typed CoW prototypes in lexical arenas?<p>Is construction-contract encapsulation an acceptable tradeoff to avoid public&#x2F;private everywhere?<p>Any other must-have features before I start working on the native compiler?<p>Thank you!",
+      "title": "Show HN: Sapphire, static language with arena-scoped prototypes (Python/Lua)",
+      "url": "https://sapphire-lang.org/playground/"
     },
     {
       "analysis": {
         "category": "javascript_framework",
-        "recommendation": "наблюдать",
+        "recommendation": "пропустить",
         "relevance_score": 0,
         "status": "ok",
-        "summary": "Surveil.watch – Magic: The Gathering Meta Viewer (Node.js, SQLite)",
+        "summary": "Show HN: Surveil.watch – Magic: The Gathering Meta Viewer (Node.js, SQLite)",
         "tags": [
-          "javascript",
-          "framework",
-          "developer-tools"
+          "javascript_framework",
+          "javascript_library",
+          "web_technology"
         ],
-        "why_it_matters": "The new tool Surveil.watch is designed to"
+        "why_it_matters": "This is a JavaScript library that allows developers to compare the performance of different Magic:  "
       },
       "id": "hackernews:50867547",
       "metadata": {
@@ -710,16 +704,16 @@
     {
       "analysis": {
         "category": "javascript_framework",
-        "recommendation": "наблюдать",
+        "recommendation": "пропустить",
         "relevance_score": 0,
         "status": "ok",
-        "summary": "Bare-metal Ring-0 Rust LLM engine on Nvidia or B70 (no Linux, no CUDA)",
+        "summary": "Show HN: Bare-metal Ring-0 Rust LLM engine on Nvidia or B70 (no Linux, no CUDA)",
         "tags": [
-          "javascript",
-          "framework",
-          "developer-tools"
+          "javascript_framework",
+          "javascript_library",
+          "web_technology"
         ],
-        "why_it_matters": "The new tool Bare-metal Ring-0 Rust LLM engine on Nvidia or B70 (no Linux, no CUDA) is designed to"
+        "why_it_matters": "This is a JavaScript library that allows developers to compare the performance of different Rust, "
       },
       "id": "hackernews:50961785",
       "metadata": {
@@ -793,7 +787,7 @@
           "markdown",
           "scratchpad"
         ],
-        "why_it_matters": "This is a lightweight and customizable Vim-style Markdown editor that can be used for writing notes,"
+        "why_it_matters": "This is a 300KiB Vim-Style Markdown Scratchpad for Linux / Wayland, which is a 300KiB Vim-Style Mark"
       },
       "id": "hackernews:50456803",
       "metadata": {
@@ -865,10 +859,10 @@
         "summary": "Show HN: Quark – native apps with react. no webview or Chromium",
         "tags": [
           "react",
-          "native",
-          "apps"
+          "native apps",
+          "javascript"
         ],
-        "why_it_matters": "This is a native app framework for React that can be used for building desktop applications"
+        "why_it_matters": "This is a native apps with react. no webview or Chromium, which is a native apps with react. no web"
       },
       "id": "hackernews:50678367",
       "metadata": {
@@ -939,35 +933,35 @@
     },
     {
       "analysis": {
-        "category": "javascript_framework",
+        "category": "css_tool",
         "recommendation": "наблюдать",
         "relevance_score": 0,
         "status": "ok",
-        "summary": "Show HN: GTFS.media – Open-source live displays, maps, and schedules, from GTFS",
+        "summary": "Show HN: Fold.page – Turn HTML/CSS/JS into 3D web pages",
         "tags": [
-          "gtfs",
-          "live",
-          "maps"
+          "3D",
+          "web",
+          "css"
         ],
-        "why_it_matters": "This is a live display and map application that uses GTFS data"
+        "why_it_matters": "This is a 3D rendering system for standard web pages, which is a 3D rendering system for standard"
       },
-      "id": "hackernews:50936750",
+      "id": "hackernews:50937787",
       "metadata": {
-        "author": "tylershuster",
-        "comments": 0,
-        "hn_url": "https://news.ycombinator.com/item?id=50936750",
-        "points": 4,
+        "author": "folder",
+        "comments": 4,
+        "hn_url": "https://news.ycombinator.com/item?id=50937787",
+        "points": 3,
         "topics": [
           "css_tools"
         ]
       },
-      "published_at": "2026-12-17T15:00:54Z",
+      "published_at": "2026-12-17T15:56:55Z",
       "raw": {
         "_highlightResult": {
           "author": {
             "matchLevel": "none",
             "matchedWords": [],
-            "value": "tylershuster"
+            "value": "folder"
           },
           "story_text": {
             "fullyHighlighted": false,
@@ -976,45 +970,49 @@
               "css",
               "tool"
             ],
-            "value": "Hi HN,<p>For those unfamiliar, GTFS, and GTFS-RT, the realtime equivalent, are the file formats that transit agencies use to distribute their routes, stops, departures, and other information to Google/Apple Maps. Pretty much every transit agency already produces them from their planning software. The GTFS format is basically just a ZIP of <em>CSV</em> files and GTFS-RT a protocol buffer for realtime transit data (eg. bus positions), so they resist any kind of programmatic access without a layer of interpretation.<p>Eight years ago SFMTA* (Muni) asked us to make a web page to get realtime transit displays running in the new Salesforce Transit Center, because their existing vendor was taking too long. We are a web shop that works on very large sets of content (SFMTA's website has more than 30,000 pages), and we are pretty allergic to over-built application solutions where a simple webpage will do. We saw an opportunity to solve our client's problem and create a general-purpose solution with the <em>tool</em> we already love using to manage large sets of content.<p>We built a custom module that imports GTFS feeds into Drupal, which allows them to be fielded with annotations, such as &quot;This stop is closed from X to Y&quot; or to have different &quot;skins&quot; applied to stops at different locations. Over time, this one module grew into several as SFMTA wanted to add realtime data to their website's stop pages, and custom maps. We then developed Caltrain and SMCTD's websites using the same tools (all open-sourced as Drupal modules).<p>GTFS.media now gives transit agencies the tools to leverage their existing GTFS data to solve problems that have been handled manually for years: Instead of hand-entering times into schedule tables, they can automatically generate them. Instead of manually drawing print maps in Illustrator, they can use their own branded map styles to create them from data. Instead of hiring another vendor to manage software running on their shelter displays, they can just point the display's browser at their own webpage. The list goes on, and these are built from actual use cases, not imagined ones.<p>The whole suite is free and open-source, and if an agency is already running Drupal (many are), it integrates into their existing site. It can also be run on its own and exposes data via a permissioned API to select consumers (or the whole world). It's solved a lot of problems for us and our clients, and we hope that it can be used for a lot more use cases we've never considered before. We strongly believe in the open-source ideology and community, and if you're working for a transit agency and have ideas, we would love to hear from you.<p>Oh, and the transit center displays are still running the suite, eight years later.<p>Check it out at <a href=\"https://gtfs.media\" rel=\"nofollow\">https://gtfs.media</a><p>* Mention of SFMTA, Caltrain, or SMCTD  does not imply endorsement"
+            "value": "Today I'm proud to be showing Fold.page - A 3D rendering system for standard web pages. This JS UI library reads html/<em>css</em> and faithfully generates an interactive scene that looks and works like a web page. We're so confident in Fold.page we used it on our own web page. Check it out at: <a href=\"https://fold.page\" rel=\"nofollow\">https://fold.page</a><p>This project started with the goal of being able to make 3D web pages quickly without all the complexities that are usually required. The vision is a <em>tool</em>, nay a medium, that can run on any web page and progressively enhance a 3D and XR experience while keeping the DOM in place to leverage native browser features and keep the page highly accessible. We like to think what we've made is more than a &quot;novelty&quot; and something that has the potential to transform the web as we know it.<p>Think of Fold.page as a polyfill for the immersive web we deserve. Web standards are lagging behind spatial design needs, but the browser already has everything needed to make immersive web pages. We think our API is the right approach to extend 2D browser interfaces spatially using HTML and <em>CSS</em> as an API; we hope some of our concepts may even become standards in the future.<p>If you're making or own a web page - I challenge you to try Fold.page on it. With a few easy install steps and some 3D fine-tuning, you can have an immersive experience that enhances web pages. 3D capable phones are in our pockets and headsets/glasses are maturing - web pages need become responsive to another dimension.<p>Give Fold.page a try, we're confident we hit the mark on our <em>CSS</em> api and our current 1.0 release is bug free enough for large production sites. Explore the Demos and Docs to get familiar with some of the concepts.<p>Fold.page was started over two years ago, the old fashion way - as a sweat and tears web development project. It remains a hand curated project however AI has been used to move it from a limited use-case <em>tool</em> to a mature library that works on most web pages. Our small team could not of covered a majority of the html/<em>css</em> spec features in 3D without the use of AI."
           },
           "title": {
-            "matchLevel": "none",
-            "matchedWords": [],
-            "value": "Show HN: GTFS.media – Open-source live displays, maps, and schedules, from GTFS"
+            "fullyHighlighted": false,
+            "matchLevel": "partial",
+            "matchedWords": [
+              "css"
+            ],
+            "value": "Show HN: Fold.page – Turn HTML/<em>CSS</em>/JS into 3D web pages"
           },
           "url": {
             "matchLevel": "none",
             "matchedWords": [],
-            "value": "https://gtfs.media/"
+            "value": "https://fold.page/"
           }
         },
         "_tags": [
           "story",
-          "author_tylershuster",
-          "story_50936750",
+          "author_folder",
+          "story_50937787",
           "show_hn"
         ],
-        "author": "tylershuster",
+        "author": "folder",
         "children": [
-          50965785,
-          50938627
+          50938584,
+          50937836,
+          50938074
         ],
-        "created_at": "2026-12-17T15:00:54Z",
-        "created_at_i": 1797519654,
-        "num_comments": 0,
-        "objectID": "50936750",
-        "points": 4,
-        "story_id": 50936750,
-        "story_text": "Hi HN,<p>For those unfamiliar, GTFS, and GTFS-RT, the realtime equivalent, are the file formats that transit agencies use to distribute their routes, stops, departures, and other information to Google&#x2F;Apple Maps. Pretty much every transit agency already produces them from their planning software. The GTFS format is basically just a ZIP of CSV files and GTFS-RT a protocol buffer for realtime transit data (eg. bus positions), so they resist any kind of programmatic access without a layer of interpretation.<p>Eight years ago SFMTA* (Muni) asked us to make a web page to get realtime transit displays running in the new Salesforce Transit Center, because their existing vendor was taking too long. We are a web shop that works on very large sets of content (SFMTA&#x27;s website has more than 30,000 pages), and we are pretty allergic to over-built application solutions where a simple webpage will do. We saw an opportunity to solve our client&#x27;s problem and create a general-purpose solution with the tool we already love using to manage large sets of content.<p>We built a custom module that imports GTFS feeds into Drupal, which allows them to be fielded with annotations, such as &quot;This stop is closed from X to Y&quot; or to have different &quot;skins&quot; applied to stops at different locations. Over time, this one module grew into several as SFMTA wanted to add realtime data to their website&#x27;s stop pages, and custom maps. We then developed Caltrain and SMCTD&#x27;s websites using the same tools (all open-sourced as Drupal modules).<p>GTFS.media now gives transit agencies the tools to leverage their existing GTFS data to solve problems that have been handled manually for years: Instead of hand-entering times into schedule tables, they can automatically generate them. Instead of manually drawing print maps in Illustrator, they can use their own branded map styles to create them from data. Instead of hiring another vendor to manage software running on their shelter displays, they can just point the display&#x27;s browser at their own webpage. The list goes on, and these are built from actual use cases, not imagined ones.<p>The whole suite is free and open-source, and if an agency is already running Drupal (many are), it integrates into their existing site. It can also be run on its own and exposes data via a permissioned API to select consumers (or the whole world). It&#x27;s solved a lot of problems for us and our clients, and we hope that it can be used for a lot more use cases we&#x27;ve never considered before. We strongly believe in the open-source ideology and community, and if you&#x27;re working for a transit agency and have ideas, we would love to hear from you.<p>Oh, and the transit center displays are still running the suite, eight years later.<p>Check it out at <a href=\"https:&#x2F;&#x2F;gtfs.media\" rel=\"nofollow\">https:&#x2F;&#x2F;gtfs.media</a><p>* Mention of SFMTA, Caltrain, or SMCTD  does not imply endorsement",
-        "title": "Show HN: GTFS.media – Open-source live displays, maps, and schedules, from GTFS",
-        "updated_at": "2026-12-19T15:16:51Z",
-        "url": "https://gtfs.media/"
+        "created_at": "2026-12-17T15:56:55Z",
+        "created_at_i": 1797523015,
+        "num_comments": 4,
+        "objectID": "50937787",
+        "points": 3,
+        "story_id": 50937787,
+        "story_text": "Today I&#x27;m proud to be showing Fold.page - A 3D rendering system for standard web pages. This JS UI library reads html&#x2F;css and faithfully generates an interactive scene that looks and works like a web page. We&#x27;re so confident in Fold.page we used it on our own web page. Check it out at: <a href=\"https:&#x2F;&#x2F;fold.page\" rel=\"nofollow\">https:&#x2F;&#x2F;fold.page</a><p>This project started with the goal of being able to make 3D web pages quickly without all the complexities that are usually required. The vision is a tool, nay a medium, that can run on any web page and progressively enhance a 3D and XR experience while keeping the DOM in place to leverage native browser features and keep the page highly accessible. We like to think what we&#x27;ve made is more than a &quot;novelty&quot; and something that has the potential to transform the web as we know it.<p>Think of Fold.page as a polyfill for the immersive web we deserve. Web standards are lagging behind spatial design needs, but the browser already has everything needed to make immersive web pages. We think our API is the right approach to extend 2D browser interfaces spatially using HTML and CSS as an API; we hope some of our concepts may even become standards in the future.<p>If you&#x27;re making or own a web page - I challenge you to try Fold.page on it. With a few easy install steps and some 3D fine-tuning, you can have an immersive experience that enhances web pages. 3D capable phones are in our pockets and headsets&#x2F;glasses are maturing - web pages need become responsive to another dimension.<p>Give Fold.page a try, we&#x27;re confident we hit the mark on our CSS api and our current 1.0 release is bug free enough for large production sites. Explore the Demos and Docs to get familiar with some of the concepts.<p>Fold.page was started over two years ago, the old fashion way - as a sweat and tears web development project. It remains a hand curated project however AI has been used to move it from a limited use-case tool to a mature library that works on most web pages. Our small team could not of covered a majority of the html&#x2F;css spec features in 3D without the use of AI.",
+        "title": "Show HN: Fold.page – Turn HTML/CSS/JS into 3D web pages",
+        "updated_at": "2026-12-18T14:36:04Z",
+        "url": "https://fold.page/"
       },
       "source": "hackernews",
-      "summary": "Hi HN,<p>For those unfamiliar, GTFS, and GTFS-RT, the realtime equivalent, are the file formats that transit agencies use to distribute their routes, stops, departures, and other information to Google&#x2F;Apple Maps. Pretty much every transit agency already produces them from their planning software. The GTFS format is basically just a ZIP of CSV files and GTFS-RT a protocol buffer for realtime transit data (eg. bus positions), so they resist any kind of programmatic access without a layer of interpretation.<p>Eight years ago SFMTA* (Muni) asked us to make a web page to get realtime transit displays running in the new Salesforce Transit Center, because their existing vendor was taking too long. We are a web shop that works on very large sets of content (SFMTA&#x27;s website has more than 30,000 pages), and we are pretty allergic to over-built application solutions where a simple webpage will do. We saw an opportunity to solve our client&#x27;s problem and create a general-purpose solution with the tool we already love using to manage large sets of content.<p>We built a custom module that imports GTFS feeds into Drupal, which allows them to be fielded with annotations, such as &quot;This stop is closed from X to Y&quot; or to have different &quot;skins&quot; applied to stops at different locations. Over time, this one module grew into several as SFMTA wanted to add realtime data to their website&#x27;s stop pages, and custom maps. We then developed Caltrain and SMCTD&#x27;s websites using the same tools (all open-sourced as Drupal modules).<p>GTFS.media now gives transit agencies the tools to leverage their existing GTFS data to solve problems that have been handled manually for years: Instead of hand-entering times into schedule tables, they can automatically generate them. Instead of manually drawing print maps in Illustrator, they can use their own branded map styles to create them from data. Instead of hiring another vendor to manage software running on their shelter displays, they can just point the display&#x27;s browser at their own webpage. The list goes on, and these are built from actual use cases, not imagined ones.<p>The whole suite is free and open-source, and if an agency is already running Drupal (many are), it integrates into their existing site. It can also be run on its own and exposes data via a permissioned API to select consumers (or the whole world). It&#x27;s solved a lot of problems for us and our clients, and we hope that it can be used for a lot more use cases we&#x27;ve never considered before. We strongly believe in the open-source ideology and community, and if you&#x27;re working for a transit agency and have ideas, we would love to hear from you.<p>Oh, and the transit center displays are still running the suite, eight years later.<p>Check it out at <a href=\"https:&#x2F;&#x2F;gtfs.media\" rel=\"nofollow\">https:&#x2F;&#x2F;gtfs.media</a><p>* Mention of SFMTA, Caltrain, or SMCTD  does not imply endorsement",
-      "title": "Show HN: GTFS.media – Open-source live displays, maps, and schedules, from GTFS",
-      "url": "https://gtfs.media/"
+      "summary": "Today I&#x27;m proud to be showing Fold.page - A 3D rendering system for standard web pages. This JS UI library reads html&#x2F;css and faithfully generates an interactive scene that looks and works like a web page. We&#x27;re so confident in Fold.page we used it on our own web page. Check it out at: <a href=\"https:&#x2F;&#x2F;fold.page\" rel=\"nofollow\">https:&#x2F;&#x2F;fold.page</a><p>This project started with the goal of being able to make 3D web pages quickly without all the complexities that are usually required. The vision is a tool, nay a medium, that can run on any web page and progressively enhance a 3D and XR experience while keeping the DOM in place to leverage native browser features and keep the page highly accessible. We like to think what we&#x27;ve made is more than a &quot;novelty&quot; and something that has the potential to transform the web as we know it.<p>Think of Fold.page as a polyfill for the immersive web we deserve. Web standards are lagging behind spatial design needs, but the browser already has everything needed to make immersive web pages. We think our API is the right approach to extend 2D browser interfaces spatially using HTML and CSS as an API; we hope some of our concepts may even become standards in the future.<p>If you&#x27;re making or own a web page - I challenge you to try Fold.page on it. With a few easy install steps and some 3D fine-tuning, you can have an immersive experience that enhances web pages. 3D capable phones are in our pockets and headsets&#x2F;glasses are maturing - web pages need become responsive to another dimension.<p>Give Fold.page a try, we&#x27;re confident we hit the mark on our CSS api and our current 1.0 release is bug free enough for large production sites. Explore the Demos and Docs to get familiar with some of the concepts.<p>Fold.page was started over two years ago, the old fashion way - as a sweat and tears web development project. It remains a hand curated project however AI has been used to move it from a limited use-case tool to a mature library that works on most web pages. Our small team could not of covered a majority of the html&#x2F;css spec features in 3D without the use of AI.",
+      "title": "Show HN: Fold.page – Turn HTML/CSS/JS into 3D web pages",
+      "url": "https://fold.page/"
     },
     {
       "analysis": {
@@ -1026,9 +1024,9 @@
         "tags": [
           "css",
           "framework",
-          "build"
+          "fail"
         ],
-        "why_it_matters": "This is a CSS framework that fails to build on accessibility errors"
+        "why_it_matters": "This is a CSS framework that fails the build on accessibility errors, which is a CSS framework that"
       },
       "id": "hackernews:50795839",
       "metadata": {
@@ -1097,11 +1095,11 @@
         "status": "ok",
         "summary": "Show HN: Squaresphere – a single binary Roundcube replacement in Go",
         "tags": [
-          "roundcube",
-          "replacement",
-          "go"
+          "Roundcube",
+          "binary",
+          "replacement"
         ],
-        "why_it_matters": "This is a single binary replacement for Roundcube in Go"
+        "why_it_matters": "This is a single binary Roundcube replacement in Go, which is a single binary Roundcube replacement"
       },
       "id": "hackernews:50950624",
       "metadata": {
@@ -1169,10 +1167,10 @@
         "summary": "Tinkering with reveal.js: a slick, JavaScript-based, FOSS presentation framework",
         "tags": [
           "reveal.js",
-          "presentation",
+          "JavaScript",
           "FOSS framework"
         ],
-        "why_it_matters": "JavaScript-based, FOSS framework for creating slick, presentation-friendly HTML5 applications"
+        "why_it_matters": "JavaScript-based, FOSS framework for web presentations"
       },
       "id": "hackernews:50428858",
       "metadata": {
@@ -1244,7 +1242,7 @@
           "table",
           "library"
         ],
-        "why_it_matters": "best JavaScript table library for developers"
+        "why_it_matters": "Best JavaScript table library"
       },
       "id": "hackernews:50646030",
       "metadata": {
@@ -1309,31 +1307,31 @@
         "recommendation": "пропустить",
         "relevance_score": 0,
         "status": "ok",
-        "summary": "Show HN: TasteLab, iterative UI design with agents",
+        "summary": "Show HN: GTFS.media – Open-source live displays, maps, and schedules, from GTFS",
         "tags": [
-          "UI design",
-          "agents",
-          "TasteLab"
+          "GTFS",
+          "media",
+          "CSS"
         ],
-        "why_it_matters": "TasteLab for UI design with agents"
+        "why_it_matters": "Open-source live displays, maps, and schedules from GTFS"
       },
-      "id": "hackernews:50922646",
+      "id": "hackernews:50936750",
       "metadata": {
-        "author": "cerol",
+        "author": "tylershuster",
         "comments": 0,
-        "hn_url": "https://news.ycombinator.com/item?id=50922646",
+        "hn_url": "https://news.ycombinator.com/item?id=50936750",
         "points": 4,
         "topics": [
           "css_tools"
         ]
       },
-      "published_at": "2026-12-16T17:21:26Z",
+      "published_at": "2026-12-17T15:00:54Z",
       "raw": {
         "_highlightResult": {
           "author": {
             "matchLevel": "none",
             "matchedWords": [],
-            "value": "cerol"
+            "value": "tylershuster"
           },
           "story_text": {
             "fullyHighlighted": false,
@@ -1342,45 +1340,45 @@
               "css",
               "tool"
             ],
-            "value": "I've been doing a lot of UI work at PostHog, and I've built this little <em>tool</em> to help me quickly explore and develop creative ideas for designing UIs.<p>Instead of asking agents for edits, you can create &quot;taste rounds&quot;. Let's say you're designing a data table. It will give you a couple of high level designs for it, and you can choose the one you like the most. It will then do another round based on that. If you explain why you didn't like something, it will take into consideration for the next round. If you decide you've gone too far and you want to start from scratch, you can just &quot;zoom out&quot;.<p>It generates each round on demand, and it only stops when you tell it to build it. It renders things with pure HTML/<em>CSS</em>/JS, so don't expect it to follow your brand pixel-perfect. It's pretty good to just iterate on ideas quickly."
+            "value": "Hi HN,<p>For those unfamiliar, GTFS, and GTFS-RT, the realtime equivalent, are the file formats that transit agencies use to distribute their routes, stops, departures, and other information to Google/Apple Maps. Pretty much every transit agency already produces them from their planning software. The GTFS format is basically just a ZIP of <em>CSV</em> files and GTFS-RT a protocol buffer for realtime transit data (eg. bus positions), so they resist any kind of programmatic access without a layer of interpretation.<p>Eight years ago SFMTA* (Muni) asked us to make a web page to get realtime transit displays running in the new Salesforce Transit Center, because their existing vendor was taking too long. We are a web shop that works on very large sets of content (SFMTA's website has more than 30,000 pages), and we are pretty allergic to over-built application solutions where a simple webpage will do. We saw an opportunity to solve our client's problem and create a general-purpose solution with the <em>tool</em> we already love using to manage large sets of content.<p>We built a custom module that imports GTFS feeds into Drupal, which allows them to be fielded with annotations, such as &quot;This stop is closed from X to Y&quot; or to have different &quot;skins&quot; applied to stops at different locations. Over time, this one module grew into several as SFMTA wanted to add realtime data to their website's stop pages, and custom maps. We then developed Caltrain and SMCTD's websites using the same tools (all open-sourced as Drupal modules).<p>GTFS.media now gives transit agencies the tools to leverage their existing GTFS data to solve problems that have been handled manually for years: Instead of hand-entering times into schedule tables, they can automatically generate them. Instead of manually drawing print maps in Illustrator, they can use their own branded map styles to create them from data. Instead of hiring another vendor to manage software running on their shelter displays, they can just point the display's browser at their own webpage. The list goes on, and these are built from actual use cases, not imagined ones.<p>The whole suite is free and open-source, and if an agency is already running Drupal (many are), it integrates into their existing site. It can also be run on its own and exposes data via a permissioned API to select consumers (or the whole world). It's solved a lot of problems for us and our clients, and we hope that it can be used for a lot more use cases we've never considered before. We strongly believe in the open-source ideology and community, and if you're working for a transit agency and have ideas, we would love to hear from you.<p>Oh, and the transit center displays are still running the suite, eight years later.<p>Check it out at <a href=\"https://gtfs.media\" rel=\"nofollow\">https://gtfs.media</a><p>* Mention of SFMTA, Caltrain, or SMCTD  does not imply endorsement"
           },
           "title": {
             "matchLevel": "none",
             "matchedWords": [],
-            "value": "Show HN: TasteLab, iterative UI design with agents"
+            "value": "Show HN: GTFS.media – Open-source live displays, maps, and schedules, from GTFS"
           },
           "url": {
             "matchLevel": "none",
             "matchedWords": [],
-            "value": "https://github.com/posthog/tastelab"
+            "value": "https://gtfs.media/"
           }
         },
         "_tags": [
           "story",
-          "author_cerol",
-          "story_50922646",
+          "author_tylershuster",
+          "story_50936750",
           "show_hn"
         ],
-        "author": "cerol",
+        "author": "tylershuster",
         "children": [
-          50922820,
-          50928565
+          50965785,
+          50938627
         ],
-        "created_at": "2026-12-16T17:21:26Z",
-        "created_at_i": 1797441686,
+        "created_at": "2026-12-17T15:00:54Z",
+        "created_at_i": 1797519654,
         "num_comments": 0,
-        "objectID": "50922646",
+        "objectID": "50936750",
         "points": 4,
-        "story_id": 50922646,
-        "story_text": "I&#x27;ve been doing a lot of UI work at PostHog, and I&#x27;ve built this little tool to help me quickly explore and develop creative ideas for designing UIs.<p>Instead of asking agents for edits, you can create &quot;taste rounds&quot;. Let&#x27;s say you&#x27;re designing a data table. It will give you a couple of high level designs for it, and you can choose the one you like the most. It will then do another round based on that. If you explain why you didn&#x27;t like something, it will take into consideration for the next round. If you decide you&#x27;ve gone too far and you want to start from scratch, you can just &quot;zoom out&quot;.<p>It generates each round on demand, and it only stops when you tell it to build it. It renders things with pure HTML&#x2F;CSS&#x2F;JS, so don&#x27;t expect it to follow your brand pixel-perfect. It&#x27;s pretty good to just iterate on ideas quickly.",
-        "title": "Show HN: TasteLab, iterative UI design with agents",
-        "updated_at": "2026-12-18T12:24:47Z",
-        "url": "https://github.com/posthog/tastelab"
+        "story_id": 50936750,
+        "story_text": "Hi HN,<p>For those unfamiliar, GTFS, and GTFS-RT, the realtime equivalent, are the file formats that transit agencies use to distribute their routes, stops, departures, and other information to Google&#x2F;Apple Maps. Pretty much every transit agency already produces them from their planning software. The GTFS format is basically just a ZIP of CSV files and GTFS-RT a protocol buffer for realtime transit data (eg. bus positions), so they resist any kind of programmatic access without a layer of interpretation.<p>Eight years ago SFMTA* (Muni) asked us to make a web page to get realtime transit displays running in the new Salesforce Transit Center, because their existing vendor was taking too long. We are a web shop that works on very large sets of content (SFMTA&#x27;s website has more than 30,000 pages), and we are pretty allergic to over-built application solutions where a simple webpage will do. We saw an opportunity to solve our client&#x27;s problem and create a general-purpose solution with the tool we already love using to manage large sets of content.<p>We built a custom module that imports GTFS feeds into Drupal, which allows them to be fielded with annotations, such as &quot;This stop is closed from X to Y&quot; or to have different &quot;skins&quot; applied to stops at different locations. Over time, this one module grew into several as SFMTA wanted to add realtime data to their website&#x27;s stop pages, and custom maps. We then developed Caltrain and SMCTD&#x27;s websites using the same tools (all open-sourced as Drupal modules).<p>GTFS.media now gives transit agencies the tools to leverage their existing GTFS data to solve problems that have been handled manually for years: Instead of hand-entering times into schedule tables, they can automatically generate them. Instead of manually drawing print maps in Illustrator, they can use their own branded map styles to create them from data. Instead of hiring another vendor to manage software running on their shelter displays, they can just point the display&#x27;s browser at their own webpage. The list goes on, and these are built from actual use cases, not imagined ones.<p>The whole suite is free and open-source, and if an agency is already running Drupal (many are), it integrates into their existing site. It can also be run on its own and exposes data via a permissioned API to select consumers (or the whole world). It&#x27;s solved a lot of problems for us and our clients, and we hope that it can be used for a lot more use cases we&#x27;ve never considered before. We strongly believe in the open-source ideology and community, and if you&#x27;re working for a transit agency and have ideas, we would love to hear from you.<p>Oh, and the transit center displays are still running the suite, eight years later.<p>Check it out at <a href=\"https:&#x2F;&#x2F;gtfs.media\" rel=\"nofollow\">https:&#x2F;&#x2F;gtfs.media</a><p>* Mention of SFMTA, Caltrain, or SMCTD  does not imply endorsement",
+        "title": "Show HN: GTFS.media – Open-source live displays, maps, and schedules, from GTFS",
+        "updated_at": "2026-12-19T15:16:51Z",
+        "url": "https://gtfs.media/"
       },
       "source": "hackernews",
-      "summary": "I&#x27;ve been doing a lot of UI work at PostHog, and I&#x27;ve built this little tool to help me quickly explore and develop creative ideas for designing UIs.<p>Instead of asking agents for edits, you can create &quot;taste rounds&quot;. Let&#x27;s say you&#x27;re designing a data table. It will give you a couple of high level designs for it, and you can choose the one you like the most. It will then do another round based on that. If you explain why you didn&#x27;t like something, it will take into consideration for the next round. If you decide you&#x27;ve gone too far and you want to start from scratch, you can just &quot;zoom out&quot;.<p>It generates each round on demand, and it only stops when you tell it to build it. It renders things with pure HTML&#x2F;CSS&#x2F;JS, so don&#x27;t expect it to follow your brand pixel-perfect. It&#x27;s pretty good to just iterate on ideas quickly.",
-      "title": "Show HN: TasteLab, iterative UI design with agents",
-      "url": "https://github.com/posthog/tastelab"
+      "summary": "Hi HN,<p>For those unfamiliar, GTFS, and GTFS-RT, the realtime equivalent, are the file formats that transit agencies use to distribute their routes, stops, departures, and other information to Google&#x2F;Apple Maps. Pretty much every transit agency already produces them from their planning software. The GTFS format is basically just a ZIP of CSV files and GTFS-RT a protocol buffer for realtime transit data (eg. bus positions), so they resist any kind of programmatic access without a layer of interpretation.<p>Eight years ago SFMTA* (Muni) asked us to make a web page to get realtime transit displays running in the new Salesforce Transit Center, because their existing vendor was taking too long. We are a web shop that works on very large sets of content (SFMTA&#x27;s website has more than 30,000 pages), and we are pretty allergic to over-built application solutions where a simple webpage will do. We saw an opportunity to solve our client&#x27;s problem and create a general-purpose solution with the tool we already love using to manage large sets of content.<p>We built a custom module that imports GTFS feeds into Drupal, which allows them to be fielded with annotations, such as &quot;This stop is closed from X to Y&quot; or to have different &quot;skins&quot; applied to stops at different locations. Over time, this one module grew into several as SFMTA wanted to add realtime data to their website&#x27;s stop pages, and custom maps. We then developed Caltrain and SMCTD&#x27;s websites using the same tools (all open-sourced as Drupal modules).<p>GTFS.media now gives transit agencies the tools to leverage their existing GTFS data to solve problems that have been handled manually for years: Instead of hand-entering times into schedule tables, they can automatically generate them. Instead of manually drawing print maps in Illustrator, they can use their own branded map styles to create them from data. Instead of hiring another vendor to manage software running on their shelter displays, they can just point the display&#x27;s browser at their own webpage. The list goes on, and these are built from actual use cases, not imagined ones.<p>The whole suite is free and open-source, and if an agency is already running Drupal (many are), it integrates into their existing site. It can also be run on its own and exposes data via a permissioned API to select consumers (or the whole world). It&#x27;s solved a lot of problems for us and our clients, and we hope that it can be used for a lot more use cases we&#x27;ve never considered before. We strongly believe in the open-source ideology and community, and if you&#x27;re working for a transit agency and have ideas, we would love to hear from you.<p>Oh, and the transit center displays are still running the suite, eight years later.<p>Check it out at <a href=\"https:&#x2F;&#x2F;gtfs.media\" rel=\"nofollow\">https:&#x2F;&#x2F;gtfs.media</a><p>* Mention of SFMTA, Caltrain, or SMCTD  does not imply endorsement",
+      "title": "Show HN: GTFS.media – Open-source live displays, maps, and schedules, from GTFS",
+      "url": "https://gtfs.media/"
     },
     {
       "analysis": {
@@ -1390,11 +1388,11 @@
         "status": "ok",
         "summary": "Olive CSS: Utility class vanilla CSS framework, Lisp powered, Tailwind syntax",
         "tags": [
+          "Olive CSS",
           "CSS",
-          "vanilla",
-          "CSS framework"
+          "vanilla CSS"
         ],
-        "why_it_matters": "Olive CSS for vanilla CSS"
+        "why_it_matters": "Olive CSS: Utility class vanilla CSS framework"
       },
       "id": "hackernews:50757717",
       "metadata": {
@@ -1466,10 +1464,10 @@
         "summary": "Show HN: I made a daily game where the answer is alphabetically between 2 words",
         "tags": [
           "JavaScript",
-          "algorithm",
-          "algorithmic game"
+          "game",
+          "algorithm"
         ],
-        "why_it_matters": "daily game for alphabetically sorted words"
+        "why_it_matters": "Daily game where the answer is alphabetically between 2 words"
       },
       "id": "hackernews:50943180",
       "metadata": {
@@ -1535,7 +1533,7 @@
       "url": "https://wordgap.app/"
     }
   ],
-  "generated_at": "2026-12-19T19:02:20.621030+00:00",
+  "generated_at": "2026-12-19T23:43:57.375139+00:00",
   "schema_version": 1,
   "sources": {
     "css_frameworks": {

@@ -90,14 +90,14 @@
           "library",
           "sqlite"
         ],
-        "why_it_matters": "SQLite is a popular database management system that has been used in various web applications.  It's"
+        "why_it_matters": "SQLite is a popular database management system, and its canonical JavaScript/WASM build is a key to "
       },
       "id": "hackernews:50947108",
       "metadata": {
         "author": "sgbeal",
         "comments": 0,
         "hn_url": "https://news.ycombinator.com/item?id=50947108",
-        "points": 4,
+        "points": 5,
         "topics": [
           "javascript_libraries"
         ]
@@ -140,17 +140,18 @@
         ],
         "author": "sgbeal",
         "children": [
-          50947414
+          50947414,
+          50957924
         ],
         "created_at": "2026-12-18T04:48:50Z",
         "created_at_i": 1797569330,
         "num_comments": 0,
         "objectID": "50947108",
-        "points": 4,
+        "points": 5,
         "story_id": 50947108,
         "story_text": "As the maintainer of sqlite.org&#x2F;wasm and its related code, it brings me great pleasure to have reached a 4.5-year-old milestone in the project:<p>The project&#x27;s canonical JS&#x2F;WASM build no longer requires Emscripten. It can build with any clang capable of generating WASM (including the WASI-SDK). This removes a third-party tool from our build chain, speeds up the build _drastically_[^build-speed], and cuts the sizes of both the WASM and JS files significantly (wasm -46kb, js -155kb(!) at the point of the feature merge)<p>The one outlier is the fiddle app, which hasn&#x27;t yet been worth the trouble of applying this to it because it makes active use of Emscripten capabilities (whereas the library never has). It will, however, eventually be ported because doing so will cut my average build time from 6s to sub-1s. (That adds up quickly when one compiles this thing 50+ times a day.)<p>Much sweat, blood, and tears have been expended the past 4.5 years bending the JS and build process in uncomfortable, unsightly, and sometimes difficult-to-justify ways to get it to a point where it had only a single connection to Emscripten: the part where it hands us the WASM imports. That long-time brick wall but has finally be eliminated.<p>The tree can still be built with Emscripten, but it requires explicitly running &quot;make toolchain=emcc&quot; from the ext&#x2F;wasm subdirectory. By default it uses whatever clang Emscripten bundles (just without all of the Emscripten tooling). That is considered a stopgap fallback measure and will not be supported long-term because a primary motivation for this change was to _not_ have to adapt on-the-fly to intermittent Emscripten regressions.<p>[^build-speed]: Emscripten necessarily builds JS&#x2F;WASM files in conjoined pairs, so every update to any JS file causes a rebuild of six variants (vanilla, esm, and node, each in 32- and 64-bit varieties). Now we only need to rebuild the JS for 99% of changes (edits to the C files are rare in day-to-day maintenance) and only need to build 2 wasm files for the library: vanilla&#x2F;esm&#x2F;node all share the same WASM file and build in both 32-&#x2F;64-bit forms (we neither test nor support the node build but the downstream npm folks take that part on).",
         "title": "Show HN: SQLite's canonical JavaScript/WASM now builds without Emscripten",
-        "updated_at": "2026-12-18T07:18:32Z",
+        "updated_at": "2026-12-19T08:38:35Z",
         "url": "https://sqlite.org/forum/forumpost/3609795cdc8d"
       },
       "source": "hackernews",
@@ -164,31 +165,31 @@
         "recommendation": "пропустить",
         "relevance_score": 0,
         "status": "ok",
-        "summary": "Show HN: Fold.page – Turn HTML/CSS/JS into 3D web pages",
+        "summary": "Show HN: Sapphire, static language with arena-scoped prototypes (Python/Lua)",
         "tags": [
           "css",
           "tool",
-          "3d-rendering"
+          "sapphire"
         ],
-        "why_it_matters": "Fold.page is a 3D rendering system for standard web pages.  It's a great tool for developers who are"
+        "why_it_matters": "Sapphire is a project that aims to create a static language with arena-scoped prototypes, which is a"
       },
-      "id": "hackernews:50937787",
+      "id": "hackernews:50953720",
       "metadata": {
-        "author": "folder",
-        "comments": 4,
-        "hn_url": "https://news.ycombinator.com/item?id=50937787",
-        "points": 3,
+        "author": "zziccardi",
+        "comments": 1,
+        "hn_url": "https://news.ycombinator.com/item?id=50953720",
+        "points": 5,
         "topics": [
           "css_tools"
         ]
       },
-      "published_at": "2026-12-17T15:56:55Z",
+      "published_at": "2026-12-18T16:41:10Z",
       "raw": {
         "_highlightResult": {
           "author": {
             "matchLevel": "none",
             "matchedWords": [],
-            "value": "folder"
+            "value": "zziccardi"
           },
           "story_text": {
             "fullyHighlighted": false,
@@ -197,49 +198,45 @@
               "css",
               "tool"
             ],
-            "value": "Today I'm proud to be showing Fold.page - A 3D rendering system for standard web pages. This JS UI library reads html/<em>css</em> and faithfully generates an interactive scene that looks and works like a web page. We're so confident in Fold.page we used it on our own web page. Check it out at: <a href=\"https://fold.page\" rel=\"nofollow\">https://fold.page</a><p>This project started with the goal of being able to make 3D web pages quickly without all the complexities that are usually required. The vision is a <em>tool</em>, nay a medium, that can run on any web page and progressively enhance a 3D and XR experience while keeping the DOM in place to leverage native browser features and keep the page highly accessible. We like to think what we've made is more than a &quot;novelty&quot; and something that has the potential to transform the web as we know it.<p>Think of Fold.page as a polyfill for the immersive web we deserve. Web standards are lagging behind spatial design needs, but the browser already has everything needed to make immersive web pages. We think our API is the right approach to extend 2D browser interfaces spatially using HTML and <em>CSS</em> as an API; we hope some of our concepts may even become standards in the future.<p>If you're making or own a web page - I challenge you to try Fold.page on it. With a few easy install steps and some 3D fine-tuning, you can have an immersive experience that enhances web pages. 3D capable phones are in our pockets and headsets/glasses are maturing - web pages need become responsive to another dimension.<p>Give Fold.page a try, we're confident we hit the mark on our <em>CSS</em> api and our current 1.0 release is bug free enough for large production sites. Explore the Demos and Docs to get familiar with some of the concepts.<p>Fold.page was started over two years ago, the old fashion way - as a sweat and tears web development project. It remains a hand curated project however AI has been used to move it from a limited use-case <em>tool</em> to a mature library that works on most web pages. Our small team could not of covered a majority of the html/<em>css</em> spec features in 3D without the use of AI."
+            "value": "Current state: dual-backend transpiler targeting Python and Lua (zero-overhead interop). The idea was to quickly iterate on language semantics and see what felt right; once the spec was finalized I’d begin work on the native compiler.<p>I originally came up with the idea for Sapphire ~10 years ago when I was writing a lot of JS in Node. TypeScript hadn't yet become popular; ES6 was only just coming out. At that point Sapphire was a very different language – something like a mix of JS and Python (named args, default values, and other niceties from Python, plus fixing a lot of <em>JS's</em> pitfalls).<p>The more immediate impetus is my WIP tactical RPG, which I wrote in Lua with Love2D. This was great for initial experimentation, but as the game grew and I rewrote the engine repeatedly, there were obvious scaling issues: Mutable state everywhere, types/nullability enforced only by annotations, &amp; far too much time guarding against edge cases that shouldn’t be possible in the first place. This got me thinking about language design again.<p>These days I'm a professional SWE where I've written and read a lot of production C++, and like it quite a bit. Performance is a thing I think about all the time. Of course, C++ also has a large number of well-known footguns: UB, use-after-free, etc. I also immensely dislike large class hierarchies, virtual functions, and duck typing. Unsurprisingly, Sapphire has more recently taken on a good deal of Rust inspiration, but with some tweaks for the better I think.<p>Non-primitives pass by const reference by default (with `var` required for inout usage or mutating `self`), moves and expensive copies are explicit, and scope-bound exclusivity exists but without toilsome lifetime annotations.<p>I've intentionally kept some of the more ergonomic aspects of traditional OOP: There’s a `self` keyword and constructor syntax for enforcing invariants. Structural delegation exists in the form of syntax sugar for composition with auto-forwarding of fields/methods.<p>I also tried to stay true to some of the original ideas behind Sapphire: There are JS/Lua-style prototypes, but with CoW and mandatory upfront field declarations (no monkey-patching). Arenas are first-class and all prototypes must be allocated within them. They’re great for cyclical data structures (which Rust struggles with).<p>Perhaps more controversial is construction-contract encapsulation: Plain-data structs have a curly-brace initializer syntax and all fields are readable and writable (unless declared as constants). Structs that must protect their data use explicit constructors – writes outside the defining file require mutating methods (fields remain readable).<p>Proof this isn’t vaporware:<p>I’ve rewritten my entire game in Sapphire and used it to dogfood the compiler, ensuring various ideas made sense in nontrivial scenarios. The game is actually far more efficient now (&amp; much safer) than my handwritten Lua.<p>There’s a CLI, LSP server, and VSC extension, which provide clear errors + hints. The repo contains extensive sample code (incl. demos: a dungeon autobattler &amp; dialogue system), ~270 native Sapphire e2e tests that run across both backends, ~1600 unit tests, and benchmarks (LuaJIT is 4–11x faster than CPython in almost all cases).<p>Honest note on AI <em>tools</em>:<p>The language &amp; compiler pipeline design are fully mine. (I will upload a photo of my textbooks as needed.) I offloaded much of the grunt work to the machine.<p>Up until 6 months ago I was highly skeptical of LLMs. I’m still mourning the loss of our craft. But I’m a realist: This is something I always wanted to work on but was never feasible before.<p>Questions:<p>How do people feel about typed CoW prototypes in lexical arenas?<p>Is construction-contract encapsulation an acceptable tradeoff to avoid public/private everywhere?<p>Any other must-have features before I start working on the native compiler?<p>Thank you!"
           },
           "title": {
-            "fullyHighlighted": false,
-            "matchLevel": "partial",
-            "matchedWords": [
-              "css"
-            ],
-            "value": "Show HN: Fold.page – Turn HTML/<em>CSS</em>/JS into 3D web pages"
+            "matchLevel": "none",
+            "matchedWords": [],
+            "value": "Show HN: Sapphire, static language with arena-scoped prototypes (Python/Lua)"
           },
           "url": {
             "matchLevel": "none",
             "matchedWords": [],
-            "value": "https://fold.page/"
+            "value": "https://sapphire-lang.org/playground/"
           }
         },
         "_tags": [
           "story",
-          "author_folder",
-          "story_50937787",
+          "author_zziccardi",
+          "story_50953720",
           "show_hn"
         ],
-        "author": "folder",
+        "author": "zziccardi",
         "children": [
-          50938584,
-          50937836,
-          50938074
+          50954543,
+          50953787
         ],
-        "created_at": "2026-12-17T15:56:55Z",
-        "created_at_i": 1797523015,
-        "num_comments": 4,
-        "objectID": "50937787",
-        "points": 3,
-        "story_id": 50937787,
-        "story_text": "Today I&#x27;m proud to be showing Fold.page - A 3D rendering system for standard web pages. This JS UI library reads html&#x2F;css and faithfully generates an interactive scene that looks and works like a web page. We&#x27;re so confident in Fold.page we used it on our own web page. Check it out at: <a href=\"https:&#x2F;&#x2F;fold.page\" rel=\"nofollow\">https:&#x2F;&#x2F;fold.page</a><p>This project started with the goal of being able to make 3D web pages quickly without all the complexities that are usually required. The vision is a tool, nay a medium, that can run on any web page and progressively enhance a 3D and XR experience while keeping the DOM in place to leverage native browser features and keep the page highly accessible. We like to think what we&#x27;ve made is more than a &quot;novelty&quot; and something that has the potential to transform the web as we know it.<p>Think of Fold.page as a polyfill for the immersive web we deserve. Web standards are lagging behind spatial design needs, but the browser already has everything needed to make immersive web pages. We think our API is the right approach to extend 2D browser interfaces spatially using HTML and CSS as an API; we hope some of our concepts may even become standards in the future.<p>If you&#x27;re making or own a web page - I challenge you to try Fold.page on it. With a few easy install steps and some 3D fine-tuning, you can have an immersive experience that enhances web pages. 3D capable phones are in our pockets and headsets&#x2F;glasses are maturing - web pages need become responsive to another dimension.<p>Give Fold.page a try, we&#x27;re confident we hit the mark on our CSS api and our current 1.0 release is bug free enough for large production sites. Explore the Demos and Docs to get familiar with some of the concepts.<p>Fold.page was started over two years ago, the old fashion way - as a sweat and tears web development project. It remains a hand curated project however AI has been used to move it from a limited use-case tool to a mature library that works on most web pages. Our small team could not of covered a majority of the html&#x2F;css spec features in 3D without the use of AI.",
-        "title": "Show HN: Fold.page – Turn HTML/CSS/JS into 3D web pages",
-        "updated_at": "2026-12-17T19:22:33Z",
-        "url": "https://fold.page/"
+        "created_at": "2026-12-18T16:41:10Z",
+        "created_at_i": 1797612070,
+        "num_comments": 1,
+        "objectID": "50953720",
+        "points": 5,
+        "story_id": 50953720,
+        "story_text": "Current state: dual-backend transpiler targeting Python and Lua (zero-overhead interop). The idea was to quickly iterate on language semantics and see what felt right; once the spec was finalized I’d begin work on the native compiler.<p>I originally came up with the idea for Sapphire ~10 years ago when I was writing a lot of JS in Node. TypeScript hadn&#x27;t yet become popular; ES6 was only just coming out. At that point Sapphire was a very different language – something like a mix of JS and Python (named args, default values, and other niceties from Python, plus fixing a lot of JS&#x27;s pitfalls).<p>The more immediate impetus is my WIP tactical RPG, which I wrote in Lua with Love2D. This was great for initial experimentation, but as the game grew and I rewrote the engine repeatedly, there were obvious scaling issues: Mutable state everywhere, types&#x2F;nullability enforced only by annotations, &amp; far too much time guarding against edge cases that shouldn’t be possible in the first place. This got me thinking about language design again.<p>These days I&#x27;m a professional SWE where I&#x27;ve written and read a lot of production C++, and like it quite a bit. Performance is a thing I think about all the time. Of course, C++ also has a large number of well-known footguns: UB, use-after-free, etc. I also immensely dislike large class hierarchies, virtual functions, and duck typing. Unsurprisingly, Sapphire has more recently taken on a good deal of Rust inspiration, but with some tweaks for the better I think.<p>Non-primitives pass by const reference by default (with `var` required for inout usage or mutating `self`), moves and expensive copies are explicit, and scope-bound exclusivity exists but without toilsome lifetime annotations.<p>I&#x27;ve intentionally kept some of the more ergonomic aspects of traditional OOP: There’s a `self` keyword and constructor syntax for enforcing invariants. Structural delegation exists in the form of syntax sugar for composition with auto-forwarding of fields&#x2F;methods.<p>I also tried to stay true to some of the original ideas behind Sapphire: There are JS&#x2F;Lua-style prototypes, but with CoW and mandatory upfront field declarations (no monkey-patching). Arenas are first-class and all prototypes must be allocated within them. They’re great for cyclical data structures (which Rust struggles with).<p>Perhaps more controversial is construction-contract encapsulation: Plain-data structs have a curly-brace initializer syntax and all fields are readable and writable (unless declared as constants). Structs that must protect their data use explicit constructors – writes outside the defining file require mutating methods (fields remain readable).<p>Proof this isn’t vaporware:<p>I’ve rewritten my entire game in Sapphire and used it to dogfood the compiler, ensuring various ideas made sense in nontrivial scenarios. The game is actually far more efficient now (&amp; much safer) than my handwritten Lua.<p>There’s a CLI, LSP server, and VSC extension, which provide clear errors + hints. The repo contains extensive sample code (incl. demos: a dungeon autobattler &amp; dialogue system), ~270 native Sapphire e2e tests that run across both backends, ~1600 unit tests, and benchmarks (LuaJIT is 4–11x faster than CPython in almost all cases).<p>Honest note on AI tools:<p>The language &amp; compiler pipeline design are fully mine. (I will upload a photo of my textbooks as needed.) I offloaded much of the grunt work to the machine.<p>Up until 6 months ago I was highly skeptical of LLMs. I’m still mourning the loss of our craft. But I’m a realist: This is something I always wanted to work on but was never feasible before.<p>Questions:<p>How do people feel about typed CoW prototypes in lexical arenas?<p>Is construction-contract encapsulation an acceptable tradeoff to avoid public&#x2F;private everywhere?<p>Any other must-have features before I start working on the native compiler?<p>Thank you!",
+        "title": "Show HN: Sapphire, static language with arena-scoped prototypes (Python/Lua)",
+        "updated_at": "2026-12-18T22:53:03Z",
+        "url": "https://sapphire-lang.org/playground/"
       },
       "source": "hackernews",
-      "summary": "Today I&#x27;m proud to be showing Fold.page - A 3D rendering system for standard web pages. This JS UI library reads html&#x2F;css and faithfully generates an interactive scene that looks and works like a web page. We&#x27;re so confident in Fold.page we used it on our own web page. Check it out at: <a href=\"https:&#x2F;&#x2F;fold.page\" rel=\"nofollow\">https:&#x2F;&#x2F;fold.page</a><p>This project started with the goal of being able to make 3D web pages quickly without all the complexities that are usually required. The vision is a tool, nay a medium, that can run on any web page and progressively enhance a 3D and XR experience while keeping the DOM in place to leverage native browser features and keep the page highly accessible. We like to think what we&#x27;ve made is more than a &quot;novelty&quot; and something that has the potential to transform the web as we know it.<p>Think of Fold.page as a polyfill for the immersive web we deserve. Web standards are lagging behind spatial design needs, but the browser already has everything needed to make immersive web pages. We think our API is the right approach to extend 2D browser interfaces spatially using HTML and CSS as an API; we hope some of our concepts may even become standards in the future.<p>If you&#x27;re making or own a web page - I challenge you to try Fold.page on it. With a few easy install steps and some 3D fine-tuning, you can have an immersive experience that enhances web pages. 3D capable phones are in our pockets and headsets&#x2F;glasses are maturing - web pages need become responsive to another dimension.<p>Give Fold.page a try, we&#x27;re confident we hit the mark on our CSS api and our current 1.0 release is bug free enough for large production sites. Explore the Demos and Docs to get familiar with some of the concepts.<p>Fold.page was started over two years ago, the old fashion way - as a sweat and tears web development project. It remains a hand curated project however AI has been used to move it from a limited use-case tool to a mature library that works on most web pages. Our small team could not of covered a majority of the html&#x2F;css spec features in 3D without the use of AI.",
-      "title": "Show HN: Fold.page – Turn HTML/CSS/JS into 3D web pages",
-      "url": "https://fold.page/"
+      "summary": "Current state: dual-backend transpiler targeting Python and Lua (zero-overhead interop). The idea was to quickly iterate on language semantics and see what felt right; once the spec was finalized I’d begin work on the native compiler.<p>I originally came up with the idea for Sapphire ~10 years ago when I was writing a lot of JS in Node. TypeScript hadn&#x27;t yet become popular; ES6 was only just coming out. At that point Sapphire was a very different language – something like a mix of JS and Python (named args, default values, and other niceties from Python, plus fixing a lot of JS&#x27;s pitfalls).<p>The more immediate impetus is my WIP tactical RPG, which I wrote in Lua with Love2D. This was great for initial experimentation, but as the game grew and I rewrote the engine repeatedly, there were obvious scaling issues: Mutable state everywhere, types&#x2F;nullability enforced only by annotations, &amp; far too much time guarding against edge cases that shouldn’t be possible in the first place. This got me thinking about language design again.<p>These days I&#x27;m a professional SWE where I&#x27;ve written and read a lot of production C++, and like it quite a bit. Performance is a thing I think about all the time. Of course, C++ also has a large number of well-known footguns: UB, use-after-free, etc. I also immensely dislike large class hierarchies, virtual functions, and duck typing. Unsurprisingly, Sapphire has more recently taken on a good deal of Rust inspiration, but with some tweaks for the better I think.<p>Non-primitives pass by const reference by default (with `var` required for inout usage or mutating `self`), moves and expensive copies are explicit, and scope-bound exclusivity exists but without toilsome lifetime annotations.<p>I&#x27;ve intentionally kept some of the more ergonomic aspects of traditional OOP: There’s a `self` keyword and constructor syntax for enforcing invariants. Structural delegation exists in the form of syntax sugar for composition with auto-forwarding of fields&#x2F;methods.<p>I also tried to stay true to some of the original ideas behind Sapphire: There are JS&#x2F;Lua-style prototypes, but with CoW and mandatory upfront field declarations (no monkey-patching). Arenas are first-class and all prototypes must be allocated within them. They’re great for cyclical data structures (which Rust struggles with).<p>Perhaps more controversial is construction-contract encapsulation: Plain-data structs have a curly-brace initializer syntax and all fields are readable and writable (unless declared as constants). Structs that must protect their data use explicit constructors – writes outside the defining file require mutating methods (fields remain readable).<p>Proof this isn’t vaporware:<p>I’ve rewritten my entire game in Sapphire and used it to dogfood the compiler, ensuring various ideas made sense in nontrivial scenarios. The game is actually far more efficient now (&amp; much safer) than my handwritten Lua.<p>There’s a CLI, LSP server, and VSC extension, which provide clear errors + hints. The repo contains extensive sample code (incl. demos: a dungeon autobattler &amp; dialogue system), ~270 native Sapphire e2e tests that run across both backends, ~1600 unit tests, and benchmarks (LuaJIT is 4–11x faster than CPython in almost all cases).<p>Honest note on AI tools:<p>The language &amp; compiler pipeline design are fully mine. (I will upload a photo of my textbooks as needed.) I offloaded much of the grunt work to the machine.<p>Up until 6 months ago I was highly skeptical of LLMs. I’m still mourning the loss of our craft. But I’m a realist: This is something I always wanted to work on but was never feasible before.<p>Questions:<p>How do people feel about typed CoW prototypes in lexical arenas?<p>Is construction-contract encapsulation an acceptable tradeoff to avoid public&#x2F;private everywhere?<p>Any other must-have features before I start working on the native compiler?<p>Thank you!",
+      "title": "Show HN: Sapphire, static language with arena-scoped prototypes (Python/Lua)",
+      "url": "https://sapphire-lang.org/playground/"
     },
     {
       "analysis": {
@@ -250,10 +247,10 @@
         "summary": "Show HN: Universal Code Maker, QR and barcode generators with labels and guides",
         "tags": [
           "web",
-          "tool",
-          "code-generation"
+          "technology",
+          "universal-code-maker"
         ],
-        "why_it_matters": "Universal Code Maker is a free tool that generates QR codes, barcodes, and labels for web pages.  It"
+        "why_it_matters": "Universal Code Maker is a project that aims to create a free set of QR and barcode generators."
       },
       "id": "hackernews:50906378",
       "metadata": {
@@ -319,35 +316,35 @@
     },
     {
       "analysis": {
-        "category": "javascript_framework",
+        "category": "web_technology",
         "recommendation": "пропустить",
         "relevance_score": 0,
         "status": "ok",
-        "summary": "Show HN: I made a daily game where the answer is alphabetically between 2 words",
+        "summary": "Show HN: Breach – a social media platform for humpback whales",
         "tags": [
-          "javascript",
-          "framework",
-          "game"
+          "web",
+          "technology",
+          "breach"
         ],
-        "why_it_matters": "The daily game is a fun way to practice and improve your coding skills.  It's a great tool for"
+        "why_it_matters": "Breach is a project that aims to turn real humpback sightings into a mock Strava called <a href=\"<a>"
       },
-      "id": "hackernews:50943180",
+      "id": "hackernews:50963575",
       "metadata": {
-        "author": "prototo3",
+        "author": "donebysimon",
         "comments": 0,
-        "hn_url": "https://news.ycombinator.com/item?id=50943180",
+        "hn_url": "https://news.ycombinator.com/item?id=50963575",
         "points": 1,
         "topics": [
           "web_technologies"
         ]
       },
-      "published_at": "2026-12-17T21:41:27Z",
+      "published_at": "2026-12-19T10:13:27Z",
       "raw": {
         "_highlightResult": {
           "author": {
             "matchLevel": "none",
             "matchedWords": [],
-            "value": "prototo3"
+            "value": "donebysimon"
           },
           "story_text": {
             "fullyHighlighted": false,
@@ -355,55 +352,55 @@
             "matchedWords": [
               "frontend"
             ],
-            "value": "Initially, I made this game for myself. The rules are so simple I assumed it would already exist but I couldn't find a game like this where you have some starting bounds, any word length, and the alphabet on screen. After a while I shared it with coworkers and comparing daily results was fun so I polished it a bit more before submitting here.<p>The rules are simple - you get two words, and the answer is somewhere between them in the dictionary. Your guesses become the new top or bottom word. It's basically binary search for words but you have to think of the midpoint word yourself, which is harder than it sounds.<p>Each finished daily goes through a Cloudflare Worker and Turnstile to Supabase, which replays your guesses before they count toward the &quot;how you compare&quot; chart (to prevent fake submissions). I built in spare time since April. No hiding that I used AI for some parts like the icon and UI (I'm mostly a backend engineer, not good with <em>frontend</em>)."
+            "value": "Breach turns real humpback sightings into a mock Strava called <a href=\"https://risa.breach.blue\" rel=\"nofollow\">https://risa.breach.blue</a>, mock Polarsteps called <a href=\"https://wake.breach.blue\" rel=\"nofollow\">https://wake.breach.blue</a> and real Bluesky posts <a href=\"https://bsky.app/profile/breach.blue/feed/whales\" rel=\"nofollow\">https://bsky.app/profile/breach.blue/feed/whales</a><p>The idea came to me when I heard about <a href=\"https://happywhale.com\" rel=\"nofollow\">https://happywhale.com</a>, a citizen science project that identifies humpback whales based on their fluke. Apparently those are like fingerprints, individual for each whale, an AI model is trained to recognize those. The fact that whales wave in the open with something that truly identifies them made me think about privacy and security issues when giving our fingerprints to the local government to get our identity card. What if that data were <i>breached</i>?<p>On the other hand, we share a large amount of personal info on social media. <a href=\"https://breach.blue\" rel=\"nofollow\">https://breach.blue</a> is a project that plays with all of this. It is a social media platform, based on raw data, with the humpback whales as the leading characters.<p>In the backend, actual whale sightings, sea depths, and temperatures are collected. Then, dive stats are modeled to create realistic-looking activities. On the <em>frontend</em>, every self-respecting product needs premium features behind a paywall, that's Risa Deep. The only remark here: there is nothing there, I only use it to promote stats that are unavailable to me. You can try to register, but you need to have a positive fluke scan...<p>Each whale has a bio, an LLM writes the profiles and the activity description based on the provided data. They can follow each other if they were photographed in the same bay in the same week, and that happened twice, in different weeks.<p>The project is split into a dozen independently running services, with Postgres being the only point of contact between them. It has its own AT Proto server for the Bluesky posts and it renders maps from its own PMTiles basemap.<p>Of course I made heavy use of an AI assistant, from discussing the architecture through project management to <em>frontend</em> integration tests. The project is so big that I could not have done it without it: another side project would have taken over before this one was finished. I worked on it over 6 months, with different intensities, from writing out the first idea to posting the first Bluesky post.<p>Special shout-out to <a href=\"https://happywhale.com\" rel=\"nofollow\">https://happywhale.com</a> for giving me the green light for this, <a href=\"https://www.gbif.org\" rel=\"nofollow\">https://www.gbif.org</a> and all the contributing photographers who made this possible. I had to find a balance many times between using data, giving credits, and not breaching data myself. The photographers' names, for instance, are never shown.<p>You can read more over here <a href=\"https://donebysimon.be/2026/12/09/breach\" rel=\"nofollow\">https://donebysimon.be/2026/12/09/breach</a> if you want to have some more background info about the project."
           },
           "title": {
             "matchLevel": "none",
             "matchedWords": [],
-            "value": "Show HN: I made a daily game where the answer is alphabetically between 2 words"
+            "value": "Show HN: Breach – a social media platform for humpback whales"
           },
           "url": {
             "matchLevel": "none",
             "matchedWords": [],
-            "value": "https://wordgap.app/"
+            "value": "https://breach.blue"
           }
         },
         "_tags": [
           "story",
-          "author_prototo3",
-          "story_50943180",
+          "author_donebysimon",
+          "story_50963575",
           "show_hn"
         ],
-        "author": "prototo3",
-        "created_at": "2026-12-17T21:41:27Z",
-        "created_at_i": 1797543687,
+        "author": "donebysimon",
+        "created_at": "2026-12-19T10:13:27Z",
+        "created_at_i": 1797675207,
         "num_comments": 0,
-        "objectID": "50943180",
+        "objectID": "50963575",
         "points": 1,
-        "story_id": 50943180,
-        "story_text": "Initially, I made this game for myself. The rules are so simple I assumed it would already exist but I couldn&#x27;t find a game like this where you have some starting bounds, any word length, and the alphabet on screen. After a while I shared it with coworkers and comparing daily results was fun so I polished it a bit more before submitting here.<p>The rules are simple - you get two words, and the answer is somewhere between them in the dictionary. Your guesses become the new top or bottom word. It&#x27;s basically binary search for words but you have to think of the midpoint word yourself, which is harder than it sounds.<p>Each finished daily goes through a Cloudflare Worker and Turnstile to Supabase, which replays your guesses before they count toward the &quot;how you compare&quot; chart (to prevent fake submissions). I built in spare time since April. No hiding that I used AI for some parts like the icon and UI (I&#x27;m mostly a backend engineer, not good with frontend).",
-        "title": "Show HN: I made a daily game where the answer is alphabetically between 2 words",
-        "updated_at": "2026-12-17T21:43:31Z",
-        "url": "https://wordgap.app/"
+        "story_id": 50963575,
+        "story_text": "Breach turns real humpback sightings into a mock Strava called <a href=\"https:&#x2F;&#x2F;risa.breach.blue\" rel=\"nofollow\">https:&#x2F;&#x2F;risa.breach.blue</a>, mock Polarsteps called <a href=\"https:&#x2F;&#x2F;wake.breach.blue\" rel=\"nofollow\">https:&#x2F;&#x2F;wake.breach.blue</a> and real Bluesky posts <a href=\"https:&#x2F;&#x2F;bsky.app&#x2F;profile&#x2F;breach.blue&#x2F;feed&#x2F;whales\" rel=\"nofollow\">https:&#x2F;&#x2F;bsky.app&#x2F;profile&#x2F;breach.blue&#x2F;feed&#x2F;whales</a><p>The idea came to me when I heard about <a href=\"https:&#x2F;&#x2F;happywhale.com\" rel=\"nofollow\">https:&#x2F;&#x2F;happywhale.com</a>, a citizen science project that identifies humpback whales based on their fluke. Apparently those are like fingerprints, individual for each whale, an AI model is trained to recognize those. The fact that whales wave in the open with something that truly identifies them made me think about privacy and security issues when giving our fingerprints to the local government to get our identity card. What if that data were <i>breached</i>?<p>On the other hand, we share a large amount of personal info on social media. <a href=\"https:&#x2F;&#x2F;breach.blue\" rel=\"nofollow\">https:&#x2F;&#x2F;breach.blue</a> is a project that plays with all of this. It is a social media platform, based on raw data, with the humpback whales as the leading characters.<p>In the backend, actual whale sightings, sea depths, and temperatures are collected. Then, dive stats are modeled to create realistic-looking activities. On the frontend, every self-respecting product needs premium features behind a paywall, that&#x27;s Risa Deep. The only remark here: there is nothing there, I only use it to promote stats that are unavailable to me. You can try to register, but you need to have a positive fluke scan...<p>Each whale has a bio, an LLM writes the profiles and the activity description based on the provided data. They can follow each other if they were photographed in the same bay in the same week, and that happened twice, in different weeks.<p>The project is split into a dozen independently running services, with Postgres being the only point of contact between them. It has its own AT Proto server for the Bluesky posts and it renders maps from its own PMTiles basemap.<p>Of course I made heavy use of an AI assistant, from discussing the architecture through project management to frontend integration tests. The project is so big that I could not have done it without it: another side project would have taken over before this one was finished. I worked on it over 6 months, with different intensities, from writing out the first idea to posting the first Bluesky post.<p>Special shout-out to <a href=\"https:&#x2F;&#x2F;happywhale.com\" rel=\"nofollow\">https:&#x2F;&#x2F;happywhale.com</a> for giving me the green light for this, <a href=\"https:&#x2F;&#x2F;www.gbif.org\" rel=\"nofollow\">https:&#x2F;&#x2F;www.gbif.org</a> and all the contributing photographers who made this possible. I had to find a balance many times between using data, giving credits, and not breaching data myself. The photographers&#x27; names, for instance, are never shown.<p>You can read more over here <a href=\"https:&#x2F;&#x2F;donebysimon.be&#x2F;2026&#x2F;12&#x2F;09&#x2F;breach\" rel=\"nofollow\">https:&#x2F;&#x2F;donebysimon.be&#x2F;2026&#x2F;12&#x2F;09&#x2F;breach</a> if you want to have some more background info about the project.",
+        "title": "Show HN: Breach – a social media platform for humpback whales",
+        "updated_at": "2026-12-19T10:18:06Z",
+        "url": "https://breach.blue"
       },
       "source": "hackernews",
-      "summary": "Initially, I made this game for myself. The rules are so simple I assumed it would already exist but I couldn&#x27;t find a game like this where you have some starting bounds, any word length, and the alphabet on screen. After a while I shared it with coworkers and comparing daily results was fun so I polished it a bit more before submitting here.<p>The rules are simple - you get two words, and the answer is somewhere between them in the dictionary. Your guesses become the new top or bottom word. It&#x27;s basically binary search for words but you have to think of the midpoint word yourself, which is harder than it sounds.<p>Each finished daily goes through a Cloudflare Worker and Turnstile to Supabase, which replays your guesses before they count toward the &quot;how you compare&quot; chart (to prevent fake submissions). I built in spare time since April. No hiding that I used AI for some parts like the icon and UI (I&#x27;m mostly a backend engineer, not good with frontend).",
-      "title": "Show HN: I made a daily game where the answer is alphabetically between 2 words",
-      "url": "https://wordgap.app/"
+      "summary": "Breach turns real humpback sightings into a mock Strava called <a href=\"https:&#x2F;&#x2F;risa.breach.blue\" rel=\"nofollow\">https:&#x2F;&#x2F;risa.breach.blue</a>, mock Polarsteps called <a href=\"https:&#x2F;&#x2F;wake.breach.blue\" rel=\"nofollow\">https:&#x2F;&#x2F;wake.breach.blue</a> and real Bluesky posts <a href=\"https:&#x2F;&#x2F;bsky.app&#x2F;profile&#x2F;breach.blue&#x2F;feed&#x2F;whales\" rel=\"nofollow\">https:&#x2F;&#x2F;bsky.app&#x2F;profile&#x2F;breach.blue&#x2F;feed&#x2F;whales</a><p>The idea came to me when I heard about <a href=\"https:&#x2F;&#x2F;happywhale.com\" rel=\"nofollow\">https:&#x2F;&#x2F;happywhale.com</a>, a citizen science project that identifies humpback whales based on their fluke. Apparently those are like fingerprints, individual for each whale, an AI model is trained to recognize those. The fact that whales wave in the open with something that truly identifies them made me think about privacy and security issues when giving our fingerprints to the local government to get our identity card. What if that data were <i>breached</i>?<p>On the other hand, we share a large amount of personal info on social media. <a href=\"https:&#x2F;&#x2F;breach.blue\" rel=\"nofollow\">https:&#x2F;&#x2F;breach.blue</a> is a project that plays with all of this. It is a social media platform, based on raw data, with the humpback whales as the leading characters.<p>In the backend, actual whale sightings, sea depths, and temperatures are collected. Then, dive stats are modeled to create realistic-looking activities. On the frontend, every self-respecting product needs premium features behind a paywall, that&#x27;s Risa Deep. The only remark here: there is nothing there, I only use it to promote stats that are unavailable to me. You can try to register, but you need to have a positive fluke scan...<p>Each whale has a bio, an LLM writes the profiles and the activity description based on the provided data. They can follow each other if they were photographed in the same bay in the same week, and that happened twice, in different weeks.<p>The project is split into a dozen independently running services, with Postgres being the only point of contact between them. It has its own AT Proto server for the Bluesky posts and it renders maps from its own PMTiles basemap.<p>Of course I made heavy use of an AI assistant, from discussing the architecture through project management to frontend integration tests. The project is so big that I could not have done it without it: another side project would have taken over before this one was finished. I worked on it over 6 months, with different intensities, from writing out the first idea to posting the first Bluesky post.<p>Special shout-out to <a href=\"https:&#x2F;&#x2F;happywhale.com\" rel=\"nofollow\">https:&#x2F;&#x2F;happywhale.com</a> for giving me the green light for this, <a href=\"https:&#x2F;&#x2F;www.gbif.org\" rel=\"nofollow\">https:&#x2F;&#x2F;www.gbif.org</a> and all the contributing photographers who made this possible. I had to find a balance many times between using data, giving credits, and not breaching data myself. The photographers&#x27; names, for instance, are never shown.<p>You can read more over here <a href=\"https:&#x2F;&#x2F;donebysimon.be&#x2F;2026&#x2F;12&#x2F;09&#x2F;breach\" rel=\"nofollow\">https:&#x2F;&#x2F;donebysimon.be&#x2F;2026&#x2F;12&#x2F;09&#x2F;breach</a> if you want to have some more background info about the project.",
+      "title": "Show HN: Breach – a social media platform for humpback whales",
+      "url": "https://breach.blue"
     },
     {
       "analysis": {
-        "category": "javascript_framework",
+        "category": "javascript_library",
         "recommendation": "пропустить",
         "relevance_score": 0,
         "status": "ok",
         "summary": "Show HN: Graphvein – Trace calls to handlers and tables across repos, no LLM",
         "tags": [
-          "graphvein",
-          "tracing",
-          "repos"
+          "javascript_framework",
+          "javascript_library",
+          "web_development"
         ],
-        "why_it_matters": "This is a JavaScript library that allows you to trace calls to handlers and tables across your repos"
+        "why_it_matters": "This is a JavaScript library that allows developers to trace calls to handlers and tables across a仓库"
       },
       "id": "hackernews:50656925",
       "metadata": {
@@ -479,11 +476,11 @@
         "status": "ok",
         "summary": "Show HN: Python, NumPy, C++/WASM, SIMD, GPU in one editable browser benchmark",
         "tags": [
-          "benchmark",
-          "python",
-          "numpy"
+          "javascript_framework",
+          "javascript_library",
+          "web_development"
         ],
-        "why_it_matters": "This is a JavaScript library that allows you to benchmark Python, NumPy, C++/WASM, SIMD, and GPU"
+        "why_it_matters": "This is a JavaScript library that allows developers to compare the performance of different Python, "
       },
       "id": "hackernews:50907484",
       "metadata": {
@@ -555,31 +552,31 @@
         "recommendation": "пропустить",
         "relevance_score": 0,
         "status": "ok",
-        "summary": "Show HN: GTFS.media – Open-source live displays, maps, and schedules, from GTFS",
+        "summary": "Show HN: Fold.page – Turn HTML/CSS/JS into 3D web pages",
         "tags": [
-          "gtfs",
-          "live",
-          "display"
+          "javascript_framework",
+          "javascript_library",
+          "web_development"
         ],
-        "why_it_matters": "This is a JavaScript library that allows you to display live GTFS data"
+        "why_it_matters": "This is a JavaScript library that allows developers to convert HTML, CSS, and JavaScript into a 3D 3"
       },
-      "id": "hackernews:50936750",
+      "id": "hackernews:50937787",
       "metadata": {
-        "author": "tylershuster",
-        "comments": 0,
-        "hn_url": "https://news.ycombinator.com/item?id=50936750",
+        "author": "folder",
+        "comments": 4,
+        "hn_url": "https://news.ycombinator.com/item?id=50937787",
         "points": 3,
         "topics": [
           "css_tools"
         ]
       },
-      "published_at": "2026-12-17T15:00:54Z",
+      "published_at": "2026-12-17T15:56:55Z",
       "raw": {
         "_highlightResult": {
           "author": {
             "matchLevel": "none",
             "matchedWords": [],
-            "value": "tylershuster"
+            "value": "folder"
           },
           "story_text": {
             "fullyHighlighted": false,
@@ -588,44 +585,49 @@
               "css",
               "tool"
             ],
-            "value": "Hi HN,<p>For those unfamiliar, GTFS, and GTFS-RT, the realtime equivalent, are the file formats that transit agencies use to distribute their routes, stops, departures, and other information to Google/Apple Maps. Pretty much every transit agency already produces them from their planning software. The GTFS format is basically just a ZIP of <em>CSV</em> files and GTFS-RT a protocol buffer for realtime transit data (eg. bus positions), so they resist any kind of programmatic access without a layer of interpretation.<p>Eight years ago SFMTA* (Muni) asked us to make a web page to get realtime transit displays running in the new Salesforce Transit Center, because their existing vendor was taking too long. We are a web shop that works on very large sets of content (SFMTA's website has more than 30,000 pages), and we are pretty allergic to over-built application solutions where a simple webpage will do. We saw an opportunity to solve our client's problem and create a general-purpose solution with the <em>tool</em> we already love using to manage large sets of content.<p>We built a custom module that imports GTFS feeds into Drupal, which allows them to be fielded with annotations, such as &quot;This stop is closed from X to Y&quot; or to have different &quot;skins&quot; applied to stops at different locations. Over time, this one module grew into several as SFMTA wanted to add realtime data to their website's stop pages, and custom maps. We then developed Caltrain and SMCTD's websites using the same tools (all open-sourced as Drupal modules).<p>GTFS.media now gives transit agencies the tools to leverage their existing GTFS data to solve problems that have been handled manually for years: Instead of hand-entering times into schedule tables, they can automatically generate them. Instead of manually drawing print maps in Illustrator, they can use their own branded map styles to create them from data. Instead of hiring another vendor to manage software running on their shelter displays, they can just point the display's browser at their own webpage. The list goes on, and these are built from actual use cases, not imagined ones.<p>The whole suite is free and open-source, and if an agency is already running Drupal (many are), it integrates into their existing site. It can also be run on its own and exposes data via a permissioned API to select consumers (or the whole world). It's solved a lot of problems for us and our clients, and we hope that it can be used for a lot more use cases we've never considered before. We strongly believe in the open-source ideology and community, and if you're working for a transit agency and have ideas, we would love to hear from you.<p>Oh, and the transit center displays are still running the suite, eight years later.<p>Check it out at <a href=\"https://gtfs.media\" rel=\"nofollow\">https://gtfs.media</a><p>* Mention of SFMTA, Caltrain, or SMCTD  does not imply endorsement"
+            "value": "Today I'm proud to be showing Fold.page - A 3D rendering system for standard web pages. This JS UI library reads html/<em>css</em> and faithfully generates an interactive scene that looks and works like a web page. We're so confident in Fold.page we used it on our own web page. Check it out at: <a href=\"https://fold.page\" rel=\"nofollow\">https://fold.page</a><p>This project started with the goal of being able to make 3D web pages quickly without all the complexities that are usually required. The vision is a <em>tool</em>, nay a medium, that can run on any web page and progressively enhance a 3D and XR experience while keeping the DOM in place to leverage native browser features and keep the page highly accessible. We like to think what we've made is more than a &quot;novelty&quot; and something that has the potential to transform the web as we know it.<p>Think of Fold.page as a polyfill for the immersive web we deserve. Web standards are lagging behind spatial design needs, but the browser already has everything needed to make immersive web pages. We think our API is the right approach to extend 2D browser interfaces spatially using HTML and <em>CSS</em> as an API; we hope some of our concepts may even become standards in the future.<p>If you're making or own a web page - I challenge you to try Fold.page on it. With a few easy install steps and some 3D fine-tuning, you can have an immersive experience that enhances web pages. 3D capable phones are in our pockets and headsets/glasses are maturing - web pages need become responsive to another dimension.<p>Give Fold.page a try, we're confident we hit the mark on our <em>CSS</em> api and our current 1.0 release is bug free enough for large production sites. Explore the Demos and Docs to get familiar with some of the concepts.<p>Fold.page was started over two years ago, the old fashion way - as a sweat and tears web development project. It remains a hand curated project however AI has been used to move it from a limited use-case <em>tool</em> to a mature library that works on most web pages. Our small team could not of covered a majority of the html/<em>css</em> spec features in 3D without the use of AI."
           },
           "title": {
-            "matchLevel": "none",
-            "matchedWords": [],
-            "value": "Show HN: GTFS.media – Open-source live displays, maps, and schedules, from GTFS"
+            "fullyHighlighted": false,
+            "matchLevel": "partial",
+            "matchedWords": [
+              "css"
+            ],
+            "value": "Show HN: Fold.page – Turn HTML/<em>CSS</em>/JS into 3D web pages"
           },
           "url": {
             "matchLevel": "none",
             "matchedWords": [],
-            "value": "https://gtfs.media/"
+            "value": "https://fold.page/"
           }
         },
         "_tags": [
           "story",
-          "author_tylershuster",
-          "story_50936750",
+          "author_folder",
+          "story_50937787",
           "show_hn"
         ],
-        "author": "tylershuster",
+        "author": "folder",
         "children": [
-          50938627
+          50938584,
+          50937836,
+          50938074
         ],
-        "created_at": "2026-12-17T15:00:54Z",
-        "created_at_i": 1797519654,
-        "num_comments": 0,
-        "objectID": "50936750",
+        "created_at": "2026-12-17T15:56:55Z",
+        "created_at_i": 1797523015,
+        "num_comments": 4,
+        "objectID": "50937787",
         "points": 3,
-        "story_id": 50936750,
-        "story_text": "Hi HN,<p>For those unfamiliar, GTFS, and GTFS-RT, the realtime equivalent, are the file formats that transit agencies use to distribute their routes, stops, departures, and other information to Google&#x2F;Apple Maps. Pretty much every transit agency already produces them from their planning software. The GTFS format is basically just a ZIP of CSV files and GTFS-RT a protocol buffer for realtime transit data (eg. bus positions), so they resist any kind of programmatic access without a layer of interpretation.<p>Eight years ago SFMTA* (Muni) asked us to make a web page to get realtime transit displays running in the new Salesforce Transit Center, because their existing vendor was taking too long. We are a web shop that works on very large sets of content (SFMTA&#x27;s website has more than 30,000 pages), and we are pretty allergic to over-built application solutions where a simple webpage will do. We saw an opportunity to solve our client&#x27;s problem and create a general-purpose solution with the tool we already love using to manage large sets of content.<p>We built a custom module that imports GTFS feeds into Drupal, which allows them to be fielded with annotations, such as &quot;This stop is closed from X to Y&quot; or to have different &quot;skins&quot; applied to stops at different locations. Over time, this one module grew into several as SFMTA wanted to add realtime data to their website&#x27;s stop pages, and custom maps. We then developed Caltrain and SMCTD&#x27;s websites using the same tools (all open-sourced as Drupal modules).<p>GTFS.media now gives transit agencies the tools to leverage their existing GTFS data to solve problems that have been handled manually for years: Instead of hand-entering times into schedule tables, they can automatically generate them. Instead of manually drawing print maps in Illustrator, they can use their own branded map styles to create them from data. Instead of hiring another vendor to manage software running on their shelter displays, they can just point the display&#x27;s browser at their own webpage. The list goes on, and these are built from actual use cases, not imagined ones.<p>The whole suite is free and open-source, and if an agency is already running Drupal (many are), it integrates into their existing site. It can also be run on its own and exposes data via a permissioned API to select consumers (or the whole world). It&#x27;s solved a lot of problems for us and our clients, and we hope that it can be used for a lot more use cases we&#x27;ve never considered before. We strongly believe in the open-source ideology and community, and if you&#x27;re working for a transit agency and have ideas, we would love to hear from you.<p>Oh, and the transit center displays are still running the suite, eight years later.<p>Check it out at <a href=\"https:&#x2F;&#x2F;gtfs.media\" rel=\"nofollow\">https:&#x2F;&#x2F;gtfs.media</a><p>* Mention of SFMTA, Caltrain, or SMCTD  does not imply endorsement",
-        "title": "Show HN: GTFS.media – Open-source live displays, maps, and schedules, from GTFS",
-        "updated_at": "2026-12-17T20:23:31Z",
-        "url": "https://gtfs.media/"
+        "story_id": 50937787,
+        "story_text": "Today I&#x27;m proud to be showing Fold.page - A 3D rendering system for standard web pages. This JS UI library reads html&#x2F;css and faithfully generates an interactive scene that looks and works like a web page. We&#x27;re so confident in Fold.page we used it on our own web page. Check it out at: <a href=\"https:&#x2F;&#x2F;fold.page\" rel=\"nofollow\">https:&#x2F;&#x2F;fold.page</a><p>This project started with the goal of being able to make 3D web pages quickly without all the complexities that are usually required. The vision is a tool, nay a medium, that can run on any web page and progressively enhance a 3D and XR experience while keeping the DOM in place to leverage native browser features and keep the page highly accessible. We like to think what we&#x27;ve made is more than a &quot;novelty&quot; and something that has the potential to transform the web as we know it.<p>Think of Fold.page as a polyfill for the immersive web we deserve. Web standards are lagging behind spatial design needs, but the browser already has everything needed to make immersive web pages. We think our API is the right approach to extend 2D browser interfaces spatially using HTML and CSS as an API; we hope some of our concepts may even become standards in the future.<p>If you&#x27;re making or own a web page - I challenge you to try Fold.page on it. With a few easy install steps and some 3D fine-tuning, you can have an immersive experience that enhances web pages. 3D capable phones are in our pockets and headsets&#x2F;glasses are maturing - web pages need become responsive to another dimension.<p>Give Fold.page a try, we&#x27;re confident we hit the mark on our CSS api and our current 1.0 release is bug free enough for large production sites. Explore the Demos and Docs to get familiar with some of the concepts.<p>Fold.page was started over two years ago, the old fashion way - as a sweat and tears web development project. It remains a hand curated project however AI has been used to move it from a limited use-case tool to a mature library that works on most web pages. Our small team could not of covered a majority of the html&#x2F;css spec features in 3D without the use of AI.",
+        "title": "Show HN: Fold.page – Turn HTML/CSS/JS into 3D web pages",
+        "updated_at": "2026-12-18T14:36:04Z",
+        "url": "https://fold.page/"
       },
       "source": "hackernews",
-      "summary": "Hi HN,<p>For those unfamiliar, GTFS, and GTFS-RT, the realtime equivalent, are the file formats that transit agencies use to distribute their routes, stops, departures, and other information to Google&#x2F;Apple Maps. Pretty much every transit agency already produces them from their planning software. The GTFS format is basically just a ZIP of CSV files and GTFS-RT a protocol buffer for realtime transit data (eg. bus positions), so they resist any kind of programmatic access without a layer of interpretation.<p>Eight years ago SFMTA* (Muni) asked us to make a web page to get realtime transit displays running in the new Salesforce Transit Center, because their existing vendor was taking too long. We are a web shop that works on very large sets of content (SFMTA&#x27;s website has more than 30,000 pages), and we are pretty allergic to over-built application solutions where a simple webpage will do. We saw an opportunity to solve our client&#x27;s problem and create a general-purpose solution with the tool we already love using to manage large sets of content.<p>We built a custom module that imports GTFS feeds into Drupal, which allows them to be fielded with annotations, such as &quot;This stop is closed from X to Y&quot; or to have different &quot;skins&quot; applied to stops at different locations. Over time, this one module grew into several as SFMTA wanted to add realtime data to their website&#x27;s stop pages, and custom maps. We then developed Caltrain and SMCTD&#x27;s websites using the same tools (all open-sourced as Drupal modules).<p>GTFS.media now gives transit agencies the tools to leverage their existing GTFS data to solve problems that have been handled manually for years: Instead of hand-entering times into schedule tables, they can automatically generate them. Instead of manually drawing print maps in Illustrator, they can use their own branded map styles to create them from data. Instead of hiring another vendor to manage software running on their shelter displays, they can just point the display&#x27;s browser at their own webpage. The list goes on, and these are built from actual use cases, not imagined ones.<p>The whole suite is free and open-source, and if an agency is already running Drupal (many are), it integrates into their existing site. It can also be run on its own and exposes data via a permissioned API to select consumers (or the whole world). It&#x27;s solved a lot of problems for us and our clients, and we hope that it can be used for a lot more use cases we&#x27;ve never considered before. We strongly believe in the open-source ideology and community, and if you&#x27;re working for a transit agency and have ideas, we would love to hear from you.<p>Oh, and the transit center displays are still running the suite, eight years later.<p>Check it out at <a href=\"https:&#x2F;&#x2F;gtfs.media\" rel=\"nofollow\">https:&#x2F;&#x2F;gtfs.media</a><p>* Mention of SFMTA, Caltrain, or SMCTD  does not imply endorsement",
-      "title": "Show HN: GTFS.media – Open-source live displays, maps, and schedules, from GTFS",
-      "url": "https://gtfs.media/"
+      "summary": "Today I&#x27;m proud to be showing Fold.page - A 3D rendering system for standard web pages. This JS UI library reads html&#x2F;css and faithfully generates an interactive scene that looks and works like a web page. We&#x27;re so confident in Fold.page we used it on our own web page. Check it out at: <a href=\"https:&#x2F;&#x2F;fold.page\" rel=\"nofollow\">https:&#x2F;&#x2F;fold.page</a><p>This project started with the goal of being able to make 3D web pages quickly without all the complexities that are usually required. The vision is a tool, nay a medium, that can run on any web page and progressively enhance a 3D and XR experience while keeping the DOM in place to leverage native browser features and keep the page highly accessible. We like to think what we&#x27;ve made is more than a &quot;novelty&quot; and something that has the potential to transform the web as we know it.<p>Think of Fold.page as a polyfill for the immersive web we deserve. Web standards are lagging behind spatial design needs, but the browser already has everything needed to make immersive web pages. We think our API is the right approach to extend 2D browser interfaces spatially using HTML and CSS as an API; we hope some of our concepts may even become standards in the future.<p>If you&#x27;re making or own a web page - I challenge you to try Fold.page on it. With a few easy install steps and some 3D fine-tuning, you can have an immersive experience that enhances web pages. 3D capable phones are in our pockets and headsets&#x2F;glasses are maturing - web pages need become responsive to another dimension.<p>Give Fold.page a try, we&#x27;re confident we hit the mark on our CSS api and our current 1.0 release is bug free enough for large production sites. Explore the Demos and Docs to get familiar with some of the concepts.<p>Fold.page was started over two years ago, the old fashion way - as a sweat and tears web development project. It remains a hand curated project however AI has been used to move it from a limited use-case tool to a mature library that works on most web pages. Our small team could not of covered a majority of the html&#x2F;css spec features in 3D without the use of AI.",
+      "title": "Show HN: Fold.page – Turn HTML/CSS/JS into 3D web pages",
+      "url": "https://fold.page/"
     },
     {
       "analysis": {
@@ -635,11 +637,11 @@
         "status": "ok",
         "summary": "Show HN: Surveil.watch – Magic: The Gathering Meta Viewer (Node.js, SQLite)",
         "tags": [
-          "meta_viewer",
-          "magic",
-          "the_gathering"
+          "javascript_framework",
+          "javascript_library",
+          "web_development"
         ],
-        "why_it_matters": "This is a JavaScript library that allows you to view Magic: The Gathering Meta Viewer"
+        "why_it_matters": "This is a JavaScript library that allows developers to view the Magic: The Gathering Meta Viewer in "
       },
       "id": "hackernews:50867547",
       "metadata": {
@@ -708,31 +710,31 @@
         "recommendation": "пропустить",
         "relevance_score": 0,
         "status": "ok",
-        "summary": "Show HN: Whiteboard (YC W26) – code review for the 10k-line PR",
+        "summary": "Show HN: Bare-metal Ring-0 Rust LLM engine on Nvidia or B70 (no Linux, no CUDA)",
         "tags": [
-          "code_review",
-          "whiteboard",
-          "code"
+          "javascript_framework",
+          "javascript_library",
+          "web_development"
         ],
-        "why_it_matters": "This is a JavaScript library that allows you to code review pull requests"
+        "why_it_matters": "This is a JavaScript library that allows developers to convert HTML, CSS, and JavaScript into a 3D 3"
       },
-      "id": "hackernews:50941287",
+      "id": "hackernews:50961785",
       "metadata": {
-        "author": "sidharthkmenon",
-        "comments": 20,
-        "hn_url": "https://news.ycombinator.com/item?id=50941287",
-        "points": 52,
+        "author": "sub_net",
+        "comments": 0,
+        "hn_url": "https://news.ycombinator.com/item?id=50961785",
+        "points": 2,
         "topics": [
           "web_technologies"
         ]
       },
-      "published_at": "2026-12-17T19:35:30Z",
+      "published_at": "2026-12-19T05:22:59Z",
       "raw": {
         "_highlightResult": {
           "author": {
             "matchLevel": "none",
             "matchedWords": [],
-            "value": "sidharthkmenon"
+            "value": "sub_net"
           },
           "story_text": {
             "fullyHighlighted": false,
@@ -740,63 +742,41 @@
             "matchedWords": [
               "frontend"
             ],
-            "value": "Hello, we're the co-founders of Whiteboard, a tool which turns pull requests into visually rich, interactive RFCs. It's similar to internal code review tools at Anthropic [1].<p>Each Whiteboard starts with videos and diagrams focusing on software architecture. You can click each diagram to zoom down to the actual line-by-line diff, like you might do on a map. Since it's quite a visual tool, our website has a bunch of examples you can peruse: <a href=\"https://whiteboard.build\" rel=\"nofollow\">https://whiteboard.build</a>.<p>We built Whiteboard for ourselves. Despite using AI coding and code review tools, like CodeRabbit or Greptile, we still found it difficult to pass Mitchell Hashimoto's &quot;whiteboard test&quot;: could you sit down, whiteboard out your system, and defend its design decisions [2]?<p>To solve this problem, we previously built an open-source desktop app [3] to help developers understand their AI-generated code. We discovered that a lot of folks were using it to understand their coworker's changes instead, including changes from less technical teammates like FDEs and PMs. So we rebuilt Whiteboard as a multiplayer tool in the cloud.<p>Instead of a vanilla 'git push', your agent uses the whiteboard CLI or MCP to push up agent traces and verification evidence alongside code. Then, you can watch your agent use our APIs to sketch out an interactive walkthrough to describe its work, or you can use our hosted agent to build the walkthrough for you. There are a few rules that govern this process:<p>1. When agents create diagrams and animations in Whiteboard, they must link it to the code underneath<p>2. when making claims about requirements or design decisions, agents need to link sources of evidence, like the specific instructions you gave them in a session<p>Developers at companies like Brilliant and Fieldguide are using Whiteboard where traditional code review processes don't scale (in our experience). Here are some examples:<p>1. <i>connecting user impact to code</i>: you can scrub through a video of a user interacting with your app and follow the corresponding codepaths through your codebase, from <em>frontend</em> to backend [4]<p>2. <i>process contributions from non-technical teammates</i>: as PMs, FDEs, and sales start shipping code, engineers use Whiteboard to understand what changed and why.<p>3. <i>stay on top of changes to your codebase as it evolves quickly</i>: some folks use Whiteboards as living documentation. Others periodically generate a Whiteboard “digest” covering everything that's changed in their codebase since they last looked<p>Try it out! It's a work in progress, so any feedback is appreciated. You can sign in to Whiteboard with Github and it supports all of the usual flows you're used to (commenting, approving, etc.). It supports auth via Github app or via individual token, so you can still use Whiteboard even if your team doesn't yet.<p>To get it working on your own repo, start at our website (<a href=\"https://whiteboard.build\" rel=\"nofollow\">https://whiteboard.build</a>) or quickstart (<a href=\"https://docs.whiteboard.build/quick-start\" rel=\"nofollow\">https://docs.whiteboard.build/quick-start</a>). Looking forward to your comments and thoughts!<p>[1] <a href=\"https://www.anthropic.com/research/redesigning-source-control\" rel=\"nofollow\">https://www.anthropic.com/research/redesigning-source-contro...</a> (specifically 'Antique')<p>[2] <a href=\"https://x.com/mitchellh/status/2100249348345057389?a=nbbrCAgrzYBf-hW0ycU&amp;s=20\" rel=\"nofollow\">https://x.com/mitchellh/status/2100249348345057389?a=nbbrCAg...</a><p>[3] <a href=\"https://news.ycombinator.com/item?id=49833867\">https://news.ycombinator.com/item?id=49833867</a> + <a href=\"https://github.com/devdotfast/whiteboard\" rel=\"nofollow\">https://github.com/devdotfast/whiteboard</a><p>[4] <a href=\"https://whiteboard.build/#features/verification\" rel=\"nofollow\">https://whiteboard.build/#features/verification</a>"
+            "value": "We built a bare-metal Rust Ring-0 unikernel (chaOS) that talks directly to Nvidia's Blackwell GB202 GPUs over VFIO PCIe passthrough without a Linux guest OS, Nvidia kernel module, or CUDA runtime. Made one for the Intel Arc Pro B70 too, btw.<p>So you can, let's say, boot in Proxmox as a guest via PVH ELF in ~50 ms, or just bare metal. We serve it via our Rust host proxy over /dev/shm/ (<em>fronted</em> by Switchyard), which saves good latency.<p>Currently built it for 4 full models end-to-end, including PagedKV COW prefix caching, continuous batching, streaming tool calls, looping, and vision. We also made other unikernel tools on chaOS like a Valkey clone, a blobstore for our infra, and an Anubis clone.<p>Huge thanks to the nvdriver folks, wouldn't have been possible without their work, and to the open-source inference and research community and everyone publishing endless open papers, software, and kernel breakdowns.<p>Happy to answer questions, but since most of it is LLM-built, I don't understand most of the arcane code myself.<p>Everything is MIT-licensed:<p>- Primary repo (Blackwell): <a href=\"https://git.exil.es/chaos/chaOS-sn-mc-blackwell\" rel=\"nofollow\">https://git.exil.es/chaos/chaOS-sn-mc-blackwell</a><p>- Intel Arc Pro B70 repo: <a href=\"https://git.exil.es/chaos/chaOS-sn-mc-battlemage\" rel=\"nofollow\">https://git.exil.es/chaos/chaOS-sn-mc-battlemage</a><p>- Base repo for chaOS: <a href=\"https://git.exil.es/chaos/chaOS\" rel=\"nofollow\">https://git.exil.es/chaos/chaOS</a><p>- GitHub mirrors: <a href=\"https://github.com/sub-net/\" rel=\"nofollow\">https://github.com/sub-net/</a><p>- Benchmarks &amp; writeups: <a href=\"https://www.localmaxxing.com/en/user/Sub\" rel=\"nofollow\">https://www.localmaxxing.com/en/user/Sub</a><p>- Built in-house by Sub-Net e.U.: <a href=\"https://sub-net.at\" rel=\"nofollow\">https://sub-net.at</a><p>--<p>Here are the stats the LLM wanted me to post:<p><i>Low-level sm_120a lessons from writing kernels from scratch:</i><p>- Static SASS PDL auditor enforces zero pre-wait LDG.CONSTANT loads before ACQBULK and zero stack spills across every kernel.<p>- On RTX 5090 GDDR7, L2::256B evict_first must match 256 B/row (BK=512) 1:1; non-coalesced 16B-64B loads caused 4x-16x overfetch.<p>- For Muse-Glimmer's 202,048-token vocab, we boot-pack a 400.8 MiB 2-bit LM-head proxy on-GPU in 2.2 ms, scan all 16 tokens in 423 us via INT8 Tensor Cores (mma.sync.aligned.m16n8k32), and rescore top-128 in exact NVFP4 (-3.5 ms/step across target + DFlash-2, zero accuracy drop).<p><i>Blackwell GB202 (chaOS-sn-mc-blackwell, all at 450W cap):</i><p>1. RTX PRO 6000 (96 GB) - Mistral 5 NemoChonk-Nano-95B-A7B (MXFP4/MXFP8 + MTP-3..7 + Pixtral-1540 ViT): 395.7 tok/s verified solo (257 raw), 16.6K tok/s prefill, 1,574 tok/s GPU at B=8 (1,060 HTTP), 24.7 ms Ring-0 ViT, 93.3% / 98.2% HumanEval-164, 256K ctx + 16 GiB host DDR5 prefix cache.<p>2. RTX PRO 6000 (96 GB) - Qwen3.8-Flash-Next NVFP4 (48L / 512E / K=10 + Looped T=2 + DFlash-2 + r=16 LoRA + Ring-0 ViT): 386.5 tok/s solo (T=1), 9.7K tok/s prefill, 17.3 ms Ring-0 ViT, 524K ctx (~2.38M token PagedKV pool), 77.1K 5-needle recall (0.31 s warm).<p>3. RTX 5090 (32 GB) - Meta Muse-Glimmer-1.5-30B-NVFP4 (30B dense + DFlash-2 block_size=16): 16.1-16.5 ms/step (1,466 GB/s GDDR7 on w_gu), 354.6 tok/s verified cold (61.9 ms TTFT, 5.3K prefill), 155/164 (94.5%) HumanEval-164 in 59.1 s (685.8 tok/s GPU / 526.5 E2E), 570 tok/s tool calls, 314 tok/s at B=4, 128K ctx in 31.0 GiB.<p>4. RTX 5090 (32 GB) - Qwen4-35B-A3B NVFP4 (Looped T=3 + DFlash-2 + Qwen4-VL Ring-0 ViT): 462.6 tok/s verified solo, 13.8K tok/s prefill, 18.8 ms Ring-0 ViT.<p><i>Intel Arc Pro B70 32 GB (chaOS-sn-mc-battlemage, Xe2-HPG / BMG-G31):</i><p>5. Same chaOS Ring-0 OS bare-metal on Arc Pro B70: 119.4 TFLOPS FP16 XMX GEMM (131.6 active), 202.8 TOPS INT8 W8A8; runs Qwen3-4B (57-59 ms) + FLUX.2-klein-4B (MMDiT + LoRA) + 4-ch AlphaVAE in Ring-0 for 512x512 RGBA (18.8 s 20-step CFG=4 + 6-step RGBA, 1.37 s ConceptAttention masks)."
           },
           "title": {
             "matchLevel": "none",
             "matchedWords": [],
-            "value": "Show HN: Whiteboard (YC W26) – code review for the 10k-line PR"
+            "value": "Show HN: Bare-metal Ring-0 Rust LLM engine on Nvidia or B70 (no Linux, no CUDA)"
           },
           "url": {
             "matchLevel": "none",
             "matchedWords": [],
-            "value": "https://whiteboard.build/"
+            "value": "https://git.exil.es/chaos/chaOS-sn-mc-blackwell"
           }
         },
         "_tags": [
           "story",
-          "author_sidharthkmenon",
-          "story_50941287",
+          "author_sub_net",
+          "story_50961785",
           "show_hn"
         ],
-        "author": "sidharthkmenon",
-        "children": [
-          50949682,
-          50946904,
-          50946977,
-          50944357,
-          50947465,
-          50944105,
-          50943656,
-          50943835,
-          50944730,
-          50941962,
-          50949063,
-          50947912,
-          50947508,
-          50947702,
-          50946523,
-          50946146,
-          50945520,
-          50948416,
-          50943403,
-          50946768
-        ],
-        "created_at": "2026-12-17T19:35:30Z",
-        "created_at_i": 1797536130,
-        "num_comments": 20,
-        "objectID": "50941287",
-        "points": 52,
-        "story_id": 50941287,
-        "story_text": "Hello, we&#x27;re the co-founders of Whiteboard, a tool which turns pull requests into visually rich, interactive RFCs. It&#x27;s similar to internal code review tools at Anthropic [1].<p>Each Whiteboard starts with videos and diagrams focusing on software architecture. You can click each diagram to zoom down to the actual line-by-line diff, like you might do on a map. Since it&#x27;s quite a visual tool, our website has a bunch of examples you can peruse: <a href=\"https:&#x2F;&#x2F;whiteboard.build\" rel=\"nofollow\">https:&#x2F;&#x2F;whiteboard.build</a>.<p>We built Whiteboard for ourselves. Despite using AI coding and code review tools, like CodeRabbit or Greptile, we still found it difficult to pass Mitchell Hashimoto&#x27;s &quot;whiteboard test&quot;: could you sit down, whiteboard out your system, and defend its design decisions [2]?<p>To solve this problem, we previously built an open-source desktop app [3] to help developers understand their AI-generated code. We discovered that a lot of folks were using it to understand their coworker&#x27;s changes instead, including changes from less technical teammates like FDEs and PMs. So we rebuilt Whiteboard as a multiplayer tool in the cloud.<p>Instead of a vanilla &#x27;git push&#x27;, your agent uses the whiteboard CLI or MCP to push up agent traces and verification evidence alongside code. Then, you can watch your agent use our APIs to sketch out an interactive walkthrough to describe its work, or you can use our hosted agent to build the walkthrough for you. There are a few rules that govern this process:<p>1. When agents create diagrams and animations in Whiteboard, they must link it to the code underneath<p>2. when making claims about requirements or design decisions, agents need to link sources of evidence, like the specific instructions you gave them in a session<p>Developers at companies like Brilliant and Fieldguide are using Whiteboard where traditional code review processes don&#x27;t scale (in our experience). Here are some examples:<p>1. <i>connecting user impact to code</i>: you can scrub through a video of a user interacting with your app and follow the corresponding codepaths through your codebase, from frontend to backend [4]<p>2. <i>process contributions from non-technical teammates</i>: as PMs, FDEs, and sales start shipping code, engineers use Whiteboard to understand what changed and why.<p>3. <i>stay on top of changes to your codebase as it evolves quickly</i>: some folks use Whiteboards as living documentation. Others periodically generate a Whiteboard “digest” covering everything that&#x27;s changed in their codebase since they last looked<p>Try it out! It&#x27;s a work in progress, so any feedback is appreciated. You can sign in to Whiteboard with Github and it supports all of the usual flows you&#x27;re used to (commenting, approving, etc.). It supports auth via Github app or via individual token, so you can still use Whiteboard even if your team doesn&#x27;t yet.<p>To get it working on your own repo, start at our website (<a href=\"https:&#x2F;&#x2F;whiteboard.build\" rel=\"nofollow\">https:&#x2F;&#x2F;whiteboard.build</a>) or quickstart (<a href=\"https:&#x2F;&#x2F;docs.whiteboard.build&#x2F;quick-start\" rel=\"nofollow\">https:&#x2F;&#x2F;docs.whiteboard.build&#x2F;quick-start</a>). Looking forward to your comments and thoughts!<p>[1] <a href=\"https:&#x2F;&#x2F;www.anthropic.com&#x2F;research&#x2F;redesigning-source-control\" rel=\"nofollow\">https:&#x2F;&#x2F;www.anthropic.com&#x2F;research&#x2F;redesigning-source-contro...</a> (specifically &#x27;Antique&#x27;)<p>[2] <a href=\"https:&#x2F;&#x2F;x.com&#x2F;mitchellh&#x2F;status&#x2F;2100249348345057389?a=nbbrCAgrzYBf-hW0ycU&amp;s=20\" rel=\"nofollow\">https:&#x2F;&#x2F;x.com&#x2F;mitchellh&#x2F;status&#x2F;2100249348345057389?a=nbbrCAg...</a><p>[3] <a href=\"https:&#x2F;&#x2F;news.ycombinator.com&#x2F;item?id=49833867\">https:&#x2F;&#x2F;news.ycombinator.com&#x2F;item?id=49833867</a> + <a href=\"https:&#x2F;&#x2F;github.com&#x2F;devdotfast&#x2F;whiteboard\" rel=\"nofollow\">https:&#x2F;&#x2F;github.com&#x2F;devdotfast&#x2F;whiteboard</a><p>[4] <a href=\"https:&#x2F;&#x2F;whiteboard.build&#x2F;#features&#x2F;verification\" rel=\"nofollow\">https:&#x2F;&#x2F;whiteboard.build&#x2F;#features&#x2F;verification</a>",
-        "title": "Show HN: Whiteboard (YC W26) – code review for the 10k-line PR",
-        "updated_at": "2026-12-18T11:04:02Z",
-        "url": "https://whiteboard.build/"
+        "author": "sub_net",
+        "created_at": "2026-12-19T05:22:59Z",
+        "created_at_i": 1797657779,
+        "num_comments": 0,
+        "objectID": "50961785",
+        "points": 2,
+        "story_id": 50961785,
+        "story_text": "We built a bare-metal Rust Ring-0 unikernel (chaOS) that talks directly to Nvidia&#x27;s Blackwell GB202 GPUs over VFIO PCIe passthrough without a Linux guest OS, Nvidia kernel module, or CUDA runtime. Made one for the Intel Arc Pro B70 too, btw.<p>So you can, let&#x27;s say, boot in Proxmox as a guest via PVH ELF in ~50 ms, or just bare metal. We serve it via our Rust host proxy over &#x2F;dev&#x2F;shm&#x2F; (fronted by Switchyard), which saves good latency.<p>Currently built it for 4 full models end-to-end, including PagedKV COW prefix caching, continuous batching, streaming tool calls, looping, and vision. We also made other unikernel tools on chaOS like a Valkey clone, a blobstore for our infra, and an Anubis clone.<p>Huge thanks to the nvdriver folks, wouldn&#x27;t have been possible without their work, and to the open-source inference and research community and everyone publishing endless open papers, software, and kernel breakdowns.<p>Happy to answer questions, but since most of it is LLM-built, I don&#x27;t understand most of the arcane code myself.<p>Everything is MIT-licensed:<p>- Primary repo (Blackwell): <a href=\"https:&#x2F;&#x2F;git.exil.es&#x2F;chaos&#x2F;chaOS-sn-mc-blackwell\" rel=\"nofollow\">https:&#x2F;&#x2F;git.exil.es&#x2F;chaos&#x2F;chaOS-sn-mc-blackwell</a><p>- Intel Arc Pro B70 repo: <a href=\"https:&#x2F;&#x2F;git.exil.es&#x2F;chaos&#x2F;chaOS-sn-mc-battlemage\" rel=\"nofollow\">https:&#x2F;&#x2F;git.exil.es&#x2F;chaos&#x2F;chaOS-sn-mc-battlemage</a><p>- Base repo for chaOS: <a href=\"https:&#x2F;&#x2F;git.exil.es&#x2F;chaos&#x2F;chaOS\" rel=\"nofollow\">https:&#x2F;&#x2F;git.exil.es&#x2F;chaos&#x2F;chaOS</a><p>- GitHub mirrors: <a href=\"https:&#x2F;&#x2F;github.com&#x2F;sub-net&#x2F;\" rel=\"nofollow\">https:&#x2F;&#x2F;github.com&#x2F;sub-net&#x2F;</a><p>- Benchmarks &amp; writeups: <a href=\"https:&#x2F;&#x2F;www.localmaxxing.com&#x2F;en&#x2F;user&#x2F;Sub\" rel=\"nofollow\">https:&#x2F;&#x2F;www.localmaxxing.com&#x2F;en&#x2F;user&#x2F;Sub</a><p>- Built in-house by Sub-Net e.U.: <a href=\"https:&#x2F;&#x2F;sub-net.at\" rel=\"nofollow\">https:&#x2F;&#x2F;sub-net.at</a><p>--<p>Here are the stats the LLM wanted me to post:<p><i>Low-level sm_120a lessons from writing kernels from scratch:</i><p>- Static SASS PDL auditor enforces zero pre-wait LDG.CONSTANT loads before ACQBULK and zero stack spills across every kernel.<p>- On RTX 5090 GDDR7, L2::256B evict_first must match 256 B&#x2F;row (BK=512) 1:1; non-coalesced 16B-64B loads caused 4x-16x overfetch.<p>- For Muse-Glimmer&#x27;s 202,048-token vocab, we boot-pack a 400.8 MiB 2-bit LM-head proxy on-GPU in 2.2 ms, scan all 16 tokens in 423 us via INT8 Tensor Cores (mma.sync.aligned.m16n8k32), and rescore top-128 in exact NVFP4 (-3.5 ms&#x2F;step across target + DFlash-2, zero accuracy drop).<p><i>Blackwell GB202 (chaOS-sn-mc-blackwell, all at 450W cap):</i><p>1. RTX PRO 6000 (96 GB) - Mistral 5 NemoChonk-Nano-95B-A7B (MXFP4&#x2F;MXFP8 + MTP-3..7 + Pixtral-1540 ViT): 395.7 tok&#x2F;s verified solo (257 raw), 16.6K tok&#x2F;s prefill, 1,574 tok&#x2F;s GPU at B=8 (1,060 HTTP), 24.7 ms Ring-0 ViT, 93.3% &#x2F; 98.2% HumanEval-164, 256K ctx + 16 GiB host DDR5 prefix cache.<p>2. RTX PRO 6000 (96 GB) - Qwen3.8-Flash-Next NVFP4 (48L &#x2F; 512E &#x2F; K=10 + Looped T=2 + DFlash-2 + r=16 LoRA + Ring-0 ViT): 386.5 tok&#x2F;s solo (T=1), 9.7K tok&#x2F;s prefill, 17.3 ms Ring-0 ViT, 524K ctx (~2.38M token PagedKV pool), 77.1K 5-needle recall (0.31 s warm).<p>3. RTX 5090 (32 GB) - Meta Muse-Glimmer-1.5-30B-NVFP4 (30B dense + DFlash-2 block_size=16): 16.1-16.5 ms&#x2F;step (1,466 GB&#x2F;s GDDR7 on w_gu), 354.6 tok&#x2F;s verified cold (61.9 ms TTFT, 5.3K prefill), 155&#x2F;164 (94.5%) HumanEval-164 in 59.1 s (685.8 tok&#x2F;s GPU &#x2F; 526.5 E2E), 570 tok&#x2F;s tool calls, 314 tok&#x2F;s at B=4, 128K ctx in 31.0 GiB.<p>4. RTX 5090 (32 GB) - Qwen4-35B-A3B NVFP4 (Looped T=3 + DFlash-2 + Qwen4-VL Ring-0 ViT): 462.6 tok&#x2F;s verified solo, 13.8K tok&#x2F;s prefill, 18.8 ms Ring-0 ViT.<p><i>Intel Arc Pro B70 32 GB (chaOS-sn-mc-battlemage, Xe2-HPG &#x2F; BMG-G31):</i><p>5. Same chaOS Ring-0 OS bare-metal on Arc Pro B70: 119.4 TFLOPS FP16 XMX GEMM (131.6 active), 202.8 TOPS INT8 W8A8; runs Qwen3-4B (57-59 ms) + FLUX.2-klein-4B (MMDiT + LoRA) + 4-ch AlphaVAE in Ring-0 for 512x512 RGBA (18.8 s 20-step CFG=4 + 6-step RGBA, 1.37 s ConceptAttention masks).",
+        "title": "Show HN: Bare-metal Ring-0 Rust LLM engine on Nvidia or B70 (no Linux, no CUDA)",
+        "updated_at": "2026-12-19T05:29:35Z",
+        "url": "https://git.exil.es/chaos/chaOS-sn-mc-blackwell"
       },
       "source": "hackernews",
-      "summary": "Hello, we&#x27;re the co-founders of Whiteboard, a tool which turns pull requests into visually rich, interactive RFCs. It&#x27;s similar to internal code review tools at Anthropic [1].<p>Each Whiteboard starts with videos and diagrams focusing on software architecture. You can click each diagram to zoom down to the actual line-by-line diff, like you might do on a map. Since it&#x27;s quite a visual tool, our website has a bunch of examples you can peruse: <a href=\"https:&#x2F;&#x2F;whiteboard.build\" rel=\"nofollow\">https:&#x2F;&#x2F;whiteboard.build</a>.<p>We built Whiteboard for ourselves. Despite using AI coding and code review tools, like CodeRabbit or Greptile, we still found it difficult to pass Mitchell Hashimoto&#x27;s &quot;whiteboard test&quot;: could you sit down, whiteboard out your system, and defend its design decisions [2]?<p>To solve this problem, we previously built an open-source desktop app [3] to help developers understand their AI-generated code. We discovered that a lot of folks were using it to understand their coworker&#x27;s changes instead, including changes from less technical teammates like FDEs and PMs. So we rebuilt Whiteboard as a multiplayer tool in the cloud.<p>Instead of a vanilla &#x27;git push&#x27;, your agent uses the whiteboard CLI or MCP to push up agent traces and verification evidence alongside code. Then, you can watch your agent use our APIs to sketch out an interactive walkthrough to describe its work, or you can use our hosted agent to build the walkthrough for you. There are a few rules that govern this process:<p>1. When agents create diagrams and animations in Whiteboard, they must link it to the code underneath<p>2. when making claims about requirements or design decisions, agents need to link sources of evidence, like the specific instructions you gave them in a session<p>Developers at companies like Brilliant and Fieldguide are using Whiteboard where traditional code review processes don&#x27;t scale (in our experience). Here are some examples:<p>1. <i>connecting user impact to code</i>: you can scrub through a video of a user interacting with your app and follow the corresponding codepaths through your codebase, from frontend to backend [4]<p>2. <i>process contributions from non-technical teammates</i>: as PMs, FDEs, and sales start shipping code, engineers use Whiteboard to understand what changed and why.<p>3. <i>stay on top of changes to your codebase as it evolves quickly</i>: some folks use Whiteboards as living documentation. Others periodically generate a Whiteboard “digest” covering everything that&#x27;s changed in their codebase since they last looked<p>Try it out! It&#x27;s a work in progress, so any feedback is appreciated. You can sign in to Whiteboard with Github and it supports all of the usual flows you&#x27;re used to (commenting, approving, etc.). It supports auth via Github app or via individual token, so you can still use Whiteboard even if your team doesn&#x27;t yet.<p>To get it working on your own repo, start at our website (<a href=\"https:&#x2F;&#x2F;whiteboard.build\" rel=\"nofollow\">https:&#x2F;&#x2F;whiteboard.build</a>) or quickstart (<a href=\"https:&#x2F;&#x2F;docs.whiteboard.build&#x2F;quick-start\" rel=\"nofollow\">https:&#x2F;&#x2F;docs.whiteboard.build&#x2F;quick-start</a>). Looking forward to your comments and thoughts!<p>[1] <a href=\"https:&#x2F;&#x2F;www.anthropic.com&#x2F;research&#x2F;redesigning-source-control\" rel=\"nofollow\">https:&#x2F;&#x2F;www.anthropic.com&#x2F;research&#x2F;redesigning-source-contro...</a> (specifically &#x27;Antique&#x27;)<p>[2] <a href=\"https:&#x2F;&#x2F;x.com&#x2F;mitchellh&#x2F;status&#x2F;2100249348345057389?a=nbbrCAgrzYBf-hW0ycU&amp;s=20\" rel=\"nofollow\">https:&#x2F;&#x2F;x.com&#x2F;mitchellh&#x2F;status&#x2F;2100249348345057389?a=nbbrCAg...</a><p>[3] <a href=\"https:&#x2F;&#x2F;news.ycombinator.com&#x2F;item?id=49833867\">https:&#x2F;&#x2F;news.ycombinator.com&#x2F;item?id=49833867</a> + <a href=\"https:&#x2F;&#x2F;github.com&#x2F;devdotfast&#x2F;whiteboard\" rel=\"nofollow\">https:&#x2F;&#x2F;github.com&#x2F;devdotfast&#x2F;whiteboard</a><p>[4] <a href=\"https:&#x2F;&#x2F;whiteboard.build&#x2F;#features&#x2F;verification\" rel=\"nofollow\">https:&#x2F;&#x2F;whiteboard.build&#x2F;#features&#x2F;verification</a>",
-      "title": "Show HN: Whiteboard (YC W26) – code review for the 10k-line PR",
-      "url": "https://whiteboard.build/"
+      "summary": "We built a bare-metal Rust Ring-0 unikernel (chaOS) that talks directly to Nvidia&#x27;s Blackwell GB202 GPUs over VFIO PCIe passthrough without a Linux guest OS, Nvidia kernel module, or CUDA runtime. Made one for the Intel Arc Pro B70 too, btw.<p>So you can, let&#x27;s say, boot in Proxmox as a guest via PVH ELF in ~50 ms, or just bare metal. We serve it via our Rust host proxy over &#x2F;dev&#x2F;shm&#x2F; (fronted by Switchyard), which saves good latency.<p>Currently built it for 4 full models end-to-end, including PagedKV COW prefix caching, continuous batching, streaming tool calls, looping, and vision. We also made other unikernel tools on chaOS like a Valkey clone, a blobstore for our infra, and an Anubis clone.<p>Huge thanks to the nvdriver folks, wouldn&#x27;t have been possible without their work, and to the open-source inference and research community and everyone publishing endless open papers, software, and kernel breakdowns.<p>Happy to answer questions, but since most of it is LLM-built, I don&#x27;t understand most of the arcane code myself.<p>Everything is MIT-licensed:<p>- Primary repo (Blackwell): <a href=\"https:&#x2F;&#x2F;git.exil.es&#x2F;chaos&#x2F;chaOS-sn-mc-blackwell\" rel=\"nofollow\">https:&#x2F;&#x2F;git.exil.es&#x2F;chaos&#x2F;chaOS-sn-mc-blackwell</a><p>- Intel Arc Pro B70 repo: <a href=\"https:&#x2F;&#x2F;git.exil.es&#x2F;chaos&#x2F;chaOS-sn-mc-battlemage\" rel=\"nofollow\">https:&#x2F;&#x2F;git.exil.es&#x2F;chaos&#x2F;chaOS-sn-mc-battlemage</a><p>- Base repo for chaOS: <a href=\"https:&#x2F;&#x2F;git.exil.es&#x2F;chaos&#x2F;chaOS\" rel=\"nofollow\">https:&#x2F;&#x2F;git.exil.es&#x2F;chaos&#x2F;chaOS</a><p>- GitHub mirrors: <a href=\"https:&#x2F;&#x2F;github.com&#x2F;sub-net&#x2F;\" rel=\"nofollow\">https:&#x2F;&#x2F;github.com&#x2F;sub-net&#x2F;</a><p>- Benchmarks &amp; writeups: <a href=\"https:&#x2F;&#x2F;www.localmaxxing.com&#x2F;en&#x2F;user&#x2F;Sub\" rel=\"nofollow\">https:&#x2F;&#x2F;www.localmaxxing.com&#x2F;en&#x2F;user&#x2F;Sub</a><p>- Built in-house by Sub-Net e.U.: <a href=\"https:&#x2F;&#x2F;sub-net.at\" rel=\"nofollow\">https:&#x2F;&#x2F;sub-net.at</a><p>--<p>Here are the stats the LLM wanted me to post:<p><i>Low-level sm_120a lessons from writing kernels from scratch:</i><p>- Static SASS PDL auditor enforces zero pre-wait LDG.CONSTANT loads before ACQBULK and zero stack spills across every kernel.<p>- On RTX 5090 GDDR7, L2::256B evict_first must match 256 B&#x2F;row (BK=512) 1:1; non-coalesced 16B-64B loads caused 4x-16x overfetch.<p>- For Muse-Glimmer&#x27;s 202,048-token vocab, we boot-pack a 400.8 MiB 2-bit LM-head proxy on-GPU in 2.2 ms, scan all 16 tokens in 423 us via INT8 Tensor Cores (mma.sync.aligned.m16n8k32), and rescore top-128 in exact NVFP4 (-3.5 ms&#x2F;step across target + DFlash-2, zero accuracy drop).<p><i>Blackwell GB202 (chaOS-sn-mc-blackwell, all at 450W cap):</i><p>1. RTX PRO 6000 (96 GB) - Mistral 5 NemoChonk-Nano-95B-A7B (MXFP4&#x2F;MXFP8 + MTP-3..7 + Pixtral-1540 ViT): 395.7 tok&#x2F;s verified solo (257 raw), 16.6K tok&#x2F;s prefill, 1,574 tok&#x2F;s GPU at B=8 (1,060 HTTP), 24.7 ms Ring-0 ViT, 93.3% &#x2F; 98.2% HumanEval-164, 256K ctx + 16 GiB host DDR5 prefix cache.<p>2. RTX PRO 6000 (96 GB) - Qwen3.8-Flash-Next NVFP4 (48L &#x2F; 512E &#x2F; K=10 + Looped T=2 + DFlash-2 + r=16 LoRA + Ring-0 ViT): 386.5 tok&#x2F;s solo (T=1), 9.7K tok&#x2F;s prefill, 17.3 ms Ring-0 ViT, 524K ctx (~2.38M token PagedKV pool), 77.1K 5-needle recall (0.31 s warm).<p>3. RTX 5090 (32 GB) - Meta Muse-Glimmer-1.5-30B-NVFP4 (30B dense + DFlash-2 block_size=16): 16.1-16.5 ms&#x2F;step (1,466 GB&#x2F;s GDDR7 on w_gu), 354.6 tok&#x2F;s verified cold (61.9 ms TTFT, 5.3K prefill), 155&#x2F;164 (94.5%) HumanEval-164 in 59.1 s (685.8 tok&#x2F;s GPU &#x2F; 526.5 E2E), 570 tok&#x2F;s tool calls, 314 tok&#x2F;s at B=4, 128K ctx in 31.0 GiB.<p>4. RTX 5090 (32 GB) - Qwen4-35B-A3B NVFP4 (Looped T=3 + DFlash-2 + Qwen4-VL Ring-0 ViT): 462.6 tok&#x2F;s verified solo, 13.8K tok&#x2F;s prefill, 18.8 ms Ring-0 ViT.<p><i>Intel Arc Pro B70 32 GB (chaOS-sn-mc-battlemage, Xe2-HPG &#x2F; BMG-G31):</i><p>5. Same chaOS Ring-0 OS bare-metal on Arc Pro B70: 119.4 TFLOPS FP16 XMX GEMM (131.6 active), 202.8 TOPS INT8 W8A8; runs Qwen3-4B (57-59 ms) + FLUX.2-klein-4B (MMDiT + LoRA) + 4-ch AlphaVAE in Ring-0 for 512x512 RGBA (18.8 s 20-step CFG=4 + 6-step RGBA, 1.37 s ConceptAttention masks).",
+      "title": "Show HN: Bare-metal Ring-0 Rust LLM engine on Nvidia or B70 (no Linux, no CUDA)",
+      "url": "https://git.exil.es/chaos/chaOS-sn-mc-blackwell"
     },
     {
       "analysis": {
@@ -881,9 +861,8 @@
         "status": "ok",
         "summary": "Show HN: Quark – native apps with react. no webview or Chromium",
         "tags": [
-          "electron",
           "react",
-          "native_apps"
+          "electron"
         ],
         "why_it_matters": "This is a native apps with react. no webview or Chromium, which is a 4 or 5 Electron processes for a"
       },
@@ -966,14 +945,14 @@
           "design",
           "agents"
         ],
-        "why_it_matters": "This is a TasteLab, iterative UI design with agents, which is a 3 for "
+        "why_it_matters": "This is a tasteLab, iterative UI design with agents, which is a 3 for "
       },
       "id": "hackernews:50922646",
       "metadata": {
         "author": "cerol",
         "comments": 0,
         "hn_url": "https://news.ycombinator.com/item?id=50922646",
-        "points": 3,
+        "points": 4,
         "topics": [
           "css_tools"
         ]
@@ -1021,11 +1000,11 @@
         "created_at_i": 1797441686,
         "num_comments": 0,
         "objectID": "50922646",
-        "points": 3,
+        "points": 4,
         "story_id": 50922646,
         "story_text": "I&#x27;ve been doing a lot of UI work at PostHog, and I&#x27;ve built this little tool to help me quickly explore and develop creative ideas for designing UIs.<p>Instead of asking agents for edits, you can create &quot;taste rounds&quot;. Let&#x27;s say you&#x27;re designing a data table. It will give you a couple of high level designs for it, and you can choose the one you like the most. It will then do another round based on that. If you explain why you didn&#x27;t like something, it will take into consideration for the next round. If you decide you&#x27;ve gone too far and you want to start from scratch, you can just &quot;zoom out&quot;.<p>It generates each round on demand, and it only stops when you tell it to build it. It renders things with pure HTML&#x2F;CSS&#x2F;JS, so don&#x27;t expect it to follow your brand pixel-perfect. It&#x27;s pretty good to just iterate on ideas quickly.",
         "title": "Show HN: TasteLab, iterative UI design with agents",
-        "updated_at": "2026-12-17T20:10:11Z",
+        "updated_at": "2026-12-18T12:24:47Z",
         "url": "https://github.com/posthog/tastelab"
       },
       "source": "hackernews",
@@ -1042,9 +1021,10 @@
         "summary": "Show HN: Kerf – a CSS framework that fails the build on accessibility errors",
         "tags": [
           "css",
-          "framework"
+          "framework",
+          "build"
         ],
-        "why_it_matters": "This is a CSS framework that fails the build on accessibility errors, which is a 3 for "
+        "why_it_matters": "This is a CSS framework that fails the build on accessibility errors, which is a 3 for"
       },
       "id": "hackernews:50795839",
       "metadata": {
@@ -1111,31 +1091,31 @@
         "recommendation": "наблюдать",
         "relevance_score": 0,
         "status": "ok",
-        "summary": "Show HN: A music game where you play gigs, make a record, earn gear",
+        "summary": "Show HN: Squaresphere – a single binary Roundcube replacement in Go",
         "tags": [
-          "music",
-          "game",
-          "record"
+          "roundcube",
+          "replacement",
+          "go"
         ],
-        "why_it_matters": "This is a music game where you play gigs, make a record, earn gear, which is a 3 for "
+        "why_it_matters": "This is a single binary Roundcube replacement in Go, which is a 3 for"
       },
-      "id": "hackernews:50929056",
+      "id": "hackernews:50950624",
       "metadata": {
-        "author": "garrinm",
+        "author": "lvales",
         "comments": 0,
-        "hn_url": "https://news.ycombinator.com/item?id=50929056",
+        "hn_url": "https://news.ycombinator.com/item?id=50950624",
         "points": 1,
         "topics": [
           "web_technologies"
         ]
       },
-      "published_at": "2026-12-17T01:17:37Z",
+      "published_at": "2026-12-18T12:41:22Z",
       "raw": {
         "_highlightResult": {
           "author": {
             "matchLevel": "none",
             "matchedWords": [],
-            "value": "garrinm"
+            "value": "lvales"
           },
           "story_text": {
             "fullyHighlighted": false,
@@ -1143,41 +1123,35 @@
             "matchedWords": [
               "frontend"
             ],
-            "value": "The idea started from Chrome Music Lab, which was addictive and satisfying. I felt it could be that fun and easy to put down musical ideas and hear them grow into something more. Simple at first, but with progressively more depth if the player wants to go there. That was the seed, and it spiraled from there into RJam.<p>You start by filling in for a drummer at a live gig, from there you meet musicians, write music and get a record deal.<p>The audio code is Rust/WASM running in a worklet. This is the part I had prior experience in, and it's been fun getting that into a browser. The instruments are decent and the signal chains hold their own. The <em>front end</em> and render are agent-driven designs.<p>The UI is normal typescript, the renderer is three.js, with assets designed then baked offline using Blender. The optimization work there was interesting because of how busy the UI gets and how many elements come into view. I focused on measuring React renders per interaction, instruction counts for the audio engine, load times and frame times. The result is something that runs decently even on a phone.<p>The multiplayer side is simple. Each studio is a Cloudflare Durable Object that holds the song. Players connect to it over a WebSocket and send small actions (add a note, turn a knob). The object applies each action, stores the result and sends the updated session to anyone else in the room. This simple setup allows collaborative music making out of the gate, even though it's not the game's main focus (yet).<p>This is a beta: feedback, comments and criticisms are all welcome. You can get into the game with no signup, and if you want to save your progress you'll be prompted to enter an email address."
+            "value": "Hello, HN.<p>I'm Lourenço, and Squaresphere is a self-hostable webmail client written in Go, with the objective of serving the same purpose as Roundcube. I've started this project a couple months ago (first git commit is from 8/October), because I had qualms with having PHP apps on my server, exposed to the internet - and this was something that I felt even before the deluge of PHP CVEs. I was able to replace most of them, but there was one where I couldn't find a good replacement for: Roundcube.<p>Now, I was using Roundcube because I manage an e-mail instance for 5+ years now. And some of the people there aren't really keen on having a local e-mail client, for one reason or the other. So, having a webmail client is a necessity for providing access. But it shouldn't mean that I had to keep a semi-open door for hackers. And, yes: nginx was sitting in front of it, and fail2ban (and later reaction) were configured to just be very trigger happy with rogue IPs probing it. Still, I had seen enough from PHP to know that I was one late update away from SHTF.<p>At the same time, I had started a new job, and time was short. And while I'm a decent Go programmer, I was curious with how the cheap LLMs would perform on a task like this: the domain is pretty set in stone, there's a fair bit of prior art to compare their implementation with, and I could provide them with a test playground. So, yes: this project was almost entirely coded by either Deepseek-v4.1-Flash and GLM-5.3-Flash. I provided them with ample guidance, a bit of _taste_, and review. I've also been dogfooding this for a while, and uncovered a lot of bugs and quirks in their implementation. With this out of the way...<p>Why I think this project is interesting relates with what I wanted: a single binary, to make deployments easy; <em>frontend</em> is written in HTMX with some small extra JS snippets, all imbued in the binary; it can run against Postgresql (preferably) or Sqlite; hardened systemd unit for that extra bit of protection by default. Squaresphere can also make use of external CardDAV and CalDAV servers that you, qua sysadmin, also host. I know I do, and that's why it is built-in.<p>The reason why I'm sharing this is simple: this might be useful for other people in the same situation, i.e., small time sysadmins that are scared shitless of running PHP in prod. Now, I've tested this against a Dovecot+Postfix+Radicale stack, which is what I have; and while I tried to force adherence to the RFCs (with some deviations where I thought it made sense), I haven't tested it against anything else - but be warned that this requires a &quot;modern&quot; IMAP server, with CONDSTORE and UIDPLUS. Also, the UI while functional, keyboard first, and accessible, could use some help (I suck at <em>frontend</em>, and it was the biggest issue with developing this project with LLMs).<p>This is, of course, open source (MIT), but realistically lol, who knows?\nCanonical repo is on my self-hosted Git forge: <a href=\"https://git.assilvestrar.club/lourenco/squaresphere\" rel=\"nofollow\">https://git.assilvestrar.club/lourenco/squaresphere</a>\nI also have a mirror on Github, if it makes it easier to report stuff: <a href=\"https://github.com/lourencovales/squaresphere\" rel=\"nofollow\">https://github.com/lourencovales/squaresphere</a><p>Thank you for coming to my TED tal-- Show HN. Cheers."
           },
           "title": {
             "matchLevel": "none",
             "matchedWords": [],
-            "value": "Show HN: A music game where you play gigs, make a record, earn gear"
-          },
-          "url": {
-            "matchLevel": "none",
-            "matchedWords": [],
-            "value": "https://rjam.app"
+            "value": "Show HN: Squaresphere – a single binary Roundcube replacement in Go"
           }
         },
         "_tags": [
           "story",
-          "author_garrinm",
-          "story_50929056",
+          "author_lvales",
+          "story_50950624",
           "show_hn"
         ],
-        "author": "garrinm",
-        "created_at": "2026-12-17T01:17:37Z",
-        "created_at_i": 1797470257,
+        "author": "lvales",
+        "created_at": "2026-12-18T12:41:22Z",
+        "created_at_i": 1797597682,
         "num_comments": 0,
-        "objectID": "50929056",
+        "objectID": "50950624",
         "points": 1,
-        "story_id": 50929056,
-        "story_text": "The idea started from Chrome Music Lab, which was addictive and satisfying. I felt it could be that fun and easy to put down musical ideas and hear them grow into something more. Simple at first, but with progressively more depth if the player wants to go there. That was the seed, and it spiraled from there into RJam.<p>You start by filling in for a drummer at a live gig, from there you meet musicians, write music and get a record deal.<p>The audio code is Rust&#x2F;WASM running in a worklet. This is the part I had prior experience in, and it&#x27;s been fun getting that into a browser. The instruments are decent and the signal chains hold their own. The front end and render are agent-driven designs.<p>The UI is normal typescript, the renderer is three.js, with assets designed then baked offline using Blender. The optimization work there was interesting because of how busy the UI gets and how many elements come into view. I focused on measuring React renders per interaction, instruction counts for the audio engine, load times and frame times. The result is something that runs decently even on a phone.<p>The multiplayer side is simple. Each studio is a Cloudflare Durable Object that holds the song. Players connect to it over a WebSocket and send small actions (add a note, turn a knob). The object applies each action, stores the result and sends the updated session to anyone else in the room. This simple setup allows collaborative music making out of the gate, even though it&#x27;s not the game&#x27;s main focus (yet).<p>This is a beta: feedback, comments and criticisms are all welcome. You can get into the game with no signup, and if you want to save your progress you&#x27;ll be prompted to enter an email address.",
-        "title": "Show HN: A music game where you play gigs, make a record, earn gear",
-        "updated_at": "2026-12-17T01:20:28Z",
-        "url": "https://rjam.app"
+        "story_id": 50950624,
+        "story_text": "Hello, HN.<p>I&#x27;m Lourenço, and Squaresphere is a self-hostable webmail client written in Go, with the objective of serving the same purpose as Roundcube. I&#x27;ve started this project a couple months ago (first git commit is from 8&#x2F;October), because I had qualms with having PHP apps on my server, exposed to the internet - and this was something that I felt even before the deluge of PHP CVEs. I was able to replace most of them, but there was one where I couldn&#x27;t find a good replacement for: Roundcube.<p>Now, I was using Roundcube because I manage an e-mail instance for 5+ years now. And some of the people there aren&#x27;t really keen on having a local e-mail client, for one reason or the other. So, having a webmail client is a necessity for providing access. But it shouldn&#x27;t mean that I had to keep a semi-open door for hackers. And, yes: nginx was sitting in front of it, and fail2ban (and later reaction) were configured to just be very trigger happy with rogue IPs probing it. Still, I had seen enough from PHP to know that I was one late update away from SHTF.<p>At the same time, I had started a new job, and time was short. And while I&#x27;m a decent Go programmer, I was curious with how the cheap LLMs would perform on a task like this: the domain is pretty set in stone, there&#x27;s a fair bit of prior art to compare their implementation with, and I could provide them with a test playground. So, yes: this project was almost entirely coded by either Deepseek-v4.1-Flash and GLM-5.3-Flash. I provided them with ample guidance, a bit of _taste_, and review. I&#x27;ve also been dogfooding this for a while, and uncovered a lot of bugs and quirks in their implementation. With this out of the way...<p>Why I think this project is interesting relates with what I wanted: a single binary, to make deployments easy; frontend is written in HTMX with some small extra JS snippets, all imbued in the binary; it can run against Postgresql (preferably) or Sqlite; hardened systemd unit for that extra bit of protection by default. Squaresphere can also make use of external CardDAV and CalDAV servers that you, qua sysadmin, also host. I know I do, and that&#x27;s why it is built-in.<p>The reason why I&#x27;m sharing this is simple: this might be useful for other people in the same situation, i.e., small time sysadmins that are scared shitless of running PHP in prod. Now, I&#x27;ve tested this against a Dovecot+Postfix+Radicale stack, which is what I have; and while I tried to force adherence to the RFCs (with some deviations where I thought it made sense), I haven&#x27;t tested it against anything else - but be warned that this requires a &quot;modern&quot; IMAP server, with CONDSTORE and UIDPLUS. Also, the UI while functional, keyboard first, and accessible, could use some help (I suck at frontend, and it was the biggest issue with developing this project with LLMs).<p>This is, of course, open source (MIT), but realistically lol, who knows?\nCanonical repo is on my self-hosted Git forge: <a href=\"https:&#x2F;&#x2F;git.assilvestrar.club&#x2F;lourenco&#x2F;squaresphere\" rel=\"nofollow\">https:&#x2F;&#x2F;git.assilvestrar.club&#x2F;lourenco&#x2F;squaresphere</a>\nI also have a mirror on Github, if it makes it easier to report stuff: <a href=\"https:&#x2F;&#x2F;github.com&#x2F;lourencovales&#x2F;squaresphere\" rel=\"nofollow\">https:&#x2F;&#x2F;github.com&#x2F;lourencovales&#x2F;squaresphere</a><p>Thank you for coming to my TED tal-- Show HN. Cheers.",
+        "title": "Show HN: Squaresphere – a single binary Roundcube replacement in Go",
+        "updated_at": "2026-12-18T12:44:48Z"
       },
       "source": "hackernews",
-      "summary": "The idea started from Chrome Music Lab, which was addictive and satisfying. I felt it could be that fun and easy to put down musical ideas and hear them grow into something more. Simple at first, but with progressively more depth if the player wants to go there. That was the seed, and it spiraled from there into RJam.<p>You start by filling in for a drummer at a live gig, from there you meet musicians, write music and get a record deal.<p>The audio code is Rust&#x2F;WASM running in a worklet. This is the part I had prior experience in, and it&#x27;s been fun getting that into a browser. The instruments are decent and the signal chains hold their own. The front end and render are agent-driven designs.<p>The UI is normal typescript, the renderer is three.js, with assets designed then baked offline using Blender. The optimization work there was interesting because of how busy the UI gets and how many elements come into view. I focused on measuring React renders per interaction, instruction counts for the audio engine, load times and frame times. The result is something that runs decently even on a phone.<p>The multiplayer side is simple. Each studio is a Cloudflare Durable Object that holds the song. Players connect to it over a WebSocket and send small actions (add a note, turn a knob). The object applies each action, stores the result and sends the updated session to anyone else in the room. This simple setup allows collaborative music making out of the gate, even though it&#x27;s not the game&#x27;s main focus (yet).<p>This is a beta: feedback, comments and criticisms are all welcome. You can get into the game with no signup, and if you want to save your progress you&#x27;ll be prompted to enter an email address.",
-      "title": "Show HN: A music game where you play gigs, make a record, earn gear",
-      "url": "https://rjam.app"
+      "summary": "Hello, HN.<p>I&#x27;m Lourenço, and Squaresphere is a self-hostable webmail client written in Go, with the objective of serving the same purpose as Roundcube. I&#x27;ve started this project a couple months ago (first git commit is from 8&#x2F;October), because I had qualms with having PHP apps on my server, exposed to the internet - and this was something that I felt even before the deluge of PHP CVEs. I was able to replace most of them, but there was one where I couldn&#x27;t find a good replacement for: Roundcube.<p>Now, I was using Roundcube because I manage an e-mail instance for 5+ years now. And some of the people there aren&#x27;t really keen on having a local e-mail client, for one reason or the other. So, having a webmail client is a necessity for providing access. But it shouldn&#x27;t mean that I had to keep a semi-open door for hackers. And, yes: nginx was sitting in front of it, and fail2ban (and later reaction) were configured to just be very trigger happy with rogue IPs probing it. Still, I had seen enough from PHP to know that I was one late update away from SHTF.<p>At the same time, I had started a new job, and time was short. And while I&#x27;m a decent Go programmer, I was curious with how the cheap LLMs would perform on a task like this: the domain is pretty set in stone, there&#x27;s a fair bit of prior art to compare their implementation with, and I could provide them with a test playground. So, yes: this project was almost entirely coded by either Deepseek-v4.1-Flash and GLM-5.3-Flash. I provided them with ample guidance, a bit of _taste_, and review. I&#x27;ve also been dogfooding this for a while, and uncovered a lot of bugs and quirks in their implementation. With this out of the way...<p>Why I think this project is interesting relates with what I wanted: a single binary, to make deployments easy; frontend is written in HTMX with some small extra JS snippets, all imbued in the binary; it can run against Postgresql (preferably) or Sqlite; hardened systemd unit for that extra bit of protection by default. Squaresphere can also make use of external CardDAV and CalDAV servers that you, qua sysadmin, also host. I know I do, and that&#x27;s why it is built-in.<p>The reason why I&#x27;m sharing this is simple: this might be useful for other people in the same situation, i.e., small time sysadmins that are scared shitless of running PHP in prod. Now, I&#x27;ve tested this against a Dovecot+Postfix+Radicale stack, which is what I have; and while I tried to force adherence to the RFCs (with some deviations where I thought it made sense), I haven&#x27;t tested it against anything else - but be warned that this requires a &quot;modern&quot; IMAP server, with CONDSTORE and UIDPLUS. Also, the UI while functional, keyboard first, and accessible, could use some help (I suck at frontend, and it was the biggest issue with developing this project with LLMs).<p>This is, of course, open source (MIT), but realistically lol, who knows?\nCanonical repo is on my self-hosted Git forge: <a href=\"https:&#x2F;&#x2F;git.assilvestrar.club&#x2F;lourenco&#x2F;squaresphere\" rel=\"nofollow\">https:&#x2F;&#x2F;git.assilvestrar.club&#x2F;lourenco&#x2F;squaresphere</a>\nI also have a mirror on Github, if it makes it easier to report stuff: <a href=\"https:&#x2F;&#x2F;github.com&#x2F;lourencovales&#x2F;squaresphere\" rel=\"nofollow\">https:&#x2F;&#x2F;github.com&#x2F;lourencovales&#x2F;squaresphere</a><p>Thank you for coming to my TED tal-- Show HN. Cheers.",
+      "title": "Show HN: Squaresphere – a single binary Roundcube replacement in Go",
+      "url": "https://news.ycombinator.com/item?id=50950624"
     },
     {
       "analysis": {
@@ -1188,10 +1162,10 @@
         "summary": "Tinkering with reveal.js: a slick, JavaScript-based, FOSS presentation framework",
         "tags": [
           "reveal.js",
-          "JavaScript",
-          "FOSS framework"
+          "FOSS",
+          "presentation"
         ],
-        "why_it_matters": "JavaScript-based, FOSS framework for creating slick, presentation-friendly HTML5 applications"
+        "why_it_matters": "This is a JavaScript-based, FOSS presentation framework that allows for slick, interactive, and FOSS"
       },
       "id": "hackernews:50428858",
       "metadata": {
@@ -1263,7 +1237,7 @@
           "table",
           "library"
         ],
-        "why_it_matters": "Best JavaScript table library"
+        "why_it_matters": "This is a question about the best JavaScript table library, which is a topic of discussion and is of"
       },
       "id": "hackernews:50646030",
       "metadata": {
@@ -1324,43 +1298,123 @@
     },
     {
       "analysis": {
-        "category": "web_technology",
+        "category": "css_tool",
         "recommendation": "пропустить",
         "relevance_score": 0,
         "status": "ok",
-        "summary": "Python tools for reproducible data research",
+        "summary": "Show HN: Stanfordbunny.com – a little interactive pop-up shop for nerdy domains",
         "tags": [
-          "Python",
-          "data research",
-          "reproducible data"
+          "CSS",
+          "tool",
+          "pop-up shop"
         ],
-        "why_it_matters": "Python tools for reproducible data research"
+        "why_it_matters": "This is a question about a pop-up shop for nerdy domains, which is a topic of discussion and is of"
       },
-      "id": "hackernews:50922534",
+      "id": "hackernews:50921223",
       "metadata": {
-        "author": "kristianalberty",
-        "comments": 1,
-        "hn_url": "https://news.ycombinator.com/item?id=50922534",
+        "author": "quirino",
+        "comments": 0,
+        "hn_url": "https://news.ycombinator.com/item?id=50921223",
         "points": 2,
         "topics": [
           "css_tools"
         ]
       },
-      "published_at": "2026-12-16T17:14:00Z",
+      "published_at": "2026-12-16T15:39:07Z",
       "raw": {
         "_highlightResult": {
           "author": {
             "matchLevel": "none",
             "matchedWords": [],
-            "value": "kristianalberty"
+            "value": "quirino"
+          },
+          "story_text": {
+            "fullyHighlighted": false,
+            "matchLevel": "full",
+            "matchedWords": [
+              "css",
+              "tool"
+            ],
+            "value": "A few weeks ago I went down a domain search rabbit hole and bought more domains than I'm interested in renewing. Rather than just listing them for sale, I built a small interactive shop with a demo for each domain.<p>Some are quite simple visualizations. Others are more elaborate challenges. I tried to polish them a good bit. I think it's a pretty neat collection. They're all canonical .com domains for various <em>CS</em>, Math and Physics concepts and artifacts.<p>Some highlights include PerlinNoise.com, <em>Topol</em>ogicalSort.com, PenroseTiling.com and ShannonEntropy.com. There are 11 domains for sale.<p>I recommend playing through &quot;Solved Game&quot; and trying out &quot;Shannon Entropy&quot;.<p>I tried to keep the prices modest. Most of the domains are in the $32–$64 range. The rest are priced at higher powers of two. It's definitely a one-off thing. I won't be making any changes to the catalogue. Ask your agent if they're good deals :P<p>Purchases and transfers are handled through Porkbun."
+          },
+          "title": {
+            "matchLevel": "none",
+            "matchedWords": [],
+            "value": "Show HN: Stanfordbunny.com – a little interactive pop-up shop for nerdy domains"
+          },
+          "url": {
+            "matchLevel": "none",
+            "matchedWords": [],
+            "value": "https://stanfordbunny.com/"
+          }
+        },
+        "_tags": [
+          "story",
+          "author_quirino",
+          "story_50921223",
+          "show_hn"
+        ],
+        "author": "quirino",
+        "children": [
+          50929991,
+          50921913
+        ],
+        "created_at": "2026-12-16T15:39:07Z",
+        "created_at_i": 1797435547,
+        "num_comments": 0,
+        "objectID": "50921223",
+        "points": 2,
+        "story_id": 50921223,
+        "story_text": "A few weeks ago I went down a domain search rabbit hole and bought more domains than I&#x27;m interested in renewing. Rather than just listing them for sale, I built a small interactive shop with a demo for each domain.<p>Some are quite simple visualizations. Others are more elaborate challenges. I tried to polish them a good bit. I think it&#x27;s a pretty neat collection. They&#x27;re all canonical .com domains for various CS, Math and Physics concepts and artifacts.<p>Some highlights include PerlinNoise.com, TopologicalSort.com, PenroseTiling.com and ShannonEntropy.com. There are 11 domains for sale.<p>I recommend playing through &quot;Solved Game&quot; and trying out &quot;Shannon Entropy&quot;.<p>I tried to keep the prices modest. Most of the domains are in the $32–$64 range. The rest are priced at higher powers of two. It&#x27;s definitely a one-off thing. I won&#x27;t be making any changes to the catalogue. Ask your agent if they&#x27;re good deals :P<p>Purchases and transfers are handled through Porkbun.",
+        "title": "Show HN: Stanfordbunny.com – a little interactive pop-up shop for nerdy domains",
+        "updated_at": "2026-12-18T22:06:19Z",
+        "url": "https://stanfordbunny.com/"
+      },
+      "source": "hackernews",
+      "summary": "A few weeks ago I went down a domain search rabbit hole and bought more domains than I&#x27;m interested in renewing. Rather than just listing them for sale, I built a small interactive shop with a demo for each domain.<p>Some are quite simple visualizations. Others are more elaborate challenges. I tried to polish them a good bit. I think it&#x27;s a pretty neat collection. They&#x27;re all canonical .com domains for various CS, Math and Physics concepts and artifacts.<p>Some highlights include PerlinNoise.com, TopologicalSort.com, PenroseTiling.com and ShannonEntropy.com. There are 11 domains for sale.<p>I recommend playing through &quot;Solved Game&quot; and trying out &quot;Shannon Entropy&quot;.<p>I tried to keep the prices modest. Most of the domains are in the $32–$64 range. The rest are priced at higher powers of two. It&#x27;s definitely a one-off thing. I won&#x27;t be making any changes to the catalogue. Ask your agent if they&#x27;re good deals :P<p>Purchases and transfers are handled through Porkbun.",
+      "title": "Show HN: Stanfordbunny.com – a little interactive pop-up shop for nerdy domains",
+      "url": "https://stanfordbunny.com/"
+    },
+    {
+      "analysis": {
+        "category": "web_technology",
+        "recommendation": "пропустить",
+        "relevance_score": 0,
+        "status": "ok",
+        "summary": "Olive CSS: Utility class vanilla CSS framework, Lisp powered, Tailwind syntax",
+        "tags": [
+          "CSS",
+          "framework",
+          "utility class"
+        ],
+        "why_it_matters": "This is a question about a utility class vanilla CSS framework, which is a topic of discussion and"
+      },
+      "id": "hackernews:50757717",
+      "metadata": {
+        "author": "jjba23",
+        "comments": 2,
+        "hn_url": "https://news.ycombinator.com/item?id=50757717",
+        "points": 4,
+        "topics": [
+          "css_frameworks"
+        ]
+      },
+      "published_at": "2026-12-04T07:52:06Z",
+      "raw": {
+        "_highlightResult": {
+          "author": {
+            "matchLevel": "none",
+            "matchedWords": [],
+            "value": "jjba23"
           },
           "title": {
             "fullyHighlighted": false,
-            "matchLevel": "partial",
+            "matchLevel": "full",
             "matchedWords": [
-              "tool"
+              "css",
+              "framework"
             ],
-            "value": "Python <em>tools</em> for reproducible data research"
+            "value": "Olive <em>CSS</em>: Utility class vanilla <em>CSS</em> <em>framework</em>, Lisp powered, Tailwind syntax"
           },
           "url": {
             "fullyHighlighted": false,
@@ -1368,32 +1422,33 @@
             "matchedWords": [
               "css"
             ],
-            "value": "https://github.com/kristianalbertyn-svg/ectolink-dataguard-<em>oss</em>/tree/main/examples/research-pipeline"
+            "value": "https://jointhefreeworld.org/blog/articles/development/olive-<em>css</em>-tailwinds-class-names-lisp-engine/"
           }
         },
         "_tags": [
           "story",
-          "author_kristianalberty",
-          "story_50922534"
+          "author_jjba23",
+          "story_50757717"
         ],
-        "author": "kristianalberty",
+        "author": "jjba23",
         "children": [
-          50922535
+          50757859,
+          50764606
         ],
-        "created_at": "2026-12-16T17:14:00Z",
-        "created_at_i": 1797441240,
-        "num_comments": 1,
-        "objectID": "50922534",
-        "points": 2,
-        "story_id": 50922534,
-        "title": "Python tools for reproducible data research",
-        "updated_at": "2026-12-16T23:17:28Z",
-        "url": "https://github.com/kristianalbertyn-svg/ectolink-dataguard-oss/tree/main/examples/research-pipeline"
+        "created_at": "2026-12-04T07:52:06Z",
+        "created_at_i": 1796370726,
+        "num_comments": 2,
+        "objectID": "50757717",
+        "points": 4,
+        "story_id": 50757717,
+        "title": "Olive CSS: Utility class vanilla CSS framework, Lisp powered, Tailwind syntax",
+        "updated_at": "2026-12-09T05:46:18Z",
+        "url": "https://jointhefreeworld.org/blog/articles/development/olive-css-tailwinds-class-names-lisp-engine/"
       },
       "source": "hackernews",
       "summary": "",
-      "title": "Python tools for reproducible data research",
-      "url": "https://github.com/kristianalbertyn-svg/ectolink-dataguard-oss/tree/main/examples/research-pipeline"
+      "title": "Olive CSS: Utility class vanilla CSS framework, Lisp powered, Tailwind syntax",
+      "url": "https://jointhefreeworld.org/blog/articles/development/olive-css-tailwinds-class-names-lisp-engine/"
     },
     {
       "analysis": {
@@ -1401,128 +1456,31 @@
         "recommendation": "пропустить",
         "relevance_score": 0,
         "status": "ok",
-        "summary": "Show HN: Dex by SuperDurable – Lightweight Durable Execution Zero Dependencies",
+        "summary": "Show HN: I made a daily game where the answer is alphabetically between 2 words",
         "tags": [
-          "Dex",
-          "SuperDurable",
-          "lightweight"
+          "JavaScript",
+          "game",
+          "alphabetical"
         ],
-        "why_it_matters": "Show HN: Dex by SuperDurable – Lightweight Durable Execution Zero Dependencies"
+        "why_it_matters": "This is a question about a daily game where the answer is alphabetically between 2 words, which is a"
       },
-      "id": "hackernews:50767278",
+      "id": "hackernews:50943180",
       "metadata": {
-        "author": "qlong-seattle",
-        "comments": 12,
-        "hn_url": "https://news.ycombinator.com/item?id=50767278",
-        "points": 16,
-        "topics": [
-          "css_frameworks"
-        ]
-      },
-      "published_at": "2026-12-04T21:39:40Z",
-      "raw": {
-        "_highlightResult": {
-          "author": {
-            "matchLevel": "none",
-            "matchedWords": [],
-            "value": "qlong-seattle"
-          },
-          "story_text": {
-            "fullyHighlighted": false,
-            "matchLevel": "full",
-            "matchedWords": [
-              "css",
-              "framework"
-            ],
-            "value": "Hi HN - I am Long here with my co-founder Zane Zheng. \nToday we want to share our durable execution engine. We launched it  last month, then a few companies using it production now and gave us really good feedback.<p><a href=\"https://github.com/superdurable/dex\" rel=\"nofollow\">https://github.com/superdurable/dex</a><p>It's zero dependencies. You can use Object Storage like S3 or just local disk only. The sever is built in Rust, with only 22MB in size, and only requires tens of MB memory to run (so you can run in a device).<p>It's easy to operate - single binary with S3 dependency. Efficient &amp; performt (67K read actions or 10K write actions per second on a 16 core ec2 instance).<p>It's a different programming <em>framework</em> that I worked on for 6 years since iWF( <a href=\"https://news.ycombinator.com/item?id=34686216\">https://news.ycombinator.com/item?id=34686216</a> which I shared here 4 years ago) -- A comment there was &quot;needing to spin up an unfamiliar database (elastic) is pretty much a show stopper for me.&quot;\nNow you don't need it. \nYou don't even need Temporal (iWF was built on Temporal first which I got lots of questions why)<p>Dex doesn't replay your code(No Replay). It's unlike other &quot;Durable Execution&quot; frameworks that let you author the workflow as a single function. I did this intentionally because after building &amp; supporting Cadence &amp; Temporal for a decade, I believe that's not the future.<p>Without replay, code won't run into non deterministic error, won't have history size &amp; length performance issue, data can cache more efficiently in disk, etc etc. \nSee more: <a href=\"https://docs.superdurable.io/evaluate-dex/dex-vs-temporal/\" rel=\"nofollow\">https://docs.superdurable.io/evaluate-dex/dex-vs-temporal/</a><p>And today in AI era, it should matter less for the code looks like a fluent/monolithic function or not. Dex provides the same durable execution that Temporal can, and even more and better:\n1. The workflow can be visualized directly in a graph. Funny that this is today the most loved features from our current users -- simply they don't review code line by line anymore, reviewing the digram is a lot easier\n2. Can store more data, requires less workaround and glues with other storage systems.\n3. Much more efficient.\n4. Time travel is more friendly to use (not coupling with workflowTask) and more options. \n5. ofc, no need to versioning, or worker versions, continueAsNew, history size &amp; lenght &amp; event payload limits. etc.<p>It's Sustainable Use license like N8N/ElasticSearch. You are free to use for any business as long as you don't sell it to compete with us(like AWS would do).<p>It's hard to know the future for <em>OSS</em> projects today in this AI era. Although we got great feedback from early users, we make zero $$ for now. But still, this is my only passion in the last 6 years. There is still a long way to go -- e.g. move syncing attributes to standby node, support multiple active nodes for diffenret partitions, etc). If you have any suggestions, feel free to leave your comments.<p>I hope you can give it a try!"
-          },
-          "title": {
-            "matchLevel": "none",
-            "matchedWords": [],
-            "value": "Show HN: Dex by SuperDurable – Lightweight Durable Execution Zero Dependencies"
-          },
-          "url": {
-            "matchLevel": "none",
-            "matchedWords": [],
-            "value": "https://superdurable.io/"
-          }
-        },
-        "_tags": [
-          "story",
-          "author_qlong-seattle",
-          "story_50767278",
-          "show_hn"
-        ],
-        "author": "qlong-seattle",
-        "children": [
-          50770891,
-          50767399,
-          50768259,
-          50768609,
-          50775695,
-          50776108,
-          50767703,
-          50767490,
-          50768401,
-          50872013,
-          50851473,
-          50771551,
-          50767662,
-          50771107,
-          50770163,
-          50771494,
-          50782355,
-          50771296,
-          50768543,
-          50770138
-        ],
-        "created_at": "2026-12-04T21:39:40Z",
-        "created_at_i": 1796420380,
-        "num_comments": 12,
-        "objectID": "50767278",
-        "points": 16,
-        "story_id": 50767278,
-        "story_text": "Hi HN - I am Long here with my co-founder Zane Zheng. \nToday we want to share our durable execution engine. We launched it  last month, then a few companies using it production now and gave us really good feedback.<p><a href=\"https:&#x2F;&#x2F;github.com&#x2F;superdurable&#x2F;dex\" rel=\"nofollow\">https:&#x2F;&#x2F;github.com&#x2F;superdurable&#x2F;dex</a><p>It&#x27;s zero dependencies. You can use Object Storage like S3 or just local disk only. The sever is built in Rust, with only 22MB in size, and only requires tens of MB memory to run (so you can run in a device).<p>It&#x27;s easy to operate - single binary with S3 dependency. Efficient &amp; performt (67K read actions or 10K write actions per second on a 16 core ec2 instance).<p>It&#x27;s a different programming framework that I worked on for 6 years since iWF( <a href=\"https:&#x2F;&#x2F;news.ycombinator.com&#x2F;item?id=34686216\">https:&#x2F;&#x2F;news.ycombinator.com&#x2F;item?id=34686216</a> which I shared here 4 years ago) -- A comment there was &quot;needing to spin up an unfamiliar database (elastic) is pretty much a show stopper for me.&quot;\nNow you don&#x27;t need it. \nYou don&#x27;t even need Temporal (iWF was built on Temporal first which I got lots of questions why)<p>Dex doesn&#x27;t replay your code(No Replay). It&#x27;s unlike other &quot;Durable Execution&quot; frameworks that let you author the workflow as a single function. I did this intentionally because after building &amp; supporting Cadence &amp; Temporal for a decade, I believe that&#x27;s not the future.<p>Without replay, code won&#x27;t run into non deterministic error, won&#x27;t have history size &amp; length performance issue, data can cache more efficiently in disk, etc etc. \nSee more: <a href=\"https:&#x2F;&#x2F;docs.superdurable.io&#x2F;evaluate-dex&#x2F;dex-vs-temporal&#x2F;\" rel=\"nofollow\">https:&#x2F;&#x2F;docs.superdurable.io&#x2F;evaluate-dex&#x2F;dex-vs-temporal&#x2F;</a><p>And today in AI era, it should matter less for the code looks like a fluent&#x2F;monolithic function or not. Dex provides the same durable execution that Temporal can, and even more and better:\n1. The workflow can be visualized directly in a graph. Funny that this is today the most loved features from our current users -- simply they don&#x27;t review code line by line anymore, reviewing the digram is a lot easier\n2. Can store more data, requires less workaround and glues with other storage systems.\n3. Much more efficient.\n4. Time travel is more friendly to use (not coupling with workflowTask) and more options. \n5. ofc, no need to versioning, or worker versions, continueAsNew, history size &amp; lenght &amp; event payload limits. etc.<p>It&#x27;s Sustainable Use license like N8N&#x2F;ElasticSearch. You are free to use for any business as long as you don&#x27;t sell it to compete with us(like AWS would do).<p>It&#x27;s hard to know the future for OSS projects today in this AI era. Although we got great feedback from early users, we make zero $$ for now. But still, this is my only passion in the last 6 years. There is still a long way to go -- e.g. move syncing attributes to standby node, support multiple active nodes for diffenret partitions, etc). If you have any suggestions, feel free to leave your comments.<p>I hope you can give it a try!",
-        "title": "Show HN: Dex by SuperDurable – Lightweight Durable Execution Zero Dependencies",
-        "updated_at": "2026-12-16T22:12:59Z",
-        "url": "https://superdurable.io/"
-      },
-      "source": "hackernews",
-      "summary": "Hi HN - I am Long here with my co-founder Zane Zheng. \nToday we want to share our durable execution engine. We launched it  last month, then a few companies using it production now and gave us really good feedback.<p><a href=\"https:&#x2F;&#x2F;github.com&#x2F;superdurable&#x2F;dex\" rel=\"nofollow\">https:&#x2F;&#x2F;github.com&#x2F;superdurable&#x2F;dex</a><p>It&#x27;s zero dependencies. You can use Object Storage like S3 or just local disk only. The sever is built in Rust, with only 22MB in size, and only requires tens of MB memory to run (so you can run in a device).<p>It&#x27;s easy to operate - single binary with S3 dependency. Efficient &amp; performt (67K read actions or 10K write actions per second on a 16 core ec2 instance).<p>It&#x27;s a different programming framework that I worked on for 6 years since iWF( <a href=\"https:&#x2F;&#x2F;news.ycombinator.com&#x2F;item?id=34686216\">https:&#x2F;&#x2F;news.ycombinator.com&#x2F;item?id=34686216</a> which I shared here 4 years ago) -- A comment there was &quot;needing to spin up an unfamiliar database (elastic) is pretty much a show stopper for me.&quot;\nNow you don&#x27;t need it. \nYou don&#x27;t even need Temporal (iWF was built on Temporal first which I got lots of questions why)<p>Dex doesn&#x27;t replay your code(No Replay). It&#x27;s unlike other &quot;Durable Execution&quot; frameworks that let you author the workflow as a single function. I did this intentionally because after building &amp; supporting Cadence &amp; Temporal for a decade, I believe that&#x27;s not the future.<p>Without replay, code won&#x27;t run into non deterministic error, won&#x27;t have history size &amp; length performance issue, data can cache more efficiently in disk, etc etc. \nSee more: <a href=\"https:&#x2F;&#x2F;docs.superdurable.io&#x2F;evaluate-dex&#x2F;dex-vs-temporal&#x2F;\" rel=\"nofollow\">https:&#x2F;&#x2F;docs.superdurable.io&#x2F;evaluate-dex&#x2F;dex-vs-temporal&#x2F;</a><p>And today in AI era, it should matter less for the code looks like a fluent&#x2F;monolithic function or not. Dex provides the same durable execution that Temporal can, and even more and better:\n1. The workflow can be visualized directly in a graph. Funny that this is today the most loved features from our current users -- simply they don&#x27;t review code line by line anymore, reviewing the digram is a lot easier\n2. Can store more data, requires less workaround and glues with other storage systems.\n3. Much more efficient.\n4. Time travel is more friendly to use (not coupling with workflowTask) and more options. \n5. ofc, no need to versioning, or worker versions, continueAsNew, history size &amp; lenght &amp; event payload limits. etc.<p>It&#x27;s Sustainable Use license like N8N&#x2F;ElasticSearch. You are free to use for any business as long as you don&#x27;t sell it to compete with us(like AWS would do).<p>It&#x27;s hard to know the future for OSS projects today in this AI era. Although we got great feedback from early users, we make zero $$ for now. But still, this is my only passion in the last 6 years. There is still a long way to go -- e.g. move syncing attributes to standby node, support multiple active nodes for diffenret partitions, etc). If you have any suggestions, feel free to leave your comments.<p>I hope you can give it a try!",
-      "title": "Show HN: Dex by SuperDurable – Lightweight Durable Execution Zero Dependencies",
-      "url": "https://superdurable.io/"
-    },
-    {
-      "analysis": {
-        "category": "web_technology",
-        "recommendation": "пропустить",
-        "relevance_score": 0,
-        "status": "ok",
-        "summary": "Show HN: CollectivvsA, an open-source E2EE tool for early workplace organizing",
-        "tags": [
-          "E2EE",
-          "open-source",
-          "tool"
-        ],
-        "why_it_matters": "Show HN: CollectivvsA, an open-source E2EE tool for early workplace organizing"
-      },
-      "id": "hackernews:50928922",
-      "metadata": {
-        "author": "bojanm07",
-        "comments": 1,
-        "hn_url": "https://news.ycombinator.com/item?id=50928922",
-        "points": 2,
+        "author": "prototo3",
+        "comments": 2,
+        "hn_url": "https://news.ycombinator.com/item?id=50943180",
+        "points": 1,
         "topics": [
           "web_technologies"
         ]
       },
-      "published_at": "2026-12-17T01:06:30Z",
+      "published_at": "2026-12-17T21:41:27Z",
       "raw": {
         "_highlightResult": {
           "author": {
             "matchLevel": "none",
             "matchedWords": [],
-            "value": "bojanm07"
+            "value": "prototo3"
           },
           "story_text": {
             "fullyHighlighted": false,
@@ -1530,47 +1488,47 @@
             "matchedWords": [
               "frontend"
             ],
-            "value": "Hi HN, I built CollectivvsA, a web tool for facilitating the initial phase of workplace organizing. About me: research engineer based in the Bay Area, working in a science facility. With all its drawbacks, this LLM coding era gave me the free-time bandwidth and full stack reach to attempt to contribute a small part to a more equitable society, so over the past several months I have developed CollectivvsA.<p>The concept is simple: it is a space for employees with a confirmed company account to chat and test the waters for collective action without fear of being singled out. Joining a group starts with a flyer with the join code handed in person or displayed in common spaces. The target case is the very first stage when people may be reluctant to engage publicly, it doesn't replace face-to-face conversations, and if there is enough interest in forming a union, the authorization card signing and NLRB filings happen outside the app.<p>Users prove once that they have an account at the employer. The method that leaves the least trace, alas not the smoothest experience, is sending an email from work to a personal email containing 4 random words (from a category) provided by the app. After uploading the received email (.eml) the app checks the employer's DKIM signature and presence of the words. Alternatives are a code sent to the work email or Google/Microsoft SSO. The work email / ID is never kept, only its one-way HMAC fingerprint made with the per-group key is used for rejecting the same person creating multiple accounts. A group can also allow people to join with the invite code alone, without workplace confirmation, losing the one account per employee guarantee.<p>What users write is end-to-end encrypted in the browser with Web Crypto (ECDH P-256, HKDF, AES-256-GCM). After a new user proves they belong to the group (invite code plus 5 invite words created in the group creator's browser and kept only e2ee sealed on the server), the group's e2ee key is sent from an existing member's browser sealed to the new member's key. The user content is further encrypted on the server with a per-group key held in GCP Secret Manager.<p>Upon the group's closure, either by the organizer or after 2 weeks of organizer team inactivity (so a dead initiative doesn't linger), the data is erased and the keys are destroyed making the encrypted content unreadable even from stray copies. Not every data field is double-encrypted, some are encrypted only on the server side (we need to read &quot;Contact us&quot; messages so no e2ee layer) and some fields are not encrypted at all (post timestamps, etc.). The &quot;Data&quot; tab lists every stored field, its encryption (double, just server, none) and who can access it.<p>The app is free and the code is open source (AGPL-3.0) at <a href=\"https://github.com/collectivvsa/collectivvsa\" rel=\"nofollow\">https://github.com/collectivvsa/collectivvsa</a> (exceptions: the main visual theme's code is view-only, while theme images, tests and dev tools are excluded for now). A script in the repo downloads the theme images and rebuilds the web app. Each release lists the SHA-256 of every file the site serves, so anyone can compare what collectivvsa.com serves with the build from public code.<p>Without creating an account you can check the walkthrough at <a href=\"https://collectivvsa.com/tutorial\" rel=\"nofollow\">https://collectivvsa.com/tutorial</a> and log in to a demo initiative at <a href=\"https://collectivvsa.com/demo\" rel=\"nofollow\">https://collectivvsa.com/demo</a> (app's <em>frontend</em> with pre-recorded server responses played back in the browser). To try the real thing without an email, create an initiative with the &quot;Invite code + in-person vouch&quot; option.<p>Right now I don't have spare funds for a professional pentest, at least not until I'm sure people will actually use it. I did run a couple of automated pentest scans (<a href=\"https://turbopentest.com/\" rel=\"nofollow\">https://turbopentest.com/</a>) with smaller issues found and fixed. I would really appreciate any feedback from the HN community, with extra gratitude for crypto/security experts willing to poke holes in the code. \nThank you for reading! I'm ready to be grilled and happy to answer your questions!"
+            "value": "Initially, I made this game for myself. The rules are so simple I assumed it would already exist but I couldn't find a game like this where you have some starting bounds, any word length, and the alphabet on screen. After a while I shared it with coworkers and comparing daily results was fun so I polished it a bit more before submitting here.<p>The rules are simple - you get two words, and the answer is somewhere between them in the dictionary. Your guesses become the new top or bottom word. It's basically binary search for words but you have to think of the midpoint word yourself, which is harder than it sounds.<p>Each finished daily goes through a Cloudflare Worker and Turnstile to Supabase, which replays your guesses before they count toward the &quot;how you compare&quot; chart (to prevent fake submissions). I built in spare time since April. No hiding that I used AI for some parts like the icon and UI (I'm mostly a backend engineer, not good with <em>frontend</em>)."
           },
           "title": {
             "matchLevel": "none",
             "matchedWords": [],
-            "value": "Show HN: CollectivvsA, an open-source E2EE tool for early workplace organizing"
+            "value": "Show HN: I made a daily game where the answer is alphabetically between 2 words"
           },
           "url": {
             "matchLevel": "none",
             "matchedWords": [],
-            "value": "https://collectivvsa.com/"
+            "value": "https://wordgap.app/"
           }
         },
         "_tags": [
           "story",
-          "author_bojanm07",
-          "story_50928922",
+          "author_prototo3",
+          "story_50943180",
           "show_hn"
         ],
-        "author": "bojanm07",
+        "author": "prototo3",
         "children": [
-          50941149
+          50957590
         ],
-        "created_at": "2026-12-17T01:06:30Z",
-        "created_at_i": 1797469590,
-        "num_comments": 1,
-        "objectID": "50928922",
-        "points": 2,
-        "story_id": 50928922,
-        "story_text": "Hi HN, I built CollectivvsA, a web tool for facilitating the initial phase of workplace organizing. About me: research engineer based in the Bay Area, working in a science facility. With all its drawbacks, this LLM coding era gave me the free-time bandwidth and full stack reach to attempt to contribute a small part to a more equitable society, so over the past several months I have developed CollectivvsA.<p>The concept is simple: it is a space for employees with a confirmed company account to chat and test the waters for collective action without fear of being singled out. Joining a group starts with a flyer with the join code handed in person or displayed in common spaces. The target case is the very first stage when people may be reluctant to engage publicly, it doesn&#x27;t replace face-to-face conversations, and if there is enough interest in forming a union, the authorization card signing and NLRB filings happen outside the app.<p>Users prove once that they have an account at the employer. The method that leaves the least trace, alas not the smoothest experience, is sending an email from work to a personal email containing 4 random words (from a category) provided by the app. After uploading the received email (.eml) the app checks the employer&#x27;s DKIM signature and presence of the words. Alternatives are a code sent to the work email or Google&#x2F;Microsoft SSO. The work email &#x2F; ID is never kept, only its one-way HMAC fingerprint made with the per-group key is used for rejecting the same person creating multiple accounts. A group can also allow people to join with the invite code alone, without workplace confirmation, losing the one account per employee guarantee.<p>What users write is end-to-end encrypted in the browser with Web Crypto (ECDH P-256, HKDF, AES-256-GCM). After a new user proves they belong to the group (invite code plus 5 invite words created in the group creator&#x27;s browser and kept only e2ee sealed on the server), the group&#x27;s e2ee key is sent from an existing member&#x27;s browser sealed to the new member&#x27;s key. The user content is further encrypted on the server with a per-group key held in GCP Secret Manager.<p>Upon the group&#x27;s closure, either by the organizer or after 2 weeks of organizer team inactivity (so a dead initiative doesn&#x27;t linger), the data is erased and the keys are destroyed making the encrypted content unreadable even from stray copies. Not every data field is double-encrypted, some are encrypted only on the server side (we need to read &quot;Contact us&quot; messages so no e2ee layer) and some fields are not encrypted at all (post timestamps, etc.). The &quot;Data&quot; tab lists every stored field, its encryption (double, just server, none) and who can access it.<p>The app is free and the code is open source (AGPL-3.0) at <a href=\"https:&#x2F;&#x2F;github.com&#x2F;collectivvsa&#x2F;collectivvsa\" rel=\"nofollow\">https:&#x2F;&#x2F;github.com&#x2F;collectivvsa&#x2F;collectivvsa</a> (exceptions: the main visual theme&#x27;s code is view-only, while theme images, tests and dev tools are excluded for now). A script in the repo downloads the theme images and rebuilds the web app. Each release lists the SHA-256 of every file the site serves, so anyone can compare what collectivvsa.com serves with the build from public code.<p>Without creating an account you can check the walkthrough at <a href=\"https:&#x2F;&#x2F;collectivvsa.com&#x2F;tutorial\" rel=\"nofollow\">https:&#x2F;&#x2F;collectivvsa.com&#x2F;tutorial</a> and log in to a demo initiative at <a href=\"https:&#x2F;&#x2F;collectivvsa.com&#x2F;demo\" rel=\"nofollow\">https:&#x2F;&#x2F;collectivvsa.com&#x2F;demo</a> (app&#x27;s frontend with pre-recorded server responses played back in the browser). To try the real thing without an email, create an initiative with the &quot;Invite code + in-person vouch&quot; option.<p>Right now I don&#x27;t have spare funds for a professional pentest, at least not until I&#x27;m sure people will actually use it. I did run a couple of automated pentest scans (<a href=\"https:&#x2F;&#x2F;turbopentest.com&#x2F;\" rel=\"nofollow\">https:&#x2F;&#x2F;turbopentest.com&#x2F;</a>) with smaller issues found and fixed. I would really appreciate any feedback from the HN community, with extra gratitude for crypto&#x2F;security experts willing to poke holes in the code. \nThank you for reading! I&#x27;m ready to be grilled and happy to answer your questions!",
-        "title": "Show HN: CollectivvsA, an open-source E2EE tool for early workplace organizing",
-        "updated_at": "2026-12-17T19:33:00Z",
-        "url": "https://collectivvsa.com/"
+        "created_at": "2026-12-17T21:41:27Z",
+        "created_at_i": 1797543687,
+        "num_comments": 2,
+        "objectID": "50943180",
+        "points": 1,
+        "story_id": 50943180,
+        "story_text": "Initially, I made this game for myself. The rules are so simple I assumed it would already exist but I couldn&#x27;t find a game like this where you have some starting bounds, any word length, and the alphabet on screen. After a while I shared it with coworkers and comparing daily results was fun so I polished it a bit more before submitting here.<p>The rules are simple - you get two words, and the answer is somewhere between them in the dictionary. Your guesses become the new top or bottom word. It&#x27;s basically binary search for words but you have to think of the midpoint word yourself, which is harder than it sounds.<p>Each finished daily goes through a Cloudflare Worker and Turnstile to Supabase, which replays your guesses before they count toward the &quot;how you compare&quot; chart (to prevent fake submissions). I built in spare time since April. No hiding that I used AI for some parts like the icon and UI (I&#x27;m mostly a backend engineer, not good with frontend).",
+        "title": "Show HN: I made a daily game where the answer is alphabetically between 2 words",
+        "updated_at": "2026-12-18T23:50:34Z",
+        "url": "https://wordgap.app/"
       },
       "source": "hackernews",
-      "summary": "Hi HN, I built CollectivvsA, a web tool for facilitating the initial phase of workplace organizing. About me: research engineer based in the Bay Area, working in a science facility. With all its drawbacks, this LLM coding era gave me the free-time bandwidth and full stack reach to attempt to contribute a small part to a more equitable society, so over the past several months I have developed CollectivvsA.<p>The concept is simple: it is a space for employees with a confirmed company account to chat and test the waters for collective action without fear of being singled out. Joining a group starts with a flyer with the join code handed in person or displayed in common spaces. The target case is the very first stage when people may be reluctant to engage publicly, it doesn&#x27;t replace face-to-face conversations, and if there is enough interest in forming a union, the authorization card signing and NLRB filings happen outside the app.<p>Users prove once that they have an account at the employer. The method that leaves the least trace, alas not the smoothest experience, is sending an email from work to a personal email containing 4 random words (from a category) provided by the app. After uploading the received email (.eml) the app checks the employer&#x27;s DKIM signature and presence of the words. Alternatives are a code sent to the work email or Google&#x2F;Microsoft SSO. The work email &#x2F; ID is never kept, only its one-way HMAC fingerprint made with the per-group key is used for rejecting the same person creating multiple accounts. A group can also allow people to join with the invite code alone, without workplace confirmation, losing the one account per employee guarantee.<p>What users write is end-to-end encrypted in the browser with Web Crypto (ECDH P-256, HKDF, AES-256-GCM). After a new user proves they belong to the group (invite code plus 5 invite words created in the group creator&#x27;s browser and kept only e2ee sealed on the server), the group&#x27;s e2ee key is sent from an existing member&#x27;s browser sealed to the new member&#x27;s key. The user content is further encrypted on the server with a per-group key held in GCP Secret Manager.<p>Upon the group&#x27;s closure, either by the organizer or after 2 weeks of organizer team inactivity (so a dead initiative doesn&#x27;t linger), the data is erased and the keys are destroyed making the encrypted content unreadable even from stray copies. Not every data field is double-encrypted, some are encrypted only on the server side (we need to read &quot;Contact us&quot; messages so no e2ee layer) and some fields are not encrypted at all (post timestamps, etc.). The &quot;Data&quot; tab lists every stored field, its encryption (double, just server, none) and who can access it.<p>The app is free and the code is open source (AGPL-3.0) at <a href=\"https:&#x2F;&#x2F;github.com&#x2F;collectivvsa&#x2F;collectivvsa\" rel=\"nofollow\">https:&#x2F;&#x2F;github.com&#x2F;collectivvsa&#x2F;collectivvsa</a> (exceptions: the main visual theme&#x27;s code is view-only, while theme images, tests and dev tools are excluded for now). A script in the repo downloads the theme images and rebuilds the web app. Each release lists the SHA-256 of every file the site serves, so anyone can compare what collectivvsa.com serves with the build from public code.<p>Without creating an account you can check the walkthrough at <a href=\"https:&#x2F;&#x2F;collectivvsa.com&#x2F;tutorial\" rel=\"nofollow\">https:&#x2F;&#x2F;collectivvsa.com&#x2F;tutorial</a> and log in to a demo initiative at <a href=\"https:&#x2F;&#x2F;collectivvsa.com&#x2F;demo\" rel=\"nofollow\">https:&#x2F;&#x2F;collectivvsa.com&#x2F;demo</a> (app&#x27;s frontend with pre-recorded server responses played back in the browser). To try the real thing without an email, create an initiative with the &quot;Invite code + in-person vouch&quot; option.<p>Right now I don&#x27;t have spare funds for a professional pentest, at least not until I&#x27;m sure people will actually use it. I did run a couple of automated pentest scans (<a href=\"https:&#x2F;&#x2F;turbopentest.com&#x2F;\" rel=\"nofollow\">https:&#x2F;&#x2F;turbopentest.com&#x2F;</a>) with smaller issues found and fixed. I would really appreciate any feedback from the HN community, with extra gratitude for crypto&#x2F;security experts willing to poke holes in the code. \nThank you for reading! I&#x27;m ready to be grilled and happy to answer your questions!",
-      "title": "Show HN: CollectivvsA, an open-source E2EE tool for early workplace organizing",
-      "url": "https://collectivvsa.com/"
+      "summary": "Initially, I made this game for myself. The rules are so simple I assumed it would already exist but I couldn&#x27;t find a game like this where you have some starting bounds, any word length, and the alphabet on screen. After a while I shared it with coworkers and comparing daily results was fun so I polished it a bit more before submitting here.<p>The rules are simple - you get two words, and the answer is somewhere between them in the dictionary. Your guesses become the new top or bottom word. It&#x27;s basically binary search for words but you have to think of the midpoint word yourself, which is harder than it sounds.<p>Each finished daily goes through a Cloudflare Worker and Turnstile to Supabase, which replays your guesses before they count toward the &quot;how you compare&quot; chart (to prevent fake submissions). I built in spare time since April. No hiding that I used AI for some parts like the icon and UI (I&#x27;m mostly a backend engineer, not good with frontend).",
+      "title": "Show HN: I made a daily game where the answer is alphabetically between 2 words",
+      "url": "https://wordgap.app/"
     }
   ],
-  "generated_at": "2026-12-18T11:23:50.415861+00:00",
+  "generated_at": "2026-12-19T12:34:09.767403+00:00",
   "schema_version": 1,
   "sources": {
     "css_frameworks": {

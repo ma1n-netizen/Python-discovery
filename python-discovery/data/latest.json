@@ -10,16 +10,16 @@
     {
       "analysis": {
         "category": "javascript_framework",
-        "recommendation": "пропустить",
+        "recommendation": "наблюдать",
         "relevance_score": 0,
         "status": "ok",
         "summary": "Why build another JavaScript framework when we have React, Vue, and Angular?",
         "tags": [
-          "react",
-          "vue",
-          "angular"
+          "javascript",
+          "framework",
+          "reactjs"
         ],
-        "why_it_matters": "The article discusses the advantages of using React, Vue, and Angular over other JavaScript-based UI"
+        "why_it_matters": "The article discusses the reasons why developers might choose to build another JavaScript framework,"
       },
       "id": "hackernews:50898411",
       "metadata": {
@@ -80,17 +80,17 @@
     },
     {
       "analysis": {
-        "category": "javascript_framework",
-        "recommendation": "пропустить",
+        "category": "javascript_library",
+        "recommendation": "наблюдать",
         "relevance_score": 0,
         "status": "ok",
         "summary": "Show HN: SQLite's canonical JavaScript/WASM now builds without Emscripten",
         "tags": [
-          "sqlite",
-          "emscripten",
-          "javascript"
+          "javascript",
+          "library",
+          "sqlite"
         ],
-        "why_it_matters": "The article discusses the benefits of using SQLite's canonical JavaScript/WASM instead of Emscripten"
+        "why_it_matters": "The article discusses the benefits of SQLite's canonical JavaScript/WASM now building without Emscri"
       },
       "id": "hackernews:50947108",
       "metadata": {
@@ -162,16 +162,16 @@
     {
       "analysis": {
         "category": "css_tool",
-        "recommendation": "пропустить",
+        "recommendation": "наблюдать",
         "relevance_score": 0,
         "status": "ok",
         "summary": "Show HN: Fold.page – Turn HTML/CSS/JS into 3D web pages",
         "tags": [
-          "fold.page",
-          "3d",
-          "webpages"
+          "css",
+          "tool",
+          "3d"
         ],
-        "why_it_matters": "The article discusses the advantages of using Fold.page for generating 3D web pages"
+        "why_it_matters": "The article discusses the benefits of using Fold.page for generating 3D web pages"
       },
       "id": "hackernews:50937787",
       "metadata": {
@@ -245,16 +245,16 @@
     {
       "analysis": {
         "category": "web_technology",
-        "recommendation": "пропустить",
+        "recommendation": "наблюдать",
         "relevance_score": 0,
         "status": "ok",
         "summary": "Show HN: Universal Code Maker, QR and barcode generators with labels and guides",
         "tags": [
-          "universal_code_maker",
-          "qr",
-          "barcode"
+          "web",
+          "technology",
+          "code"
         ],
-        "why_it_matters": "The article discusses the advantages of using Universal Code Maker for generating code"
+        "why_it_matters": "The article discusses the benefits of using Universal Code Maker for generating code"
       },
       "id": "hackernews:50906378",
       "metadata": {
@@ -321,16 +321,16 @@
     {
       "analysis": {
         "category": "javascript_framework",
-        "recommendation": "пропустить",
+        "recommendation": "наблюдать",
         "relevance_score": 0,
         "status": "ok",
         "summary": "Show HN: Z5 CODE – UI components and templates for front-end developers",
         "tags": [
-          "z5-code",
-          "ui_components",
-          "templates"
+          "javascript",
+          "framework",
+          "z5-code"
         ],
-        "why_it_matters": "The article discusses the advantages of using Z5 CODE for UI components"
+        "why_it_matters": "The article discusses the benefits of using Z5 CODE for UI components and templates"
       },
       "id": "hackernews:50973172",
       "metadata": {
@@ -398,10 +398,10 @@
         "summary": "Show HN: Graphvein – Trace calls to handlers and tables across repos, no LLM",
         "tags": [
           "javascript",
-          "javascript_framework",
-          "javascript_library"
+          "graphvein",
+          "trace calls to table"
         ],
-        "why_it_matters": "show_hn_graphvein - это библиотека для анализа и отладки кода, которая позволяет отслеживать и отлад"
+        "why_it_matters": "The new tool Graphvein allows developers to track calls to handlers and tables across repositories, "
       },
       "id": "hackernews:50656925",
       "metadata": {
@@ -478,10 +478,10 @@
         "summary": "Show HN: Python, NumPy, C++/WASM, SIMD, GPU in one editable browser benchmark",
         "tags": [
           "javascript",
-          "javascript_framework",
-          "javascript_library"
+          "benchmark",
+          "python-numPy-cppWASM"
         ],
-        "why_it_matters": "show_hn_python_numpy_wasm_simd_gpu - это библиотека для работы с Python, NumPy, C++/WASM, SIMD, GPU"
+        "why_it_matters": "The new benchmark shows how Python, NumPy, C++/WASM, SIMD, and GPU can be used in one editable "
       },
       "id": "hackernews:50907484",
       "metadata": {
@@ -549,17 +549,17 @@
     },
     {
       "analysis": {
-        "category": "css_framework",
+        "category": "javascript_framework",
         "recommendation": "пропустить",
         "relevance_score": 0,
         "status": "ok",
         "summary": "Show HN: TasteLab, iterative UI design with agents",
         "tags": [
-          "css",
-          "css_framework",
-          "css_tool"
+          "javascript",
+          "TasteLab",
+          "UI design"
         ],
-        "why_it_matters": "show_hn_tastelab - это библиотека для работы с UI и дизайном"
+        "why_it_matters": "The new tool TasteLab allows developers to create and test UI designs with agents, "
       },
       "id": "hackernews:50922646",
       "metadata": {
@@ -628,17 +628,17 @@
     },
     {
       "analysis": {
-        "category": "web_technology",
+        "category": "javascript_framework",
         "recommendation": "пропустить",
         "relevance_score": 0,
         "status": "ok",
         "summary": "Show HN: Surveil.watch – Magic: The Gathering Meta Viewer (Node.js, SQLite)",
         "tags": [
-          "web",
-          "web_technology",
-          "web_framework"
+          "javascript",
+          "Surveil.watch",
+          "MagicTheGathering"
         ],
-        "why_it_matters": "show_hn_surveil_watch - это библиотека для работы с Meta-данными в игре Magic: The Gathering"
+        "why_it_matters": "The new tool Surveil.watch allows developers to view and edit data from Magic: The Gathering, "
       },
       "id": "hackernews:50867547",
       "metadata": {
@@ -703,17 +703,17 @@
     },
     {
       "analysis": {
-        "category": "web_technology",
+        "category": "javascript_framework",
         "recommendation": "пропустить",
         "relevance_score": 0,
         "status": "ok",
         "summary": "Show HN: Breach – a social media platform for humpback whales",
         "tags": [
-          "web",
-          "web_technology",
-          "web_framework"
+          "javascript",
+          "Breach",
+          "humpback whales"
         ],
-        "why_it_matters": "show_hn_breach - это библиотека для работы с данными в социальных сетях"
+        "why_it_matters": "The new tool Breach allows developers to create and test social media platforms for humpback whales,"
       },
       "id": "hackernews:50963575",
       "metadata": {
@@ -781,7 +781,7 @@
     {
       "analysis": {
         "category": "javascript_framework",
-        "recommendation": "пропустить",
+        "recommendation": "наблюдать",
         "relevance_score": 0,
         "status": "ok",
         "summary": "Show HN: mib – A 300KiB Vim-Style Markdown Scratchpad for Linux / Wayland",
@@ -790,7 +790,7 @@
           "markdown",
           "scratchpad"
         ],
-        "why_it_matters": "This is a 300KiB Vim-Style Markdown Scratchpad for Linux / Wayland, which is a great tool for making"
+        "why_it_matters": "This is a 300KiB Vim-Style Markdown Scratchpad for Linux / Wayland, which is a popular tool for text"
       },
       "id": "hackernews:50456803",
       "metadata": {
@@ -856,16 +856,16 @@
     {
       "analysis": {
         "category": "javascript_framework",
-        "recommendation": "пропустить",
+        "recommendation": "наблюдать",
         "relevance_score": 0,
         "status": "ok",
         "summary": "Show HN: Quark – native apps with react. no webview or Chromium",
         "tags": [
           "react",
-          "native apps",
-          "quark"
+          "native",
+          "apps"
         ],
-        "why_it_matters": "This is a native apps with react. no webview or Chromium, which is a great tool for building"
+        "why_it_matters": "This is a native apps with react framework, which is a popular JavaScript-based framework for native"
       },
       "id": "hackernews:50678367",
       "metadata": {
@@ -937,7 +937,7 @@
     {
       "analysis": {
         "category": "css_framework",
-        "recommendation": "пропустить",
+        "recommendation": "наблюдать",
         "relevance_score": 0,
         "status": "ok",
         "summary": "Show HN: Kerf – a CSS framework that fails the build on accessibility errors",
@@ -946,7 +946,7 @@
           "framework",
           "build"
         ],
-        "why_it_matters": "This is a CSS framework that fails the build on accessibility errors, which is a great tool for"
+        "why_it_matters": "This is a CSS framework that fails the build on accessibility errors, which is a common issue with"
       },
       "id": "hackernews:50795839",
       "metadata": {
@@ -1010,7 +1010,7 @@
     {
       "analysis": {
         "category": "web_technology",
-        "recommendation": "пропустить",
+        "recommendation": "наблюдать",
         "relevance_score": 0,
         "status": "ok",
         "summary": "Show HN: Bare-metal Ring-0 Rust LLM engine on Nvidia or B70 (no Linux, no CUDA)",
@@ -1019,7 +1019,7 @@
           "llm",
           "engine"
         ],
-        "why_it_matters": "This is a bare-metal Rust Ring-0 unikernel (chaOS) that talks directly to Nvidia's Blackwell GB202"
+        "why_it_matters": "This is a bare-metal Rust LLM engine on Nvidia or B70 (no Linux, no CUDA), which is a popular"
       },
       "id": "hackernews:50961785",
       "metadata": {
@@ -1084,7 +1084,7 @@
     {
       "analysis": {
         "category": "javascript_framework",
-        "recommendation": "пропустить",
+        "recommendation": "наблюдать",
         "relevance_score": 0,
         "status": "ok",
         "summary": "Tinkering with reveal.js: a slick, JavaScript-based, FOSS presentation framework",
@@ -1093,7 +1093,7 @@
           "presentation",
           "framework"
         ],
-        "why_it_matters": "This is a JavaScript-based FOSS presentation framework, which is a great tool for"
+        "why_it_matters": "This is a JavaScript-based FOSS presentation framework, which is a popular JavaScript-based"
       },
       "id": "hackernews:50428858",
       "metadata": {
@@ -1156,16 +1156,16 @@
     {
       "analysis": {
         "category": "javascript_framework",
-        "recommendation": "наблюдать",
+        "recommendation": "пропустить",
         "relevance_score": 0,
         "status": "ok",
         "summary": "What's the best JavaScript table library?",
         "tags": [
           "javascript_framework",
           "table_library",
-          "web_framework"
+          "JavaScript tables"
         ],
-        "why_it_matters": "This is a question about the best JavaScript table library, which is a topic of interest for web and"
+        "why_it_matters": "This is a question about the best JavaScript table library, which is a topic of discussion in the #h"
       },
       "id": "hackernews:50646030",
       "metadata": {
@@ -1227,7 +1227,7 @@
     {
       "analysis": {
         "category": "javascript_library",
-        "recommendation": "наблюдать",
+        "recommendation": "пропустить",
         "relevance_score": 0,
         "status": "ok",
         "summary": "Show HN: Mict – A Nix bundle of tools for code tracing and network control",
@@ -1236,7 +1236,7 @@
           "code_tracing",
           "network_control"
         ],
-        "why_it_matters": "This is a question about the Show HN: Mict – A Nix bundle of tools for code tracing and network"
+        "why_it_matters": "This is a new tool for code tracing and network control, which is a topic of discussion in the #h"
       },
       "id": "hackernews:50884807",
       "metadata": {
@@ -1307,17 +1307,17 @@
     },
     {
       "analysis": {
-        "category": "css_tool",
-        "recommendation": "наблюдать",
+        "category": "css_framework",
+        "recommendation": "пропустить",
         "relevance_score": 0,
         "status": "ok",
         "summary": "Olive CSS: Utility class vanilla CSS framework, Lisp powered, Tailwind syntax",
         "tags": [
-          "css_tool",
           "css_framework",
-          "lisp"
+          "CSS framework",
+          "Tailwind"
         ],
-        "why_it_matters": "This is a question about the Olive CSS: Utility class vanilla CSS framework, which is a topic of"
+        "why_it_matters": "This is a new CSS framework, which is a topic of discussion in the #h"
       },
       "id": "hackernews:50757717",
       "metadata": {
@@ -1383,16 +1383,16 @@
     {
       "analysis": {
         "category": "web_technology",
-        "recommendation": "наблюдать",
+        "recommendation": "пропустить",
         "relevance_score": 0,
         "status": "ok",
         "summary": "Show HN: Squaresphere – a single binary Roundcube replacement in Go",
         "tags": [
           "web_technology",
-          "binary",
-          "roundcube"
+          "webmail",
+          "Roundcube"
         ],
-        "why_it_matters": "This is a question about the Show HN: Squaresphere – a single binary Roundcube replacement in Go"
+        "why_it_matters": "This is a new webmail client, which is a topic of discussion in the #h"
       },
       "id": "hackernews:50950624",
       "metadata": {
@@ -1456,16 +1456,16 @@
     {
       "analysis": {
         "category": "javascript_framework",
-        "recommendation": "наблюдать",
+        "recommendation": "пропустить",
         "relevance_score": 0,
         "status": "ok",
         "summary": "reveal.js: a slick, JavaScript-based, FOSS presentation framework",
         "tags": [
           "javascript_framework",
-          "presentation",
-          "fofs"
+          "JavaScript",
+          "presentation"
         ],
-        "why_it_matters": "This is a question about the reveal.js: a slick, JavaScript-based, FOSS presentation framework"
+        "why_it_matters": "This is a new JavaScript-based presentation framework, which is a topic of discussion in the #h"
       },
       "id": "hackernews:50406924",
       "metadata": {
@@ -1526,7 +1526,7 @@
       "url": "https://neilzone.co.uk/2022/05/tinkering-with-revealjs-a-slick-javascript-based-foss-presentation-framework/"
     }
   ],
-  "generated_at": "2026-12-20T16:46:22.229516+00:00",
+  "generated_at": "2026-12-20T21:03:18.539817+00:00",
   "schema_version": 1,
   "sources": {
     "css_frameworks": {

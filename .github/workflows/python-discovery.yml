@@ -83,3 +83,7 @@ jobs:
           TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
         run: python scripts/notify_telegram.py
 
+         git commit -m "Update web development scout report"
+         git pull --rebase origin main
+         git push
+

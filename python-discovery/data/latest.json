@@ -10,7 +10,7 @@
     {
       "analysis": {
         "category": "javascript_framework",
-        "recommendation": "наблюдать",
+        "recommendation": "пропустить",
         "relevance_score": 0,
         "status": "ok",
         "summary": "Why build another JavaScript framework when we have React, Vue, and Angular?",
@@ -19,7 +19,7 @@
           "vue",
           "angular"
         ],
-        "why_it_matters": "The article discusses the reasons why developers might choose to build a new JavaScript framework, a"
+        "why_it_matters": "The article discusses the benefits of using React, Vue, and Angular over other JavaScript frameworks"
       },
       "id": "hackernews:50898411",
       "metadata": {
@@ -80,17 +80,17 @@
     },
     {
       "analysis": {
-        "category": "javascript_library",
-        "recommendation": "наблюдать",
+        "category": "javascript_framework",
+        "recommendation": "пропустить",
         "relevance_score": 0,
         "status": "ok",
         "summary": "Show HN: SQLite's canonical JavaScript/WASM now builds without Emscripten",
         "tags": [
           "sqlite",
-          "emscripten",
-          "javascript"
+          "wasm",
+          "emscripten"
         ],
-        "why_it_matters": "The article discusses the benefits of using SQLite's canonical JavaScript/WASM build without Emscrip"
+        "why_it_matters": "The article discusses the benefits of using SQLite's canonical JavaScript/WASM"
       },
       "id": "hackernews:50947108",
       "metadata": {
@@ -162,16 +162,16 @@
     {
       "analysis": {
         "category": "css_tool",
-        "recommendation": "наблюдать",
+        "recommendation": "пропустить",
         "relevance_score": 0,
         "status": "ok",
         "summary": "Show HN: GS-Base – high-performance data management tool with minimal footprint",
         "tags": [
           "gs-base",
-          "performance",
-          "data management"
+          "data management",
+          "minimal footprint"
         ],
-        "why_it_matters": "The article discusses the features and benefits of GS-Base, a high-performance data management tool"
+        "why_it_matters": "The article discusses the benefits of using GS-Base"
       },
       "id": "hackernews:50969626",
       "metadata": {
@@ -241,17 +241,17 @@
     },
     {
       "analysis": {
-        "category": "web_technology",
-        "recommendation": "наблюдать",
+        "category": "css_tool",
+        "recommendation": "пропустить",
         "relevance_score": 0,
         "status": "ok",
         "summary": "Show HN: Universal Code Maker, QR and barcode generators with labels and guides",
         "tags": [
           "universal-code-maker",
-          "qr-code",
+          "qr",
           "barcode-generator"
         ],
-        "why_it_matters": "The article discusses the features and benefits of Universal Code Maker, QR and barcode generators"
+        "why_it_matters": "The article discusses the benefits of using Universal Code Maker"
       },
       "id": "hackernews:50906378",
       "metadata": {
@@ -317,8 +317,8 @@
     },
     {
       "analysis": {
-        "category": "javascript_framework",
-        "recommendation": "наблюдать",
+        "category": "web_technology",
+        "recommendation": "пропустить",
         "relevance_score": 0,
         "status": "ok",
         "summary": "Show HN: Z5 CODE – UI components and templates for front-end developers",
@@ -327,7 +327,7 @@
           "ui-components",
           "templates"
         ],
-        "why_it_matters": "The article discusses the features and benefits of Z5 CODE – UI components and templates for front-"
+        "why_it_matters": "The article discusses the benefits of using Z5 CODE"
       },
       "id": "hackernews:50973172",
       "metadata": {
@@ -394,11 +394,11 @@
         "status": "ok",
         "summary": "Show HN: Graphvein – Trace calls to handlers and tables across repos, no LLM",
         "tags": [
-          "javascript",
-          "framework",
-          "trace calls to table"
+          "graphvein",
+          "repos",
+          "repos-architecture"
         ],
-        "why_it_matters": "This is a JavaScript framework that allows developers to trace calls to handlers and tables across a"
+        "why_it_matters": "This is a JavaScript library that allows you to trace calls to handlers and tables across your repos"
       },
       "id": "hackernews:50656925",
       "metadata": {
@@ -468,17 +468,17 @@
     },
     {
       "analysis": {
-        "category": "javascript_library",
+        "category": "javascript_framework",
         "recommendation": "пропустить",
         "relevance_score": 0,
         "status": "ok",
         "summary": "Show HN: Python, NumPy, C++/WASM, SIMD, GPU in one editable browser benchmark",
         "tags": [
-          "javascript",
-          "library",
-          "performance"
+          "benchmark",
+          "benchmarking",
+          "benchmarking-techno"
         ],
-        "why_it_matters": "This is a JavaScript library that allows developers to compare the performance of different"
+        "why_it_matters": "This is a JavaScript library that allows you to benchmark Python, NumPy, C++/WASM, SIMD, and GPU"
       },
       "id": "hackernews:50907484",
       "metadata": {
@@ -546,17 +546,17 @@
     },
     {
       "analysis": {
-        "category": "javascript_library",
+        "category": "javascript_framework",
         "recommendation": "пропустить",
         "relevance_score": 0,
         "status": "ok",
         "summary": "Show HN: Sapphire, static language with arena-scoped prototypes (Python/Lua)",
         "tags": [
-          "javascript",
-          "library",
-          "static language"
+          "sapphire",
+          "sapphire-language",
+          "sapphire-language-ai"
         ],
-        "why_it_matters": "This is a JavaScript library that allows developers to create a static language with"
+        "why_it_matters": "This is a JavaScript library that allows you to create a static language with arena-scoped prototype"
       },
       "id": "hackernews:50953720",
       "metadata": {
@@ -625,17 +625,17 @@
     },
     {
       "analysis": {
-        "category": "javascript_library",
+        "category": "javascript_framework",
         "recommendation": "пропустить",
         "relevance_score": 0,
         "status": "ok",
         "summary": "Show HN: Surveil.watch – Magic: The Gathering Meta Viewer (Node.js, SQLite)",
         "tags": [
-          "javascript",
-          "library",
-          "Meta Viewer"
+          "surveil",
+          "meta-viewer",
+          "meta-viewer-ai"
         ],
-        "why_it_matters": "This is a JavaScript library that allows developers to create a Meta Viewer for Magic: The Gathering"
+        "why_it_matters": "This is a JavaScript library that allows you to view the Meta Viewer for Magic: The Gathering"
       },
       "id": "hackernews:50867547",
       "metadata": {
@@ -706,11 +706,11 @@
         "status": "ok",
         "summary": "Show HN: Breach – a social media platform for humpback whales",
         "tags": [
-          "javascript",
-          "framework",
-          "social media"
+          "breach",
+          "social-media",
+          "social-media-ai"
         ],
-        "why_it_matters": "This is a JavaScript framework that allows developers to create a social media platform for humpback"
+        "why_it_matters": "This is a JavaScript library that allows you to create a social media platform for humpback whales"
       },
       "id": "hackernews:50963575",
       "metadata": {
@@ -783,11 +783,11 @@
         "status": "ok",
         "summary": "Show HN: mib – A 300KiB Vim-Style Markdown Scratchpad for Linux / Wayland",
         "tags": [
+          "vim",
           "markdown",
-          "scratchpad",
-          "linux"
+          "scratchpad"
         ],
-        "why_it_matters": "This is a Markdown scratchpad for Linux and Wayland, which is a popular desktop environment for web "
+        "why_it_matters": "This is a 300KiB Vim-Style Markdown Scratchpad for Linux / Wayland, which is a popular Markdown file"
       },
       "id": "hackernews:50456803",
       "metadata": {
@@ -859,10 +859,10 @@
         "summary": "Show HN: Quark – native apps with react. no webview or Chromium",
         "tags": [
           "react",
-          "native",
-          "apps"
+          "native apps",
+          "quark"
         ],
-        "why_it_matters": "This is a native app framework with React, which is a popular JavaScript library for building web 3D"
+        "why_it_matters": "This is a native apps with react. no webview or Chromium, which is a popular native app framework"
       },
       "id": "hackernews:50678367",
       "metadata": {
@@ -939,11 +939,11 @@
         "status": "ok",
         "summary": "Show HN: Fold.page – Turn HTML/CSS/JS into 3D web pages",
         "tags": [
-          "3D",
-          "rendering",
-          "web"
+          "3D rendering",
+          "CSS",
+          "web pages"
         ],
-        "why_it_matters": "This is a 3D rendering system for standard web pages, which is a popular tool for web developers"
+        "why_it_matters": "This is a 3D rendering system for standard web pages, which is a popular 3D rendering library"
       },
       "id": "hackernews:50937787",
       "metadata": {
@@ -1022,11 +1022,11 @@
         "status": "ok",
         "summary": "Show HN: Kerf – a CSS framework that fails the build on accessibility errors",
         "tags": [
-          "css",
+          "CSS",
           "framework",
           "build"
         ],
-        "why_it_matters": "This is a CSS framework that fails the build on accessibility errors, which is a common issue in web"
+        "why_it_matters": "This is a CSS framework that fails the build on accessibility errors, which is a popular CSS library"
       },
       "id": "hackernews:50795839",
       "metadata": {
@@ -1095,11 +1095,11 @@
         "status": "ok",
         "summary": "Show HN: Bare-metal Ring-0 Rust LLM engine on Nvidia or B70 (no Linux, no CUDA)",
         "tags": [
-          "LLM",
           "Rust",
-          "LLM engine"
+          "Ring-0",
+          "unikernel"
         ],
-        "why_it_matters": "This is a bare-metal Rust LLM engine that talks directly to Nvidia's Blackwell GB202 GPUs over VFIO"
+        "why_it_matters": "This is a bare-metal Rust Ring-0 unikernel (chaOS) that talks directly to Nvidia's Blackwell GB202s,"
       },
       "id": "hackernews:50961785",
       "metadata": {
@@ -1173,7 +1173,7 @@
           "JavaScript",
           "FOSS framework"
         ],
-        "why_it_matters": "JavaScript-based, FOSS framework for creating interactive presentations"
+        "why_it_matters": "JavaScript-based, FOSS framework for presentation and design"
       },
       "id": "hackernews:50428858",
       "metadata": {
@@ -1245,7 +1245,7 @@
           "table",
           "library"
         ],
-        "why_it_matters": "Best JavaScript table library"
+        "why_it_matters": "best JavaScript table library"
       },
       "id": "hackernews:50646030",
       "metadata": {
@@ -1313,10 +1313,10 @@
         "summary": "Show HN: GTFS.media – Open-source live displays, maps, and schedules, from GTFS",
         "tags": [
           "GTFS",
-          "GTFS.media",
-          "Open-source"
+          "media",
+          "CSS"
         ],
-        "why_it_matters": "Open-source live displays, maps, and schedules from GTFS"
+        "why_it_matters": "GTFS media – open-source live displays, maps, and schedules"
       },
       "id": "hackernews:50936750",
       "metadata": {
@@ -1395,7 +1395,7 @@
           "CSS",
           "vanilla CSS"
         ],
-        "why_it_matters": "Olive CSS: Utility class vanilla CSS framework"
+        "why_it_matters": "Olive CSS – utility class vanilla CSS framework"
       },
       "id": "hackernews:50757717",
       "metadata": {
@@ -1467,10 +1467,10 @@
         "summary": "Show HN: Squaresphere – a single binary Roundcube replacement in Go",
         "tags": [
           "Roundcube",
-          "Squaresphere",
-          "binary"
+          "binary",
+          "replacement"
         ],
-        "why_it_matters": "Single binary Roundcube replacement in Go"
+        "why_it_matters": "Squaresphere – a single binary Roundcube replacement in Go"
       },
       "id": "hackernews:50950624",
       "metadata": {
@@ -1530,7 +1530,7 @@
       "url": "https://news.ycombinator.com/item?id=50950624"
     }
   ],
-  "generated_at": "2026-12-20T05:06:15.069343+00:00",
+  "generated_at": "2026-12-20T05:43:07.292311+00:00",
   "schema_version": 1,
   "sources": {
     "css_frameworks": {

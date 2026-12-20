@@ -10,16 +10,16 @@
     {
       "analysis": {
         "category": "javascript_framework",
-        "recommendation": "наблюдать",
+        "recommendation": "пропустить",
         "relevance_score": 0,
         "status": "ok",
         "summary": "Why build another JavaScript framework when we have React, Vue, and Angular?",
         "tags": [
-          "react",
-          "vue",
-          "angular"
+          "javascript",
+          "framework",
+          "reactjs"
         ],
-        "why_it_matters": "The article discusses the advantages of using React, Vue, and Angular over other JavaScript-based UI"
+        "why_it_matters": "JavaScript frameworks like React, Vue, and Angular are popular for their ease of use and the ability"
       },
       "id": "hackernews:50898411",
       "metadata": {
@@ -81,16 +81,16 @@
     {
       "analysis": {
         "category": "javascript_library",
-        "recommendation": "наблюдать",
+        "recommendation": "пропустить",
         "relevance_score": 0,
         "status": "ok",
         "summary": "Show HN: SQLite's canonical JavaScript/WASM now builds without Emscripten",
         "tags": [
-          "sqlite",
-          "emscripten",
-          "javascript"
+          "javascript",
+          "library",
+          "sqlite"
         ],
-        "why_it_matters": "The article explains the benefits of using SQLite's canonical JavaScript/WASM build without Emscript"
+        "why_it_matters": "SQLite is a popular database management system that can be used with JavaScript and WebAssembly (WAS"
       },
       "id": "hackernews:50947108",
       "metadata": {
@@ -162,16 +162,16 @@
     {
       "analysis": {
         "category": "css_tool",
-        "recommendation": "наблюдать",
+        "recommendation": "пропустить",
         "relevance_score": 0,
         "status": "ok",
-        "summary": "Show HN: GS-Base – high-performance data management tool with minimal footprint",
+        "summary": "GS-Base – high-performance data management tool with minimal footprint",
         "tags": [
-          "gs-base",
-          "data management",
-          "minimal footprint"
+          "css",
+          "tool",
+          "gsbase"
         ],
-        "why_it_matters": "The article describes the GS-Base project and its features, highlighting its ability to build data-1"
+        "why_it_matters": "GS-Base is a data management tool that can be used with JavaScript and WebAssembly (WASM)"
       },
       "id": "hackernews:50969626",
       "metadata": {
@@ -220,6 +220,9 @@
           "show_hn"
         ],
         "author": "jpiech",
+        "children": [
+          50972781
+        ],
         "created_at": "2026-12-19T20:16:01Z",
         "created_at_i": 1797711361,
         "num_comments": 0,
@@ -228,7 +231,7 @@
         "story_id": 50969626,
         "story_text": "GS-Base provides fast native editing of CSV, text, Excel, xBase, SQLite and MySQL data, including files of 4 GB and larger, opening and saving them directly without format conversion, while keeping all data in RAM.<p>Features added since the previous post:<p>* Comparing tables in many formats (up to 256 million rows in total), with timestamped, browsable reports and hyperlinks to the differences found for easy, instant editing.<p>* Generating disk and folder listings, and monitoring file changes with a searchable modification history.<p>* Finding duplicate files and similar photos, music and video files using EXIF and multimedia tags (e.g., MP3&#x2F;MP4) and playing filtered MP3 lists.<p>* Mass renaming, copying and deleting of files based on filtered file listings.<p>* Significantly improved performance. You can edit CSV&#x2F;text files natively. For example, a 5 GB file can be loaded into RAM, have its column data types parsed, and be displayed as a fully browsable table in under a minute on an old, low-end PC with an HDD and 16 GB of RAM.<p>* New, larger scalable icons - you can switch between 24×24 and 16×16.<p>* Redesigned toolbars; improved full dark mode for windows, controls, and dialog boxes.<p>Plus all the previous fast database and spreadsheet functions:\nduplicate detection, distinct values and counts, full-text and fuzzy searches, find-as-you-type queries, quartile analysis, random sampling, calculated fields and one-click statistical breakdowns. You can visualize trends with unlimited sparklines. You can analyze, query, calculate, merge and join datasets of up to 256 million rows, and summarize them with pivot tables that offer a wide range of pivot functions, while still running efficiently on older PCs.<p>No programming is needed, but you can extend GS-Base with Python integration and scripting.",
         "title": "Show HN: GS-Base – high-performance data management tool with minimal footprint",
-        "updated_at": "2026-12-19T20:23:21Z",
+        "updated_at": "2026-12-20T02:33:07Z",
         "url": "https://citadel5.com/gs-base.html"
       },
       "source": "hackernews",
@@ -238,17 +241,17 @@
     },
     {
       "analysis": {
-        "category": "web_technology",
-        "recommendation": "наблюдать",
+        "category": "css_tool",
+        "recommendation": "пропустить",
         "relevance_score": 0,
         "status": "ok",
-        "summary": "Show HN: Universal Code Maker, QR and barcode generators with labels and guides",
+        "summary": "Universal Code Maker, QR and barcode generators with labels and guides",
         "tags": [
-          "universal code maker",
-          "qr",
-          "barcode"
+          "css",
+          "tool",
+          "universalcode"
         ],
-        "why_it_matters": "The article describes the Universal Code Maker project and its features, including QR and barcode"
+        "why_it_matters": "Universal Code Maker is a tool that can be used with JavaScript and WebAssembly (WASM)"
       },
       "id": "hackernews:50906378",
       "metadata": {
@@ -315,16 +318,16 @@
     {
       "analysis": {
         "category": "web_technology",
-        "recommendation": "наблюдать",
+        "recommendation": "пропустить",
         "relevance_score": 0,
         "status": "ok",
-        "summary": "Show HN: Breach – a social media platform for humpback whales",
+        "summary": "Breach – a social media platform for humpback whales",
         "tags": [
-          "breach",
-          "social media",
-          "platform"
+          "web",
+          "technology",
+          "breach"
         ],
-        "why_it_matters": "The article describes the Breach project and its features, including a social media platform"
+        "why_it_matters": "Breach is a platform that can be used with JavaScript and WebAssembly (WASM)"
       },
       "id": "hackernews:50963575",
       "metadata": {
@@ -391,17 +394,17 @@
     },
     {
       "analysis": {
-        "category": "javascript_library",
-        "recommendation": "пропустить",
+        "category": "javascript_framework",
+        "recommendation": "наблюдать",
         "relevance_score": 0,
         "status": "ok",
         "summary": "Show HN: Graphvein – Trace calls to handlers and tables across repos, no LLM",
         "tags": [
-          "javascript_framework",
-          "javascript_library",
-          "web_technology"
+          "javascript",
+          "framework",
+          "trace calls to table"
         ],
-        "why_it_matters": "This is a JavaScript library that allows developers to trace calls to handlers and tables across a仓库"
+        "why_it_matters": "This is a JavaScript framework that allows developers to trace calls to handlers and tables across a"
       },
       "id": "hackernews:50656925",
       "metadata": {
@@ -471,17 +474,17 @@
     },
     {
       "analysis": {
-        "category": "javascript_framework",
-        "recommendation": "пропустить",
+        "category": "javascript_library",
+        "recommendation": "наблюдать",
         "relevance_score": 0,
         "status": "ok",
         "summary": "Show HN: Python, NumPy, C++/WASM, SIMD, GPU in one editable browser benchmark",
         "tags": [
-          "javascript_framework",
-          "javascript_library",
-          "web_technology"
+          "javascript",
+          "library",
+          "performance"
         ],
-        "why_it_matters": "This is a JavaScript library that allows developers to compare the performance of different Python, "
+        "why_it_matters": "This is a JavaScript library that allows developers to compare the performance of different"
       },
       "id": "hackernews:50907484",
       "metadata": {
@@ -549,17 +552,17 @@
     },
     {
       "analysis": {
-        "category": "javascript_framework",
-        "recommendation": "пропустить",
+        "category": "javascript_library",
+        "recommendation": "наблюдать",
         "relevance_score": 0,
         "status": "ok",
         "summary": "Show HN: Sapphire, static language with arena-scoped prototypes (Python/Lua)",
         "tags": [
-          "javascript_framework",
-          "javascript_library",
-          "web_technology"
+          "javascript",
+          "library",
+          "static language"
         ],
-        "why_it_matters": "This is a JavaScript library that allows developers to compare the performance of different Python, "
+        "why_it_matters": "This is a JavaScript library that allows developers to create a static language with"
       },
       "id": "hackernews:50953720",
       "metadata": {
@@ -628,17 +631,17 @@
     },
     {
       "analysis": {
-        "category": "javascript_framework",
-        "recommendation": "пропустить",
+        "category": "javascript_library",
+        "recommendation": "наблюдать",
         "relevance_score": 0,
         "status": "ok",
         "summary": "Show HN: Surveil.watch – Magic: The Gathering Meta Viewer (Node.js, SQLite)",
         "tags": [
-          "javascript_framework",
-          "javascript_library",
-          "web_technology"
+          "javascript",
+          "library",
+          "Meta Viewer"
         ],
-        "why_it_matters": "This is a JavaScript library that allows developers to compare the performance of different Magic:  "
+        "why_it_matters": "This is a JavaScript library that allows developers to create a Meta Viewer for Magic: The Gathering"
       },
       "id": "hackernews:50867547",
       "metadata": {
@@ -703,17 +706,17 @@
     },
     {
       "analysis": {
-        "category": "javascript_framework",
-        "recommendation": "пропустить",
+        "category": "javascript_library",
+        "recommendation": "наблюдать",
         "relevance_score": 0,
         "status": "ok",
         "summary": "Show HN: Bare-metal Ring-0 Rust LLM engine on Nvidia or B70 (no Linux, no CUDA)",
         "tags": [
-          "javascript_framework",
-          "javascript_library",
-          "web_technology"
+          "javascript",
+          "library",
+          "LLM engine"
         ],
-        "why_it_matters": "This is a JavaScript library that allows developers to compare the performance of different Rust, "
+        "why_it_matters": "This is a JavaScript library that allows developers to create a Rust LLM engine"
       },
       "id": "hackernews:50961785",
       "metadata": {
@@ -860,7 +863,7 @@
         "tags": [
           "react",
           "native apps",
-          "javascript"
+          "native apps with"
         ],
         "why_it_matters": "This is a native apps with react. no webview or Chromium, which is a native apps with react. no web"
       },
@@ -941,7 +944,7 @@
         "tags": [
           "3D",
           "web",
-          "css"
+          "rendering"
         ],
         "why_it_matters": "This is a 3D rendering system for standard web pages, which is a 3D rendering system for standard"
       },
@@ -1024,7 +1027,7 @@
         "tags": [
           "css",
           "framework",
-          "fail"
+          "fails the build"
         ],
         "why_it_matters": "This is a CSS framework that fails the build on accessibility errors, which is a CSS framework that"
       },
@@ -1242,7 +1245,7 @@
           "table",
           "library"
         ],
-        "why_it_matters": "Best JavaScript table library"
+        "why_it_matters": "best JavaScript table library"
       },
       "id": "hackernews:50646030",
       "metadata": {
@@ -1313,7 +1316,7 @@
           "media",
           "CSS"
         ],
-        "why_it_matters": "Open-source live displays, maps, and schedules from GTFS"
+        "why_it_matters": "GTFS media – open-source live displays, maps, and schedules"
       },
       "id": "hackernews:50936750",
       "metadata": {
@@ -1392,7 +1395,7 @@
           "CSS",
           "vanilla CSS"
         ],
-        "why_it_matters": "Olive CSS: Utility class vanilla CSS framework"
+        "why_it_matters": "Olive CSS – Utility class vanilla CSS framework"
       },
       "id": "hackernews:50757717",
       "metadata": {
@@ -1463,11 +1466,11 @@
         "status": "ok",
         "summary": "Show HN: I made a daily game where the answer is alphabetically between 2 words",
         "tags": [
-          "JavaScript",
-          "game",
-          "algorithm"
+          "daily game",
+          "algorithm",
+          "algorithmic game"
         ],
-        "why_it_matters": "Daily game where the answer is alphabetically between 2 words"
+        "why_it_matters": "daily game – alphabetically between 2 words"
       },
       "id": "hackernews:50943180",
       "metadata": {
@@ -1533,7 +1536,7 @@
       "url": "https://wordgap.app/"
     }
   ],
-  "generated_at": "2026-12-19T23:43:57.375139+00:00",
+  "generated_at": "2026-12-20T03:26:42.123622+00:00",
   "schema_version": 1,
   "sources": {
     "css_frameworks": {

@@ -169,9 +169,9 @@
         "tags": [
           "fold.page",
           "3d",
-          "css"
+          "webpages"
         ],
-        "why_it_matters": "The article discusses the advantages of using Fold.page for 3D web page rendering"
+        "why_it_matters": "The article discusses the advantages of using Fold.page for generating 3D web pages"
       },
       "id": "hackernews:50937787",
       "metadata": {
@@ -250,7 +250,7 @@
         "status": "ok",
         "summary": "Show HN: Universal Code Maker, QR and barcode generators with labels and guides",
         "tags": [
-          "universal-code-maker",
+          "universal_code_maker",
           "qr",
           "barcode"
         ],
@@ -324,80 +324,84 @@
         "recommendation": "пропустить",
         "relevance_score": 0,
         "status": "ok",
-        "summary": "NRF2240 RF Front-End Module",
+        "summary": "Show HN: A voice agent that has to prove what it booked",
         "tags": [
-          "rf",
-          "front-end",
-          "module"
+          "voice_agent",
+          "proof",
+          "booked"
         ],
-        "why_it_matters": "The article discusses the advantages of using the NRF2240 RF front-end module"
+        "why_it_matters": "The article discusses the advantages of using a voice agent for proving its booked"
       },
-      "id": "hackernews:50988998",
+      "id": "hackernews:50994638",
       "metadata": {
-        "author": "hasheddan",
+        "author": "rishi-20",
         "comments": 0,
-        "hn_url": "https://news.ycombinator.com/item?id=50988998",
-        "points": 3,
+        "hn_url": "https://news.ycombinator.com/item?id=50994638",
+        "points": 1,
         "topics": [
           "web_technologies"
         ]
       },
-      "published_at": "2026-12-21T11:17:24Z",
+      "published_at": "2026-12-21T18:34:54Z",
       "raw": {
         "_highlightResult": {
           "author": {
             "matchLevel": "none",
             "matchedWords": [],
-            "value": "hasheddan"
+            "value": "rishi-20"
           },
           "title": {
+            "matchLevel": "none",
+            "matchedWords": [],
+            "value": "Show HN: A voice agent that has to prove what it booked"
+          },
+          "url": {
             "fullyHighlighted": false,
             "matchLevel": "full",
             "matchedWords": [
               "frontend"
             ],
-            "value": "NRF2240 RF <em>Front-End</em> Module"
-          },
-          "url": {
-            "matchLevel": "none",
-            "matchedWords": [],
-            "value": "https://www.nordicsemi.com/Nordic-news/2026/12/Nordic-launches-new-RF-FEM-enabling-easy-range-extension-for-all-nRF54L-Series-designs"
+            "value": "https://github.com/rishi-sangare/<em>frontd</em>esk-ledger"
           }
         },
         "_tags": [
           "story",
-          "author_hasheddan",
-          "story_50988998"
+          "author_rishi-20",
+          "story_50994638",
+          "show_hn"
         ],
-        "author": "hasheddan",
-        "created_at": "2026-12-21T11:17:24Z",
-        "created_at_i": 1797851844,
+        "author": "rishi-20",
+        "children": [
+          50994647
+        ],
+        "created_at": "2026-12-21T18:34:54Z",
+        "created_at_i": 1797878094,
         "num_comments": 0,
-        "objectID": "50988998",
-        "points": 3,
-        "story_id": 50988998,
-        "title": "NRF2240 RF Front-End Module",
-        "updated_at": "2026-12-21T12:21:44Z",
-        "url": "https://www.nordicsemi.com/Nordic-news/2026/12/Nordic-launches-new-RF-FEM-enabling-easy-range-extension-for-all-nRF54L-Series-designs"
+        "objectID": "50994638",
+        "points": 1,
+        "story_id": 50994638,
+        "title": "Show HN: A voice agent that has to prove what it booked",
+        "updated_at": "2026-12-21T18:39:30Z",
+        "url": "https://github.com/rishi-sangare/frontdesk-ledger"
       },
       "source": "hackernews",
       "summary": "",
-      "title": "NRF2240 RF Front-End Module",
-      "url": "https://www.nordicsemi.com/Nordic-news/2026/12/Nordic-launches-new-RF-FEM-enabling-easy-range-extension-for-all-nRF54L-Series-designs"
+      "title": "Show HN: A voice agent that has to prove what it booked",
+      "url": "https://github.com/rishi-sangare/frontdesk-ledger"
     },
     {
       "analysis": {
         "category": "javascript_framework",
-        "recommendation": "пропустить",
+        "recommendation": "наблюдать",
         "relevance_score": 0,
         "status": "ok",
         "summary": "Show HN: Graphvein – Trace calls to handlers and tables across repos, no LLM",
         "tags": [
-          "graphvein",
-          "trace calls",
-          "lambdas"
+          "javascript",
+          "framework",
+          "trace calls to table"
         ],
-        "why_it_matters": "This is a JavaScript framework that allows developers to track calls to handlers and tables across a"
+        "why_it_matters": "This is a JavaScript framework that allows developers to trace calls to handlers and tables across a"
       },
       "id": "hackernews:50656925",
       "metadata": {
@@ -468,14 +472,14 @@
     {
       "analysis": {
         "category": "javascript_library",
-        "recommendation": "пропустить",
+        "recommendation": "наблюдать",
         "relevance_score": 0,
         "status": "ok",
         "summary": "Show HN: Python, NumPy, C++/WASM, SIMD, GPU in one editable browser benchmark",
         "tags": [
-          "python",
-          "numpy",
-          "c++/wasm"
+          "javascript",
+          "library",
+          "performance"
         ],
         "why_it_matters": "This is a JavaScript library that allows developers to compare the performance of different"
       },
@@ -546,14 +550,14 @@
     {
       "analysis": {
         "category": "css_tool",
-        "recommendation": "пропустить",
+        "recommendation": "наблюдать",
         "relevance_score": 0,
         "status": "ok",
         "summary": "Show HN: TasteLab, iterative UI design with agents",
         "tags": [
-          "tasteLab",
-          "ui design",
-          "agents"
+          "css",
+          "tool",
+          "UI design"
         ],
         "why_it_matters": "This is a JavaScript library that allows developers to create and test UI designs"
       },
@@ -624,17 +628,17 @@
     },
     {
       "analysis": {
-        "category": "web_technology",
-        "recommendation": "пропустить",
+        "category": "css_framework",
+        "recommendation": "наблюдать",
         "relevance_score": 0,
         "status": "ok",
         "summary": "Show HN: Surveil.watch – Magic: The Gathering Meta Viewer (Node.js, SQLite)",
         "tags": [
-          "surveil.watch",
-          "meta viewer",
-          "node.js"
+          "css",
+          "framework",
+          "data visualization"
         ],
-        "why_it_matters": "This is a JavaScript library that allows developers to view and edit data"
+        "why_it_matters": "This is a JavaScript library that allows developers to monitor and visualize data"
       },
       "id": "hackernews:50867547",
       "metadata": {
@@ -699,35 +703,35 @@
     },
     {
       "analysis": {
-        "category": "javascript_library",
-        "recommendation": "пропустить",
+        "category": "web_technology",
+        "recommendation": "наблюдать",
         "relevance_score": 0,
         "status": "ok",
-        "summary": "Show HN: Z5 CODE – UI components and templates for front-end developers",
+        "summary": "NRF2240 RF Front-End Module",
         "tags": [
-          "z5-code",
-          "ui design",
+          "javascript",
+          "module",
           "front-end"
         ],
-        "why_it_matters": "This is a JavaScript library that allows developers to create and test UI designs"
+        "why_it_matters": "This is a JavaScript module that allows developers to create and test front-end applications"
       },
-      "id": "hackernews:50973172",
+      "id": "hackernews:50988998",
       "metadata": {
-        "author": "z5code",
+        "author": "hasheddan",
         "comments": 0,
-        "hn_url": "https://news.ycombinator.com/item?id=50973172",
-        "points": 1,
+        "hn_url": "https://news.ycombinator.com/item?id=50988998",
+        "points": 4,
         "topics": [
           "web_technologies"
         ]
       },
-      "published_at": "2026-12-20T03:35:47Z",
+      "published_at": "2026-12-21T11:17:24Z",
       "raw": {
         "_highlightResult": {
           "author": {
             "matchLevel": "none",
             "matchedWords": [],
-            "value": "z5code"
+            "value": "hasheddan"
           },
           "title": {
             "fullyHighlighted": false,
@@ -735,43 +739,39 @@
             "matchedWords": [
               "frontend"
             ],
-            "value": "Show HN: Z5 CODE – UI components and templates for <em>front-end</em> developers"
+            "value": "NRF2240 RF <em>Front-End</em> Module"
           },
           "url": {
             "matchLevel": "none",
             "matchedWords": [],
-            "value": "https://www.z5code.com"
+            "value": "https://www.nordicsemi.com/Nordic-news/2026/12/Nordic-launches-new-RF-FEM-enabling-easy-range-extension-for-all-nRF54L-Series-designs"
           }
         },
         "_tags": [
           "story",
-          "author_z5code",
-          "story_50973172",
-          "show_hn"
+          "author_hasheddan",
+          "story_50988998"
         ],
-        "author": "z5code",
-        "children": [
-          50973182
-        ],
-        "created_at": "2026-12-20T03:35:47Z",
-        "created_at_i": 1797737747,
+        "author": "hasheddan",
+        "created_at": "2026-12-21T11:17:24Z",
+        "created_at_i": 1797851844,
         "num_comments": 0,
-        "objectID": "50973172",
-        "points": 1,
-        "story_id": 50973172,
-        "title": "Show HN: Z5 CODE – UI components and templates for front-end developers",
-        "updated_at": "2026-12-20T03:41:09Z",
-        "url": "https://www.z5code.com"
+        "objectID": "50988998",
+        "points": 4,
+        "story_id": 50988998,
+        "title": "NRF2240 RF Front-End Module",
+        "updated_at": "2026-12-21T14:06:45Z",
+        "url": "https://www.nordicsemi.com/Nordic-news/2026/12/Nordic-launches-new-RF-FEM-enabling-easy-range-extension-for-all-nRF54L-Series-designs"
       },
       "source": "hackernews",
       "summary": "",
-      "title": "Show HN: Z5 CODE – UI components and templates for front-end developers",
-      "url": "https://www.z5code.com"
+      "title": "NRF2240 RF Front-End Module",
+      "url": "https://www.nordicsemi.com/Nordic-news/2026/12/Nordic-launches-new-RF-FEM-enabling-easy-range-extension-for-all-nRF54L-Series-designs"
     },
     {
       "analysis": {
         "category": "javascript_framework",
-        "recommendation": "наблюдать",
+        "recommendation": "пропустить",
         "relevance_score": 0,
         "status": "ok",
         "summary": "Show HN: mib – A 300KiB Vim-Style Markdown Scratchpad for Linux / Wayland",
@@ -780,7 +780,7 @@
           "markdown",
           "scratchpad"
         ],
-        "why_it_matters": "This is a 300KiB Vim-Style Markdown Scratchpad for Linux / Wayland, which is a great tool for making"
+        "why_it_matters": "This is a 300KiB Vim-Style Markdown Scratchpad for Linux / Wayland, which is a 300KiB Vim-Style HTML"
       },
       "id": "hackernews:50456803",
       "metadata": {
@@ -846,16 +846,16 @@
     {
       "analysis": {
         "category": "javascript_framework",
-        "recommendation": "наблюдать",
+        "recommendation": "пропустить",
         "relevance_score": 0,
         "status": "ok",
         "summary": "Show HN: Quark – native apps with react. no webview or Chromium",
         "tags": [
           "react",
           "native_apps",
-          "native_apps_with_re"
+          "apps"
         ],
-        "why_it_matters": "This is a native apps with react. no webview or Chromium, which is a great tool for building"
+        "why_it_matters": "This is a native apps with react. no webview or Chromium, which is a native apps with react. no web"
       },
       "id": "hackernews:50678367",
       "metadata": {
@@ -927,16 +927,16 @@
     {
       "analysis": {
         "category": "css_framework",
-        "recommendation": "наблюдать",
+        "recommendation": "пропустить",
         "relevance_score": 0,
         "status": "ok",
         "summary": "Show HN: Kerf – a CSS framework that fails the build on accessibility errors",
         "tags": [
           "css",
           "framework",
-          "framework_with_error"
+          "framework"
         ],
-        "why_it_matters": "This is a CSS framework that fails the build on accessibility errors, which is a great tool for"
+        "why_it_matters": "This is a CSS framework that fails the build on accessibility errors, which is a CSS framework that"
       },
       "id": "hackernews:50795839",
       "metadata": {
@@ -1000,93 +1000,87 @@
     {
       "analysis": {
         "category": "web_technology",
-        "recommendation": "наблюдать",
-        "relevance_score": 0,
-        "status": "ok",
-        "summary": "Show HN: Breach – a social media platform for humpback whales",
-        "tags": [
-          "social_media",
-          "humpback",
-          "humpback_whales"
-        ],
-        "why_it_matters": "This is a social media platform for humpback whales, which is a great tool for"
-      },
-      "id": "hackernews:50963575",
-      "metadata": {
-        "author": "donebysimon",
-        "comments": 0,
-        "hn_url": "https://news.ycombinator.com/item?id=50963575",
-        "points": 2,
-        "topics": [
-          "web_technologies"
-        ]
-      },
-      "published_at": "2026-12-19T10:13:27Z",
-      "raw": {
-        "_highlightResult": {
-          "author": {
-            "matchLevel": "none",
-            "matchedWords": [],
-            "value": "donebysimon"
-          },
-          "story_text": {
-            "fullyHighlighted": false,
-            "matchLevel": "full",
-            "matchedWords": [
-              "frontend"
-            ],
-            "value": "Breach turns real humpback sightings into a mock Strava called <a href=\"https://risa.breach.blue\" rel=\"nofollow\">https://risa.breach.blue</a>, mock Polarsteps called <a href=\"https://wake.breach.blue\" rel=\"nofollow\">https://wake.breach.blue</a> and real Bluesky posts <a href=\"https://bsky.app/profile/breach.blue/feed/whales\" rel=\"nofollow\">https://bsky.app/profile/breach.blue/feed/whales</a><p>The idea came to me when I heard about <a href=\"https://happywhale.com\" rel=\"nofollow\">https://happywhale.com</a>, a citizen science project that identifies humpback whales based on their fluke. Apparently those are like fingerprints, individual for each whale, an AI model is trained to recognize those. The fact that whales wave in the open with something that truly identifies them made me think about privacy and security issues when giving our fingerprints to the local government to get our identity card. What if that data were <i>breached</i>?<p>On the other hand, we share a large amount of personal info on social media. <a href=\"https://breach.blue\" rel=\"nofollow\">https://breach.blue</a> is a project that plays with all of this. It is a social media platform, based on raw data, with the humpback whales as the leading characters.<p>In the backend, actual whale sightings, sea depths, and temperatures are collected. Then, dive stats are modeled to create realistic-looking activities. On the <em>frontend</em>, every self-respecting product needs premium features behind a paywall, that's Risa Deep. The only remark here: there is nothing there, I only use it to promote stats that are unavailable to me. You can try to register, but you need to have a positive fluke scan...<p>Each whale has a bio, an LLM writes the profiles and the activity description based on the provided data. They can follow each other if they were photographed in the same bay in the same week, and that happened twice, in different weeks.<p>The project is split into a dozen independently running services, with Postgres being the only point of contact between them. It has its own AT Proto server for the Bluesky posts and it renders maps from its own PMTiles basemap.<p>Of course I made heavy use of an AI assistant, from discussing the architecture through project management to <em>frontend</em> integration tests. The project is so big that I could not have done it without it: another side project would have taken over before this one was finished. I worked on it over 6 months, with different intensities, from writing out the first idea to posting the first Bluesky post.<p>Special shout-out to <a href=\"https://happywhale.com\" rel=\"nofollow\">https://happywhale.com</a> for giving me the green light for this, <a href=\"https://www.gbif.org\" rel=\"nofollow\">https://www.gbif.org</a> and all the contributing photographers who made this possible. I had to find a balance many times between using data, giving credits, and not breaching data myself. The photographers' names, for instance, are never shown.<p>You can read more over here <a href=\"https://donebysimon.be/2026/12/09/breach\" rel=\"nofollow\">https://donebysimon.be/2026/12/09/breach</a> if you want to have some more background info about the project."
-          },
-          "title": {
-            "matchLevel": "none",
-            "matchedWords": [],
-            "value": "Show HN: Breach – a social media platform for humpback whales"
-          },
-          "url": {
-            "matchLevel": "none",
-            "matchedWords": [],
-            "value": "https://breach.blue"
-          }
-        },
-        "_tags": [
-          "story",
-          "author_donebysimon",
-          "story_50963575",
-          "show_hn"
-        ],
-        "author": "donebysimon",
-        "children": [
-          50964832
-        ],
-        "created_at": "2026-12-19T10:13:27Z",
-        "created_at_i": 1797675207,
-        "num_comments": 0,
-        "objectID": "50963575",
-        "points": 2,
-        "story_id": 50963575,
-        "story_text": "Breach turns real humpback sightings into a mock Strava called <a href=\"https:&#x2F;&#x2F;risa.breach.blue\" rel=\"nofollow\">https:&#x2F;&#x2F;risa.breach.blue</a>, mock Polarsteps called <a href=\"https:&#x2F;&#x2F;wake.breach.blue\" rel=\"nofollow\">https:&#x2F;&#x2F;wake.breach.blue</a> and real Bluesky posts <a href=\"https:&#x2F;&#x2F;bsky.app&#x2F;profile&#x2F;breach.blue&#x2F;feed&#x2F;whales\" rel=\"nofollow\">https:&#x2F;&#x2F;bsky.app&#x2F;profile&#x2F;breach.blue&#x2F;feed&#x2F;whales</a><p>The idea came to me when I heard about <a href=\"https:&#x2F;&#x2F;happywhale.com\" rel=\"nofollow\">https:&#x2F;&#x2F;happywhale.com</a>, a citizen science project that identifies humpback whales based on their fluke. Apparently those are like fingerprints, individual for each whale, an AI model is trained to recognize those. The fact that whales wave in the open with something that truly identifies them made me think about privacy and security issues when giving our fingerprints to the local government to get our identity card. What if that data were <i>breached</i>?<p>On the other hand, we share a large amount of personal info on social media. <a href=\"https:&#x2F;&#x2F;breach.blue\" rel=\"nofollow\">https:&#x2F;&#x2F;breach.blue</a> is a project that plays with all of this. It is a social media platform, based on raw data, with the humpback whales as the leading characters.<p>In the backend, actual whale sightings, sea depths, and temperatures are collected. Then, dive stats are modeled to create realistic-looking activities. On the frontend, every self-respecting product needs premium features behind a paywall, that&#x27;s Risa Deep. The only remark here: there is nothing there, I only use it to promote stats that are unavailable to me. You can try to register, but you need to have a positive fluke scan...<p>Each whale has a bio, an LLM writes the profiles and the activity description based on the provided data. They can follow each other if they were photographed in the same bay in the same week, and that happened twice, in different weeks.<p>The project is split into a dozen independently running services, with Postgres being the only point of contact between them. It has its own AT Proto server for the Bluesky posts and it renders maps from its own PMTiles basemap.<p>Of course I made heavy use of an AI assistant, from discussing the architecture through project management to frontend integration tests. The project is so big that I could not have done it without it: another side project would have taken over before this one was finished. I worked on it over 6 months, with different intensities, from writing out the first idea to posting the first Bluesky post.<p>Special shout-out to <a href=\"https:&#x2F;&#x2F;happywhale.com\" rel=\"nofollow\">https:&#x2F;&#x2F;happywhale.com</a> for giving me the green light for this, <a href=\"https:&#x2F;&#x2F;www.gbif.org\" rel=\"nofollow\">https:&#x2F;&#x2F;www.gbif.org</a> and all the contributing photographers who made this possible. I had to find a balance many times between using data, giving credits, and not breaching data myself. The photographers&#x27; names, for instance, are never shown.<p>You can read more over here <a href=\"https:&#x2F;&#x2F;donebysimon.be&#x2F;2026&#x2F;12&#x2F;09&#x2F;breach\" rel=\"nofollow\">https:&#x2F;&#x2F;donebysimon.be&#x2F;2026&#x2F;12&#x2F;09&#x2F;breach</a> if you want to have some more background info about the project.",
-        "title": "Show HN: Breach – a social media platform for humpback whales",
-        "updated_at": "2026-12-19T17:01:40Z",
-        "url": "https://breach.blue"
-      },
-      "source": "hackernews",
-      "summary": "Breach turns real humpback sightings into a mock Strava called <a href=\"https:&#x2F;&#x2F;risa.breach.blue\" rel=\"nofollow\">https:&#x2F;&#x2F;risa.breach.blue</a>, mock Polarsteps called <a href=\"https:&#x2F;&#x2F;wake.breach.blue\" rel=\"nofollow\">https:&#x2F;&#x2F;wake.breach.blue</a> and real Bluesky posts <a href=\"https:&#x2F;&#x2F;bsky.app&#x2F;profile&#x2F;breach.blue&#x2F;feed&#x2F;whales\" rel=\"nofollow\">https:&#x2F;&#x2F;bsky.app&#x2F;profile&#x2F;breach.blue&#x2F;feed&#x2F;whales</a><p>The idea came to me when I heard about <a href=\"https:&#x2F;&#x2F;happywhale.com\" rel=\"nofollow\">https:&#x2F;&#x2F;happywhale.com</a>, a citizen science project that identifies humpback whales based on their fluke. Apparently those are like fingerprints, individual for each whale, an AI model is trained to recognize those. The fact that whales wave in the open with something that truly identifies them made me think about privacy and security issues when giving our fingerprints to the local government to get our identity card. What if that data were <i>breached</i>?<p>On the other hand, we share a large amount of personal info on social media. <a href=\"https:&#x2F;&#x2F;breach.blue\" rel=\"nofollow\">https:&#x2F;&#x2F;breach.blue</a> is a project that plays with all of this. It is a social media platform, based on raw data, with the humpback whales as the leading characters.<p>In the backend, actual whale sightings, sea depths, and temperatures are collected. Then, dive stats are modeled to create realistic-looking activities. On the frontend, every self-respecting product needs premium features behind a paywall, that&#x27;s Risa Deep. The only remark here: there is nothing there, I only use it to promote stats that are unavailable to me. You can try to register, but you need to have a positive fluke scan...<p>Each whale has a bio, an LLM writes the profiles and the activity description based on the provided data. They can follow each other if they were photographed in the same bay in the same week, and that happened twice, in different weeks.<p>The project is split into a dozen independently running services, with Postgres being the only point of contact between them. It has its own AT Proto server for the Bluesky posts and it renders maps from its own PMTiles basemap.<p>Of course I made heavy use of an AI assistant, from discussing the architecture through project management to frontend integration tests. The project is so big that I could not have done it without it: another side project would have taken over before this one was finished. I worked on it over 6 months, with different intensities, from writing out the first idea to posting the first Bluesky post.<p>Special shout-out to <a href=\"https:&#x2F;&#x2F;happywhale.com\" rel=\"nofollow\">https:&#x2F;&#x2F;happywhale.com</a> for giving me the green light for this, <a href=\"https:&#x2F;&#x2F;www.gbif.org\" rel=\"nofollow\">https:&#x2F;&#x2F;www.gbif.org</a> and all the contributing photographers who made this possible. I had to find a balance many times between using data, giving credits, and not breaching data myself. The photographers&#x27; names, for instance, are never shown.<p>You can read more over here <a href=\"https:&#x2F;&#x2F;donebysimon.be&#x2F;2026&#x2F;12&#x2F;09&#x2F;breach\" rel=\"nofollow\">https:&#x2F;&#x2F;donebysimon.be&#x2F;2026&#x2F;12&#x2F;09&#x2F;breach</a> if you want to have some more background info about the project.",
-      "title": "Show HN: Breach – a social media platform for humpback whales",
-      "url": "https://breach.blue"
-    },
-    {
-      "analysis": {
-        "category": "javascript_framework",
-        "recommendation": "наблюдать",
+        "recommendation": "пропустить",
         "relevance_score": 0,
         "status": "ok",
         "summary": "Tinkering with reveal.js: a slick, JavaScript-based, FOSS presentation framework",
         "tags": [
           "reveal.js",
           "presentation",
-          "JavaScript_based"
+          "framework"
         ],
-        "why_it_matters": "This is a slick, JavaScript-based, FOSS presentation framework, which is a great tool for"
+        "why_it_matters": "This is a JavaScript-based FOSS presentation framework, which is a slick, JavaScript-based, FOSS"
+      },
+      "id": "hackernews:50973172",
+      "metadata": {
+        "author": "z5code",
+        "comments": 0,
+        "hn_url": "https://news.ycombinator.com/item?id=50973172",
+        "points": 1,
+        "topics": [
+          "web_technologies"
+        ]
+      },
+      "published_at": "2026-12-20T03:35:47Z",
+      "raw": {
+        "_highlightResult": {
+          "author": {
+            "matchLevel": "none",
+            "matchedWords": [],
+            "value": "z5code"
+          },
+          "title": {
+            "fullyHighlighted": false,
+            "matchLevel": "full",
+            "matchedWords": [
+              "frontend"
+            ],
+            "value": "Show HN: Z5 CODE – UI components and templates for <em>front-end</em> developers"
+          },
+          "url": {
+            "matchLevel": "none",
+            "matchedWords": [],
+            "value": "https://www.z5code.com"
+          }
+        },
+        "_tags": [
+          "story",
+          "author_z5code",
+          "story_50973172",
+          "show_hn"
+        ],
+        "author": "z5code",
+        "children": [
+          50973182
+        ],
+        "created_at": "2026-12-20T03:35:47Z",
+        "created_at_i": 1797737747,
+        "num_comments": 0,
+        "objectID": "50973172",
+        "points": 1,
+        "story_id": 50973172,
+        "title": "Show HN: Z5 CODE – UI components and templates for front-end developers",
+        "updated_at": "2026-12-20T03:41:09Z",
+        "url": "https://www.z5code.com"
+      },
+      "source": "hackernews",
+      "summary": "",
+      "title": "Show HN: Z5 CODE – UI components and templates for front-end developers",
+      "url": "https://www.z5code.com"
+    },
+    {
+      "analysis": {
+        "category": "javascript_framework",
+        "recommendation": "пропустить",
+        "relevance_score": 0,
+        "status": "ok",
+        "summary": "Tinkering with reveal.js: a slick, JavaScript-based, FOSS presentation framework",
+        "tags": [
+          "reveal.js",
+          "JavaScript",
+          "FOSS presentation"
+        ],
+        "why_it_matters": "JavaScript-фреймворки и библиотеки, CSS-инструменты и фреймворки, новые веб-технологии"
       },
       "id": "hackernews:50428858",
       "metadata": {
@@ -1154,11 +1148,11 @@
         "status": "ok",
         "summary": "What's the best JavaScript table library?",
         "tags": [
-          "javascript",
-          "table",
-          "library"
+          "javascript_framework",
+          "table_library",
+          "JavaScript tables"
         ],
-        "why_it_matters": "This is a JavaScript table library that is highly recommended for its performance and ease of use. I"
+        "why_it_matters": "This is a question about the best JavaScript table library, which is a topic of discussion in the #h"
       },
       "id": "hackernews:50646030",
       "metadata": {
@@ -1225,11 +1219,11 @@
         "status": "ok",
         "summary": "Show HN: Mict – A Nix bundle of tools for code tracing and network control",
         "tags": [
-          "javascript",
-          "library",
-          "Nix"
+          "javascript_library",
+          "Show HN: Mict",
+          "Nix bundle"
         ],
-        "why_it_matters": "This is a Nix package bundle for using repositories that I developed. It lets you track large code"
+        "why_it_matters": "This is a question about the Show HN: Mict – A Nix bundle of tools for code tracing and network\n\n\n\n\n"
       },
       "id": "hackernews:50884807",
       "metadata": {
@@ -1306,11 +1300,11 @@
         "status": "ok",
         "summary": "Olive CSS: Utility class vanilla CSS framework, Lisp powered, Tailwind syntax",
         "tags": [
-          "css",
-          "framework",
-          "Tailwind"
+          "css_framework",
+          "Olive CSS",
+          "CSS framework"
         ],
-        "why_it_matters": "This is a CSS framework that is highly recommended for its simplicity and ease of use. I"
+        "why_it_matters": "This is a question about the Olive CSS: Utility class vanilla CSS framework, which is a topic of\n\n\n\n"
       },
       "id": "hackernews:50757717",
       "metadata": {
@@ -1379,31 +1373,31 @@
         "recommendation": "пропустить",
         "relevance_score": 0,
         "status": "ok",
-        "summary": "Show HN: Bare-metal Ring-0 Rust LLM engine on Nvidia or B70 (no Linux, no CUDA)",
+        "summary": "Show HN: Breach – a social media platform for humpback whales",
         "tags": [
-          "web",
-          "technology",
-          "LLM"
+          "web_technology",
+          "social_media",
+          "humpback_whales"
         ],
-        "why_it_matters": "This is a Rust-based LLM engine that is highly recommended for its simplicity and ease of use. I"
+        "why_it_matters": "This is a question about the Show HN: Breach – a social media platform for humpback whales, which is"
       },
-      "id": "hackernews:50961785",
+      "id": "hackernews:50963575",
       "metadata": {
-        "author": "sub_net",
+        "author": "donebysimon",
         "comments": 0,
-        "hn_url": "https://news.ycombinator.com/item?id=50961785",
+        "hn_url": "https://news.ycombinator.com/item?id=50963575",
         "points": 2,
         "topics": [
           "web_technologies"
         ]
       },
-      "published_at": "2026-12-19T05:22:59Z",
+      "published_at": "2026-12-19T10:13:27Z",
       "raw": {
         "_highlightResult": {
           "author": {
             "matchLevel": "none",
             "matchedWords": [],
-            "value": "sub_net"
+            "value": "donebysimon"
           },
           "story_text": {
             "fullyHighlighted": false,
@@ -1411,41 +1405,44 @@
             "matchedWords": [
               "frontend"
             ],
-            "value": "We built a bare-metal Rust Ring-0 unikernel (chaOS) that talks directly to Nvidia's Blackwell GB202 GPUs over VFIO PCIe passthrough without a Linux guest OS, Nvidia kernel module, or CUDA runtime. Made one for the Intel Arc Pro B70 too, btw.<p>So you can, let's say, boot in Proxmox as a guest via PVH ELF in ~50 ms, or just bare metal. We serve it via our Rust host proxy over /dev/shm/ (<em>fronted</em> by Switchyard), which saves good latency.<p>Currently built it for 4 full models end-to-end, including PagedKV COW prefix caching, continuous batching, streaming tool calls, looping, and vision. We also made other unikernel tools on chaOS like a Valkey clone, a blobstore for our infra, and an Anubis clone.<p>Huge thanks to the nvdriver folks, wouldn't have been possible without their work, and to the open-source inference and research community and everyone publishing endless open papers, software, and kernel breakdowns.<p>Happy to answer questions, but since most of it is LLM-built, I don't understand most of the arcane code myself.<p>Everything is MIT-licensed:<p>- Primary repo (Blackwell): <a href=\"https://git.exil.es/chaos/chaOS-sn-mc-blackwell\" rel=\"nofollow\">https://git.exil.es/chaos/chaOS-sn-mc-blackwell</a><p>- Intel Arc Pro B70 repo: <a href=\"https://git.exil.es/chaos/chaOS-sn-mc-battlemage\" rel=\"nofollow\">https://git.exil.es/chaos/chaOS-sn-mc-battlemage</a><p>- Base repo for chaOS: <a href=\"https://git.exil.es/chaos/chaOS\" rel=\"nofollow\">https://git.exil.es/chaos/chaOS</a><p>- GitHub mirrors: <a href=\"https://github.com/sub-net/\" rel=\"nofollow\">https://github.com/sub-net/</a><p>- Benchmarks &amp; writeups: <a href=\"https://www.localmaxxing.com/en/user/Sub\" rel=\"nofollow\">https://www.localmaxxing.com/en/user/Sub</a><p>- Built in-house by Sub-Net e.U.: <a href=\"https://sub-net.at\" rel=\"nofollow\">https://sub-net.at</a><p>--<p>Here are the stats the LLM wanted me to post:<p><i>Low-level sm_120a lessons from writing kernels from scratch:</i><p>- Static SASS PDL auditor enforces zero pre-wait LDG.CONSTANT loads before ACQBULK and zero stack spills across every kernel.<p>- On RTX 5090 GDDR7, L2::256B evict_first must match 256 B/row (BK=512) 1:1; non-coalesced 16B-64B loads caused 4x-16x overfetch.<p>- For Muse-Glimmer's 202,048-token vocab, we boot-pack a 400.8 MiB 2-bit LM-head proxy on-GPU in 2.2 ms, scan all 16 tokens in 423 us via INT8 Tensor Cores (mma.sync.aligned.m16n8k32), and rescore top-128 in exact NVFP4 (-3.5 ms/step across target + DFlash-2, zero accuracy drop).<p><i>Blackwell GB202 (chaOS-sn-mc-blackwell, all at 450W cap):</i><p>1. RTX PRO 6000 (96 GB) - Mistral 5 NemoChonk-Nano-95B-A7B (MXFP4/MXFP8 + MTP-3..7 + Pixtral-1540 ViT): 395.7 tok/s verified solo (257 raw), 16.6K tok/s prefill, 1,574 tok/s GPU at B=8 (1,060 HTTP), 24.7 ms Ring-0 ViT, 93.3% / 98.2% HumanEval-164, 256K ctx + 16 GiB host DDR5 prefix cache.<p>2. RTX PRO 6000 (96 GB) - Qwen3.8-Flash-Next NVFP4 (48L / 512E / K=10 + Looped T=2 + DFlash-2 + r=16 LoRA + Ring-0 ViT): 386.5 tok/s solo (T=1), 9.7K tok/s prefill, 17.3 ms Ring-0 ViT, 524K ctx (~2.38M token PagedKV pool), 77.1K 5-needle recall (0.31 s warm).<p>3. RTX 5090 (32 GB) - Meta Muse-Glimmer-1.5-30B-NVFP4 (30B dense + DFlash-2 block_size=16): 16.1-16.5 ms/step (1,466 GB/s GDDR7 on w_gu), 354.6 tok/s verified cold (61.9 ms TTFT, 5.3K prefill), 155/164 (94.5%) HumanEval-164 in 59.1 s (685.8 tok/s GPU / 526.5 E2E), 570 tok/s tool calls, 314 tok/s at B=4, 128K ctx in 31.0 GiB.<p>4. RTX 5090 (32 GB) - Qwen4-35B-A3B NVFP4 (Looped T=3 + DFlash-2 + Qwen4-VL Ring-0 ViT): 462.6 tok/s verified solo, 13.8K tok/s prefill, 18.8 ms Ring-0 ViT.<p><i>Intel Arc Pro B70 32 GB (chaOS-sn-mc-battlemage, Xe2-HPG / BMG-G31):</i><p>5. Same chaOS Ring-0 OS bare-metal on Arc Pro B70: 119.4 TFLOPS FP16 XMX GEMM (131.6 active), 202.8 TOPS INT8 W8A8; runs Qwen3-4B (57-59 ms) + FLUX.2-klein-4B (MMDiT + LoRA) + 4-ch AlphaVAE in Ring-0 for 512x512 RGBA (18.8 s 20-step CFG=4 + 6-step RGBA, 1.37 s ConceptAttention masks)."
+            "value": "Breach turns real humpback sightings into a mock Strava called <a href=\"https://risa.breach.blue\" rel=\"nofollow\">https://risa.breach.blue</a>, mock Polarsteps called <a href=\"https://wake.breach.blue\" rel=\"nofollow\">https://wake.breach.blue</a> and real Bluesky posts <a href=\"https://bsky.app/profile/breach.blue/feed/whales\" rel=\"nofollow\">https://bsky.app/profile/breach.blue/feed/whales</a><p>The idea came to me when I heard about <a href=\"https://happywhale.com\" rel=\"nofollow\">https://happywhale.com</a>, a citizen science project that identifies humpback whales based on their fluke. Apparently those are like fingerprints, individual for each whale, an AI model is trained to recognize those. The fact that whales wave in the open with something that truly identifies them made me think about privacy and security issues when giving our fingerprints to the local government to get our identity card. What if that data were <i>breached</i>?<p>On the other hand, we share a large amount of personal info on social media. <a href=\"https://breach.blue\" rel=\"nofollow\">https://breach.blue</a> is a project that plays with all of this. It is a social media platform, based on raw data, with the humpback whales as the leading characters.<p>In the backend, actual whale sightings, sea depths, and temperatures are collected. Then, dive stats are modeled to create realistic-looking activities. On the <em>frontend</em>, every self-respecting product needs premium features behind a paywall, that's Risa Deep. The only remark here: there is nothing there, I only use it to promote stats that are unavailable to me. You can try to register, but you need to have a positive fluke scan...<p>Each whale has a bio, an LLM writes the profiles and the activity description based on the provided data. They can follow each other if they were photographed in the same bay in the same week, and that happened twice, in different weeks.<p>The project is split into a dozen independently running services, with Postgres being the only point of contact between them. It has its own AT Proto server for the Bluesky posts and it renders maps from its own PMTiles basemap.<p>Of course I made heavy use of an AI assistant, from discussing the architecture through project management to <em>frontend</em> integration tests. The project is so big that I could not have done it without it: another side project would have taken over before this one was finished. I worked on it over 6 months, with different intensities, from writing out the first idea to posting the first Bluesky post.<p>Special shout-out to <a href=\"https://happywhale.com\" rel=\"nofollow\">https://happywhale.com</a> for giving me the green light for this, <a href=\"https://www.gbif.org\" rel=\"nofollow\">https://www.gbif.org</a> and all the contributing photographers who made this possible. I had to find a balance many times between using data, giving credits, and not breaching data myself. The photographers' names, for instance, are never shown.<p>You can read more over here <a href=\"https://donebysimon.be/2026/12/09/breach\" rel=\"nofollow\">https://donebysimon.be/2026/12/09/breach</a> if you want to have some more background info about the project."
           },
           "title": {
             "matchLevel": "none",
             "matchedWords": [],
-            "value": "Show HN: Bare-metal Ring-0 Rust LLM engine on Nvidia or B70 (no Linux, no CUDA)"
+            "value": "Show HN: Breach – a social media platform for humpback whales"
           },
           "url": {
             "matchLevel": "none",
             "matchedWords": [],
-            "value": "https://git.exil.es/chaos/chaOS-sn-mc-blackwell"
+            "value": "https://breach.blue"
           }
         },
         "_tags": [
           "story",
-          "author_sub_net",
-          "story_50961785",
+          "author_donebysimon",
+          "story_50963575",
           "show_hn"
         ],
-        "author": "sub_net",
-        "created_at": "2026-12-19T05:22:59Z",
-        "created_at_i": 1797657779,
+        "author": "donebysimon",
+        "children": [
+          50964832
+        ],
+        "created_at": "2026-12-19T10:13:27Z",
+        "created_at_i": 1797675207,
         "num_comments": 0,
-        "objectID": "50961785",
+        "objectID": "50963575",
         "points": 2,
-        "story_id": 50961785,
-        "story_text": "We built a bare-metal Rust Ring-0 unikernel (chaOS) that talks directly to Nvidia&#x27;s Blackwell GB202 GPUs over VFIO PCIe passthrough without a Linux guest OS, Nvidia kernel module, or CUDA runtime. Made one for the Intel Arc Pro B70 too, btw.<p>So you can, let&#x27;s say, boot in Proxmox as a guest via PVH ELF in ~50 ms, or just bare metal. We serve it via our Rust host proxy over &#x2F;dev&#x2F;shm&#x2F; (fronted by Switchyard), which saves good latency.<p>Currently built it for 4 full models end-to-end, including PagedKV COW prefix caching, continuous batching, streaming tool calls, looping, and vision. We also made other unikernel tools on chaOS like a Valkey clone, a blobstore for our infra, and an Anubis clone.<p>Huge thanks to the nvdriver folks, wouldn&#x27;t have been possible without their work, and to the open-source inference and research community and everyone publishing endless open papers, software, and kernel breakdowns.<p>Happy to answer questions, but since most of it is LLM-built, I don&#x27;t understand most of the arcane code myself.<p>Everything is MIT-licensed:<p>- Primary repo (Blackwell): <a href=\"https:&#x2F;&#x2F;git.exil.es&#x2F;chaos&#x2F;chaOS-sn-mc-blackwell\" rel=\"nofollow\">https:&#x2F;&#x2F;git.exil.es&#x2F;chaos&#x2F;chaOS-sn-mc-blackwell</a><p>- Intel Arc Pro B70 repo: <a href=\"https:&#x2F;&#x2F;git.exil.es&#x2F;chaos&#x2F;chaOS-sn-mc-battlemage\" rel=\"nofollow\">https:&#x2F;&#x2F;git.exil.es&#x2F;chaos&#x2F;chaOS-sn-mc-battlemage</a><p>- Base repo for chaOS: <a href=\"https:&#x2F;&#x2F;git.exil.es&#x2F;chaos&#x2F;chaOS\" rel=\"nofollow\">https:&#x2F;&#x2F;git.exil.es&#x2F;chaos&#x2F;chaOS</a><p>- GitHub mirrors: <a href=\"https:&#x2F;&#x2F;github.com&#x2F;sub-net&#x2F;\" rel=\"nofollow\">https:&#x2F;&#x2F;github.com&#x2F;sub-net&#x2F;</a><p>- Benchmarks &amp; writeups: <a href=\"https:&#x2F;&#x2F;www.localmaxxing.com&#x2F;en&#x2F;user&#x2F;Sub\" rel=\"nofollow\">https:&#x2F;&#x2F;www.localmaxxing.com&#x2F;en&#x2F;user&#x2F;Sub</a><p>- Built in-house by Sub-Net e.U.: <a href=\"https:&#x2F;&#x2F;sub-net.at\" rel=\"nofollow\">https:&#x2F;&#x2F;sub-net.at</a><p>--<p>Here are the stats the LLM wanted me to post:<p><i>Low-level sm_120a lessons from writing kernels from scratch:</i><p>- Static SASS PDL auditor enforces zero pre-wait LDG.CONSTANT loads before ACQBULK and zero stack spills across every kernel.<p>- On RTX 5090 GDDR7, L2::256B evict_first must match 256 B&#x2F;row (BK=512) 1:1; non-coalesced 16B-64B loads caused 4x-16x overfetch.<p>- For Muse-Glimmer&#x27;s 202,048-token vocab, we boot-pack a 400.8 MiB 2-bit LM-head proxy on-GPU in 2.2 ms, scan all 16 tokens in 423 us via INT8 Tensor Cores (mma.sync.aligned.m16n8k32), and rescore top-128 in exact NVFP4 (-3.5 ms&#x2F;step across target + DFlash-2, zero accuracy drop).<p><i>Blackwell GB202 (chaOS-sn-mc-blackwell, all at 450W cap):</i><p>1. RTX PRO 6000 (96 GB) - Mistral 5 NemoChonk-Nano-95B-A7B (MXFP4&#x2F;MXFP8 + MTP-3..7 + Pixtral-1540 ViT): 395.7 tok&#x2F;s verified solo (257 raw), 16.6K tok&#x2F;s prefill, 1,574 tok&#x2F;s GPU at B=8 (1,060 HTTP), 24.7 ms Ring-0 ViT, 93.3% &#x2F; 98.2% HumanEval-164, 256K ctx + 16 GiB host DDR5 prefix cache.<p>2. RTX PRO 6000 (96 GB) - Qwen3.8-Flash-Next NVFP4 (48L &#x2F; 512E &#x2F; K=10 + Looped T=2 + DFlash-2 + r=16 LoRA + Ring-0 ViT): 386.5 tok&#x2F;s solo (T=1), 9.7K tok&#x2F;s prefill, 17.3 ms Ring-0 ViT, 524K ctx (~2.38M token PagedKV pool), 77.1K 5-needle recall (0.31 s warm).<p>3. RTX 5090 (32 GB) - Meta Muse-Glimmer-1.5-30B-NVFP4 (30B dense + DFlash-2 block_size=16): 16.1-16.5 ms&#x2F;step (1,466 GB&#x2F;s GDDR7 on w_gu), 354.6 tok&#x2F;s verified cold (61.9 ms TTFT, 5.3K prefill), 155&#x2F;164 (94.5%) HumanEval-164 in 59.1 s (685.8 tok&#x2F;s GPU &#x2F; 526.5 E2E), 570 tok&#x2F;s tool calls, 314 tok&#x2F;s at B=4, 128K ctx in 31.0 GiB.<p>4. RTX 5090 (32 GB) - Qwen4-35B-A3B NVFP4 (Looped T=3 + DFlash-2 + Qwen4-VL Ring-0 ViT): 462.6 tok&#x2F;s verified solo, 13.8K tok&#x2F;s prefill, 18.8 ms Ring-0 ViT.<p><i>Intel Arc Pro B70 32 GB (chaOS-sn-mc-battlemage, Xe2-HPG &#x2F; BMG-G31):</i><p>5. Same chaOS Ring-0 OS bare-metal on Arc Pro B70: 119.4 TFLOPS FP16 XMX GEMM (131.6 active), 202.8 TOPS INT8 W8A8; runs Qwen3-4B (57-59 ms) + FLUX.2-klein-4B (MMDiT + LoRA) + 4-ch AlphaVAE in Ring-0 for 512x512 RGBA (18.8 s 20-step CFG=4 + 6-step RGBA, 1.37 s ConceptAttention masks).",
-        "title": "Show HN: Bare-metal Ring-0 Rust LLM engine on Nvidia or B70 (no Linux, no CUDA)",
-        "updated_at": "2026-12-19T05:29:35Z",
-        "url": "https://git.exil.es/chaos/chaOS-sn-mc-blackwell"
+        "story_id": 50963575,
+        "story_text": "Breach turns real humpback sightings into a mock Strava called <a href=\"https:&#x2F;&#x2F;risa.breach.blue\" rel=\"nofollow\">https:&#x2F;&#x2F;risa.breach.blue</a>, mock Polarsteps called <a href=\"https:&#x2F;&#x2F;wake.breach.blue\" rel=\"nofollow\">https:&#x2F;&#x2F;wake.breach.blue</a> and real Bluesky posts <a href=\"https:&#x2F;&#x2F;bsky.app&#x2F;profile&#x2F;breach.blue&#x2F;feed&#x2F;whales\" rel=\"nofollow\">https:&#x2F;&#x2F;bsky.app&#x2F;profile&#x2F;breach.blue&#x2F;feed&#x2F;whales</a><p>The idea came to me when I heard about <a href=\"https:&#x2F;&#x2F;happywhale.com\" rel=\"nofollow\">https:&#x2F;&#x2F;happywhale.com</a>, a citizen science project that identifies humpback whales based on their fluke. Apparently those are like fingerprints, individual for each whale, an AI model is trained to recognize those. The fact that whales wave in the open with something that truly identifies them made me think about privacy and security issues when giving our fingerprints to the local government to get our identity card. What if that data were <i>breached</i>?<p>On the other hand, we share a large amount of personal info on social media. <a href=\"https:&#x2F;&#x2F;breach.blue\" rel=\"nofollow\">https:&#x2F;&#x2F;breach.blue</a> is a project that plays with all of this. It is a social media platform, based on raw data, with the humpback whales as the leading characters.<p>In the backend, actual whale sightings, sea depths, and temperatures are collected. Then, dive stats are modeled to create realistic-looking activities. On the frontend, every self-respecting product needs premium features behind a paywall, that&#x27;s Risa Deep. The only remark here: there is nothing there, I only use it to promote stats that are unavailable to me. You can try to register, but you need to have a positive fluke scan...<p>Each whale has a bio, an LLM writes the profiles and the activity description based on the provided data. They can follow each other if they were photographed in the same bay in the same week, and that happened twice, in different weeks.<p>The project is split into a dozen independently running services, with Postgres being the only point of contact between them. It has its own AT Proto server for the Bluesky posts and it renders maps from its own PMTiles basemap.<p>Of course I made heavy use of an AI assistant, from discussing the architecture through project management to frontend integration tests. The project is so big that I could not have done it without it: another side project would have taken over before this one was finished. I worked on it over 6 months, with different intensities, from writing out the first idea to posting the first Bluesky post.<p>Special shout-out to <a href=\"https:&#x2F;&#x2F;happywhale.com\" rel=\"nofollow\">https:&#x2F;&#x2F;happywhale.com</a> for giving me the green light for this, <a href=\"https:&#x2F;&#x2F;www.gbif.org\" rel=\"nofollow\">https:&#x2F;&#x2F;www.gbif.org</a> and all the contributing photographers who made this possible. I had to find a balance many times between using data, giving credits, and not breaching data myself. The photographers&#x27; names, for instance, are never shown.<p>You can read more over here <a href=\"https:&#x2F;&#x2F;donebysimon.be&#x2F;2026&#x2F;12&#x2F;09&#x2F;breach\" rel=\"nofollow\">https:&#x2F;&#x2F;donebysimon.be&#x2F;2026&#x2F;12&#x2F;09&#x2F;breach</a> if you want to have some more background info about the project.",
+        "title": "Show HN: Breach – a social media platform for humpback whales",
+        "updated_at": "2026-12-19T17:01:40Z",
+        "url": "https://breach.blue"
       },
       "source": "hackernews",
-      "summary": "We built a bare-metal Rust Ring-0 unikernel (chaOS) that talks directly to Nvidia&#x27;s Blackwell GB202 GPUs over VFIO PCIe passthrough without a Linux guest OS, Nvidia kernel module, or CUDA runtime. Made one for the Intel Arc Pro B70 too, btw.<p>So you can, let&#x27;s say, boot in Proxmox as a guest via PVH ELF in ~50 ms, or just bare metal. We serve it via our Rust host proxy over &#x2F;dev&#x2F;shm&#x2F; (fronted by Switchyard), which saves good latency.<p>Currently built it for 4 full models end-to-end, including PagedKV COW prefix caching, continuous batching, streaming tool calls, looping, and vision. We also made other unikernel tools on chaOS like a Valkey clone, a blobstore for our infra, and an Anubis clone.<p>Huge thanks to the nvdriver folks, wouldn&#x27;t have been possible without their work, and to the open-source inference and research community and everyone publishing endless open papers, software, and kernel breakdowns.<p>Happy to answer questions, but since most of it is LLM-built, I don&#x27;t understand most of the arcane code myself.<p>Everything is MIT-licensed:<p>- Primary repo (Blackwell): <a href=\"https:&#x2F;&#x2F;git.exil.es&#x2F;chaos&#x2F;chaOS-sn-mc-blackwell\" rel=\"nofollow\">https:&#x2F;&#x2F;git.exil.es&#x2F;chaos&#x2F;chaOS-sn-mc-blackwell</a><p>- Intel Arc Pro B70 repo: <a href=\"https:&#x2F;&#x2F;git.exil.es&#x2F;chaos&#x2F;chaOS-sn-mc-battlemage\" rel=\"nofollow\">https:&#x2F;&#x2F;git.exil.es&#x2F;chaos&#x2F;chaOS-sn-mc-battlemage</a><p>- Base repo for chaOS: <a href=\"https:&#x2F;&#x2F;git.exil.es&#x2F;chaos&#x2F;chaOS\" rel=\"nofollow\">https:&#x2F;&#x2F;git.exil.es&#x2F;chaos&#x2F;chaOS</a><p>- GitHub mirrors: <a href=\"https:&#x2F;&#x2F;github.com&#x2F;sub-net&#x2F;\" rel=\"nofollow\">https:&#x2F;&#x2F;github.com&#x2F;sub-net&#x2F;</a><p>- Benchmarks &amp; writeups: <a href=\"https:&#x2F;&#x2F;www.localmaxxing.com&#x2F;en&#x2F;user&#x2F;Sub\" rel=\"nofollow\">https:&#x2F;&#x2F;www.localmaxxing.com&#x2F;en&#x2F;user&#x2F;Sub</a><p>- Built in-house by Sub-Net e.U.: <a href=\"https:&#x2F;&#x2F;sub-net.at\" rel=\"nofollow\">https:&#x2F;&#x2F;sub-net.at</a><p>--<p>Here are the stats the LLM wanted me to post:<p><i>Low-level sm_120a lessons from writing kernels from scratch:</i><p>- Static SASS PDL auditor enforces zero pre-wait LDG.CONSTANT loads before ACQBULK and zero stack spills across every kernel.<p>- On RTX 5090 GDDR7, L2::256B evict_first must match 256 B&#x2F;row (BK=512) 1:1; non-coalesced 16B-64B loads caused 4x-16x overfetch.<p>- For Muse-Glimmer&#x27;s 202,048-token vocab, we boot-pack a 400.8 MiB 2-bit LM-head proxy on-GPU in 2.2 ms, scan all 16 tokens in 423 us via INT8 Tensor Cores (mma.sync.aligned.m16n8k32), and rescore top-128 in exact NVFP4 (-3.5 ms&#x2F;step across target + DFlash-2, zero accuracy drop).<p><i>Blackwell GB202 (chaOS-sn-mc-blackwell, all at 450W cap):</i><p>1. RTX PRO 6000 (96 GB) - Mistral 5 NemoChonk-Nano-95B-A7B (MXFP4&#x2F;MXFP8 + MTP-3..7 + Pixtral-1540 ViT): 395.7 tok&#x2F;s verified solo (257 raw), 16.6K tok&#x2F;s prefill, 1,574 tok&#x2F;s GPU at B=8 (1,060 HTTP), 24.7 ms Ring-0 ViT, 93.3% &#x2F; 98.2% HumanEval-164, 256K ctx + 16 GiB host DDR5 prefix cache.<p>2. RTX PRO 6000 (96 GB) - Qwen3.8-Flash-Next NVFP4 (48L &#x2F; 512E &#x2F; K=10 + Looped T=2 + DFlash-2 + r=16 LoRA + Ring-0 ViT): 386.5 tok&#x2F;s solo (T=1), 9.7K tok&#x2F;s prefill, 17.3 ms Ring-0 ViT, 524K ctx (~2.38M token PagedKV pool), 77.1K 5-needle recall (0.31 s warm).<p>3. RTX 5090 (32 GB) - Meta Muse-Glimmer-1.5-30B-NVFP4 (30B dense + DFlash-2 block_size=16): 16.1-16.5 ms&#x2F;step (1,466 GB&#x2F;s GDDR7 on w_gu), 354.6 tok&#x2F;s verified cold (61.9 ms TTFT, 5.3K prefill), 155&#x2F;164 (94.5%) HumanEval-164 in 59.1 s (685.8 tok&#x2F;s GPU &#x2F; 526.5 E2E), 570 tok&#x2F;s tool calls, 314 tok&#x2F;s at B=4, 128K ctx in 31.0 GiB.<p>4. RTX 5090 (32 GB) - Qwen4-35B-A3B NVFP4 (Looped T=3 + DFlash-2 + Qwen4-VL Ring-0 ViT): 462.6 tok&#x2F;s verified solo, 13.8K tok&#x2F;s prefill, 18.8 ms Ring-0 ViT.<p><i>Intel Arc Pro B70 32 GB (chaOS-sn-mc-battlemage, Xe2-HPG &#x2F; BMG-G31):</i><p>5. Same chaOS Ring-0 OS bare-metal on Arc Pro B70: 119.4 TFLOPS FP16 XMX GEMM (131.6 active), 202.8 TOPS INT8 W8A8; runs Qwen3-4B (57-59 ms) + FLUX.2-klein-4B (MMDiT + LoRA) + 4-ch AlphaVAE in Ring-0 for 512x512 RGBA (18.8 s 20-step CFG=4 + 6-step RGBA, 1.37 s ConceptAttention masks).",
-      "title": "Show HN: Bare-metal Ring-0 Rust LLM engine on Nvidia or B70 (no Linux, no CUDA)",
-      "url": "https://git.exil.es/chaos/chaOS-sn-mc-blackwell"
+      "summary": "Breach turns real humpback sightings into a mock Strava called <a href=\"https:&#x2F;&#x2F;risa.breach.blue\" rel=\"nofollow\">https:&#x2F;&#x2F;risa.breach.blue</a>, mock Polarsteps called <a href=\"https:&#x2F;&#x2F;wake.breach.blue\" rel=\"nofollow\">https:&#x2F;&#x2F;wake.breach.blue</a> and real Bluesky posts <a href=\"https:&#x2F;&#x2F;bsky.app&#x2F;profile&#x2F;breach.blue&#x2F;feed&#x2F;whales\" rel=\"nofollow\">https:&#x2F;&#x2F;bsky.app&#x2F;profile&#x2F;breach.blue&#x2F;feed&#x2F;whales</a><p>The idea came to me when I heard about <a href=\"https:&#x2F;&#x2F;happywhale.com\" rel=\"nofollow\">https:&#x2F;&#x2F;happywhale.com</a>, a citizen science project that identifies humpback whales based on their fluke. Apparently those are like fingerprints, individual for each whale, an AI model is trained to recognize those. The fact that whales wave in the open with something that truly identifies them made me think about privacy and security issues when giving our fingerprints to the local government to get our identity card. What if that data were <i>breached</i>?<p>On the other hand, we share a large amount of personal info on social media. <a href=\"https:&#x2F;&#x2F;breach.blue\" rel=\"nofollow\">https:&#x2F;&#x2F;breach.blue</a> is a project that plays with all of this. It is a social media platform, based on raw data, with the humpback whales as the leading characters.<p>In the backend, actual whale sightings, sea depths, and temperatures are collected. Then, dive stats are modeled to create realistic-looking activities. On the frontend, every self-respecting product needs premium features behind a paywall, that&#x27;s Risa Deep. The only remark here: there is nothing there, I only use it to promote stats that are unavailable to me. You can try to register, but you need to have a positive fluke scan...<p>Each whale has a bio, an LLM writes the profiles and the activity description based on the provided data. They can follow each other if they were photographed in the same bay in the same week, and that happened twice, in different weeks.<p>The project is split into a dozen independently running services, with Postgres being the only point of contact between them. It has its own AT Proto server for the Bluesky posts and it renders maps from its own PMTiles basemap.<p>Of course I made heavy use of an AI assistant, from discussing the architecture through project management to frontend integration tests. The project is so big that I could not have done it without it: another side project would have taken over before this one was finished. I worked on it over 6 months, with different intensities, from writing out the first idea to posting the first Bluesky post.<p>Special shout-out to <a href=\"https:&#x2F;&#x2F;happywhale.com\" rel=\"nofollow\">https:&#x2F;&#x2F;happywhale.com</a> for giving me the green light for this, <a href=\"https:&#x2F;&#x2F;www.gbif.org\" rel=\"nofollow\">https:&#x2F;&#x2F;www.gbif.org</a> and all the contributing photographers who made this possible. I had to find a balance many times between using data, giving credits, and not breaching data myself. The photographers&#x27; names, for instance, are never shown.<p>You can read more over here <a href=\"https:&#x2F;&#x2F;donebysimon.be&#x2F;2026&#x2F;12&#x2F;09&#x2F;breach\" rel=\"nofollow\">https:&#x2F;&#x2F;donebysimon.be&#x2F;2026&#x2F;12&#x2F;09&#x2F;breach</a> if you want to have some more background info about the project.",
+      "title": "Show HN: Breach – a social media platform for humpback whales",
+      "url": "https://breach.blue"
     },
     {
       "analysis": {
@@ -1455,11 +1452,11 @@
         "status": "ok",
         "summary": "reveal.js: a slick, JavaScript-based, FOSS presentation framework",
         "tags": [
-          "javascript",
-          "framework",
-          "presentation"
+          "javascript_framework",
+          "reveal.js",
+          "JavaScript-based"
         ],
-        "why_it_matters": "This is a JavaScript-based presentation framework that is highly recommended for its simplicity and"
+        "why_it_matters": "This is a question about the reveal.js: a slick, JavaScript-based, FOSS presentation framework, and\n"
       },
       "id": "hackernews:50406924",
       "metadata": {
@@ -1520,7 +1517,7 @@
       "url": "https://neilzone.co.uk/2022/05/tinkering-with-revealjs-a-slick-javascript-based-foss-presentation-framework/"
     }
   ],
-  "generated_at": "2026-12-21T14:05:22.528346+00:00",
+  "generated_at": "2026-12-21T22:24:01.396319+00:00",
   "schema_version": 1,
   "sources": {
     "css_frameworks": {

@@ -15,11 +15,11 @@
         "status": "ok",
         "summary": "Why build another JavaScript framework when we have React, Vue, and Angular?",
         "tags": [
-          "javascript",
-          "framework",
-          "reactjs"
+          "react",
+          "vue",
+          "angular"
         ],
-        "why_it_matters": "The article discusses the reasons why developers might choose to build another JavaScript framework,"
+        "why_it_matters": "The article discusses the advantages of React, Vue, and Angular over other JavaScript frameworks, as"
       },
       "id": "hackernews:50898411",
       "metadata": {
@@ -86,11 +86,11 @@
         "status": "ok",
         "summary": "Show HN: SQLite's canonical JavaScript/WASM now builds without Emscripten",
         "tags": [
-          "javascript",
-          "library",
-          "sqlite"
+          "sqlite",
+          "wasm",
+          "emscripten"
         ],
-        "why_it_matters": "The article discusses the benefits of SQLite's canonical JavaScript/WASM now building without Emscri"
+        "why_it_matters": "The article discusses the benefits of SQLite's canonical JavaScript/WASM build without Emscripten"
       },
       "id": "hackernews:50947108",
       "metadata": {
@@ -161,100 +161,89 @@
     },
     {
       "analysis": {
-        "category": "css_tool",
+        "category": "javascript_framework",
         "recommendation": "наблюдать",
         "relevance_score": 0,
         "status": "ok",
-        "summary": "Show HN: Fold.page – Turn HTML/CSS/JS into 3D web pages",
+        "summary": "An ISS Cooling System Has Failed–and NASA May Need a Spacewalk to Fix It",
         "tags": [
-          "css",
-          "tool",
-          "3d"
+          "javascript_framework",
+          "javascript_library",
+          "css_tool"
         ],
-        "why_it_matters": "The article discusses the benefits of using Fold.page for generating 3D web pages"
+        "why_it_matters": "This news is about a cooling system failure in the International Space Station (ISS), which may need"
       },
-      "id": "hackernews:50937787",
+      "id": "hackernews:51010733",
       "metadata": {
-        "author": "folder",
-        "comments": 4,
-        "hn_url": "https://news.ycombinator.com/item?id=50937787",
-        "points": 3,
+        "author": "aghuang",
+        "comments": 0,
+        "hn_url": "https://news.ycombinator.com/item?id=51010733",
+        "points": 6,
         "topics": [
           "css_tools"
         ]
       },
-      "published_at": "2026-12-17T15:56:55Z",
+      "published_at": "2026-12-22T18:12:47Z",
       "raw": {
         "_highlightResult": {
           "author": {
             "matchLevel": "none",
             "matchedWords": [],
-            "value": "folder"
+            "value": "aghuang"
           },
-          "story_text": {
+          "title": {
             "fullyHighlighted": false,
             "matchLevel": "full",
             "matchedWords": [
               "css",
               "tool"
             ],
-            "value": "Today I'm proud to be showing Fold.page - A 3D rendering system for standard web pages. This JS UI library reads html/<em>css</em> and faithfully generates an interactive scene that looks and works like a web page. We're so confident in Fold.page we used it on our own web page. Check it out at: <a href=\"https://fold.page\" rel=\"nofollow\">https://fold.page</a><p>This project started with the goal of being able to make 3D web pages quickly without all the complexities that are usually required. The vision is a <em>tool</em>, nay a medium, that can run on any web page and progressively enhance a 3D and XR experience while keeping the DOM in place to leverage native browser features and keep the page highly accessible. We like to think what we've made is more than a &quot;novelty&quot; and something that has the potential to transform the web as we know it.<p>Think of Fold.page as a polyfill for the immersive web we deserve. Web standards are lagging behind spatial design needs, but the browser already has everything needed to make immersive web pages. We think our API is the right approach to extend 2D browser interfaces spatially using HTML and <em>CSS</em> as an API; we hope some of our concepts may even become standards in the future.<p>If you're making or own a web page - I challenge you to try Fold.page on it. With a few easy install steps and some 3D fine-tuning, you can have an immersive experience that enhances web pages. 3D capable phones are in our pockets and headsets/glasses are maturing - web pages need become responsive to another dimension.<p>Give Fold.page a try, we're confident we hit the mark on our <em>CSS</em> api and our current 1.0 release is bug free enough for large production sites. Explore the Demos and Docs to get familiar with some of the concepts.<p>Fold.page was started over two years ago, the old fashion way - as a sweat and tears web development project. It remains a hand curated project however AI has been used to move it from a limited use-case <em>tool</em> to a mature library that works on most web pages. Our small team could not of covered a majority of the html/<em>css</em> spec features in 3D without the use of AI."
-          },
-          "title": {
-            "fullyHighlighted": false,
-            "matchLevel": "partial",
-            "matchedWords": [
-              "css"
-            ],
-            "value": "Show HN: Fold.page – Turn HTML/<em>CSS</em>/JS into 3D web pages"
+            "value": "An <em>ISS</em> <em>Cool</em>ing System Has Failed–and NASA May Need a Spacewalk to Fix It"
           },
           "url": {
-            "matchLevel": "none",
-            "matchedWords": [],
-            "value": "https://fold.page/"
+            "fullyHighlighted": false,
+            "matchLevel": "full",
+            "matchedWords": [
+              "css",
+              "tool"
+            ],
+            "value": "https://gizmodo.com/an-<em>iss</em>-<em>cool</em>ing-system-has-failed-and-nasa-may-need-a-spacewalk-to-fix-it-2000855165"
           }
         },
         "_tags": [
           "story",
-          "author_folder",
-          "story_50937787",
-          "show_hn"
+          "author_aghuang",
+          "story_51010733"
         ],
-        "author": "folder",
-        "children": [
-          50938584,
-          50937836,
-          50938074
-        ],
-        "created_at": "2026-12-17T15:56:55Z",
-        "created_at_i": 1797523015,
-        "num_comments": 4,
-        "objectID": "50937787",
-        "points": 3,
-        "story_id": 50937787,
-        "story_text": "Today I&#x27;m proud to be showing Fold.page - A 3D rendering system for standard web pages. This JS UI library reads html&#x2F;css and faithfully generates an interactive scene that looks and works like a web page. We&#x27;re so confident in Fold.page we used it on our own web page. Check it out at: <a href=\"https:&#x2F;&#x2F;fold.page\" rel=\"nofollow\">https:&#x2F;&#x2F;fold.page</a><p>This project started with the goal of being able to make 3D web pages quickly without all the complexities that are usually required. The vision is a tool, nay a medium, that can run on any web page and progressively enhance a 3D and XR experience while keeping the DOM in place to leverage native browser features and keep the page highly accessible. We like to think what we&#x27;ve made is more than a &quot;novelty&quot; and something that has the potential to transform the web as we know it.<p>Think of Fold.page as a polyfill for the immersive web we deserve. Web standards are lagging behind spatial design needs, but the browser already has everything needed to make immersive web pages. We think our API is the right approach to extend 2D browser interfaces spatially using HTML and CSS as an API; we hope some of our concepts may even become standards in the future.<p>If you&#x27;re making or own a web page - I challenge you to try Fold.page on it. With a few easy install steps and some 3D fine-tuning, you can have an immersive experience that enhances web pages. 3D capable phones are in our pockets and headsets&#x2F;glasses are maturing - web pages need become responsive to another dimension.<p>Give Fold.page a try, we&#x27;re confident we hit the mark on our CSS api and our current 1.0 release is bug free enough for large production sites. Explore the Demos and Docs to get familiar with some of the concepts.<p>Fold.page was started over two years ago, the old fashion way - as a sweat and tears web development project. It remains a hand curated project however AI has been used to move it from a limited use-case tool to a mature library that works on most web pages. Our small team could not of covered a majority of the html&#x2F;css spec features in 3D without the use of AI.",
-        "title": "Show HN: Fold.page – Turn HTML/CSS/JS into 3D web pages",
-        "updated_at": "2026-12-18T14:36:04Z",
-        "url": "https://fold.page/"
+        "author": "aghuang",
+        "created_at": "2026-12-22T18:12:47Z",
+        "created_at_i": 1797963167,
+        "num_comments": 0,
+        "objectID": "51010733",
+        "points": 6,
+        "story_id": 51010733,
+        "title": "An ISS Cooling System Has Failed–and NASA May Need a Spacewalk to Fix It",
+        "updated_at": "2026-12-22T18:47:05Z",
+        "url": "https://gizmodo.com/an-iss-cooling-system-has-failed-and-nasa-may-need-a-spacewalk-to-fix-it-2000855165"
       },
       "source": "hackernews",
-      "summary": "Today I&#x27;m proud to be showing Fold.page - A 3D rendering system for standard web pages. This JS UI library reads html&#x2F;css and faithfully generates an interactive scene that looks and works like a web page. We&#x27;re so confident in Fold.page we used it on our own web page. Check it out at: <a href=\"https:&#x2F;&#x2F;fold.page\" rel=\"nofollow\">https:&#x2F;&#x2F;fold.page</a><p>This project started with the goal of being able to make 3D web pages quickly without all the complexities that are usually required. The vision is a tool, nay a medium, that can run on any web page and progressively enhance a 3D and XR experience while keeping the DOM in place to leverage native browser features and keep the page highly accessible. We like to think what we&#x27;ve made is more than a &quot;novelty&quot; and something that has the potential to transform the web as we know it.<p>Think of Fold.page as a polyfill for the immersive web we deserve. Web standards are lagging behind spatial design needs, but the browser already has everything needed to make immersive web pages. We think our API is the right approach to extend 2D browser interfaces spatially using HTML and CSS as an API; we hope some of our concepts may even become standards in the future.<p>If you&#x27;re making or own a web page - I challenge you to try Fold.page on it. With a few easy install steps and some 3D fine-tuning, you can have an immersive experience that enhances web pages. 3D capable phones are in our pockets and headsets&#x2F;glasses are maturing - web pages need become responsive to another dimension.<p>Give Fold.page a try, we&#x27;re confident we hit the mark on our CSS api and our current 1.0 release is bug free enough for large production sites. Explore the Demos and Docs to get familiar with some of the concepts.<p>Fold.page was started over two years ago, the old fashion way - as a sweat and tears web development project. It remains a hand curated project however AI has been used to move it from a limited use-case tool to a mature library that works on most web pages. Our small team could not of covered a majority of the html&#x2F;css spec features in 3D without the use of AI.",
-      "title": "Show HN: Fold.page – Turn HTML/CSS/JS into 3D web pages",
-      "url": "https://fold.page/"
+      "summary": "",
+      "title": "An ISS Cooling System Has Failed–and NASA May Need a Spacewalk to Fix It",
+      "url": "https://gizmodo.com/an-iss-cooling-system-has-failed-and-nasa-may-need-a-spacewalk-to-fix-it-2000855165"
     },
     {
       "analysis": {
-        "category": "web_technology",
+        "category": "css_tool",
         "recommendation": "наблюдать",
         "relevance_score": 0,
         "status": "ok",
         "summary": "Show HN: Universal Code Maker, QR and barcode generators with labels and guides",
         "tags": [
-          "web",
-          "tool",
-          "code"
+          "universal-code-maker",
+          "qr",
+          "barcode-generator"
         ],
-        "why_it_matters": "The article discusses the benefits of using Universal Code Maker for generating QR and barcode"
+        "why_it_matters": "The article discusses the benefits of Universal Code Maker, QR, and barcode generators"
       },
       "id": "hackernews:50906378",
       "metadata": {
@@ -320,73 +309,74 @@
     },
     {
       "analysis": {
-        "category": "javascript_framework",
+        "category": "web_technology",
         "recommendation": "наблюдать",
         "relevance_score": 0,
         "status": "ok",
-        "summary": "Hiring Front End Enginner",
+        "summary": "Show HN: A voice agent that has to prove what it booked",
         "tags": [
-          "javascript",
-          "framework",
-          "front-end-engineer"
+          "voice-agent",
+          "proof-what-it-booked",
+          "web"
         ],
-        "why_it_matters": "The article discusses the benefits of hiring a front-end engineer"
+        "why_it_matters": "The article discusses the benefits of a voice agent that has to prove what it booked"
       },
-      "id": "hackernews:51003077",
+      "id": "hackernews:50994638",
       "metadata": {
-        "author": "rabenarivonatan",
+        "author": "rishi-20",
         "comments": 0,
-        "hn_url": "https://news.ycombinator.com/item?id=51003077",
-        "points": 2,
+        "hn_url": "https://news.ycombinator.com/item?id=50994638",
+        "points": 1,
         "topics": [
           "web_technologies"
         ]
       },
-      "published_at": "2026-12-22T07:48:43Z",
+      "published_at": "2026-12-21T18:34:54Z",
       "raw": {
         "_highlightResult": {
           "author": {
             "matchLevel": "none",
             "matchedWords": [],
-            "value": "rabenarivonatan"
+            "value": "rishi-20"
           },
           "title": {
+            "matchLevel": "none",
+            "matchedWords": [],
+            "value": "Show HN: A voice agent that has to prove what it booked"
+          },
+          "url": {
             "fullyHighlighted": false,
             "matchLevel": "full",
             "matchedWords": [
               "frontend"
             ],
-            "value": "Hiring <em>Front End</em> Enginner"
-          },
-          "url": {
-            "matchLevel": "none",
-            "matchedWords": [],
-            "value": "https://jobs.micro1.ai/post/e907ce21-988d-4d34-87b1-a902bbd07316?referralCode=10883eec-d133-4292-8099-aaa601952d71&utm_source=referral&utm_medium=share&utm_campaign=job_referral"
+            "value": "https://github.com/rishi-sangare/<em>frontd</em>esk-ledger"
           }
         },
         "_tags": [
           "story",
-          "author_rabenarivonatan",
-          "story_51003077"
+          "author_rishi-20",
+          "story_50994638",
+          "show_hn"
         ],
-        "author": "rabenarivonatan",
+        "author": "rishi-20",
         "children": [
-          51003078
+          50994647
         ],
-        "created_at": "2026-12-22T07:48:43Z",
-        "created_at_i": 1797925723,
+        "created_at": "2026-12-21T18:34:54Z",
+        "created_at_i": 1797878094,
         "num_comments": 0,
-        "objectID": "51003077",
-        "points": 2,
-        "story_id": 51003077,
-        "title": "Hiring Front End Enginner",
-        "updated_at": "2026-12-22T07:51:16Z",
-        "url": "https://jobs.micro1.ai/post/e907ce21-988d-4d34-87b1-a902bbd07316?referralCode=10883eec-d133-4292-8099-aaa601952d71&utm_source=referral&utm_medium=share&utm_campaign=job_referral"
+        "objectID": "50994638",
+        "points": 1,
+        "story_id": 50994638,
+        "title": "Show HN: A voice agent that has to prove what it booked",
+        "updated_at": "2026-12-21T18:39:30Z",
+        "url": "https://github.com/rishi-sangare/frontdesk-ledger"
       },
       "source": "hackernews",
       "summary": "",
-      "title": "Hiring Front End Enginner",
-      "url": "https://jobs.micro1.ai/post/e907ce21-988d-4d34-87b1-a902bbd07316?referralCode=10883eec-d133-4292-8099-aaa601952d71&utm_source=referral&utm_medium=share&utm_campaign=job_referral"
+      "title": "Show HN: A voice agent that has to prove what it booked",
+      "url": "https://github.com/rishi-sangare/frontdesk-ledger"
     },
     {
       "analysis": {
@@ -398,9 +388,9 @@
         "tags": [
           "javascript",
           "framework",
-          "trace_calls"
+          "trace calls to table"
         ],
-        "why_it_matters": "This is a JavaScript framework that provides a way to trace calls to handlers and tables across a re"
+        "why_it_matters": "This is a JavaScript framework that allows developers to trace calls to handlers and tables across a"
       },
       "id": "hackernews:50656925",
       "metadata": {
@@ -478,9 +468,9 @@
         "tags": [
           "javascript",
           "library",
-          "python"
+          "performance"
         ],
-        "why_it_matters": "This is a JavaScript library that provides a way to run Python, NumPy, C++/WASM, SIMD, and GPU in a "
+        "why_it_matters": "This is a JavaScript library that allows developers to compare the performance of different"
       },
       "id": "hackernews:50907484",
       "metadata": {
@@ -548,35 +538,35 @@
     },
     {
       "analysis": {
-        "category": "css_tool",
+        "category": "javascript_library",
         "recommendation": "пропустить",
         "relevance_score": 0,
         "status": "ok",
-        "summary": "Show HN: TasteLab, iterative UI design with agents",
+        "summary": "Show HN: Bento, an IDE for back end devs in agentic coding era, built in Go",
         "tags": [
-          "css",
-          "tool",
-          "agents"
+          "javascript",
+          "library",
+          "back-end"
         ],
-        "why_it_matters": "This is a JavaScript library that provides a way to design UIs using agents, allowing for "
+        "why_it_matters": "This is a JavaScript library that allows developers to build and run back-end"
       },
-      "id": "hackernews:50922646",
+      "id": "hackernews:51007067",
       "metadata": {
-        "author": "cerol",
-        "comments": 0,
-        "hn_url": "https://news.ycombinator.com/item?id=50922646",
-        "points": 4,
+        "author": "roblaszczak",
+        "comments": 3,
+        "hn_url": "https://news.ycombinator.com/item?id=51007067",
+        "points": 5,
         "topics": [
           "css_tools"
         ]
       },
-      "published_at": "2026-12-16T17:21:26Z",
+      "published_at": "2026-12-22T14:18:34Z",
       "raw": {
         "_highlightResult": {
           "author": {
             "matchLevel": "none",
             "matchedWords": [],
-            "value": "cerol"
+            "value": "roblaszczak"
           },
           "story_text": {
             "fullyHighlighted": false,
@@ -585,49 +575,51 @@
               "css",
               "tool"
             ],
-            "value": "I've been doing a lot of UI work at PostHog, and I've built this little <em>tool</em> to help me quickly explore and develop creative ideas for designing UIs.<p>Instead of asking agents for edits, you can create &quot;taste rounds&quot;. Let's say you're designing a data table. It will give you a couple of high level designs for it, and you can choose the one you like the most. It will then do another round based on that. If you explain why you didn't like something, it will take into consideration for the next round. If you decide you've gone too far and you want to start from scratch, you can just &quot;zoom out&quot;.<p>It generates each round on demand, and it only stops when you tell it to build it. It renders things with pure HTML/<em>CSS</em>/JS, so don't expect it to follow your brand pixel-perfect. It's pretty good to just iterate on ideas quickly."
+            "value": "tl;dr: current <em>tool</em>ing used by professional developers is either legacy IDEs with subpar agent integration or new <em>tool</em>ing built for vibe coders, so we built Bento, a new IDE that allows you to do all your work in one window.<p>Hey, it’s Robert here.<p>If we look back at what changed in professional software development in the last year, I’d go as far as saying it’s more than in the 20 years I’ve been writing code.<p>But there is one thing that didn’t change enough in the last year: the <em>tool</em>ing that we are using. I don’t mean <em>tool</em>s used for vibe coding, but <em>tool</em>s that professional devs need on a daily basis.<p>From what I observed among professional engineers, there are two groups of people:<p>1. still using their old <em>tool</em>s and just running agents in their terminals\n2. using some new <em>tool</em>s like Herdr, T3 Code or Rex together with their old <em>tool</em>ing<p>I had a problem with both approaches.<p>Legacy IDEs were not built for agentic coding. I no longer use 80% of their functionality, and any plugins or updates are just barely integrated add-ons.<p>All the new <em>tool</em>ing, on the other hand, fits vibe coders better. The reality is that most professional devs working with critical software can’t work without reading the code built by agents.<p>Even if reading code in many fast-moving products is no longer needed, I don’t think it will go away anytime soon in critical, complex products where our time is much cheaper than a potential outage. This creates a gap in current <em>tool</em>ing, which is clearly detached from the reality of engineers working with complex products.<p>It’s a gap that I feel myself, and so do many engineers that I know.\nSo I decided to build an IDE that fits my current needs, fully in Go.<p>Today, I invite you to try Bento. It’s free and open source.<p>It’s natively integrated with Claude Code, Codex and OpenCode (more coming soon). You can easily create and work with multiple worktrees and run agents in a sandbox or a VM.<p>Unlike typical vibe-coding <em>tool</em>s, Bento has a fully working code editor, with syntax highlighting, code navigation and fast search.<p>We also make it simpler to review changes made by agents before pushing.<p>This way, you can do all your work in one window.<p>I could now write a couple of pages on why I believe Bento may make your life easier as a professional developer. But it would be easiest if you just checked Bento’s page with a detailed list of features.<p>Check it out: <a href=\"https://bento.threedots.tech/\" rel=\"nofollow\">https://bento.threedots.tech/</a><p>We also chose a unique way to implement Bento. It’s implemented in Go with the Gio library.\nThere are a few advantages to this approach:<p>- I know Go, so I can understand the critical code. I believe that still matters\n- Compile times are fast: Bento compiles in 30s on my laptop, and I can restart it without stopping the agents that work in the background\n- Surprisingly, layouts are stable, and we have far fewer visual glitches than we used to have with HTML and <em>CSS</em>\n- It’s extremely fast (0.39s from launch to a ready window, 120fps on a 120Hz screen, etc.)<p>While Rust is now a popular choice for apps, Go gives us better <em>tool</em>ing and much faster compile times than Rust (and that matters at the pace of development we have). We are paving the way for other GPU-rendered GUI applications made in Go.<p>Bento is still in beta, so the UX may be rough in some places. But we’ve already been using it for a couple of months now for our own projects, and it has replaced our usual <em>tool</em>s.<p>It would be great to hear your feedback if you feel the same gap as I did. Let me know if Bento is missing something."
           },
           "title": {
             "matchLevel": "none",
             "matchedWords": [],
-            "value": "Show HN: TasteLab, iterative UI design with agents"
+            "value": "Show HN: Bento, an IDE for back end devs in agentic coding era, built in Go"
           },
           "url": {
             "matchLevel": "none",
             "matchedWords": [],
-            "value": "https://github.com/posthog/tastelab"
+            "value": "https://bento.threedots.tech/"
           }
         },
         "_tags": [
           "story",
-          "author_cerol",
-          "story_50922646",
+          "author_roblaszczak",
+          "story_51007067",
           "show_hn"
         ],
-        "author": "cerol",
+        "author": "roblaszczak",
         "children": [
-          50922820,
-          50928565
+          51007983,
+          51007414,
+          51009652,
+          51007143
         ],
-        "created_at": "2026-12-16T17:21:26Z",
-        "created_at_i": 1797441686,
-        "num_comments": 0,
-        "objectID": "50922646",
-        "points": 4,
-        "story_id": 50922646,
-        "story_text": "I&#x27;ve been doing a lot of UI work at PostHog, and I&#x27;ve built this little tool to help me quickly explore and develop creative ideas for designing UIs.<p>Instead of asking agents for edits, you can create &quot;taste rounds&quot;. Let&#x27;s say you&#x27;re designing a data table. It will give you a couple of high level designs for it, and you can choose the one you like the most. It will then do another round based on that. If you explain why you didn&#x27;t like something, it will take into consideration for the next round. If you decide you&#x27;ve gone too far and you want to start from scratch, you can just &quot;zoom out&quot;.<p>It generates each round on demand, and it only stops when you tell it to build it. It renders things with pure HTML&#x2F;CSS&#x2F;JS, so don&#x27;t expect it to follow your brand pixel-perfect. It&#x27;s pretty good to just iterate on ideas quickly.",
-        "title": "Show HN: TasteLab, iterative UI design with agents",
-        "updated_at": "2026-12-18T12:24:47Z",
-        "url": "https://github.com/posthog/tastelab"
+        "created_at": "2026-12-22T14:18:34Z",
+        "created_at_i": 1797949114,
+        "num_comments": 3,
+        "objectID": "51007067",
+        "points": 5,
+        "story_id": 51007067,
+        "story_text": "tl;dr: current tooling used by professional developers is either legacy IDEs with subpar agent integration or new tooling built for vibe coders, so we built Bento, a new IDE that allows you to do all your work in one window.<p>Hey, it’s Robert here.<p>If we look back at what changed in professional software development in the last year, I’d go as far as saying it’s more than in the 20 years I’ve been writing code.<p>But there is one thing that didn’t change enough in the last year: the tooling that we are using. I don’t mean tools used for vibe coding, but tools that professional devs need on a daily basis.<p>From what I observed among professional engineers, there are two groups of people:<p>1. still using their old tools and just running agents in their terminals\n2. using some new tools like Herdr, T3 Code or Rex together with their old tooling<p>I had a problem with both approaches.<p>Legacy IDEs were not built for agentic coding. I no longer use 80% of their functionality, and any plugins or updates are just barely integrated add-ons.<p>All the new tooling, on the other hand, fits vibe coders better. The reality is that most professional devs working with critical software can’t work without reading the code built by agents.<p>Even if reading code in many fast-moving products is no longer needed, I don’t think it will go away anytime soon in critical, complex products where our time is much cheaper than a potential outage. This creates a gap in current tooling, which is clearly detached from the reality of engineers working with complex products.<p>It’s a gap that I feel myself, and so do many engineers that I know.\nSo I decided to build an IDE that fits my current needs, fully in Go.<p>Today, I invite you to try Bento. It’s free and open source.<p>It’s natively integrated with Claude Code, Codex and OpenCode (more coming soon). You can easily create and work with multiple worktrees and run agents in a sandbox or a VM.<p>Unlike typical vibe-coding tools, Bento has a fully working code editor, with syntax highlighting, code navigation and fast search.<p>We also make it simpler to review changes made by agents before pushing.<p>This way, you can do all your work in one window.<p>I could now write a couple of pages on why I believe Bento may make your life easier as a professional developer. But it would be easiest if you just checked Bento’s page with a detailed list of features.<p>Check it out: <a href=\"https:&#x2F;&#x2F;bento.threedots.tech&#x2F;\" rel=\"nofollow\">https:&#x2F;&#x2F;bento.threedots.tech&#x2F;</a><p>We also chose a unique way to implement Bento. It’s implemented in Go with the Gio library.\nThere are a few advantages to this approach:<p>- I know Go, so I can understand the critical code. I believe that still matters\n- Compile times are fast: Bento compiles in 30s on my laptop, and I can restart it without stopping the agents that work in the background\n- Surprisingly, layouts are stable, and we have far fewer visual glitches than we used to have with HTML and CSS\n- It’s extremely fast (0.39s from launch to a ready window, 120fps on a 120Hz screen, etc.)<p>While Rust is now a popular choice for apps, Go gives us better tooling and much faster compile times than Rust (and that matters at the pace of development we have). We are paving the way for other GPU-rendered GUI applications made in Go.<p>Bento is still in beta, so the UX may be rough in some places. But we’ve already been using it for a couple of months now for our own projects, and it has replaced our usual tools.<p>It would be great to hear your feedback if you feel the same gap as I did. Let me know if Bento is missing something.",
+        "title": "Show HN: Bento, an IDE for back end devs in agentic coding era, built in Go",
+        "updated_at": "2026-12-22T17:04:18Z",
+        "url": "https://bento.threedots.tech/"
       },
       "source": "hackernews",
-      "summary": "I&#x27;ve been doing a lot of UI work at PostHog, and I&#x27;ve built this little tool to help me quickly explore and develop creative ideas for designing UIs.<p>Instead of asking agents for edits, you can create &quot;taste rounds&quot;. Let&#x27;s say you&#x27;re designing a data table. It will give you a couple of high level designs for it, and you can choose the one you like the most. It will then do another round based on that. If you explain why you didn&#x27;t like something, it will take into consideration for the next round. If you decide you&#x27;ve gone too far and you want to start from scratch, you can just &quot;zoom out&quot;.<p>It generates each round on demand, and it only stops when you tell it to build it. It renders things with pure HTML&#x2F;CSS&#x2F;JS, so don&#x27;t expect it to follow your brand pixel-perfect. It&#x27;s pretty good to just iterate on ideas quickly.",
-      "title": "Show HN: TasteLab, iterative UI design with agents",
-      "url": "https://github.com/posthog/tastelab"
+      "summary": "tl;dr: current tooling used by professional developers is either legacy IDEs with subpar agent integration or new tooling built for vibe coders, so we built Bento, a new IDE that allows you to do all your work in one window.<p>Hey, it’s Robert here.<p>If we look back at what changed in professional software development in the last year, I’d go as far as saying it’s more than in the 20 years I’ve been writing code.<p>But there is one thing that didn’t change enough in the last year: the tooling that we are using. I don’t mean tools used for vibe coding, but tools that professional devs need on a daily basis.<p>From what I observed among professional engineers, there are two groups of people:<p>1. still using their old tools and just running agents in their terminals\n2. using some new tools like Herdr, T3 Code or Rex together with their old tooling<p>I had a problem with both approaches.<p>Legacy IDEs were not built for agentic coding. I no longer use 80% of their functionality, and any plugins or updates are just barely integrated add-ons.<p>All the new tooling, on the other hand, fits vibe coders better. The reality is that most professional devs working with critical software can’t work without reading the code built by agents.<p>Even if reading code in many fast-moving products is no longer needed, I don’t think it will go away anytime soon in critical, complex products where our time is much cheaper than a potential outage. This creates a gap in current tooling, which is clearly detached from the reality of engineers working with complex products.<p>It’s a gap that I feel myself, and so do many engineers that I know.\nSo I decided to build an IDE that fits my current needs, fully in Go.<p>Today, I invite you to try Bento. It’s free and open source.<p>It’s natively integrated with Claude Code, Codex and OpenCode (more coming soon). You can easily create and work with multiple worktrees and run agents in a sandbox or a VM.<p>Unlike typical vibe-coding tools, Bento has a fully working code editor, with syntax highlighting, code navigation and fast search.<p>We also make it simpler to review changes made by agents before pushing.<p>This way, you can do all your work in one window.<p>I could now write a couple of pages on why I believe Bento may make your life easier as a professional developer. But it would be easiest if you just checked Bento’s page with a detailed list of features.<p>Check it out: <a href=\"https:&#x2F;&#x2F;bento.threedots.tech&#x2F;\" rel=\"nofollow\">https:&#x2F;&#x2F;bento.threedots.tech&#x2F;</a><p>We also chose a unique way to implement Bento. It’s implemented in Go with the Gio library.\nThere are a few advantages to this approach:<p>- I know Go, so I can understand the critical code. I believe that still matters\n- Compile times are fast: Bento compiles in 30s on my laptop, and I can restart it without stopping the agents that work in the background\n- Surprisingly, layouts are stable, and we have far fewer visual glitches than we used to have with HTML and CSS\n- It’s extremely fast (0.39s from launch to a ready window, 120fps on a 120Hz screen, etc.)<p>While Rust is now a popular choice for apps, Go gives us better tooling and much faster compile times than Rust (and that matters at the pace of development we have). We are paving the way for other GPU-rendered GUI applications made in Go.<p>Bento is still in beta, so the UX may be rough in some places. But we’ve already been using it for a couple of months now for our own projects, and it has replaced our usual tools.<p>It would be great to hear your feedback if you feel the same gap as I did. Let me know if Bento is missing something.",
+      "title": "Show HN: Bento, an IDE for back end devs in agentic coding era, built in Go",
+      "url": "https://bento.threedots.tech/"
     },
     {
       "analysis": {
-        "category": "web_technology",
+        "category": "javascript_library",
         "recommendation": "пропустить",
         "relevance_score": 0,
         "status": "ok",
@@ -635,9 +627,9 @@
         "tags": [
           "javascript",
           "library",
-          "meta_viewer"
+          "meta viewer"
         ],
-        "why_it_matters": "This is a JavaScript library that provides a way to view the Meta Viewer of Magic: The Gathering, "
+        "why_it_matters": "This is a JavaScript library that allows developers to view the Magic: The Gathering Meta Viewer"
       },
       "id": "hackernews:50867547",
       "metadata": {
@@ -702,74 +694,70 @@
     },
     {
       "analysis": {
-        "category": "css_framework",
+        "category": "javascript_library",
         "recommendation": "пропустить",
         "relevance_score": 0,
         "status": "ok",
-        "summary": "Show HN: A voice agent that has to prove what it booked",
+        "summary": "NRF2240 RF Front-End Module",
         "tags": [
-          "css",
-          "framework",
-          "agents"
+          "javascript",
+          "library",
+          "front-end"
         ],
-        "why_it_matters": "This is a JavaScript library that provides a way to design UIs using agents, allowing for "
+        "why_it_matters": "This is a JavaScript module that allows developers to build and run a front-end module"
       },
-      "id": "hackernews:50994638",
+      "id": "hackernews:50988998",
       "metadata": {
-        "author": "rishi-20",
+        "author": "hasheddan",
         "comments": 0,
-        "hn_url": "https://news.ycombinator.com/item?id=50994638",
-        "points": 1,
+        "hn_url": "https://news.ycombinator.com/item?id=50988998",
+        "points": 4,
         "topics": [
           "web_technologies"
         ]
       },
-      "published_at": "2026-12-21T18:34:54Z",
+      "published_at": "2026-12-21T11:17:24Z",
       "raw": {
         "_highlightResult": {
           "author": {
             "matchLevel": "none",
             "matchedWords": [],
-            "value": "rishi-20"
+            "value": "hasheddan"
           },
           "title": {
-            "matchLevel": "none",
-            "matchedWords": [],
-            "value": "Show HN: A voice agent that has to prove what it booked"
-          },
-          "url": {
             "fullyHighlighted": false,
             "matchLevel": "full",
             "matchedWords": [
               "frontend"
             ],
-            "value": "https://github.com/rishi-sangare/<em>frontd</em>esk-ledger"
+            "value": "NRF2240 RF <em>Front-End</em> Module"
+          },
+          "url": {
+            "matchLevel": "none",
+            "matchedWords": [],
+            "value": "https://www.nordicsemi.com/Nordic-news/2026/12/Nordic-launches-new-RF-FEM-enabling-easy-range-extension-for-all-nRF54L-Series-designs"
           }
         },
         "_tags": [
           "story",
-          "author_rishi-20",
-          "story_50994638",
-          "show_hn"
+          "author_hasheddan",
+          "story_50988998"
         ],
-        "author": "rishi-20",
-        "children": [
-          50994647
-        ],
-        "created_at": "2026-12-21T18:34:54Z",
-        "created_at_i": 1797878094,
+        "author": "hasheddan",
+        "created_at": "2026-12-21T11:17:24Z",
+        "created_at_i": 1797851844,
         "num_comments": 0,
-        "objectID": "50994638",
-        "points": 1,
-        "story_id": 50994638,
-        "title": "Show HN: A voice agent that has to prove what it booked",
-        "updated_at": "2026-12-21T18:39:30Z",
-        "url": "https://github.com/rishi-sangare/frontdesk-ledger"
+        "objectID": "50988998",
+        "points": 4,
+        "story_id": 50988998,
+        "title": "NRF2240 RF Front-End Module",
+        "updated_at": "2026-12-21T14:06:45Z",
+        "url": "https://www.nordicsemi.com/Nordic-news/2026/12/Nordic-launches-new-RF-FEM-enabling-easy-range-extension-for-all-nRF54L-Series-designs"
       },
       "source": "hackernews",
       "summary": "",
-      "title": "Show HN: A voice agent that has to prove what it booked",
-      "url": "https://github.com/rishi-sangare/frontdesk-ledger"
+      "title": "NRF2240 RF Front-End Module",
+      "url": "https://www.nordicsemi.com/Nordic-news/2026/12/Nordic-launches-new-RF-FEM-enabling-easy-range-extension-for-all-nRF54L-Series-designs"
     },
     {
       "analysis": {
@@ -779,11 +767,11 @@
         "status": "ok",
         "summary": "Show HN: mib – A 300KiB Vim-Style Markdown Scratchpad for Linux / Wayland",
         "tags": [
-          "vim",
           "markdown",
-          "scratchpad"
+          "scratchpad",
+          "linux"
         ],
-        "why_it_matters": "This is a 300KiB Vim-Style Markdown Scratchpad for Linux / Wayland, which is a 300KiB Vim-Style HTML"
+        "why_it_matters": "This is a markdown scratchpad for Linux and Wayland that can be used for writing notes, ideas, and a"
       },
       "id": "hackernews:50456803",
       "metadata": {
@@ -848,17 +836,17 @@
     },
     {
       "analysis": {
-        "category": "javascript_library",
+        "category": "javascript_framework",
         "recommendation": "наблюдать",
         "relevance_score": 0,
         "status": "ok",
         "summary": "Show HN: Quark – native apps with react. no webview or Chromium",
         "tags": [
           "react",
-          "native apps",
-          "native apps with"
+          "native_app",
+          "desktop_app"
         ],
-        "why_it_matters": "This is a native apps with react. no webview or Chromium, which is a native apps with react. no web"
+        "why_it_matters": "This is a native app framework with React that can be used for building desktop apps without a web"
       },
       "id": "hackernews:50678367",
       "metadata": {
@@ -933,13 +921,96 @@
         "recommendation": "наблюдать",
         "relevance_score": 0,
         "status": "ok",
+        "summary": "Show HN: Fold.page – Turn HTML/CSS/JS into 3D web pages",
+        "tags": [
+          "css",
+          "framework",
+          "3d_web_pages"
+        ],
+        "why_it_matters": "This is a CSS framework that can be used to turn HTML, CSS, and JavaScript into a 3D web page"
+      },
+      "id": "hackernews:50937787",
+      "metadata": {
+        "author": "folder",
+        "comments": 4,
+        "hn_url": "https://news.ycombinator.com/item?id=50937787",
+        "points": 3,
+        "topics": [
+          "css_tools"
+        ]
+      },
+      "published_at": "2026-12-17T15:56:55Z",
+      "raw": {
+        "_highlightResult": {
+          "author": {
+            "matchLevel": "none",
+            "matchedWords": [],
+            "value": "folder"
+          },
+          "story_text": {
+            "fullyHighlighted": false,
+            "matchLevel": "full",
+            "matchedWords": [
+              "css",
+              "tool"
+            ],
+            "value": "Today I'm proud to be showing Fold.page - A 3D rendering system for standard web pages. This JS UI library reads html/<em>css</em> and faithfully generates an interactive scene that looks and works like a web page. We're so confident in Fold.page we used it on our own web page. Check it out at: <a href=\"https://fold.page\" rel=\"nofollow\">https://fold.page</a><p>This project started with the goal of being able to make 3D web pages quickly without all the complexities that are usually required. The vision is a <em>tool</em>, nay a medium, that can run on any web page and progressively enhance a 3D and XR experience while keeping the DOM in place to leverage native browser features and keep the page highly accessible. We like to think what we've made is more than a &quot;novelty&quot; and something that has the potential to transform the web as we know it.<p>Think of Fold.page as a polyfill for the immersive web we deserve. Web standards are lagging behind spatial design needs, but the browser already has everything needed to make immersive web pages. We think our API is the right approach to extend 2D browser interfaces spatially using HTML and <em>CSS</em> as an API; we hope some of our concepts may even become standards in the future.<p>If you're making or own a web page - I challenge you to try Fold.page on it. With a few easy install steps and some 3D fine-tuning, you can have an immersive experience that enhances web pages. 3D capable phones are in our pockets and headsets/glasses are maturing - web pages need become responsive to another dimension.<p>Give Fold.page a try, we're confident we hit the mark on our <em>CSS</em> api and our current 1.0 release is bug free enough for large production sites. Explore the Demos and Docs to get familiar with some of the concepts.<p>Fold.page was started over two years ago, the old fashion way - as a sweat and tears web development project. It remains a hand curated project however AI has been used to move it from a limited use-case <em>tool</em> to a mature library that works on most web pages. Our small team could not of covered a majority of the html/<em>css</em> spec features in 3D without the use of AI."
+          },
+          "title": {
+            "fullyHighlighted": false,
+            "matchLevel": "partial",
+            "matchedWords": [
+              "css"
+            ],
+            "value": "Show HN: Fold.page – Turn HTML/<em>CSS</em>/JS into 3D web pages"
+          },
+          "url": {
+            "matchLevel": "none",
+            "matchedWords": [],
+            "value": "https://fold.page/"
+          }
+        },
+        "_tags": [
+          "story",
+          "author_folder",
+          "story_50937787",
+          "show_hn"
+        ],
+        "author": "folder",
+        "children": [
+          50938584,
+          50937836,
+          50938074
+        ],
+        "created_at": "2026-12-17T15:56:55Z",
+        "created_at_i": 1797523015,
+        "num_comments": 4,
+        "objectID": "50937787",
+        "points": 3,
+        "story_id": 50937787,
+        "story_text": "Today I&#x27;m proud to be showing Fold.page - A 3D rendering system for standard web pages. This JS UI library reads html&#x2F;css and faithfully generates an interactive scene that looks and works like a web page. We&#x27;re so confident in Fold.page we used it on our own web page. Check it out at: <a href=\"https:&#x2F;&#x2F;fold.page\" rel=\"nofollow\">https:&#x2F;&#x2F;fold.page</a><p>This project started with the goal of being able to make 3D web pages quickly without all the complexities that are usually required. The vision is a tool, nay a medium, that can run on any web page and progressively enhance a 3D and XR experience while keeping the DOM in place to leverage native browser features and keep the page highly accessible. We like to think what we&#x27;ve made is more than a &quot;novelty&quot; and something that has the potential to transform the web as we know it.<p>Think of Fold.page as a polyfill for the immersive web we deserve. Web standards are lagging behind spatial design needs, but the browser already has everything needed to make immersive web pages. We think our API is the right approach to extend 2D browser interfaces spatially using HTML and CSS as an API; we hope some of our concepts may even become standards in the future.<p>If you&#x27;re making or own a web page - I challenge you to try Fold.page on it. With a few easy install steps and some 3D fine-tuning, you can have an immersive experience that enhances web pages. 3D capable phones are in our pockets and headsets&#x2F;glasses are maturing - web pages need become responsive to another dimension.<p>Give Fold.page a try, we&#x27;re confident we hit the mark on our CSS api and our current 1.0 release is bug free enough for large production sites. Explore the Demos and Docs to get familiar with some of the concepts.<p>Fold.page was started over two years ago, the old fashion way - as a sweat and tears web development project. It remains a hand curated project however AI has been used to move it from a limited use-case tool to a mature library that works on most web pages. Our small team could not of covered a majority of the html&#x2F;css spec features in 3D without the use of AI.",
+        "title": "Show HN: Fold.page – Turn HTML/CSS/JS into 3D web pages",
+        "updated_at": "2026-12-18T14:36:04Z",
+        "url": "https://fold.page/"
+      },
+      "source": "hackernews",
+      "summary": "Today I&#x27;m proud to be showing Fold.page - A 3D rendering system for standard web pages. This JS UI library reads html&#x2F;css and faithfully generates an interactive scene that looks and works like a web page. We&#x27;re so confident in Fold.page we used it on our own web page. Check it out at: <a href=\"https:&#x2F;&#x2F;fold.page\" rel=\"nofollow\">https:&#x2F;&#x2F;fold.page</a><p>This project started with the goal of being able to make 3D web pages quickly without all the complexities that are usually required. The vision is a tool, nay a medium, that can run on any web page and progressively enhance a 3D and XR experience while keeping the DOM in place to leverage native browser features and keep the page highly accessible. We like to think what we&#x27;ve made is more than a &quot;novelty&quot; and something that has the potential to transform the web as we know it.<p>Think of Fold.page as a polyfill for the immersive web we deserve. Web standards are lagging behind spatial design needs, but the browser already has everything needed to make immersive web pages. We think our API is the right approach to extend 2D browser interfaces spatially using HTML and CSS as an API; we hope some of our concepts may even become standards in the future.<p>If you&#x27;re making or own a web page - I challenge you to try Fold.page on it. With a few easy install steps and some 3D fine-tuning, you can have an immersive experience that enhances web pages. 3D capable phones are in our pockets and headsets&#x2F;glasses are maturing - web pages need become responsive to another dimension.<p>Give Fold.page a try, we&#x27;re confident we hit the mark on our CSS api and our current 1.0 release is bug free enough for large production sites. Explore the Demos and Docs to get familiar with some of the concepts.<p>Fold.page was started over two years ago, the old fashion way - as a sweat and tears web development project. It remains a hand curated project however AI has been used to move it from a limited use-case tool to a mature library that works on most web pages. Our small team could not of covered a majority of the html&#x2F;css spec features in 3D without the use of AI.",
+      "title": "Show HN: Fold.page – Turn HTML/CSS/JS into 3D web pages",
+      "url": "https://fold.page/"
+    },
+    {
+      "analysis": {
+        "category": "css_framework",
+        "recommendation": "наблюдать",
+        "relevance_score": 0,
+        "status": "ok",
         "summary": "Show HN: Kerf – a CSS framework that fails the build on accessibility errors",
         "tags": [
           "css",
           "framework",
           "build"
         ],
-        "why_it_matters": "This is a CSS framework that fails the build on accessibility errors, which is a CSS framework that"
+        "why_it_matters": "This is a CSS framework that can be used to build a CSS framework that fails the build on"
       },
       "id": "hackernews:50795839",
       "metadata": {
@@ -1002,35 +1073,35 @@
     },
     {
       "analysis": {
-        "category": "other",
+        "category": "web_technology",
         "recommendation": "наблюдать",
         "relevance_score": 0,
         "status": "ok",
-        "summary": "NRF2240 RF Front-End Module",
+        "summary": "Show HN: Z5 CODE – UI components and templates for front-end developers",
         "tags": [
-          "rf",
-          "front-end",
-          "module"
+          "ui_components",
+          "front_end",
+          "ui_components"
         ],
-        "why_it_matters": "This is a NRF2240 RF Front-End Module, which is a RF Front-End Module, which is a RF Front-End"
+        "why_it_matters": "This is a UI component library that can be used to build UI components for front-end developers"
       },
-      "id": "hackernews:50988998",
+      "id": "hackernews:50973172",
       "metadata": {
-        "author": "hasheddan",
+        "author": "z5code",
         "comments": 0,
-        "hn_url": "https://news.ycombinator.com/item?id=50988998",
-        "points": 4,
+        "hn_url": "https://news.ycombinator.com/item?id=50973172",
+        "points": 1,
         "topics": [
           "web_technologies"
         ]
       },
-      "published_at": "2026-12-21T11:17:24Z",
+      "published_at": "2026-12-20T03:35:47Z",
       "raw": {
         "_highlightResult": {
           "author": {
             "matchLevel": "none",
             "matchedWords": [],
-            "value": "hasheddan"
+            "value": "z5code"
           },
           "title": {
             "fullyHighlighted": false,
@@ -1038,34 +1109,38 @@
             "matchedWords": [
               "frontend"
             ],
-            "value": "NRF2240 RF <em>Front-End</em> Module"
+            "value": "Show HN: Z5 CODE – UI components and templates for <em>front-end</em> developers"
           },
           "url": {
             "matchLevel": "none",
             "matchedWords": [],
-            "value": "https://www.nordicsemi.com/Nordic-news/2026/12/Nordic-launches-new-RF-FEM-enabling-easy-range-extension-for-all-nRF54L-Series-designs"
+            "value": "https://www.z5code.com"
           }
         },
         "_tags": [
           "story",
-          "author_hasheddan",
-          "story_50988998"
+          "author_z5code",
+          "story_50973172",
+          "show_hn"
         ],
-        "author": "hasheddan",
-        "created_at": "2026-12-21T11:17:24Z",
-        "created_at_i": 1797851844,
+        "author": "z5code",
+        "children": [
+          50973182
+        ],
+        "created_at": "2026-12-20T03:35:47Z",
+        "created_at_i": 1797737747,
         "num_comments": 0,
-        "objectID": "50988998",
-        "points": 4,
-        "story_id": 50988998,
-        "title": "NRF2240 RF Front-End Module",
-        "updated_at": "2026-12-21T14:06:45Z",
-        "url": "https://www.nordicsemi.com/Nordic-news/2026/12/Nordic-launches-new-RF-FEM-enabling-easy-range-extension-for-all-nRF54L-Series-designs"
+        "objectID": "50973172",
+        "points": 1,
+        "story_id": 50973172,
+        "title": "Show HN: Z5 CODE – UI components and templates for front-end developers",
+        "updated_at": "2026-12-20T03:41:09Z",
+        "url": "https://www.z5code.com"
       },
       "source": "hackernews",
       "summary": "",
-      "title": "NRF2240 RF Front-End Module",
-      "url": "https://www.nordicsemi.com/Nordic-news/2026/12/Nordic-launches-new-RF-FEM-enabling-easy-range-extension-for-all-nRF54L-Series-designs"
+      "title": "Show HN: Z5 CODE – UI components and templates for front-end developers",
+      "url": "https://www.z5code.com"
     },
     {
       "analysis": {
@@ -1077,9 +1152,9 @@
         "tags": [
           "reveal.js",
           "JavaScript",
-          "FOSS presentation"
+          "FOSS framework"
         ],
-        "why_it_matters": "JavaScript-фреймворки и библиотеки, CSS-инструменты и фреймворки, новые веб-технологии"
+        "why_it_matters": "JavaScript-based, FOSS framework for creating interactive presentations"
       },
       "id": "hackernews:50428858",
       "metadata": {
@@ -1141,17 +1216,17 @@
     },
     {
       "analysis": {
-        "category": "javascript_framework",
-        "recommendation": "изучить",
+        "category": "javascript_library",
+        "recommendation": "пропустить",
         "relevance_score": 0,
         "status": "ok",
-        "summary": "What's the best JavaScript table library?",
+        "summary": "What's the best JavaScript table library",
         "tags": [
-          "javascript",
-          "tabular data",
-          "tabular data library"
+          "JavaScript",
+          "table",
+          "library"
         ],
-        "why_it_matters": "This is a question that many developers ask, and it's a good one to answer. The best JavaScript tabl"
+        "why_it_matters": "best JavaScript table library"
       },
       "id": "hackernews:50646030",
       "metadata": {
@@ -1212,35 +1287,35 @@
     },
     {
       "analysis": {
-        "category": "javascript_framework",
+        "category": "css_tool",
         "recommendation": "пропустить",
         "relevance_score": 0,
         "status": "ok",
-        "summary": "mict – A Nix package bundle for using repositories that I developed.",
+        "summary": "Show HN: GTFS.media – Open-source live displays, maps, and schedules, from GTFS",
         "tags": [
-          "nix",
-          "javascript",
-          "repository"
+          "GTFS",
+          "GTFS-RT",
+          "live displays"
         ],
-        "why_it_matters": "This is a Nix package bundle that allows for the use of repositories in a codebase, which can be a n"
+        "why_it_matters": "GTFS, GTFS-RT, and live displays from GTFS"
       },
-      "id": "hackernews:50884807",
+      "id": "hackernews:50936750",
       "metadata": {
-        "author": "Crux_xurC",
-        "comments": 1,
-        "hn_url": "https://news.ycombinator.com/item?id=50884807",
-        "points": 2,
+        "author": "tylershuster",
+        "comments": 0,
+        "hn_url": "https://news.ycombinator.com/item?id=50936750",
+        "points": 4,
         "topics": [
           "css_tools"
         ]
       },
-      "published_at": "2026-12-14T03:35:34Z",
+      "published_at": "2026-12-17T15:00:54Z",
       "raw": {
         "_highlightResult": {
           "author": {
             "matchLevel": "none",
             "matchedWords": [],
-            "value": "Crux_xurC"
+            "value": "tylershuster"
           },
           "story_text": {
             "fullyHighlighted": false,
@@ -1249,47 +1324,45 @@
               "css",
               "tool"
             ],
-            "value": "mict is a Nix package bundle for using repositories that I developed.\nIt lets you\ntrack large codebases that are too big to read line by line,\nand control outbound connections flexibly,\nand manage workflows across multiple terminals.<p>Before describing the details, I will mention two points.<p>1.Developing with AI.<p>the repositories were designed by myself,and I wrote and ran many of the tests,\nbut I should mention this beforehand, the majority of mict and included repositories were implemented by vibe coding<p>2.about me.<p>I have no experience with professional software development.\nmict is my first project.\nI live in Japan, and English is not my native language.<p>The available features are as follows by installing via mict.\nthose are designed to be available for use independently,but I recommended to use on tezcatl.<p>reasons why I developed it.\n1.To get a development environment equipped with a flexible UI<p>-&gt;tezcatl<p>development environment running in a self-made browser named poca (<a href=\"https://github.com/Crux-xurC/poca\" rel=\"nofollow\">https://github.com/Crux-xurC/poca</a>)\nThe greatest advantage is the ease of adding features,because JS/<em>CSS</em> are loosely coupled to Elixir backends.\nDetails in the reply.<p>2.I could no longer keep up with source code generated by AI.<p>-&gt;xipe_totec<p>This is a <em>tool</em> that enables the following operations.\nfunction calls in a REPL are recorded as calc rows composed of function,arguments,and value.\ncalc-rows can be re-evaluated at any time by using the project's own REPL.\nthe user can track an impact of modification like a spreadsheet,because xipe_totec can use the value from one row as an argument for another row.\nScanning also reveals the callers of each function.It also supports MCP, making it available for use by AI agents as well.\nbut xipe_totec has limits.for example,it is not the sandbox,so REPL execute function as is, using your own permissions.The supported languages are limited.<p>3.Outbound connections could not be observed during testing.<p>-&gt;citlalpol<p>First,a related repository forbidden(<a href=\"https://github.com/Crux-xurC/forbidden\" rel=\"nofollow\">https://github.com/Crux-xurC/forbidden</a>) builds a wall having only one door by using a Linux network namespace.\nTherefore, it can be used exclusively on Linux.and forbidden's object is limited to &quot;outbound connections by normal means&quot;.it is impossible to protect against kernel exploits.\nthe wall isolates the network.next through the door.citlalpol stands there.it determines PASS/REFUSE for each connection based on &quot;access.json&quot;.\nIf the communication goes through the door, then all of connection attempts reaching the door is recorded as one line of JSONL.\nWhen catch-all is enabled,the wall catches the program ignoring proxy configuration,and denies connection having no declaration at access.json.\nzoozve(<a href=\"https://github.com/Crux-xurC/zoozve\" rel=\"nofollow\">https://github.com/Crux-xurC/zoozve</a>) is the gatekeeper standing in front of a local server specified by &quot;to&quot; in access.json.<p>4.Having to open multiple terminal tabs can feel like a hassle.<p>-&gt;witness<p>Before running it, you prepare a file defining the execution steps.\nwitness tui guides you through these steps one by one, switching the terminal focus to the appropriate window for each step. this makes the workflow explicit and sequential.\nThis TUI requires tmux.Details in the reply.<p>I suspect there may be other concerns as well.I have compiled answers to these in a README or FAQ file within each repository.\nand I documented responsibilities in a file named scope.md.\nWhen actually using it,Please confirm your environment such as Linux x86_64, Nix flakes, and available disk space(The total size of mict is approximately 2 GB.),\nand execute the following commands to perform the installation.<p><pre><code>  nix profile add github:Crux-xurC/mict\n  mict check      \n  mict setup      \n  mict start      </code></pre>\nThank you."
+            "value": "Hi HN,<p>For those unfamiliar, GTFS, and GTFS-RT, the realtime equivalent, are the file formats that transit agencies use to distribute their routes, stops, departures, and other information to Google/Apple Maps. Pretty much every transit agency already produces them from their planning software. The GTFS format is basically just a ZIP of <em>CSV</em> files and GTFS-RT a protocol buffer for realtime transit data (eg. bus positions), so they resist any kind of programmatic access without a layer of interpretation.<p>Eight years ago SFMTA* (Muni) asked us to make a web page to get realtime transit displays running in the new Salesforce Transit Center, because their existing vendor was taking too long. We are a web shop that works on very large sets of content (SFMTA's website has more than 30,000 pages), and we are pretty allergic to over-built application solutions where a simple webpage will do. We saw an opportunity to solve our client's problem and create a general-purpose solution with the <em>tool</em> we already love using to manage large sets of content.<p>We built a custom module that imports GTFS feeds into Drupal, which allows them to be fielded with annotations, such as &quot;This stop is closed from X to Y&quot; or to have different &quot;skins&quot; applied to stops at different locations. Over time, this one module grew into several as SFMTA wanted to add realtime data to their website's stop pages, and custom maps. We then developed Caltrain and SMCTD's websites using the same tools (all open-sourced as Drupal modules).<p>GTFS.media now gives transit agencies the tools to leverage their existing GTFS data to solve problems that have been handled manually for years: Instead of hand-entering times into schedule tables, they can automatically generate them. Instead of manually drawing print maps in Illustrator, they can use their own branded map styles to create them from data. Instead of hiring another vendor to manage software running on their shelter displays, they can just point the display's browser at their own webpage. The list goes on, and these are built from actual use cases, not imagined ones.<p>The whole suite is free and open-source, and if an agency is already running Drupal (many are), it integrates into their existing site. It can also be run on its own and exposes data via a permissioned API to select consumers (or the whole world). It's solved a lot of problems for us and our clients, and we hope that it can be used for a lot more use cases we've never considered before. We strongly believe in the open-source ideology and community, and if you're working for a transit agency and have ideas, we would love to hear from you.<p>Oh, and the transit center displays are still running the suite, eight years later.<p>Check it out at <a href=\"https://gtfs.media\" rel=\"nofollow\">https://gtfs.media</a><p>* Mention of SFMTA, Caltrain, or SMCTD  does not imply endorsement"
           },
           "title": {
-            "fullyHighlighted": false,
-            "matchLevel": "partial",
-            "matchedWords": [
-              "tool"
-            ],
-            "value": "Show HN: Mict – A Nix bundle of <em>tools</em> for code tracing and network control"
+            "matchLevel": "none",
+            "matchedWords": [],
+            "value": "Show HN: GTFS.media – Open-source live displays, maps, and schedules, from GTFS"
           },
           "url": {
             "matchLevel": "none",
             "matchedWords": [],
-            "value": "https://github.com/Crux-xurC/mict"
+            "value": "https://gtfs.media/"
           }
         },
         "_tags": [
           "story",
-          "author_Crux_xurC",
-          "story_50884807",
+          "author_tylershuster",
+          "story_50936750",
           "show_hn"
         ],
-        "author": "Crux_xurC",
+        "author": "tylershuster",
         "children": [
-          50884852
+          50938627,
+          50965785
         ],
-        "created_at": "2026-12-14T03:35:34Z",
-        "created_at_i": 1797219334,
-        "num_comments": 1,
-        "objectID": "50884807",
-        "points": 2,
-        "story_id": 50884807,
-        "story_text": "mict is a Nix package bundle for using repositories that I developed.\nIt lets you\ntrack large codebases that are too big to read line by line,\nand control outbound connections flexibly,\nand manage workflows across multiple terminals.<p>Before describing the details, I will mention two points.<p>1.Developing with AI.<p>the repositories were designed by myself,and I wrote and ran many of the tests,\nbut I should mention this beforehand, the majority of mict and included repositories were implemented by vibe coding<p>2.about me.<p>I have no experience with professional software development.\nmict is my first project.\nI live in Japan, and English is not my native language.<p>The available features are as follows by installing via mict.\nthose are designed to be available for use independently,but I recommended to use on tezcatl.<p>reasons why I developed it.\n1.To get a development environment equipped with a flexible UI<p>-&gt;tezcatl<p>development environment running in a self-made browser named poca (<a href=\"https:&#x2F;&#x2F;github.com&#x2F;Crux-xurC&#x2F;poca\" rel=\"nofollow\">https:&#x2F;&#x2F;github.com&#x2F;Crux-xurC&#x2F;poca</a>)\nThe greatest advantage is the ease of adding features,because JS&#x2F;CSS are loosely coupled to Elixir backends.\nDetails in the reply.<p>2.I could no longer keep up with source code generated by AI.<p>-&gt;xipe_totec<p>This is a tool that enables the following operations.\nfunction calls in a REPL are recorded as calc rows composed of function,arguments,and value.\ncalc-rows can be re-evaluated at any time by using the project&#x27;s own REPL.\nthe user can track an impact of modification like a spreadsheet,because xipe_totec can use the value from one row as an argument for another row.\nScanning also reveals the callers of each function.It also supports MCP, making it available for use by AI agents as well.\nbut xipe_totec has limits.for example,it is not the sandbox,so REPL execute function as is, using your own permissions.The supported languages are limited.<p>3.Outbound connections could not be observed during testing.<p>-&gt;citlalpol<p>First,a related repository forbidden(<a href=\"https:&#x2F;&#x2F;github.com&#x2F;Crux-xurC&#x2F;forbidden\" rel=\"nofollow\">https:&#x2F;&#x2F;github.com&#x2F;Crux-xurC&#x2F;forbidden</a>) builds a wall having only one door by using a Linux network namespace.\nTherefore, it can be used exclusively on Linux.and forbidden&#x27;s object is limited to &quot;outbound connections by normal means&quot;.it is impossible to protect against kernel exploits.\nthe wall isolates the network.next through the door.citlalpol stands there.it determines PASS&#x2F;REFUSE for each connection based on &quot;access.json&quot;.\nIf the communication goes through the door, then all of connection attempts reaching the door is recorded as one line of JSONL.\nWhen catch-all is enabled,the wall catches the program ignoring proxy configuration,and denies connection having no declaration at access.json.\nzoozve(<a href=\"https:&#x2F;&#x2F;github.com&#x2F;Crux-xurC&#x2F;zoozve\" rel=\"nofollow\">https:&#x2F;&#x2F;github.com&#x2F;Crux-xurC&#x2F;zoozve</a>) is the gatekeeper standing in front of a local server specified by &quot;to&quot; in access.json.<p>4.Having to open multiple terminal tabs can feel like a hassle.<p>-&gt;witness<p>Before running it, you prepare a file defining the execution steps.\nwitness tui guides you through these steps one by one, switching the terminal focus to the appropriate window for each step. this makes the workflow explicit and sequential.\nThis TUI requires tmux.Details in the reply.<p>I suspect there may be other concerns as well.I have compiled answers to these in a README or FAQ file within each repository.\nand I documented responsibilities in a file named scope.md.\nWhen actually using it,Please confirm your environment such as Linux x86_64, Nix flakes, and available disk space(The total size of mict is approximately 2 GB.),\nand execute the following commands to perform the installation.<p><pre><code>  nix profile add github:Crux-xurC&#x2F;mict\n  mict check      \n  mict setup      \n  mict start      </code></pre>\nThank you.",
-        "title": "Show HN: Mict – A Nix bundle of tools for code tracing and network control",
-        "updated_at": "2026-12-14T03:55:49Z",
-        "url": "https://github.com/Crux-xurC/mict"
+        "created_at": "2026-12-17T15:00:54Z",
+        "created_at_i": 1797519654,
+        "num_comments": 0,
+        "objectID": "50936750",
+        "points": 4,
+        "story_id": 50936750,
+        "story_text": "Hi HN,<p>For those unfamiliar, GTFS, and GTFS-RT, the realtime equivalent, are the file formats that transit agencies use to distribute their routes, stops, departures, and other information to Google&#x2F;Apple Maps. Pretty much every transit agency already produces them from their planning software. The GTFS format is basically just a ZIP of CSV files and GTFS-RT a protocol buffer for realtime transit data (eg. bus positions), so they resist any kind of programmatic access without a layer of interpretation.<p>Eight years ago SFMTA* (Muni) asked us to make a web page to get realtime transit displays running in the new Salesforce Transit Center, because their existing vendor was taking too long. We are a web shop that works on very large sets of content (SFMTA&#x27;s website has more than 30,000 pages), and we are pretty allergic to over-built application solutions where a simple webpage will do. We saw an opportunity to solve our client&#x27;s problem and create a general-purpose solution with the tool we already love using to manage large sets of content.<p>We built a custom module that imports GTFS feeds into Drupal, which allows them to be fielded with annotations, such as &quot;This stop is closed from X to Y&quot; or to have different &quot;skins&quot; applied to stops at different locations. Over time, this one module grew into several as SFMTA wanted to add realtime data to their website&#x27;s stop pages, and custom maps. We then developed Caltrain and SMCTD&#x27;s websites using the same tools (all open-sourced as Drupal modules).<p>GTFS.media now gives transit agencies the tools to leverage their existing GTFS data to solve problems that have been handled manually for years: Instead of hand-entering times into schedule tables, they can automatically generate them. Instead of manually drawing print maps in Illustrator, they can use their own branded map styles to create them from data. Instead of hiring another vendor to manage software running on their shelter displays, they can just point the display&#x27;s browser at their own webpage. The list goes on, and these are built from actual use cases, not imagined ones.<p>The whole suite is free and open-source, and if an agency is already running Drupal (many are), it integrates into their existing site. It can also be run on its own and exposes data via a permissioned API to select consumers (or the whole world). It&#x27;s solved a lot of problems for us and our clients, and we hope that it can be used for a lot more use cases we&#x27;ve never considered before. We strongly believe in the open-source ideology and community, and if you&#x27;re working for a transit agency and have ideas, we would love to hear from you.<p>Oh, and the transit center displays are still running the suite, eight years later.<p>Check it out at <a href=\"https:&#x2F;&#x2F;gtfs.media\" rel=\"nofollow\">https:&#x2F;&#x2F;gtfs.media</a><p>* Mention of SFMTA, Caltrain, or SMCTD  does not imply endorsement",
+        "title": "Show HN: GTFS.media – Open-source live displays, maps, and schedules, from GTFS",
+        "updated_at": "2026-12-22T20:07:34Z",
+        "url": "https://gtfs.media/"
       },
       "source": "hackernews",
-      "summary": "mict is a Nix package bundle for using repositories that I developed.\nIt lets you\ntrack large codebases that are too big to read line by line,\nand control outbound connections flexibly,\nand manage workflows across multiple terminals.<p>Before describing the details, I will mention two points.<p>1.Developing with AI.<p>the repositories were designed by myself,and I wrote and ran many of the tests,\nbut I should mention this beforehand, the majority of mict and included repositories were implemented by vibe coding<p>2.about me.<p>I have no experience with professional software development.\nmict is my first project.\nI live in Japan, and English is not my native language.<p>The available features are as follows by installing via mict.\nthose are designed to be available for use independently,but I recommended to use on tezcatl.<p>reasons why I developed it.\n1.To get a development environment equipped with a flexible UI<p>-&gt;tezcatl<p>development environment running in a self-made browser named poca (<a href=\"https:&#x2F;&#x2F;github.com&#x2F;Crux-xurC&#x2F;poca\" rel=\"nofollow\">https:&#x2F;&#x2F;github.com&#x2F;Crux-xurC&#x2F;poca</a>)\nThe greatest advantage is the ease of adding features,because JS&#x2F;CSS are loosely coupled to Elixir backends.\nDetails in the reply.<p>2.I could no longer keep up with source code generated by AI.<p>-&gt;xipe_totec<p>This is a tool that enables the following operations.\nfunction calls in a REPL are recorded as calc rows composed of function,arguments,and value.\ncalc-rows can be re-evaluated at any time by using the project&#x27;s own REPL.\nthe user can track an impact of modification like a spreadsheet,because xipe_totec can use the value from one row as an argument for another row.\nScanning also reveals the callers of each function.It also supports MCP, making it available for use by AI agents as well.\nbut xipe_totec has limits.for example,it is not the sandbox,so REPL execute function as is, using your own permissions.The supported languages are limited.<p>3.Outbound connections could not be observed during testing.<p>-&gt;citlalpol<p>First,a related repository forbidden(<a href=\"https:&#x2F;&#x2F;github.com&#x2F;Crux-xurC&#x2F;forbidden\" rel=\"nofollow\">https:&#x2F;&#x2F;github.com&#x2F;Crux-xurC&#x2F;forbidden</a>) builds a wall having only one door by using a Linux network namespace.\nTherefore, it can be used exclusively on Linux.and forbidden&#x27;s object is limited to &quot;outbound connections by normal means&quot;.it is impossible to protect against kernel exploits.\nthe wall isolates the network.next through the door.citlalpol stands there.it determines PASS&#x2F;REFUSE for each connection based on &quot;access.json&quot;.\nIf the communication goes through the door, then all of connection attempts reaching the door is recorded as one line of JSONL.\nWhen catch-all is enabled,the wall catches the program ignoring proxy configuration,and denies connection having no declaration at access.json.\nzoozve(<a href=\"https:&#x2F;&#x2F;github.com&#x2F;Crux-xurC&#x2F;zoozve\" rel=\"nofollow\">https:&#x2F;&#x2F;github.com&#x2F;Crux-xurC&#x2F;zoozve</a>) is the gatekeeper standing in front of a local server specified by &quot;to&quot; in access.json.<p>4.Having to open multiple terminal tabs can feel like a hassle.<p>-&gt;witness<p>Before running it, you prepare a file defining the execution steps.\nwitness tui guides you through these steps one by one, switching the terminal focus to the appropriate window for each step. this makes the workflow explicit and sequential.\nThis TUI requires tmux.Details in the reply.<p>I suspect there may be other concerns as well.I have compiled answers to these in a README or FAQ file within each repository.\nand I documented responsibilities in a file named scope.md.\nWhen actually using it,Please confirm your environment such as Linux x86_64, Nix flakes, and available disk space(The total size of mict is approximately 2 GB.),\nand execute the following commands to perform the installation.<p><pre><code>  nix profile add github:Crux-xurC&#x2F;mict\n  mict check      \n  mict setup      \n  mict start      </code></pre>\nThank you.",
-      "title": "Show HN: Mict – A Nix bundle of tools for code tracing and network control",
-      "url": "https://github.com/Crux-xurC/mict"
+      "summary": "Hi HN,<p>For those unfamiliar, GTFS, and GTFS-RT, the realtime equivalent, are the file formats that transit agencies use to distribute their routes, stops, departures, and other information to Google&#x2F;Apple Maps. Pretty much every transit agency already produces them from their planning software. The GTFS format is basically just a ZIP of CSV files and GTFS-RT a protocol buffer for realtime transit data (eg. bus positions), so they resist any kind of programmatic access without a layer of interpretation.<p>Eight years ago SFMTA* (Muni) asked us to make a web page to get realtime transit displays running in the new Salesforce Transit Center, because their existing vendor was taking too long. We are a web shop that works on very large sets of content (SFMTA&#x27;s website has more than 30,000 pages), and we are pretty allergic to over-built application solutions where a simple webpage will do. We saw an opportunity to solve our client&#x27;s problem and create a general-purpose solution with the tool we already love using to manage large sets of content.<p>We built a custom module that imports GTFS feeds into Drupal, which allows them to be fielded with annotations, such as &quot;This stop is closed from X to Y&quot; or to have different &quot;skins&quot; applied to stops at different locations. Over time, this one module grew into several as SFMTA wanted to add realtime data to their website&#x27;s stop pages, and custom maps. We then developed Caltrain and SMCTD&#x27;s websites using the same tools (all open-sourced as Drupal modules).<p>GTFS.media now gives transit agencies the tools to leverage their existing GTFS data to solve problems that have been handled manually for years: Instead of hand-entering times into schedule tables, they can automatically generate them. Instead of manually drawing print maps in Illustrator, they can use their own branded map styles to create them from data. Instead of hiring another vendor to manage software running on their shelter displays, they can just point the display&#x27;s browser at their own webpage. The list goes on, and these are built from actual use cases, not imagined ones.<p>The whole suite is free and open-source, and if an agency is already running Drupal (many are), it integrates into their existing site. It can also be run on its own and exposes data via a permissioned API to select consumers (or the whole world). It&#x27;s solved a lot of problems for us and our clients, and we hope that it can be used for a lot more use cases we&#x27;ve never considered before. We strongly believe in the open-source ideology and community, and if you&#x27;re working for a transit agency and have ideas, we would love to hear from you.<p>Oh, and the transit center displays are still running the suite, eight years later.<p>Check it out at <a href=\"https:&#x2F;&#x2F;gtfs.media\" rel=\"nofollow\">https:&#x2F;&#x2F;gtfs.media</a><p>* Mention of SFMTA, Caltrain, or SMCTD  does not imply endorsement",
+      "title": "Show HN: GTFS.media – Open-source live displays, maps, and schedules, from GTFS",
+      "url": "https://gtfs.media/"
     },
     {
       "analysis": {
@@ -1297,13 +1370,13 @@
         "recommendation": "пропустить",
         "relevance_score": 0,
         "status": "ok",
-        "summary": "Olive CSS: Utility class vanilla CSS framework, Lisp powered, Tailwind syntax.",
+        "summary": "Olive CSS: Utility class vanilla CSS framework, Lisp powered, Tailwind syntax",
         "tags": [
-          "css",
-          "framework",
-          "lisp"
+          "Olive CSS",
+          "CSS",
+          "vanilla CSS"
         ],
-        "why_it_matters": "Olive CSS is a utility class that allows for the creation of CSS frameworks, which can be a n"
+        "why_it_matters": "Olive CSS framework"
       },
       "id": "hackernews:50757717",
       "metadata": {
@@ -1372,145 +1445,79 @@
         "recommendation": "пропустить",
         "relevance_score": 0,
         "status": "ok",
-        "summary": "Show HN: Z5 CODE – UI components and templates for front-end developers.",
+        "summary": "Show HN: Breach – a social media platform for humpback whales",
         "tags": [
-          "frontend",
-          "web",
-          "framework"
+          "Breach",
+          "social media",
+          "platform"
         ],
-        "why_it_matters": "Z5 CODE is a framework that provides UI components and templates for front-end developers, which can"
+        "why_it_matters": "Breach social media platform"
       },
-      "id": "hackernews:50973172",
+      "id": "hackernews:50963575",
       "metadata": {
-        "author": "z5code",
+        "author": "donebysimon",
         "comments": 0,
-        "hn_url": "https://news.ycombinator.com/item?id=50973172",
-        "points": 1,
+        "hn_url": "https://news.ycombinator.com/item?id=50963575",
+        "points": 2,
         "topics": [
           "web_technologies"
         ]
       },
-      "published_at": "2026-12-20T03:35:47Z",
+      "published_at": "2026-12-19T10:13:27Z",
       "raw": {
         "_highlightResult": {
           "author": {
             "matchLevel": "none",
             "matchedWords": [],
-            "value": "z5code"
+            "value": "donebysimon"
           },
-          "title": {
+          "story_text": {
             "fullyHighlighted": false,
             "matchLevel": "full",
             "matchedWords": [
               "frontend"
             ],
-            "value": "Show HN: Z5 CODE – UI components and templates for <em>front-end</em> developers"
-          },
-          "url": {
-            "matchLevel": "none",
-            "matchedWords": [],
-            "value": "https://www.z5code.com"
-          }
-        },
-        "_tags": [
-          "story",
-          "author_z5code",
-          "story_50973172",
-          "show_hn"
-        ],
-        "author": "z5code",
-        "children": [
-          50973182
-        ],
-        "created_at": "2026-12-20T03:35:47Z",
-        "created_at_i": 1797737747,
-        "num_comments": 0,
-        "objectID": "50973172",
-        "points": 1,
-        "story_id": 50973172,
-        "title": "Show HN: Z5 CODE – UI components and templates for front-end developers",
-        "updated_at": "2026-12-20T03:41:09Z",
-        "url": "https://www.z5code.com"
-      },
-      "source": "hackernews",
-      "summary": "",
-      "title": "Show HN: Z5 CODE – UI components and templates for front-end developers",
-      "url": "https://www.z5code.com"
-    },
-    {
-      "analysis": {
-        "category": "other",
-        "recommendation": "пропустить",
-        "relevance_score": 0,
-        "status": "ok",
-        "summary": "reveal.js: a slick, JavaScript-based, FOSS presentation framework.",
-        "tags": [
-          "presentation",
-          "JavaScript",
-          "FOSS"
-        ],
-        "why_it_matters": "reveal.js is a JavaScript-based presentation framework that can be used for creating presentations, "
-      },
-      "id": "hackernews:50406924",
-      "metadata": {
-        "author": "Bluestein",
-        "comments": 0,
-        "hn_url": "https://news.ycombinator.com/item?id=50406924",
-        "points": 1,
-        "topics": [
-          "javascript_frameworks"
-        ]
-      },
-      "published_at": "2026-11-07T18:49:00Z",
-      "raw": {
-        "_highlightResult": {
-          "author": {
-            "matchLevel": "none",
-            "matchedWords": [],
-            "value": "Bluestein"
+            "value": "Breach turns real humpback sightings into a mock Strava called <a href=\"https://risa.breach.blue\" rel=\"nofollow\">https://risa.breach.blue</a>, mock Polarsteps called <a href=\"https://wake.breach.blue\" rel=\"nofollow\">https://wake.breach.blue</a> and real Bluesky posts <a href=\"https://bsky.app/profile/breach.blue/feed/whales\" rel=\"nofollow\">https://bsky.app/profile/breach.blue/feed/whales</a><p>The idea came to me when I heard about <a href=\"https://happywhale.com\" rel=\"nofollow\">https://happywhale.com</a>, a citizen science project that identifies humpback whales based on their fluke. Apparently those are like fingerprints, individual for each whale, an AI model is trained to recognize those. The fact that whales wave in the open with something that truly identifies them made me think about privacy and security issues when giving our fingerprints to the local government to get our identity card. What if that data were <i>breached</i>?<p>On the other hand, we share a large amount of personal info on social media. <a href=\"https://breach.blue\" rel=\"nofollow\">https://breach.blue</a> is a project that plays with all of this. It is a social media platform, based on raw data, with the humpback whales as the leading characters.<p>In the backend, actual whale sightings, sea depths, and temperatures are collected. Then, dive stats are modeled to create realistic-looking activities. On the <em>frontend</em>, every self-respecting product needs premium features behind a paywall, that's Risa Deep. The only remark here: there is nothing there, I only use it to promote stats that are unavailable to me. You can try to register, but you need to have a positive fluke scan...<p>Each whale has a bio, an LLM writes the profiles and the activity description based on the provided data. They can follow each other if they were photographed in the same bay in the same week, and that happened twice, in different weeks.<p>The project is split into a dozen independently running services, with Postgres being the only point of contact between them. It has its own AT Proto server for the Bluesky posts and it renders maps from its own PMTiles basemap.<p>Of course I made heavy use of an AI assistant, from discussing the architecture through project management to <em>frontend</em> integration tests. The project is so big that I could not have done it without it: another side project would have taken over before this one was finished. I worked on it over 6 months, with different intensities, from writing out the first idea to posting the first Bluesky post.<p>Special shout-out to <a href=\"https://happywhale.com\" rel=\"nofollow\">https://happywhale.com</a> for giving me the green light for this, <a href=\"https://www.gbif.org\" rel=\"nofollow\">https://www.gbif.org</a> and all the contributing photographers who made this possible. I had to find a balance many times between using data, giving credits, and not breaching data myself. The photographers' names, for instance, are never shown.<p>You can read more over here <a href=\"https://donebysimon.be/2026/12/09/breach\" rel=\"nofollow\">https://donebysimon.be/2026/12/09/breach</a> if you want to have some more background info about the project."
           },
           "title": {
-            "fullyHighlighted": false,
-            "matchLevel": "full",
-            "matchedWords": [
-              "javascript",
-              "framework"
-            ],
-            "value": "reveal.js: a slick, <em>JavaScript</em>-based, FOSS presentation <em>framework</em>"
+            "matchLevel": "none",
+            "matchedWords": [],
+            "value": "Show HN: Breach – a social media platform for humpback whales"
           },
           "url": {
-            "fullyHighlighted": false,
-            "matchLevel": "full",
-            "matchedWords": [
-              "javascript",
-              "framework"
-            ],
-            "value": "https://neilzone.co.uk/2022/05/tinkering-with-revealjs-a-slick-<em>javascript</em>-based-foss-presentation-<em>framework</em>/"
+            "matchLevel": "none",
+            "matchedWords": [],
+            "value": "https://breach.blue"
           }
         },
         "_tags": [
           "story",
-          "author_Bluestein",
-          "story_50406924"
+          "author_donebysimon",
+          "story_50963575",
+          "show_hn"
         ],
-        "author": "Bluestein",
-        "created_at": "2026-11-07T18:49:00Z",
-        "created_at_i": 1794077340,
+        "author": "donebysimon",
+        "children": [
+          50964832
+        ],
+        "created_at": "2026-12-19T10:13:27Z",
+        "created_at_i": 1797675207,
         "num_comments": 0,
-        "objectID": "50406924",
-        "points": 1,
-        "story_id": 50406924,
-        "title": "reveal.js: a slick, JavaScript-based, FOSS presentation framework",
-        "updated_at": "2026-11-07T18:53:45Z",
-        "url": "https://neilzone.co.uk/2022/05/tinkering-with-revealjs-a-slick-javascript-based-foss-presentation-framework/"
+        "objectID": "50963575",
+        "points": 2,
+        "story_id": 50963575,
+        "story_text": "Breach turns real humpback sightings into a mock Strava called <a href=\"https:&#x2F;&#x2F;risa.breach.blue\" rel=\"nofollow\">https:&#x2F;&#x2F;risa.breach.blue</a>, mock Polarsteps called <a href=\"https:&#x2F;&#x2F;wake.breach.blue\" rel=\"nofollow\">https:&#x2F;&#x2F;wake.breach.blue</a> and real Bluesky posts <a href=\"https:&#x2F;&#x2F;bsky.app&#x2F;profile&#x2F;breach.blue&#x2F;feed&#x2F;whales\" rel=\"nofollow\">https:&#x2F;&#x2F;bsky.app&#x2F;profile&#x2F;breach.blue&#x2F;feed&#x2F;whales</a><p>The idea came to me when I heard about <a href=\"https:&#x2F;&#x2F;happywhale.com\" rel=\"nofollow\">https:&#x2F;&#x2F;happywhale.com</a>, a citizen science project that identifies humpback whales based on their fluke. Apparently those are like fingerprints, individual for each whale, an AI model is trained to recognize those. The fact that whales wave in the open with something that truly identifies them made me think about privacy and security issues when giving our fingerprints to the local government to get our identity card. What if that data were <i>breached</i>?<p>On the other hand, we share a large amount of personal info on social media. <a href=\"https:&#x2F;&#x2F;breach.blue\" rel=\"nofollow\">https:&#x2F;&#x2F;breach.blue</a> is a project that plays with all of this. It is a social media platform, based on raw data, with the humpback whales as the leading characters.<p>In the backend, actual whale sightings, sea depths, and temperatures are collected. Then, dive stats are modeled to create realistic-looking activities. On the frontend, every self-respecting product needs premium features behind a paywall, that&#x27;s Risa Deep. The only remark here: there is nothing there, I only use it to promote stats that are unavailable to me. You can try to register, but you need to have a positive fluke scan...<p>Each whale has a bio, an LLM writes the profiles and the activity description based on the provided data. They can follow each other if they were photographed in the same bay in the same week, and that happened twice, in different weeks.<p>The project is split into a dozen independently running services, with Postgres being the only point of contact between them. It has its own AT Proto server for the Bluesky posts and it renders maps from its own PMTiles basemap.<p>Of course I made heavy use of an AI assistant, from discussing the architecture through project management to frontend integration tests. The project is so big that I could not have done it without it: another side project would have taken over before this one was finished. I worked on it over 6 months, with different intensities, from writing out the first idea to posting the first Bluesky post.<p>Special shout-out to <a href=\"https:&#x2F;&#x2F;happywhale.com\" rel=\"nofollow\">https:&#x2F;&#x2F;happywhale.com</a> for giving me the green light for this, <a href=\"https:&#x2F;&#x2F;www.gbif.org\" rel=\"nofollow\">https:&#x2F;&#x2F;www.gbif.org</a> and all the contributing photographers who made this possible. I had to find a balance many times between using data, giving credits, and not breaching data myself. The photographers&#x27; names, for instance, are never shown.<p>You can read more over here <a href=\"https:&#x2F;&#x2F;donebysimon.be&#x2F;2026&#x2F;12&#x2F;09&#x2F;breach\" rel=\"nofollow\">https:&#x2F;&#x2F;donebysimon.be&#x2F;2026&#x2F;12&#x2F;09&#x2F;breach</a> if you want to have some more background info about the project.",
+        "title": "Show HN: Breach – a social media platform for humpback whales",
+        "updated_at": "2026-12-19T17:01:40Z",
+        "url": "https://breach.blue"
       },
       "source": "hackernews",
-      "summary": "",
-      "title": "reveal.js: a slick, JavaScript-based, FOSS presentation framework",
-      "url": "https://neilzone.co.uk/2022/05/tinkering-with-revealjs-a-slick-javascript-based-foss-presentation-framework/"
+      "summary": "Breach turns real humpback sightings into a mock Strava called <a href=\"https:&#x2F;&#x2F;risa.breach.blue\" rel=\"nofollow\">https:&#x2F;&#x2F;risa.breach.blue</a>, mock Polarsteps called <a href=\"https:&#x2F;&#x2F;wake.breach.blue\" rel=\"nofollow\">https:&#x2F;&#x2F;wake.breach.blue</a> and real Bluesky posts <a href=\"https:&#x2F;&#x2F;bsky.app&#x2F;profile&#x2F;breach.blue&#x2F;feed&#x2F;whales\" rel=\"nofollow\">https:&#x2F;&#x2F;bsky.app&#x2F;profile&#x2F;breach.blue&#x2F;feed&#x2F;whales</a><p>The idea came to me when I heard about <a href=\"https:&#x2F;&#x2F;happywhale.com\" rel=\"nofollow\">https:&#x2F;&#x2F;happywhale.com</a>, a citizen science project that identifies humpback whales based on their fluke. Apparently those are like fingerprints, individual for each whale, an AI model is trained to recognize those. The fact that whales wave in the open with something that truly identifies them made me think about privacy and security issues when giving our fingerprints to the local government to get our identity card. What if that data were <i>breached</i>?<p>On the other hand, we share a large amount of personal info on social media. <a href=\"https:&#x2F;&#x2F;breach.blue\" rel=\"nofollow\">https:&#x2F;&#x2F;breach.blue</a> is a project that plays with all of this. It is a social media platform, based on raw data, with the humpback whales as the leading characters.<p>In the backend, actual whale sightings, sea depths, and temperatures are collected. Then, dive stats are modeled to create realistic-looking activities. On the frontend, every self-respecting product needs premium features behind a paywall, that&#x27;s Risa Deep. The only remark here: there is nothing there, I only use it to promote stats that are unavailable to me. You can try to register, but you need to have a positive fluke scan...<p>Each whale has a bio, an LLM writes the profiles and the activity description based on the provided data. They can follow each other if they were photographed in the same bay in the same week, and that happened twice, in different weeks.<p>The project is split into a dozen independently running services, with Postgres being the only point of contact between them. It has its own AT Proto server for the Bluesky posts and it renders maps from its own PMTiles basemap.<p>Of course I made heavy use of an AI assistant, from discussing the architecture through project management to frontend integration tests. The project is so big that I could not have done it without it: another side project would have taken over before this one was finished. I worked on it over 6 months, with different intensities, from writing out the first idea to posting the first Bluesky post.<p>Special shout-out to <a href=\"https:&#x2F;&#x2F;happywhale.com\" rel=\"nofollow\">https:&#x2F;&#x2F;happywhale.com</a> for giving me the green light for this, <a href=\"https:&#x2F;&#x2F;www.gbif.org\" rel=\"nofollow\">https:&#x2F;&#x2F;www.gbif.org</a> and all the contributing photographers who made this possible. I had to find a balance many times between using data, giving credits, and not breaching data myself. The photographers&#x27; names, for instance, are never shown.<p>You can read more over here <a href=\"https:&#x2F;&#x2F;donebysimon.be&#x2F;2026&#x2F;12&#x2F;09&#x2F;breach\" rel=\"nofollow\">https:&#x2F;&#x2F;donebysimon.be&#x2F;2026&#x2F;12&#x2F;09&#x2F;breach</a> if you want to have some more background info about the project.",
+      "title": "Show HN: Breach – a social media platform for humpback whales",
+      "url": "https://breach.blue"
     }
   ],
-  "generated_at": "2026-12-22T13:25:54.719510+00:00",
+  "generated_at": "2026-12-22T20:41:52.350113+00:00",
   "schema_version": 1,
   "sources": {
     "css_frameworks": {

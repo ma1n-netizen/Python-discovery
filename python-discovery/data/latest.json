@@ -10,16 +10,16 @@
     {
       "analysis": {
         "category": "javascript_framework",
-        "recommendation": "пропустить",
+        "recommendation": "наблюдать",
         "relevance_score": 0,
         "status": "ok",
         "summary": "Why build another JavaScript framework when we have React, Vue, and Angular?",
         "tags": [
-          "react",
-          "vue",
-          "angular"
+          "javascript",
+          "framework",
+          "reactjs"
         ],
-        "why_it_matters": "The article discusses the advantages of using React, Vue, and Angular over other JavaScript-based UI"
+        "why_it_matters": "The article discusses the reasons why developers might choose to build another JavaScript framework,"
       },
       "id": "hackernews:50898411",
       "metadata": {
@@ -81,16 +81,16 @@
     {
       "analysis": {
         "category": "javascript_library",
-        "recommendation": "пропустить",
+        "recommendation": "наблюдать",
         "relevance_score": 0,
         "status": "ok",
         "summary": "Show HN: SQLite's canonical JavaScript/WASM now builds without Emscripten",
         "tags": [
-          "sqlite",
-          "emscripten",
-          "javascript"
+          "javascript",
+          "library",
+          "sqlite"
         ],
-        "why_it_matters": "The article discusses the benefits of using SQLite's canonical JavaScript/WASM instead of Emscripten"
+        "why_it_matters": "The article discusses the benefits of SQLite's canonical JavaScript/WASM now building without Emscri"
       },
       "id": "hackernews:50947108",
       "metadata": {
@@ -162,16 +162,16 @@
     {
       "analysis": {
         "category": "css_tool",
-        "recommendation": "пропустить",
+        "recommendation": "наблюдать",
         "relevance_score": 0,
         "status": "ok",
         "summary": "Show HN: Fold.page – Turn HTML/CSS/JS into 3D web pages",
         "tags": [
-          "fold.page",
-          "3d",
-          "webpage"
+          "css",
+          "tool",
+          "3d"
         ],
-        "why_it_matters": "The article discusses the advantages of using Fold.page for 3D web page rendering"
+        "why_it_matters": "The article discusses the benefits of using Fold.page for generating 3D web pages"
       },
       "id": "hackernews:50937787",
       "metadata": {
@@ -245,16 +245,16 @@
     {
       "analysis": {
         "category": "web_technology",
-        "recommendation": "пропустить",
+        "recommendation": "наблюдать",
         "relevance_score": 0,
         "status": "ok",
         "summary": "Show HN: Universal Code Maker, QR and barcode generators with labels and guides",
         "tags": [
-          "universal_code_maker",
-          "qr",
-          "barcode"
+          "web",
+          "tool",
+          "code"
         ],
-        "why_it_matters": "The article discusses the advantages of using Universal Code Maker for QR and barcode generation"
+        "why_it_matters": "The article discusses the benefits of using Universal Code Maker for generating QR and barcode"
       },
       "id": "hackernews:50906378",
       "metadata": {
@@ -320,88 +320,87 @@
     },
     {
       "analysis": {
-        "category": "other",
-        "recommendation": "пропустить",
+        "category": "javascript_framework",
+        "recommendation": "наблюдать",
         "relevance_score": 0,
         "status": "ok",
-        "summary": "Show HN: A voice agent that has to prove what it booked",
+        "summary": "Hiring Front End Enginner",
         "tags": [
-          "voice_agent",
-          "proof",
-          "booked"
+          "javascript",
+          "framework",
+          "front-end-engineer"
         ],
-        "why_it_matters": "The article discusses the advantages of using a voice agent for proving its booked"
+        "why_it_matters": "The article discusses the benefits of hiring a front-end engineer"
       },
-      "id": "hackernews:50994638",
+      "id": "hackernews:51003077",
       "metadata": {
-        "author": "rishi-20",
+        "author": "rabenarivonatan",
         "comments": 0,
-        "hn_url": "https://news.ycombinator.com/item?id=50994638",
-        "points": 1,
+        "hn_url": "https://news.ycombinator.com/item?id=51003077",
+        "points": 2,
         "topics": [
           "web_technologies"
         ]
       },
-      "published_at": "2026-12-21T18:34:54Z",
+      "published_at": "2026-12-22T07:48:43Z",
       "raw": {
         "_highlightResult": {
           "author": {
             "matchLevel": "none",
             "matchedWords": [],
-            "value": "rishi-20"
+            "value": "rabenarivonatan"
           },
           "title": {
-            "matchLevel": "none",
-            "matchedWords": [],
-            "value": "Show HN: A voice agent that has to prove what it booked"
-          },
-          "url": {
             "fullyHighlighted": false,
             "matchLevel": "full",
             "matchedWords": [
               "frontend"
             ],
-            "value": "https://github.com/rishi-sangare/<em>frontd</em>esk-ledger"
+            "value": "Hiring <em>Front End</em> Enginner"
+          },
+          "url": {
+            "matchLevel": "none",
+            "matchedWords": [],
+            "value": "https://jobs.micro1.ai/post/e907ce21-988d-4d34-87b1-a902bbd07316?referralCode=10883eec-d133-4292-8099-aaa601952d71&utm_source=referral&utm_medium=share&utm_campaign=job_referral"
           }
         },
         "_tags": [
           "story",
-          "author_rishi-20",
-          "story_50994638",
-          "show_hn"
+          "author_rabenarivonatan",
+          "story_51003077"
         ],
-        "author": "rishi-20",
+        "author": "rabenarivonatan",
         "children": [
-          50994647
+          51003078
         ],
-        "created_at": "2026-12-21T18:34:54Z",
-        "created_at_i": 1797878094,
+        "created_at": "2026-12-22T07:48:43Z",
+        "created_at_i": 1797925723,
         "num_comments": 0,
-        "objectID": "50994638",
-        "points": 1,
-        "story_id": 50994638,
-        "title": "Show HN: A voice agent that has to prove what it booked",
-        "updated_at": "2026-12-21T18:39:30Z",
-        "url": "https://github.com/rishi-sangare/frontdesk-ledger"
+        "objectID": "51003077",
+        "points": 2,
+        "story_id": 51003077,
+        "title": "Hiring Front End Enginner",
+        "updated_at": "2026-12-22T07:51:16Z",
+        "url": "https://jobs.micro1.ai/post/e907ce21-988d-4d34-87b1-a902bbd07316?referralCode=10883eec-d133-4292-8099-aaa601952d71&utm_source=referral&utm_medium=share&utm_campaign=job_referral"
       },
       "source": "hackernews",
       "summary": "",
-      "title": "Show HN: A voice agent that has to prove what it booked",
-      "url": "https://github.com/rishi-sangare/frontdesk-ledger"
+      "title": "Hiring Front End Enginner",
+      "url": "https://jobs.micro1.ai/post/e907ce21-988d-4d34-87b1-a902bbd07316?referralCode=10883eec-d133-4292-8099-aaa601952d71&utm_source=referral&utm_medium=share&utm_campaign=job_referral"
     },
     {
       "analysis": {
         "category": "javascript_framework",
-        "recommendation": "наблюдать",
+        "recommendation": "пропустить",
         "relevance_score": 0,
         "status": "ok",
         "summary": "Show HN: Graphvein – Trace calls to handlers and tables across repos, no LLM",
         "tags": [
           "javascript",
           "framework",
-          "trace calls to table"
+          "trace_calls"
         ],
-        "why_it_matters": "This is a JavaScript framework that allows developers to trace calls to handlers and tables across a"
+        "why_it_matters": "This is a JavaScript framework that provides a way to trace calls to handlers and tables across a re"
       },
       "id": "hackernews:50656925",
       "metadata": {
@@ -472,16 +471,16 @@
     {
       "analysis": {
         "category": "javascript_library",
-        "recommendation": "наблюдать",
+        "recommendation": "пропустить",
         "relevance_score": 0,
         "status": "ok",
         "summary": "Show HN: Python, NumPy, C++/WASM, SIMD, GPU in one editable browser benchmark",
         "tags": [
           "javascript",
           "library",
-          "performance"
+          "python"
         ],
-        "why_it_matters": "This is a JavaScript library that allows developers to compare the performance of different"
+        "why_it_matters": "This is a JavaScript library that provides a way to run Python, NumPy, C++/WASM, SIMD, and GPU in a "
       },
       "id": "hackernews:50907484",
       "metadata": {
@@ -550,16 +549,16 @@
     {
       "analysis": {
         "category": "css_tool",
-        "recommendation": "наблюдать",
+        "recommendation": "пропустить",
         "relevance_score": 0,
         "status": "ok",
         "summary": "Show HN: TasteLab, iterative UI design with agents",
         "tags": [
           "css",
           "tool",
-          "UI design"
+          "agents"
         ],
-        "why_it_matters": "This is a JavaScript library that allows developers to create interactive UIs with agents"
+        "why_it_matters": "This is a JavaScript library that provides a way to design UIs using agents, allowing for "
       },
       "id": "hackernews:50922646",
       "metadata": {
@@ -628,17 +627,17 @@
     },
     {
       "analysis": {
-        "category": "css_framework",
-        "recommendation": "наблюдать",
+        "category": "web_technology",
+        "recommendation": "пропустить",
         "relevance_score": 0,
         "status": "ok",
         "summary": "Show HN: Surveil.watch – Magic: The Gathering Meta Viewer (Node.js, SQLite)",
         "tags": [
-          "css",
-          "framework",
-          "meta viewer"
+          "javascript",
+          "library",
+          "meta_viewer"
         ],
-        "why_it_matters": "This is a JavaScript library that allows developers to view and edit data in a"
+        "why_it_matters": "This is a JavaScript library that provides a way to view the Meta Viewer of Magic: The Gathering, "
       },
       "id": "hackernews:50867547",
       "metadata": {
@@ -703,75 +702,79 @@
     },
     {
       "analysis": {
-        "category": "web_technology",
-        "recommendation": "наблюдать",
+        "category": "css_framework",
+        "recommendation": "пропустить",
         "relevance_score": 0,
         "status": "ok",
-        "summary": "NRF2240 RF Front-End Module",
+        "summary": "Show HN: A voice agent that has to prove what it booked",
         "tags": [
-          "javascript",
-          "module",
-          "front-end"
+          "css",
+          "framework",
+          "agents"
         ],
-        "why_it_matters": "This is a JavaScript module that allows developers to create a front-end for a"
+        "why_it_matters": "This is a JavaScript library that provides a way to design UIs using agents, allowing for "
       },
-      "id": "hackernews:50988998",
+      "id": "hackernews:50994638",
       "metadata": {
-        "author": "hasheddan",
+        "author": "rishi-20",
         "comments": 0,
-        "hn_url": "https://news.ycombinator.com/item?id=50988998",
-        "points": 4,
+        "hn_url": "https://news.ycombinator.com/item?id=50994638",
+        "points": 1,
         "topics": [
           "web_technologies"
         ]
       },
-      "published_at": "2026-12-21T11:17:24Z",
+      "published_at": "2026-12-21T18:34:54Z",
       "raw": {
         "_highlightResult": {
           "author": {
             "matchLevel": "none",
             "matchedWords": [],
-            "value": "hasheddan"
+            "value": "rishi-20"
           },
           "title": {
+            "matchLevel": "none",
+            "matchedWords": [],
+            "value": "Show HN: A voice agent that has to prove what it booked"
+          },
+          "url": {
             "fullyHighlighted": false,
             "matchLevel": "full",
             "matchedWords": [
               "frontend"
             ],
-            "value": "NRF2240 RF <em>Front-End</em> Module"
-          },
-          "url": {
-            "matchLevel": "none",
-            "matchedWords": [],
-            "value": "https://www.nordicsemi.com/Nordic-news/2026/12/Nordic-launches-new-RF-FEM-enabling-easy-range-extension-for-all-nRF54L-Series-designs"
+            "value": "https://github.com/rishi-sangare/<em>frontd</em>esk-ledger"
           }
         },
         "_tags": [
           "story",
-          "author_hasheddan",
-          "story_50988998"
+          "author_rishi-20",
+          "story_50994638",
+          "show_hn"
         ],
-        "author": "hasheddan",
-        "created_at": "2026-12-21T11:17:24Z",
-        "created_at_i": 1797851844,
+        "author": "rishi-20",
+        "children": [
+          50994647
+        ],
+        "created_at": "2026-12-21T18:34:54Z",
+        "created_at_i": 1797878094,
         "num_comments": 0,
-        "objectID": "50988998",
-        "points": 4,
-        "story_id": 50988998,
-        "title": "NRF2240 RF Front-End Module",
-        "updated_at": "2026-12-21T14:06:45Z",
-        "url": "https://www.nordicsemi.com/Nordic-news/2026/12/Nordic-launches-new-RF-FEM-enabling-easy-range-extension-for-all-nRF54L-Series-designs"
+        "objectID": "50994638",
+        "points": 1,
+        "story_id": 50994638,
+        "title": "Show HN: A voice agent that has to prove what it booked",
+        "updated_at": "2026-12-21T18:39:30Z",
+        "url": "https://github.com/rishi-sangare/frontdesk-ledger"
       },
       "source": "hackernews",
       "summary": "",
-      "title": "NRF2240 RF Front-End Module",
-      "url": "https://www.nordicsemi.com/Nordic-news/2026/12/Nordic-launches-new-RF-FEM-enabling-easy-range-extension-for-all-nRF54L-Series-designs"
+      "title": "Show HN: A voice agent that has to prove what it booked",
+      "url": "https://github.com/rishi-sangare/frontdesk-ledger"
     },
     {
       "analysis": {
         "category": "javascript_framework",
-        "recommendation": "пропустить",
+        "recommendation": "наблюдать",
         "relevance_score": 0,
         "status": "ok",
         "summary": "Show HN: mib – A 300KiB Vim-Style Markdown Scratchpad for Linux / Wayland",
@@ -845,15 +848,15 @@
     },
     {
       "analysis": {
-        "category": "javascript_framework",
-        "recommendation": "пропустить",
+        "category": "javascript_library",
+        "recommendation": "наблюдать",
         "relevance_score": 0,
         "status": "ok",
         "summary": "Show HN: Quark – native apps with react. no webview or Chromium",
         "tags": [
           "react",
-          "native_apps",
-          "apps"
+          "native apps",
+          "native apps with"
         ],
         "why_it_matters": "This is a native apps with react. no webview or Chromium, which is a native apps with react. no web"
       },
@@ -927,14 +930,14 @@
     {
       "analysis": {
         "category": "css_framework",
-        "recommendation": "пропустить",
+        "recommendation": "наблюдать",
         "relevance_score": 0,
         "status": "ok",
         "summary": "Show HN: Kerf – a CSS framework that fails the build on accessibility errors",
         "tags": [
           "css",
           "framework",
-          "framework"
+          "build"
         ],
         "why_it_matters": "This is a CSS framework that fails the build on accessibility errors, which is a CSS framework that"
       },
@@ -999,35 +1002,35 @@
     },
     {
       "analysis": {
-        "category": "web_technology",
-        "recommendation": "пропустить",
+        "category": "other",
+        "recommendation": "наблюдать",
         "relevance_score": 0,
         "status": "ok",
-        "summary": "Tinkering with reveal.js: a slick, JavaScript-based, FOSS presentation framework",
+        "summary": "NRF2240 RF Front-End Module",
         "tags": [
-          "reveal.js",
-          "presentation",
-          "framework"
+          "rf",
+          "front-end",
+          "module"
         ],
-        "why_it_matters": "This is a slick, JavaScript-based, FOSS presentation framework, which is a slick, JavaScript-based,"
+        "why_it_matters": "This is a NRF2240 RF Front-End Module, which is a RF Front-End Module, which is a RF Front-End"
       },
-      "id": "hackernews:50973172",
+      "id": "hackernews:50988998",
       "metadata": {
-        "author": "z5code",
+        "author": "hasheddan",
         "comments": 0,
-        "hn_url": "https://news.ycombinator.com/item?id=50973172",
-        "points": 1,
+        "hn_url": "https://news.ycombinator.com/item?id=50988998",
+        "points": 4,
         "topics": [
           "web_technologies"
         ]
       },
-      "published_at": "2026-12-20T03:35:47Z",
+      "published_at": "2026-12-21T11:17:24Z",
       "raw": {
         "_highlightResult": {
           "author": {
             "matchLevel": "none",
             "matchedWords": [],
-            "value": "z5code"
+            "value": "hasheddan"
           },
           "title": {
             "fullyHighlighted": false,
@@ -1035,38 +1038,34 @@
             "matchedWords": [
               "frontend"
             ],
-            "value": "Show HN: Z5 CODE – UI components and templates for <em>front-end</em> developers"
+            "value": "NRF2240 RF <em>Front-End</em> Module"
           },
           "url": {
             "matchLevel": "none",
             "matchedWords": [],
-            "value": "https://www.z5code.com"
+            "value": "https://www.nordicsemi.com/Nordic-news/2026/12/Nordic-launches-new-RF-FEM-enabling-easy-range-extension-for-all-nRF54L-Series-designs"
           }
         },
         "_tags": [
           "story",
-          "author_z5code",
-          "story_50973172",
-          "show_hn"
+          "author_hasheddan",
+          "story_50988998"
         ],
-        "author": "z5code",
-        "children": [
-          50973182
-        ],
-        "created_at": "2026-12-20T03:35:47Z",
-        "created_at_i": 1797737747,
+        "author": "hasheddan",
+        "created_at": "2026-12-21T11:17:24Z",
+        "created_at_i": 1797851844,
         "num_comments": 0,
-        "objectID": "50973172",
-        "points": 1,
-        "story_id": 50973172,
-        "title": "Show HN: Z5 CODE – UI components and templates for front-end developers",
-        "updated_at": "2026-12-20T03:41:09Z",
-        "url": "https://www.z5code.com"
+        "objectID": "50988998",
+        "points": 4,
+        "story_id": 50988998,
+        "title": "NRF2240 RF Front-End Module",
+        "updated_at": "2026-12-21T14:06:45Z",
+        "url": "https://www.nordicsemi.com/Nordic-news/2026/12/Nordic-launches-new-RF-FEM-enabling-easy-range-extension-for-all-nRF54L-Series-designs"
       },
       "source": "hackernews",
       "summary": "",
-      "title": "Show HN: Z5 CODE – UI components and templates for front-end developers",
-      "url": "https://www.z5code.com"
+      "title": "NRF2240 RF Front-End Module",
+      "url": "https://www.nordicsemi.com/Nordic-news/2026/12/Nordic-launches-new-RF-FEM-enabling-easy-range-extension-for-all-nRF54L-Series-designs"
     },
     {
       "analysis": {
@@ -1078,9 +1077,9 @@
         "tags": [
           "reveal.js",
           "JavaScript",
-          "FOSS framework"
+          "FOSS presentation"
         ],
-        "why_it_matters": "JavaScript-based, FOSS framework for creating slick, interactive presentations"
+        "why_it_matters": "JavaScript-фреймворки и библиотеки, CSS-инструменты и фреймворки, новые веб-технологии"
       },
       "id": "hackernews:50428858",
       "metadata": {
@@ -1149,10 +1148,10 @@
         "summary": "What's the best JavaScript table library?",
         "tags": [
           "javascript",
-          "table",
-          "library"
+          "tabular data",
+          "tabular data library"
         ],
-        "why_it_matters": "This is a question about the best JavaScript table library, which is a topic of discussion in the #h"
+        "why_it_matters": "This is a question that many developers ask, and it's a good one to answer. The best JavaScript tabl"
       },
       "id": "hackernews:50646030",
       "metadata": {
@@ -1217,13 +1216,13 @@
         "recommendation": "пропустить",
         "relevance_score": 0,
         "status": "ok",
-        "summary": "mict is a Nix package bundle for using repositories that I developed.",
+        "summary": "mict – A Nix package bundle for using repositories that I developed.",
         "tags": [
           "nix",
-          "repository",
-          "tracking"
+          "javascript",
+          "repository"
         ],
-        "why_it_matters": "This is a new JavaScript framework that allows for the tracking and control of large codebases, as a"
+        "why_it_matters": "This is a Nix package bundle that allows for the use of repositories in a codebase, which can be a n"
       },
       "id": "hackernews:50884807",
       "metadata": {
@@ -1298,13 +1297,13 @@
         "recommendation": "пропустить",
         "relevance_score": 0,
         "status": "ok",
-        "summary": "Olive CSS is a utility class for vanilla CSS framework, powered by Lisp and Tailwind syntax.",
+        "summary": "Olive CSS: Utility class vanilla CSS framework, Lisp powered, Tailwind syntax.",
         "tags": [
           "css",
           "framework",
-          "development"
+          "lisp"
         ],
-        "why_it_matters": "This is a new CSS framework that allows for the development of CSS-based websites and applications."
+        "why_it_matters": "Olive CSS is a utility class that allows for the creation of CSS frameworks, which can be a n"
       },
       "id": "hackernews:50757717",
       "metadata": {
@@ -1373,90 +1372,84 @@
         "recommendation": "пропустить",
         "relevance_score": 0,
         "status": "ok",
-        "summary": "Show HN: Breach – a social media platform for humpback whales",
+        "summary": "Show HN: Z5 CODE – UI components and templates for front-end developers.",
         "tags": [
-          "social_media",
-          "platform",
-          "analysis"
+          "frontend",
+          "web",
+          "framework"
         ],
-        "why_it_matters": "This is a new social media platform that allows for the monitoring and analysis of whale sightings."
+        "why_it_matters": "Z5 CODE is a framework that provides UI components and templates for front-end developers, which can"
       },
-      "id": "hackernews:50963575",
+      "id": "hackernews:50973172",
       "metadata": {
-        "author": "donebysimon",
+        "author": "z5code",
         "comments": 0,
-        "hn_url": "https://news.ycombinator.com/item?id=50963575",
-        "points": 2,
+        "hn_url": "https://news.ycombinator.com/item?id=50973172",
+        "points": 1,
         "topics": [
           "web_technologies"
         ]
       },
-      "published_at": "2026-12-19T10:13:27Z",
+      "published_at": "2026-12-20T03:35:47Z",
       "raw": {
         "_highlightResult": {
           "author": {
             "matchLevel": "none",
             "matchedWords": [],
-            "value": "donebysimon"
+            "value": "z5code"
           },
-          "story_text": {
+          "title": {
             "fullyHighlighted": false,
             "matchLevel": "full",
             "matchedWords": [
               "frontend"
             ],
-            "value": "Breach turns real humpback sightings into a mock Strava called <a href=\"https://risa.breach.blue\" rel=\"nofollow\">https://risa.breach.blue</a>, mock Polarsteps called <a href=\"https://wake.breach.blue\" rel=\"nofollow\">https://wake.breach.blue</a> and real Bluesky posts <a href=\"https://bsky.app/profile/breach.blue/feed/whales\" rel=\"nofollow\">https://bsky.app/profile/breach.blue/feed/whales</a><p>The idea came to me when I heard about <a href=\"https://happywhale.com\" rel=\"nofollow\">https://happywhale.com</a>, a citizen science project that identifies humpback whales based on their fluke. Apparently those are like fingerprints, individual for each whale, an AI model is trained to recognize those. The fact that whales wave in the open with something that truly identifies them made me think about privacy and security issues when giving our fingerprints to the local government to get our identity card. What if that data were <i>breached</i>?<p>On the other hand, we share a large amount of personal info on social media. <a href=\"https://breach.blue\" rel=\"nofollow\">https://breach.blue</a> is a project that plays with all of this. It is a social media platform, based on raw data, with the humpback whales as the leading characters.<p>In the backend, actual whale sightings, sea depths, and temperatures are collected. Then, dive stats are modeled to create realistic-looking activities. On the <em>frontend</em>, every self-respecting product needs premium features behind a paywall, that's Risa Deep. The only remark here: there is nothing there, I only use it to promote stats that are unavailable to me. You can try to register, but you need to have a positive fluke scan...<p>Each whale has a bio, an LLM writes the profiles and the activity description based on the provided data. They can follow each other if they were photographed in the same bay in the same week, and that happened twice, in different weeks.<p>The project is split into a dozen independently running services, with Postgres being the only point of contact between them. It has its own AT Proto server for the Bluesky posts and it renders maps from its own PMTiles basemap.<p>Of course I made heavy use of an AI assistant, from discussing the architecture through project management to <em>frontend</em> integration tests. The project is so big that I could not have done it without it: another side project would have taken over before this one was finished. I worked on it over 6 months, with different intensities, from writing out the first idea to posting the first Bluesky post.<p>Special shout-out to <a href=\"https://happywhale.com\" rel=\"nofollow\">https://happywhale.com</a> for giving me the green light for this, <a href=\"https://www.gbif.org\" rel=\"nofollow\">https://www.gbif.org</a> and all the contributing photographers who made this possible. I had to find a balance many times between using data, giving credits, and not breaching data myself. The photographers' names, for instance, are never shown.<p>You can read more over here <a href=\"https://donebysimon.be/2026/12/09/breach\" rel=\"nofollow\">https://donebysimon.be/2026/12/09/breach</a> if you want to have some more background info about the project."
-          },
-          "title": {
-            "matchLevel": "none",
-            "matchedWords": [],
-            "value": "Show HN: Breach – a social media platform for humpback whales"
+            "value": "Show HN: Z5 CODE – UI components and templates for <em>front-end</em> developers"
           },
           "url": {
             "matchLevel": "none",
             "matchedWords": [],
-            "value": "https://breach.blue"
+            "value": "https://www.z5code.com"
           }
         },
         "_tags": [
           "story",
-          "author_donebysimon",
-          "story_50963575",
+          "author_z5code",
+          "story_50973172",
           "show_hn"
         ],
-        "author": "donebysimon",
+        "author": "z5code",
         "children": [
-          50964832
+          50973182
         ],
-        "created_at": "2026-12-19T10:13:27Z",
-        "created_at_i": 1797675207,
+        "created_at": "2026-12-20T03:35:47Z",
+        "created_at_i": 1797737747,
         "num_comments": 0,
-        "objectID": "50963575",
-        "points": 2,
-        "story_id": 50963575,
-        "story_text": "Breach turns real humpback sightings into a mock Strava called <a href=\"https:&#x2F;&#x2F;risa.breach.blue\" rel=\"nofollow\">https:&#x2F;&#x2F;risa.breach.blue</a>, mock Polarsteps called <a href=\"https:&#x2F;&#x2F;wake.breach.blue\" rel=\"nofollow\">https:&#x2F;&#x2F;wake.breach.blue</a> and real Bluesky posts <a href=\"https:&#x2F;&#x2F;bsky.app&#x2F;profile&#x2F;breach.blue&#x2F;feed&#x2F;whales\" rel=\"nofollow\">https:&#x2F;&#x2F;bsky.app&#x2F;profile&#x2F;breach.blue&#x2F;feed&#x2F;whales</a><p>The idea came to me when I heard about <a href=\"https:&#x2F;&#x2F;happywhale.com\" rel=\"nofollow\">https:&#x2F;&#x2F;happywhale.com</a>, a citizen science project that identifies humpback whales based on their fluke. Apparently those are like fingerprints, individual for each whale, an AI model is trained to recognize those. The fact that whales wave in the open with something that truly identifies them made me think about privacy and security issues when giving our fingerprints to the local government to get our identity card. What if that data were <i>breached</i>?<p>On the other hand, we share a large amount of personal info on social media. <a href=\"https:&#x2F;&#x2F;breach.blue\" rel=\"nofollow\">https:&#x2F;&#x2F;breach.blue</a> is a project that plays with all of this. It is a social media platform, based on raw data, with the humpback whales as the leading characters.<p>In the backend, actual whale sightings, sea depths, and temperatures are collected. Then, dive stats are modeled to create realistic-looking activities. On the frontend, every self-respecting product needs premium features behind a paywall, that&#x27;s Risa Deep. The only remark here: there is nothing there, I only use it to promote stats that are unavailable to me. You can try to register, but you need to have a positive fluke scan...<p>Each whale has a bio, an LLM writes the profiles and the activity description based on the provided data. They can follow each other if they were photographed in the same bay in the same week, and that happened twice, in different weeks.<p>The project is split into a dozen independently running services, with Postgres being the only point of contact between them. It has its own AT Proto server for the Bluesky posts and it renders maps from its own PMTiles basemap.<p>Of course I made heavy use of an AI assistant, from discussing the architecture through project management to frontend integration tests. The project is so big that I could not have done it without it: another side project would have taken over before this one was finished. I worked on it over 6 months, with different intensities, from writing out the first idea to posting the first Bluesky post.<p>Special shout-out to <a href=\"https:&#x2F;&#x2F;happywhale.com\" rel=\"nofollow\">https:&#x2F;&#x2F;happywhale.com</a> for giving me the green light for this, <a href=\"https:&#x2F;&#x2F;www.gbif.org\" rel=\"nofollow\">https:&#x2F;&#x2F;www.gbif.org</a> and all the contributing photographers who made this possible. I had to find a balance many times between using data, giving credits, and not breaching data myself. The photographers&#x27; names, for instance, are never shown.<p>You can read more over here <a href=\"https:&#x2F;&#x2F;donebysimon.be&#x2F;2026&#x2F;12&#x2F;09&#x2F;breach\" rel=\"nofollow\">https:&#x2F;&#x2F;donebysimon.be&#x2F;2026&#x2F;12&#x2F;09&#x2F;breach</a> if you want to have some more background info about the project.",
-        "title": "Show HN: Breach – a social media platform for humpback whales",
-        "updated_at": "2026-12-19T17:01:40Z",
-        "url": "https://breach.blue"
+        "objectID": "50973172",
+        "points": 1,
+        "story_id": 50973172,
+        "title": "Show HN: Z5 CODE – UI components and templates for front-end developers",
+        "updated_at": "2026-12-20T03:41:09Z",
+        "url": "https://www.z5code.com"
       },
       "source": "hackernews",
-      "summary": "Breach turns real humpback sightings into a mock Strava called <a href=\"https:&#x2F;&#x2F;risa.breach.blue\" rel=\"nofollow\">https:&#x2F;&#x2F;risa.breach.blue</a>, mock Polarsteps called <a href=\"https:&#x2F;&#x2F;wake.breach.blue\" rel=\"nofollow\">https:&#x2F;&#x2F;wake.breach.blue</a> and real Bluesky posts <a href=\"https:&#x2F;&#x2F;bsky.app&#x2F;profile&#x2F;breach.blue&#x2F;feed&#x2F;whales\" rel=\"nofollow\">https:&#x2F;&#x2F;bsky.app&#x2F;profile&#x2F;breach.blue&#x2F;feed&#x2F;whales</a><p>The idea came to me when I heard about <a href=\"https:&#x2F;&#x2F;happywhale.com\" rel=\"nofollow\">https:&#x2F;&#x2F;happywhale.com</a>, a citizen science project that identifies humpback whales based on their fluke. Apparently those are like fingerprints, individual for each whale, an AI model is trained to recognize those. The fact that whales wave in the open with something that truly identifies them made me think about privacy and security issues when giving our fingerprints to the local government to get our identity card. What if that data were <i>breached</i>?<p>On the other hand, we share a large amount of personal info on social media. <a href=\"https:&#x2F;&#x2F;breach.blue\" rel=\"nofollow\">https:&#x2F;&#x2F;breach.blue</a> is a project that plays with all of this. It is a social media platform, based on raw data, with the humpback whales as the leading characters.<p>In the backend, actual whale sightings, sea depths, and temperatures are collected. Then, dive stats are modeled to create realistic-looking activities. On the frontend, every self-respecting product needs premium features behind a paywall, that&#x27;s Risa Deep. The only remark here: there is nothing there, I only use it to promote stats that are unavailable to me. You can try to register, but you need to have a positive fluke scan...<p>Each whale has a bio, an LLM writes the profiles and the activity description based on the provided data. They can follow each other if they were photographed in the same bay in the same week, and that happened twice, in different weeks.<p>The project is split into a dozen independently running services, with Postgres being the only point of contact between them. It has its own AT Proto server for the Bluesky posts and it renders maps from its own PMTiles basemap.<p>Of course I made heavy use of an AI assistant, from discussing the architecture through project management to frontend integration tests. The project is so big that I could not have done it without it: another side project would have taken over before this one was finished. I worked on it over 6 months, with different intensities, from writing out the first idea to posting the first Bluesky post.<p>Special shout-out to <a href=\"https:&#x2F;&#x2F;happywhale.com\" rel=\"nofollow\">https:&#x2F;&#x2F;happywhale.com</a> for giving me the green light for this, <a href=\"https:&#x2F;&#x2F;www.gbif.org\" rel=\"nofollow\">https:&#x2F;&#x2F;www.gbif.org</a> and all the contributing photographers who made this possible. I had to find a balance many times between using data, giving credits, and not breaching data myself. The photographers&#x27; names, for instance, are never shown.<p>You can read more over here <a href=\"https:&#x2F;&#x2F;donebysimon.be&#x2F;2026&#x2F;12&#x2F;09&#x2F;breach\" rel=\"nofollow\">https:&#x2F;&#x2F;donebysimon.be&#x2F;2026&#x2F;12&#x2F;09&#x2F;breach</a> if you want to have some more background info about the project.",
-      "title": "Show HN: Breach – a social media platform for humpback whales",
-      "url": "https://breach.blue"
+      "summary": "",
+      "title": "Show HN: Z5 CODE – UI components and templates for front-end developers",
+      "url": "https://www.z5code.com"
     },
     {
       "analysis": {
-        "category": "javascript_framework",
+        "category": "other",
         "recommendation": "пропустить",
         "relevance_score": 0,
         "status": "ok",
-        "summary": "reveal.js: a slick, JavaScript-based, FOSS presentation framework",
+        "summary": "reveal.js: a slick, JavaScript-based, FOSS presentation framework.",
         "tags": [
           "presentation",
-          "framework",
-          "development"
+          "JavaScript",
+          "FOSS"
         ],
-        "why_it_matters": "This is a new JavaScript framework that allows for the creation of presentations and visualizations."
+        "why_it_matters": "reveal.js is a JavaScript-based presentation framework that can be used for creating presentations, "
       },
       "id": "hackernews:50406924",
       "metadata": {
@@ -1517,7 +1510,7 @@
       "url": "https://neilzone.co.uk/2022/05/tinkering-with-revealjs-a-slick-javascript-based-foss-presentation-framework/"
     }
   ],
-  "generated_at": "2026-12-22T05:20:17.148012+00:00",
+  "generated_at": "2026-12-22T13:25:54.719510+00:00",
   "schema_version": 1,
   "sources": {
     "css_frameworks": {

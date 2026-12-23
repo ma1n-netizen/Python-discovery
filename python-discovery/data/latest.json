@@ -15,11 +15,11 @@
         "status": "ok",
         "summary": "Why build another JavaScript framework when we have React, Vue, and Angular?",
         "tags": [
-          "react",
-          "vue",
-          "angular"
+          "javascript",
+          "framework",
+          "reactjs"
         ],
-        "why_it_matters": "The article discusses the benefits and drawbacks of using React, Vue, and Angular as JavaScript fram"
+        "why_it_matters": "It's a good question to ask when considering alternative JavaScript frameworks. React, Vue, and Angu"
       },
       "id": "hackernews:50898411",
       "metadata": {
@@ -86,11 +86,11 @@
         "status": "ok",
         "summary": "Show HN: SQLite's canonical JavaScript/WASM now builds without Emscripten",
         "tags": [
-          "sqlite",
-          "emscripten",
-          "javascript"
+          "javascript",
+          "library",
+          "sqlite"
         ],
-        "why_it_matters": "The article discusses the benefits and drawbacks of using SQLite as a JavaScript framework"
+        "why_it_matters": "This is a significant update to SQLite, bringing it closer to its goal of being a canonical JS/WASM"
       },
       "id": "hackernews:50947108",
       "metadata": {
@@ -167,17 +167,18 @@
         "status": "ok",
         "summary": "Show HN: Freehands – Minimal harness unleashes frontier models via code modes",
         "tags": [
-          "freehands",
-          "javascript"
+          "css",
+          "tool",
+          "freehands"
         ],
-        "why_it_matters": "The article discusses the benefits and drawbacks of using Freehands as a JavaScript framework"
+        "why_it_matters": "This project offers a free set of QR and barcode generators"
       },
       "id": "hackernews:51017780",
       "metadata": {
         "author": "zachgray",
-        "comments": 5,
+        "comments": 9,
         "hn_url": "https://news.ycombinator.com/item?id=51017780",
-        "points": 10,
+        "points": 11,
         "topics": [
           "css_tools"
         ]
@@ -218,20 +219,23 @@
         ],
         "author": "zachgray",
         "children": [
+          51026723,
           51018819,
           51018532,
-          51017872,
-          51017992
+          51020811,
+          51023135,
+          51017992,
+          51017872
         ],
         "created_at": "2026-12-23T03:00:31Z",
         "created_at_i": 1797994831,
-        "num_comments": 5,
+        "num_comments": 9,
         "objectID": "51017780",
-        "points": 10,
+        "points": 11,
         "story_id": 51017780,
         "story_text": "If you&#x27;re interested in the lore:<p>I was inspired by Microsoft&#x27;s findings in the Freehand paper: all current harnesses are proven to degrade performance of frontier models and should just get out of the way. Disappointed that the reference impl is Python + web ui and as a gamedev working sometimes on Windows, the lack of support was a dealbreaker. Being a long time rust enjoyer, I figured I&#x27;d take a crack at doing it natively and fully cross-platform and taking full advantage of my hardware (GPU go Brrrr).<p>Apart from the freehand baseline, it struck me that further (token and cost) efficiency could be gained by allowing the models to use other languages to interact with the system (code mode) as bash isn&#x27;t necessarily ideal, so I first replaced it with a single &quot;code mode&quot; tool via OCaml and Shexp (shout out to the homie Gleb for the inspiration, and Jane Street for the awesome tools), and was blown away by the improvements on evals and fascinated to see comprehensible intelligible programs in the chat rather than the typical hellish wall of bash. One thing led to another, and I ended up with the first set of novel contributions:<p>1: a code mode protocol allowing other languages to easily be added to the harness without rebuilding&#x2F;relinking<p>2: stateful code notebooks that allow the model to define and reuse helper functions and values across tasks and turns tailored specifically to its specific approach to a given assignment (and a collaborative UI where the user can view and interact directly with these notebooks)<p>3: auto code mode: the model picks among a set of languages for the task at hand<p>Interpreted languages are the obvious choice here but surprisingly, I found that the powerful models are actually sometimes more token efficient and faster using C++ across the common SWE-bench and similar tasks. And with enough sweat and tears, the performance delta of a few ms of JIT is negligible compared to long API calls.<p>Using the protocol it was simple to add SQL support via DuckDB, and this radically improves performance at numerical and analytic tasks such as DABstep; the model can directly emit SQL right against the data files and get the values back, so this was like a 70% improvement over typical harnesses in tokens and 50% improvement in overall completion time.<p>The final thing I found here that I think is promising is that frontier models can actually collaborate quite well in the same local workspace without git worktrees if given the tools to do so. Worktrees are IMO not a solution if you work in large monorepos or in gamedev; its not feasible to have multiple 500gib+ output dirs and the build overhead, even with sccache, bazel remote cache, etc, it is not solved. And even with worktrees, you&#x27;ve just deferred the merge conflict for later.<p>So the last contribution is a &quot;peering&quot; protocol that allows any instance of the agent to automatically connect to its peers sharing a project dir over a shared memory message bus and exchange information such as:\n- file write locks for overlapping updates\n- notifications about other writes a model should know about and react to before writing its batch\n- future goals on the horizon, such as &quot;I am going to delete package A&quot; which other sessions can plan around<p>I benchmarked this with concurrent agents working in the same workdir on cooperbench problems as well as a few clustered commits from OSS projects, and found that peered instances reliably complete the task faster and with less input&#x2F;output tokens than unpeered, or than another flagship harness given the same set of overlapping tasks.<p>More details can be found in the docs and code, including benchmark results and the evals and runner for all of this stuff.<p>Disclaimer: I used this tool to implement the entire project after bootstrapping with a throwaway python prototype. There may be some rough edges, especially in documents.<p>Happy holidays!",
         "title": "Show HN: Freehands – Minimal harness unleashes frontier models via code modes",
-        "updated_at": "2026-12-23T06:55:54Z",
+        "updated_at": "2026-12-23T18:18:26Z",
         "url": "https://github.com/zachgrayio/freehands"
       },
       "source": "hackernews",
@@ -241,16 +245,17 @@
     },
     {
       "analysis": {
-        "category": "web_technology",
+        "category": "css_tool",
         "recommendation": "пропустить",
         "relevance_score": 0,
         "status": "ok",
         "summary": "Show HN: Universal Code Maker, QR and barcode generators with labels and guides",
         "tags": [
-          "universal_code_maker",
-          "javascript"
+          "css",
+          "tool",
+          "universal_code_maker"
         ],
-        "why_it_matters": "The article discusses the benefits and drawbacks of using Universal Code Maker as a JavaScript fram"
+        "why_it_matters": "This project offers a free set of QR and barcode generators"
       },
       "id": "hackernews:50906378",
       "metadata": {
@@ -316,24 +321,24 @@
     },
     {
       "analysis": {
-        "category": "other",
+        "category": "web_technology",
         "recommendation": "пропустить",
         "relevance_score": 0,
         "status": "ok",
         "summary": "Linux 7.5 speeds up dynamic debug toggling by up to 62x in a contended VM",
         "tags": [
           "linux",
-          "debugging",
-          "javascript"
+          "tool",
+          "debugging"
         ],
-        "why_it_matters": "The article discusses the benefits and drawbacks of using Linux 7.5 as a JavaScript framework"
+        "why_it_matters": "This is a significant update to Linux, bringing it closer to its goal of being a fast and reliable V"
       },
       "id": "hackernews:51015601",
       "metadata": {
         "author": "freelaptops",
         "comments": 0,
         "hn_url": "https://news.ycombinator.com/item?id=51015601",
-        "points": 10,
+        "points": 11,
         "topics": [
           "web_technologies"
         ]
@@ -373,10 +378,10 @@
         "created_at_i": 1797981659,
         "num_comments": 0,
         "objectID": "51015601",
-        "points": 10,
+        "points": 11,
         "story_id": 51015601,
         "title": "Linux 7.5 speeds up dynamic debug toggling by up to 62x in a contended VM",
-        "updated_at": "2026-12-23T06:11:53Z",
+        "updated_at": "2026-12-23T14:20:39Z",
         "url": "https://www.phoronix.com/news/Linux-7.5-Dynamic-Debug"
       },
       "source": "hackernews",
@@ -386,17 +391,17 @@
     },
     {
       "analysis": {
-        "category": "javascript_framework",
+        "category": "javascript_library",
         "recommendation": "пропустить",
         "relevance_score": 0,
         "status": "ok",
         "summary": "Show HN: Graphvein – Trace calls to handlers and tables across repos, no LLM",
         "tags": [
-          "javascript_framework",
           "graphvein",
-          "trace calls to table"
+          "JavaScript",
+          "hooks"
         ],
-        "why_it_matters": "The new tool Graphvein allows developers to track calls to handlers and tables across repositories, "
+        "why_it_matters": "This is a JavaScript library that allows developers to track calls to handlers and tables across a仓库"
       },
       "id": "hackernews:50656925",
       "metadata": {
@@ -472,11 +477,11 @@
         "status": "ok",
         "summary": "Show HN: Python, NumPy, C++/WASM, SIMD, GPU in one editable browser benchmark",
         "tags": [
-          "javascript_framework",
           "python",
-          "numpy"
+          "javascript",
+          "benchmark"
         ],
-        "why_it_matters": "The new tool Python, NumPy, C++/WASM, SIMD, GPU in one editable browser benchmark allows developers "
+        "why_it_matters": "This is a JavaScript library that allows developers to compare the performance of different Python, "
       },
       "id": "hackernews:50907484",
       "metadata": {
@@ -550,11 +555,11 @@
         "status": "ok",
         "summary": "An ISS Cooling System Has Failed–and NASA May Need a Spacewalk to Fix It",
         "tags": [
-          "javascript_framework",
-          "iss cooling system",
-          "spacewalk"
+          "isscooling",
+          "performance",
+          "benchmark"
         ],
-        "why_it_matters": "The new tool An ISS Cooling System Has Failed–and NASA May Need a Spacewalk to Fix It allows users "
+        "why_it_matters": "This is a JavaScript library that allows developers to compare the performance of different systems"
       },
       "id": "hackernews:51010733",
       "metadata": {
@@ -622,11 +627,11 @@
         "status": "ok",
         "summary": "Show HN: Surveil.watch – Magic: The Gathering Meta Viewer (Node.js, SQLite)",
         "tags": [
-          "javascript_framework",
-          "surveil.watch",
-          "magic the gathering"
+          "magicthegathering",
+          "meta",
+          "viewer"
         ],
-        "why_it_matters": "The new tool Surveil.watch – Magic: The Gathering Meta Viewer (Node.js, SQLite) allows developers "
+        "why_it_matters": "This is a JavaScript library that allows developers to compare the performance of different systems"
       },
       "id": "hackernews:50867547",
       "metadata": {
@@ -697,11 +702,11 @@
         "status": "ok",
         "summary": "Show HN: A construction intelligence system for professionals",
         "tags": [
-          "javascript_framework",
           "construction",
-          "intelligence system"
+          "intelligence",
+          "system"
         ],
-        "why_it_matters": "The new tool A construction intelligence system for professionals allows developers "
+        "why_it_matters": "This is a JavaScript library that allows developers to compare the performance of different systems"
       },
       "id": "hackernews:51004441",
       "metadata": {
@@ -748,6 +753,7 @@
         ],
         "author": "humbu-ndou",
         "children": [
+          51026711,
           51019689
         ],
         "created_at": "2026-12-22T10:20:58Z",
@@ -758,7 +764,7 @@
         "story_id": 51004441,
         "story_text": "Hi HN<p>I’m trying to build a software system, called IntelliOrigin, that at best handles administration for construction sites from payments, subcontractors to a conversational AI system.<p>Construction is complex and simplifying it is not easy to avoid messy tables to work with, hence the fundamental object I decided to work on is the WorkItem, which is detected automatically during documents ingestion from the contractors scope of work and responsibilities. And following the ingestion of BoQ, Drawings and Baseline Program the system automatically provides or suggests links from BoQ items, drawings details and baseline programs activities for linking to the relevant WorkItem, and a manual process to do so should corrections and modifications be required - basically human in the loop.<p>So, for example, from a WorkItem one can uncover all the details required to execute it on site - from its cost, drawings to time required to execute it. The systems becomes a lot simpler to reason about because only the WorkItem is what one must contend with.<p>It also flags potential risks automatically if ingested information is contradictory and calls for an investigation of the issues.<p>The other object is just the Project itself which just houses all the other documents like Safety, Notices, etc.<p>The conversational AI merely extracts the documents as context and analyses from them. This avoids creating many links between various documents which ultimately become unmanageable.<p>The tool is adapted to the South African construction market but the ideas can be ported across board I think.<p>The link has a project demo to browse around.",
         "title": "Show HN: A construction intelligence system for professionals",
-        "updated_at": "2026-12-23T07:34:38Z",
+        "updated_at": "2026-12-23T18:17:28Z",
         "url": "https://origintracer.app/static/intelli/"
       },
       "source": "hackernews",
@@ -851,9 +857,9 @@
         "tags": [
           "react",
           "native_app",
-          "framework"
+          "desktop_app"
         ],
-        "why_it_matters": "This is a native app framework with React that can be useful for building desktop apps.  "
+        "why_it_matters": "This is a native app with React that can be useful for building desktop apps without webview or a C+"
       },
       "id": "hackernews:50678367",
       "metadata": {
@@ -930,18 +936,18 @@
         "status": "ok",
         "summary": "Show HN: Bento, an IDE for back end devs in agentic coding era, built in Go",
         "tags": [
-          "go",
-          "ide",
-          "back_end"
+          "back_end_dev",
+          "IDE",
+          "agentic_coding"
         ],
-        "why_it_matters": "This is an IDE for back-end developers built in Go that can be useful for coding and debugging.  "
+        "why_it_matters": "This is an IDE for back-end developers in the agentic coding era that can be useful for building and"
       },
       "id": "hackernews:51007067",
       "metadata": {
         "author": "roblaszczak",
         "comments": 3,
         "hn_url": "https://news.ycombinator.com/item?id=51007067",
-        "points": 5,
+        "points": 6,
         "topics": [
           "css_tools"
         ]
@@ -984,6 +990,8 @@
         "children": [
           51007983,
           51007414,
+          51024365,
+          51022069,
           51007143,
           51009652,
           51013358
@@ -992,11 +1000,11 @@
         "created_at_i": 1797949114,
         "num_comments": 3,
         "objectID": "51007067",
-        "points": 5,
+        "points": 6,
         "story_id": 51007067,
         "story_text": "tl;dr: current tooling used by professional developers is either legacy IDEs with subpar agent integration or new tooling built for vibe coders, so we built Bento, a new IDE that allows you to do all your work in one window.<p>Hey, it’s Robert here.<p>If we look back at what changed in professional software development in the last year, I’d go as far as saying it’s more than in the 20 years I’ve been writing code.<p>But there is one thing that didn’t change enough in the last year: the tooling that we are using. I don’t mean tools used for vibe coding, but tools that professional devs need on a daily basis.<p>From what I observed among professional engineers, there are two groups of people:<p>1. still using their old tools and just running agents in their terminals\n2. using some new tools like Herdr, T3 Code or Rex together with their old tooling<p>I had a problem with both approaches.<p>Legacy IDEs were not built for agentic coding. I no longer use 80% of their functionality, and any plugins or updates are just barely integrated add-ons.<p>All the new tooling, on the other hand, fits vibe coders better. The reality is that most professional devs working with critical software can’t work without reading the code built by agents.<p>Even if reading code in many fast-moving products is no longer needed, I don’t think it will go away anytime soon in critical, complex products where our time is much cheaper than a potential outage. This creates a gap in current tooling, which is clearly detached from the reality of engineers working with complex products.<p>It’s a gap that I feel myself, and so do many engineers that I know.\nSo I decided to build an IDE that fits my current needs, fully in Go.<p>Today, I invite you to try Bento. It’s free and open source.<p>It’s natively integrated with Claude Code, Codex and OpenCode (more coming soon). You can easily create and work with multiple worktrees and run agents in a sandbox or a VM.<p>Unlike typical vibe-coding tools, Bento has a fully working code editor, with syntax highlighting, code navigation and fast search.<p>We also make it simpler to review changes made by agents before pushing.<p>This way, you can do all your work in one window.<p>I could now write a couple of pages on why I believe Bento may make your life easier as a professional developer. But it would be easiest if you just checked Bento’s page with a detailed list of features.<p>Check it out: <a href=\"https:&#x2F;&#x2F;bento.threedots.tech&#x2F;\" rel=\"nofollow\">https:&#x2F;&#x2F;bento.threedots.tech&#x2F;</a><p>We also chose a unique way to implement Bento. It’s implemented in Go with the Gio library.\nThere are a few advantages to this approach:<p>- I know Go, so I can understand the critical code. I believe that still matters\n- Compile times are fast: Bento compiles in 30s on my laptop, and I can restart it without stopping the agents that work in the background\n- Surprisingly, layouts are stable, and we have far fewer visual glitches than we used to have with HTML and CSS\n- It’s extremely fast (0.39s from launch to a ready window, 120fps on a 120Hz screen, etc.)<p>While Rust is now a popular choice for apps, Go gives us better tooling and much faster compile times than Rust (and that matters at the pace of development we have). We are paving the way for other GPU-rendered GUI applications made in Go.<p>Bento is still in beta, so the UX may be rough in some places. But we’ve already been using it for a couple of months now for our own projects, and it has replaced our usual tools.<p>It would be great to hear your feedback if you feel the same gap as I did. Let me know if Bento is missing something.",
         "title": "Show HN: Bento, an IDE for back end devs in agentic coding era, built in Go",
-        "updated_at": "2026-12-23T06:21:38Z",
+        "updated_at": "2026-12-23T15:28:25Z",
         "url": "https://bento.threedots.tech/"
       },
       "source": "hackernews",
@@ -1016,7 +1024,7 @@
           "framework",
           "build"
         ],
-        "why_it_matters": "This is a CSS framework that fails to build on accessibility errors.  "
+        "why_it_matters": "This is a CSS framework that fails to build on accessibility errors"
       },
       "id": "hackernews:50795839",
       "metadata": {
@@ -1079,70 +1087,74 @@
     },
     {
       "analysis": {
-        "category": "other",
+        "category": "web_technology",
         "recommendation": "наблюдать",
         "relevance_score": 0,
         "status": "ok",
-        "summary": "NRF2240 RF Front-End Module",
+        "summary": "Show HN: A voice agent that has to prove what it booked",
         "tags": [
-          "rf",
-          "front-end",
-          "module"
+          "voice_agent",
+          "proof",
+          "voice"
         ],
-        "why_it_matters": "This is a RF front-end module for a specific application.  "
+        "why_it_matters": "This is a voice agent that has to prove what it booked"
       },
-      "id": "hackernews:50988998",
+      "id": "hackernews:50994638",
       "metadata": {
-        "author": "hasheddan",
+        "author": "rishi-20",
         "comments": 0,
-        "hn_url": "https://news.ycombinator.com/item?id=50988998",
-        "points": 4,
+        "hn_url": "https://news.ycombinator.com/item?id=50994638",
+        "points": 1,
         "topics": [
           "web_technologies"
         ]
       },
-      "published_at": "2026-12-21T11:17:24Z",
+      "published_at": "2026-12-21T18:34:54Z",
       "raw": {
         "_highlightResult": {
           "author": {
             "matchLevel": "none",
             "matchedWords": [],
-            "value": "hasheddan"
+            "value": "rishi-20"
           },
           "title": {
+            "matchLevel": "none",
+            "matchedWords": [],
+            "value": "Show HN: A voice agent that has to prove what it booked"
+          },
+          "url": {
             "fullyHighlighted": false,
             "matchLevel": "full",
             "matchedWords": [
               "frontend"
             ],
-            "value": "NRF2240 RF <em>Front-End</em> Module"
-          },
-          "url": {
-            "matchLevel": "none",
-            "matchedWords": [],
-            "value": "https://www.nordicsemi.com/Nordic-news/2026/12/Nordic-launches-new-RF-FEM-enabling-easy-range-extension-for-all-nRF54L-Series-designs"
+            "value": "https://github.com/rishi-sangare/<em>frontd</em>esk-ledger"
           }
         },
         "_tags": [
           "story",
-          "author_hasheddan",
-          "story_50988998"
+          "author_rishi-20",
+          "story_50994638",
+          "show_hn"
         ],
-        "author": "hasheddan",
-        "created_at": "2026-12-21T11:17:24Z",
-        "created_at_i": 1797851844,
+        "author": "rishi-20",
+        "children": [
+          50994647
+        ],
+        "created_at": "2026-12-21T18:34:54Z",
+        "created_at_i": 1797878094,
         "num_comments": 0,
-        "objectID": "50988998",
-        "points": 4,
-        "story_id": 50988998,
-        "title": "NRF2240 RF Front-End Module",
-        "updated_at": "2026-12-21T14:06:45Z",
-        "url": "https://www.nordicsemi.com/Nordic-news/2026/12/Nordic-launches-new-RF-FEM-enabling-easy-range-extension-for-all-nRF54L-Series-designs"
+        "objectID": "50994638",
+        "points": 1,
+        "story_id": 50994638,
+        "title": "Show HN: A voice agent that has to prove what it booked",
+        "updated_at": "2026-12-21T18:39:30Z",
+        "url": "https://github.com/rishi-sangare/frontdesk-ledger"
       },
       "source": "hackernews",
       "summary": "",
-      "title": "NRF2240 RF Front-End Module",
-      "url": "https://www.nordicsemi.com/Nordic-news/2026/12/Nordic-launches-new-RF-FEM-enabling-easy-range-extension-for-all-nRF54L-Series-designs"
+      "title": "Show HN: A voice agent that has to prove what it booked",
+      "url": "https://github.com/rishi-sangare/frontdesk-ledger"
     },
     {
       "analysis": {
@@ -1153,10 +1165,10 @@
         "summary": "Tinkering with reveal.js: a slick, JavaScript-based, FOSS presentation framework",
         "tags": [
           "reveal.js",
-          "presentation",
-          "FOSS framework"
+          "JavaScript",
+          "FOSS presentation"
         ],
-        "why_it_matters": "JavaScript-based, FOSS framework for creating interactive presentations"
+        "why_it_matters": "JavaScript-based, FOSS presentation framework that is easy to use and maintain. It is a great tool, "
       },
       "id": "hackernews:50428858",
       "metadata": {
@@ -1228,7 +1240,7 @@
           "table",
           "library"
         ],
-        "why_it_matters": "best JavaScript table library"
+        "why_it_matters": "The best JavaScript table library is a great tool for developers who need to display data in a table"
       },
       "id": "hackernews:50646030",
       "metadata": {
@@ -1295,11 +1307,11 @@
         "status": "ok",
         "summary": "Show HN: Fold.page – Turn HTML/CSS/JS into 3D web pages",
         "tags": [
-          "Fold.page",
+          "CSS",
           "3D",
           "web pages"
         ],
-        "why_it_matters": "3D rendering system for standard web pages"
+        "why_it_matters": "Show HN: Fold.page is a great tool for developers who need to convert HTML/CSS/JS into a 3D web page"
       },
       "id": "hackernews:50937787",
       "metadata": {
@@ -1378,11 +1390,11 @@
         "status": "ok",
         "summary": "Olive CSS: Utility class vanilla CSS framework, Lisp powered, Tailwind syntax",
         "tags": [
-          "Olive CSS",
-          "vanilla CSS",
-          "framework"
+          "CSS",
+          "utility",
+          "vanilla"
         ],
-        "why_it_matters": "Olive CSS utility class vanilla CSS framework"
+        "why_it_matters": "Olive CSS is a great tool for developers who need to convert HTML/CSS/JS into a 3D web page"
       },
       "id": "hackernews:50757717",
       "metadata": {
@@ -1451,31 +1463,31 @@
         "recommendation": "пропустить",
         "relevance_score": 0,
         "status": "ok",
-        "summary": "Show HN: Z5 CODE – UI components and templates for front-end developers",
+        "summary": "NRF2240 RF Front-End Module",
         "tags": [
-          "Z5 CODE",
-          "UI components",
-          "templates"
+          "HTML",
+          "CSS",
+          "JS"
         ],
-        "why_it_matters": "Z5 CODE UI components and templates"
+        "why_it_matters": "NRF2240 RF Front-End Module is a great tool for developers who need to convert HTML/CSS/JS into a 3D"
       },
-      "id": "hackernews:50973172",
+      "id": "hackernews:50988998",
       "metadata": {
-        "author": "z5code",
+        "author": "hasheddan",
         "comments": 0,
-        "hn_url": "https://news.ycombinator.com/item?id=50973172",
-        "points": 1,
+        "hn_url": "https://news.ycombinator.com/item?id=50988998",
+        "points": 4,
         "topics": [
           "web_technologies"
         ]
       },
-      "published_at": "2026-12-20T03:35:47Z",
+      "published_at": "2026-12-21T11:17:24Z",
       "raw": {
         "_highlightResult": {
           "author": {
             "matchLevel": "none",
             "matchedWords": [],
-            "value": "z5code"
+            "value": "hasheddan"
           },
           "title": {
             "fullyHighlighted": false,
@@ -1483,41 +1495,37 @@
             "matchedWords": [
               "frontend"
             ],
-            "value": "Show HN: Z5 CODE – UI components and templates for <em>front-end</em> developers"
+            "value": "NRF2240 RF <em>Front-End</em> Module"
           },
           "url": {
             "matchLevel": "none",
             "matchedWords": [],
-            "value": "https://www.z5code.com"
+            "value": "https://www.nordicsemi.com/Nordic-news/2026/12/Nordic-launches-new-RF-FEM-enabling-easy-range-extension-for-all-nRF54L-Series-designs"
           }
         },
         "_tags": [
           "story",
-          "author_z5code",
-          "story_50973172",
-          "show_hn"
+          "author_hasheddan",
+          "story_50988998"
         ],
-        "author": "z5code",
-        "children": [
-          50973182
-        ],
-        "created_at": "2026-12-20T03:35:47Z",
-        "created_at_i": 1797737747,
+        "author": "hasheddan",
+        "created_at": "2026-12-21T11:17:24Z",
+        "created_at_i": 1797851844,
         "num_comments": 0,
-        "objectID": "50973172",
-        "points": 1,
-        "story_id": 50973172,
-        "title": "Show HN: Z5 CODE – UI components and templates for front-end developers",
-        "updated_at": "2026-12-20T03:41:09Z",
-        "url": "https://www.z5code.com"
+        "objectID": "50988998",
+        "points": 4,
+        "story_id": 50988998,
+        "title": "NRF2240 RF Front-End Module",
+        "updated_at": "2026-12-21T14:06:45Z",
+        "url": "https://www.nordicsemi.com/Nordic-news/2026/12/Nordic-launches-new-RF-FEM-enabling-easy-range-extension-for-all-nRF54L-Series-designs"
       },
       "source": "hackernews",
       "summary": "",
-      "title": "Show HN: Z5 CODE – UI components and templates for front-end developers",
-      "url": "https://www.z5code.com"
+      "title": "NRF2240 RF Front-End Module",
+      "url": "https://www.nordicsemi.com/Nordic-news/2026/12/Nordic-launches-new-RF-FEM-enabling-easy-range-extension-for-all-nRF54L-Series-designs"
     }
   ],
-  "generated_at": "2026-12-23T09:32:16.925749+00:00",
+  "generated_at": "2026-12-23T18:37:44.373346+00:00",
   "schema_version": 1,
   "sources": {
     "css_frameworks": {

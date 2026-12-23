@@ -19,7 +19,7 @@
           "vue",
           "angular"
         ],
-        "why_it_matters": "The article discusses the advantages of React, Vue, and Angular over other JavaScript frameworks, as"
+        "why_it_matters": "The article discusses the benefits and drawbacks of using React, Vue, and Angular as JavaScript fram"
       },
       "id": "hackernews:50898411",
       "metadata": {
@@ -90,7 +90,7 @@
           "emscripten",
           "javascript"
         ],
-        "why_it_matters": "The article discusses the benefits of SQLite's canonical JavaScript/WASM build without Emscripten"
+        "why_it_matters": "The article discusses the benefits and drawbacks of using SQLite as a JavaScript framework"
       },
       "id": "hackernews:50947108",
       "metadata": {
@@ -165,71 +165,79 @@
         "recommendation": "пропустить",
         "relevance_score": 0,
         "status": "ok",
-        "summary": "An ISS Cooling System Has Failed–and NASA May Need a Spacewalk to Fix It",
+        "summary": "Show HN: Freehands – Minimal harness unleashes frontier models via code modes",
         "tags": [
-          "iss",
-          "spacewalk",
-          "css"
+          "freehands",
+          "javascript"
         ],
-        "why_it_matters": "The article discusses the failure of an ISS cooling system and the need for a spacewalk"
+        "why_it_matters": "The article discusses the benefits and drawbacks of using Freehands as a JavaScript framework"
       },
-      "id": "hackernews:51010733",
+      "id": "hackernews:51017780",
       "metadata": {
-        "author": "aghuang",
-        "comments": 0,
-        "hn_url": "https://news.ycombinator.com/item?id=51010733",
-        "points": 6,
+        "author": "zachgray",
+        "comments": 5,
+        "hn_url": "https://news.ycombinator.com/item?id=51017780",
+        "points": 10,
         "topics": [
           "css_tools"
         ]
       },
-      "published_at": "2026-12-22T18:12:47Z",
+      "published_at": "2026-12-23T03:00:31Z",
       "raw": {
         "_highlightResult": {
           "author": {
             "matchLevel": "none",
             "matchedWords": [],
-            "value": "aghuang"
+            "value": "zachgray"
+          },
+          "story_text": {
+            "fullyHighlighted": false,
+            "matchLevel": "full",
+            "matchedWords": [
+              "css",
+              "tool"
+            ],
+            "value": "If you're interested in the lore:<p>I was inspired by Microsoft's findings in the Freehand paper: all current harnesses are proven to degrade performance of frontier models and should just get out of the way. Disappointed that the reference impl is Python + web ui and as a gamedev working sometimes on Windows, the lack of support was a dealbreaker. Being a long time rust enjoyer, I figured I'd take a crack at doing it natively and fully cross-platform and taking full advantage of my hardware (GPU go Brrrr).<p>Apart from the freehand baseline, it struck me that further (token and cost) efficiency could be gained by allowing the models to use other languages to interact with the system (code mode) as bash isn't necessarily ideal, so I first replaced it with a single &quot;code mode&quot; <em>tool</em> via OCaml and Shexp (shout out to the homie Gleb for the inspiration, and Jane Street for the awesome tools), and was blown away by the improvements on evals and fascinated to see comprehensible intelligible programs in the chat rather than the typical hellish wall of bash. One thing led to another, and I ended up with the first set of novel contributions:<p>1: a code mode protocol allowing other languages to easily be added to the harness without rebuilding/relinking<p>2: stateful code notebooks that allow the model to define and reuse helper functions and values across tasks and turns tailored specifically to its specific approach to a given assignment (and a collaborative UI where the user can view and interact directly with these notebooks)<p>3: auto code mode: the model picks among a set of languages for the task at hand<p>Interpreted languages are the obvious choice here but surprisingly, I found that the powerful models are actually sometimes more token efficient and faster using C++ across the common SWE-bench and similar tasks. And with enough sweat and tears, the performance delta of a few ms of JIT is negligible compared to long API calls.<p>Using the protocol it was simple to add SQL support via DuckDB, and this radically improves performance at numerical and analytic tasks such as DABstep; the model can directly emit SQL right against the data files and get the values back, so this was like a 70% improvement over typical harnesses in tokens and 50% improvement in overall completion time.<p>The final thing I found here that I think is promising is that frontier models can actually collaborate quite well in the same local workspace without git worktrees if given the tools to do so. Worktrees are IMO not a solution if you work in large monorepos or in gamedev; its not feasible to have multiple 500gib+ output dirs and the build overhead, even with sccache, bazel remote cache, etc, it is not solved. And even with worktrees, you've just deferred the merge conflict for later.<p>So the last contribution is a &quot;peering&quot; protocol that allows any instance of the agent to automatically connect to its peers sharing a project dir over a shared memory message bus and exchange information such as:\n- file write locks for overlapping updates\n- notifications about other writes a model should know about and react to before writing its batch\n- future goals on the horizon, such as &quot;I am going to delete package A&quot; which other sessions can plan around<p>I benchmarked this with concurrent agents working in the same workdir on cooperbench problems as well as a few clustered commits from <em>OSS</em> projects, and found that peered instances reliably complete the task faster and with less input/output tokens than unpeered, or than another flagship harness given the same set of overlapping tasks.<p>More details can be found in the docs and code, including benchmark results and the evals and runner for all of this stuff.<p>Disclaimer: I used this <em>tool</em> to implement the entire project after bootstrapping with a throwaway python prototype. There may be some rough edges, especially in documents.<p>Happy holidays!"
           },
           "title": {
-            "fullyHighlighted": false,
-            "matchLevel": "full",
-            "matchedWords": [
-              "css",
-              "tool"
-            ],
-            "value": "An <em>ISS</em> <em>Cool</em>ing System Has Failed–and NASA May Need a Spacewalk to Fix It"
+            "matchLevel": "none",
+            "matchedWords": [],
+            "value": "Show HN: Freehands – Minimal harness unleashes frontier models via code modes"
           },
           "url": {
-            "fullyHighlighted": false,
-            "matchLevel": "full",
-            "matchedWords": [
-              "css",
-              "tool"
-            ],
-            "value": "https://gizmodo.com/an-<em>iss</em>-<em>cool</em>ing-system-has-failed-and-nasa-may-need-a-spacewalk-to-fix-it-2000855165"
+            "matchLevel": "none",
+            "matchedWords": [],
+            "value": "https://github.com/zachgrayio/freehands"
           }
         },
         "_tags": [
           "story",
-          "author_aghuang",
-          "story_51010733"
+          "author_zachgray",
+          "story_51017780",
+          "show_hn"
         ],
-        "author": "aghuang",
-        "created_at": "2026-12-22T18:12:47Z",
-        "created_at_i": 1797963167,
-        "num_comments": 0,
-        "objectID": "51010733",
-        "points": 6,
-        "story_id": 51010733,
-        "title": "An ISS Cooling System Has Failed–and NASA May Need a Spacewalk to Fix It",
-        "updated_at": "2026-12-22T18:47:05Z",
-        "url": "https://gizmodo.com/an-iss-cooling-system-has-failed-and-nasa-may-need-a-spacewalk-to-fix-it-2000855165"
+        "author": "zachgray",
+        "children": [
+          51018819,
+          51018532,
+          51017872,
+          51017992
+        ],
+        "created_at": "2026-12-23T03:00:31Z",
+        "created_at_i": 1797994831,
+        "num_comments": 5,
+        "objectID": "51017780",
+        "points": 10,
+        "story_id": 51017780,
+        "story_text": "If you&#x27;re interested in the lore:<p>I was inspired by Microsoft&#x27;s findings in the Freehand paper: all current harnesses are proven to degrade performance of frontier models and should just get out of the way. Disappointed that the reference impl is Python + web ui and as a gamedev working sometimes on Windows, the lack of support was a dealbreaker. Being a long time rust enjoyer, I figured I&#x27;d take a crack at doing it natively and fully cross-platform and taking full advantage of my hardware (GPU go Brrrr).<p>Apart from the freehand baseline, it struck me that further (token and cost) efficiency could be gained by allowing the models to use other languages to interact with the system (code mode) as bash isn&#x27;t necessarily ideal, so I first replaced it with a single &quot;code mode&quot; tool via OCaml and Shexp (shout out to the homie Gleb for the inspiration, and Jane Street for the awesome tools), and was blown away by the improvements on evals and fascinated to see comprehensible intelligible programs in the chat rather than the typical hellish wall of bash. One thing led to another, and I ended up with the first set of novel contributions:<p>1: a code mode protocol allowing other languages to easily be added to the harness without rebuilding&#x2F;relinking<p>2: stateful code notebooks that allow the model to define and reuse helper functions and values across tasks and turns tailored specifically to its specific approach to a given assignment (and a collaborative UI where the user can view and interact directly with these notebooks)<p>3: auto code mode: the model picks among a set of languages for the task at hand<p>Interpreted languages are the obvious choice here but surprisingly, I found that the powerful models are actually sometimes more token efficient and faster using C++ across the common SWE-bench and similar tasks. And with enough sweat and tears, the performance delta of a few ms of JIT is negligible compared to long API calls.<p>Using the protocol it was simple to add SQL support via DuckDB, and this radically improves performance at numerical and analytic tasks such as DABstep; the model can directly emit SQL right against the data files and get the values back, so this was like a 70% improvement over typical harnesses in tokens and 50% improvement in overall completion time.<p>The final thing I found here that I think is promising is that frontier models can actually collaborate quite well in the same local workspace without git worktrees if given the tools to do so. Worktrees are IMO not a solution if you work in large monorepos or in gamedev; its not feasible to have multiple 500gib+ output dirs and the build overhead, even with sccache, bazel remote cache, etc, it is not solved. And even with worktrees, you&#x27;ve just deferred the merge conflict for later.<p>So the last contribution is a &quot;peering&quot; protocol that allows any instance of the agent to automatically connect to its peers sharing a project dir over a shared memory message bus and exchange information such as:\n- file write locks for overlapping updates\n- notifications about other writes a model should know about and react to before writing its batch\n- future goals on the horizon, such as &quot;I am going to delete package A&quot; which other sessions can plan around<p>I benchmarked this with concurrent agents working in the same workdir on cooperbench problems as well as a few clustered commits from OSS projects, and found that peered instances reliably complete the task faster and with less input&#x2F;output tokens than unpeered, or than another flagship harness given the same set of overlapping tasks.<p>More details can be found in the docs and code, including benchmark results and the evals and runner for all of this stuff.<p>Disclaimer: I used this tool to implement the entire project after bootstrapping with a throwaway python prototype. There may be some rough edges, especially in documents.<p>Happy holidays!",
+        "title": "Show HN: Freehands – Minimal harness unleashes frontier models via code modes",
+        "updated_at": "2026-12-23T06:55:54Z",
+        "url": "https://github.com/zachgrayio/freehands"
       },
       "source": "hackernews",
-      "summary": "",
-      "title": "An ISS Cooling System Has Failed–and NASA May Need a Spacewalk to Fix It",
-      "url": "https://gizmodo.com/an-iss-cooling-system-has-failed-and-nasa-may-need-a-spacewalk-to-fix-it-2000855165"
+      "summary": "If you&#x27;re interested in the lore:<p>I was inspired by Microsoft&#x27;s findings in the Freehand paper: all current harnesses are proven to degrade performance of frontier models and should just get out of the way. Disappointed that the reference impl is Python + web ui and as a gamedev working sometimes on Windows, the lack of support was a dealbreaker. Being a long time rust enjoyer, I figured I&#x27;d take a crack at doing it natively and fully cross-platform and taking full advantage of my hardware (GPU go Brrrr).<p>Apart from the freehand baseline, it struck me that further (token and cost) efficiency could be gained by allowing the models to use other languages to interact with the system (code mode) as bash isn&#x27;t necessarily ideal, so I first replaced it with a single &quot;code mode&quot; tool via OCaml and Shexp (shout out to the homie Gleb for the inspiration, and Jane Street for the awesome tools), and was blown away by the improvements on evals and fascinated to see comprehensible intelligible programs in the chat rather than the typical hellish wall of bash. One thing led to another, and I ended up with the first set of novel contributions:<p>1: a code mode protocol allowing other languages to easily be added to the harness without rebuilding&#x2F;relinking<p>2: stateful code notebooks that allow the model to define and reuse helper functions and values across tasks and turns tailored specifically to its specific approach to a given assignment (and a collaborative UI where the user can view and interact directly with these notebooks)<p>3: auto code mode: the model picks among a set of languages for the task at hand<p>Interpreted languages are the obvious choice here but surprisingly, I found that the powerful models are actually sometimes more token efficient and faster using C++ across the common SWE-bench and similar tasks. And with enough sweat and tears, the performance delta of a few ms of JIT is negligible compared to long API calls.<p>Using the protocol it was simple to add SQL support via DuckDB, and this radically improves performance at numerical and analytic tasks such as DABstep; the model can directly emit SQL right against the data files and get the values back, so this was like a 70% improvement over typical harnesses in tokens and 50% improvement in overall completion time.<p>The final thing I found here that I think is promising is that frontier models can actually collaborate quite well in the same local workspace without git worktrees if given the tools to do so. Worktrees are IMO not a solution if you work in large monorepos or in gamedev; its not feasible to have multiple 500gib+ output dirs and the build overhead, even with sccache, bazel remote cache, etc, it is not solved. And even with worktrees, you&#x27;ve just deferred the merge conflict for later.<p>So the last contribution is a &quot;peering&quot; protocol that allows any instance of the agent to automatically connect to its peers sharing a project dir over a shared memory message bus and exchange information such as:\n- file write locks for overlapping updates\n- notifications about other writes a model should know about and react to before writing its batch\n- future goals on the horizon, such as &quot;I am going to delete package A&quot; which other sessions can plan around<p>I benchmarked this with concurrent agents working in the same workdir on cooperbench problems as well as a few clustered commits from OSS projects, and found that peered instances reliably complete the task faster and with less input&#x2F;output tokens than unpeered, or than another flagship harness given the same set of overlapping tasks.<p>More details can be found in the docs and code, including benchmark results and the evals and runner for all of this stuff.<p>Disclaimer: I used this tool to implement the entire project after bootstrapping with a throwaway python prototype. There may be some rough edges, especially in documents.<p>Happy holidays!",
+      "title": "Show HN: Freehands – Minimal harness unleashes frontier models via code modes",
+      "url": "https://github.com/zachgrayio/freehands"
     },
     {
       "analysis": {
@@ -240,10 +248,9 @@
         "summary": "Show HN: Universal Code Maker, QR and barcode generators with labels and guides",
         "tags": [
           "universal_code_maker",
-          "qr",
-          "barcode_generator"
+          "javascript"
         ],
-        "why_it_matters": "The article discusses the benefits of Universal Code Maker, QR, and barcode generators"
+        "why_it_matters": "The article discusses the benefits and drawbacks of using Universal Code Maker as a JavaScript fram"
       },
       "id": "hackernews:50906378",
       "metadata": {
@@ -317,16 +324,16 @@
         "tags": [
           "linux",
           "debugging",
-          "dynamic_debug_toggel"
+          "javascript"
         ],
-        "why_it_matters": "The article discusses the benefits of Linux 7.5 for dynamic debug toggling"
+        "why_it_matters": "The article discusses the benefits and drawbacks of using Linux 7.5 as a JavaScript framework"
       },
       "id": "hackernews:51015601",
       "metadata": {
         "author": "freelaptops",
         "comments": 0,
         "hn_url": "https://news.ycombinator.com/item?id=51015601",
-        "points": 8,
+        "points": 10,
         "topics": [
           "web_technologies"
         ]
@@ -366,10 +373,10 @@
         "created_at_i": 1797981659,
         "num_comments": 0,
         "objectID": "51015601",
-        "points": 8,
+        "points": 10,
         "story_id": 51015601,
         "title": "Linux 7.5 speeds up dynamic debug toggling by up to 62x in a contended VM",
-        "updated_at": "2026-12-23T00:29:37Z",
+        "updated_at": "2026-12-23T06:11:53Z",
         "url": "https://www.phoronix.com/news/Linux-7.5-Dynamic-Debug"
       },
       "source": "hackernews",
@@ -385,11 +392,11 @@
         "status": "ok",
         "summary": "Show HN: Graphvein – Trace calls to handlers and tables across repos, no LLM",
         "tags": [
+          "javascript_framework",
           "graphvein",
-          "trace calls",
-          "developers"
+          "trace calls to table"
         ],
-        "why_it_matters": "This is a JavaScript framework that allows developers to trace calls to handlers and tables across a"
+        "why_it_matters": "The new tool Graphvein allows developers to track calls to handlers and tables across repositories, "
       },
       "id": "hackernews:50656925",
       "metadata": {
@@ -459,17 +466,17 @@
     },
     {
       "analysis": {
-        "category": "javascript_library",
+        "category": "javascript_framework",
         "recommendation": "пропустить",
         "relevance_score": 0,
         "status": "ok",
         "summary": "Show HN: Python, NumPy, C++/WASM, SIMD, GPU in one editable browser benchmark",
         "tags": [
+          "javascript_framework",
           "python",
-          "numpy",
-          "c++/wasm"
+          "numpy"
         ],
-        "why_it_matters": "This is a JavaScript library that allows developers to compare the performance of different"
+        "why_it_matters": "The new tool Python, NumPy, C++/WASM, SIMD, GPU in one editable browser benchmark allows developers "
       },
       "id": "hackernews:50907484",
       "metadata": {
@@ -537,99 +544,89 @@
     },
     {
       "analysis": {
-        "category": "javascript_library",
+        "category": "javascript_framework",
         "recommendation": "пропустить",
         "relevance_score": 0,
         "status": "ok",
-        "summary": "Show HN: Bento, an IDE for back end devs in agentic coding era, built in Go",
+        "summary": "An ISS Cooling System Has Failed–and NASA May Need a Spacewalk to Fix It",
         "tags": [
-          "bento",
-          "ide",
-          "back-end"
+          "javascript_framework",
+          "iss cooling system",
+          "spacewalk"
         ],
-        "why_it_matters": "This is a JavaScript library that allows developers to create an IDE for back-end developers in the"
+        "why_it_matters": "The new tool An ISS Cooling System Has Failed–and NASA May Need a Spacewalk to Fix It allows users "
       },
-      "id": "hackernews:51007067",
+      "id": "hackernews:51010733",
       "metadata": {
-        "author": "roblaszczak",
-        "comments": 3,
-        "hn_url": "https://news.ycombinator.com/item?id=51007067",
-        "points": 5,
+        "author": "aghuang",
+        "comments": 0,
+        "hn_url": "https://news.ycombinator.com/item?id=51010733",
+        "points": 6,
         "topics": [
           "css_tools"
         ]
       },
-      "published_at": "2026-12-22T14:18:34Z",
+      "published_at": "2026-12-22T18:12:47Z",
       "raw": {
         "_highlightResult": {
           "author": {
             "matchLevel": "none",
             "matchedWords": [],
-            "value": "roblaszczak"
+            "value": "aghuang"
           },
-          "story_text": {
+          "title": {
             "fullyHighlighted": false,
             "matchLevel": "full",
             "matchedWords": [
               "css",
               "tool"
             ],
-            "value": "tl;dr: current <em>tool</em>ing used by professional developers is either legacy IDEs with subpar agent integration or new <em>tool</em>ing built for vibe coders, so we built Bento, a new IDE that allows you to do all your work in one window.<p>Hey, it’s Robert here.<p>If we look back at what changed in professional software development in the last year, I’d go as far as saying it’s more than in the 20 years I’ve been writing code.<p>But there is one thing that didn’t change enough in the last year: the <em>tool</em>ing that we are using. I don’t mean <em>tool</em>s used for vibe coding, but <em>tool</em>s that professional devs need on a daily basis.<p>From what I observed among professional engineers, there are two groups of people:<p>1. still using their old <em>tool</em>s and just running agents in their terminals\n2. using some new <em>tool</em>s like Herdr, T3 Code or Rex together with their old <em>tool</em>ing<p>I had a problem with both approaches.<p>Legacy IDEs were not built for agentic coding. I no longer use 80% of their functionality, and any plugins or updates are just barely integrated add-ons.<p>All the new <em>tool</em>ing, on the other hand, fits vibe coders better. The reality is that most professional devs working with critical software can’t work without reading the code built by agents.<p>Even if reading code in many fast-moving products is no longer needed, I don’t think it will go away anytime soon in critical, complex products where our time is much cheaper than a potential outage. This creates a gap in current <em>tool</em>ing, which is clearly detached from the reality of engineers working with complex products.<p>It’s a gap that I feel myself, and so do many engineers that I know.\nSo I decided to build an IDE that fits my current needs, fully in Go.<p>Today, I invite you to try Bento. It’s free and open source.<p>It’s natively integrated with Claude Code, Codex and OpenCode (more coming soon). You can easily create and work with multiple worktrees and run agents in a sandbox or a VM.<p>Unlike typical vibe-coding <em>tool</em>s, Bento has a fully working code editor, with syntax highlighting, code navigation and fast search.<p>We also make it simpler to review changes made by agents before pushing.<p>This way, you can do all your work in one window.<p>I could now write a couple of pages on why I believe Bento may make your life easier as a professional developer. But it would be easiest if you just checked Bento’s page with a detailed list of features.<p>Check it out: <a href=\"https://bento.threedots.tech/\" rel=\"nofollow\">https://bento.threedots.tech/</a><p>We also chose a unique way to implement Bento. It’s implemented in Go with the Gio library.\nThere are a few advantages to this approach:<p>- I know Go, so I can understand the critical code. I believe that still matters\n- Compile times are fast: Bento compiles in 30s on my laptop, and I can restart it without stopping the agents that work in the background\n- Surprisingly, layouts are stable, and we have far fewer visual glitches than we used to have with HTML and <em>CSS</em>\n- It’s extremely fast (0.39s from launch to a ready window, 120fps on a 120Hz screen, etc.)<p>While Rust is now a popular choice for apps, Go gives us better <em>tool</em>ing and much faster compile times than Rust (and that matters at the pace of development we have). We are paving the way for other GPU-rendered GUI applications made in Go.<p>Bento is still in beta, so the UX may be rough in some places. But we’ve already been using it for a couple of months now for our own projects, and it has replaced our usual <em>tool</em>s.<p>It would be great to hear your feedback if you feel the same gap as I did. Let me know if Bento is missing something."
-          },
-          "title": {
-            "matchLevel": "none",
-            "matchedWords": [],
-            "value": "Show HN: Bento, an IDE for back end devs in agentic coding era, built in Go"
+            "value": "An <em>ISS</em> <em>Cool</em>ing System Has Failed–and NASA May Need a Spacewalk to Fix It"
           },
           "url": {
-            "matchLevel": "none",
-            "matchedWords": [],
-            "value": "https://bento.threedots.tech/"
+            "fullyHighlighted": false,
+            "matchLevel": "full",
+            "matchedWords": [
+              "css",
+              "tool"
+            ],
+            "value": "https://gizmodo.com/an-<em>iss</em>-<em>cool</em>ing-system-has-failed-and-nasa-may-need-a-spacewalk-to-fix-it-2000855165"
           }
         },
         "_tags": [
           "story",
-          "author_roblaszczak",
-          "story_51007067",
-          "show_hn"
+          "author_aghuang",
+          "story_51010733"
         ],
-        "author": "roblaszczak",
-        "children": [
-          51007983,
-          51007414,
-          51013358,
-          51009652,
-          51007143
-        ],
-        "created_at": "2026-12-22T14:18:34Z",
-        "created_at_i": 1797949114,
-        "num_comments": 3,
-        "objectID": "51007067",
-        "points": 5,
-        "story_id": 51007067,
-        "story_text": "tl;dr: current tooling used by professional developers is either legacy IDEs with subpar agent integration or new tooling built for vibe coders, so we built Bento, a new IDE that allows you to do all your work in one window.<p>Hey, it’s Robert here.<p>If we look back at what changed in professional software development in the last year, I’d go as far as saying it’s more than in the 20 years I’ve been writing code.<p>But there is one thing that didn’t change enough in the last year: the tooling that we are using. I don’t mean tools used for vibe coding, but tools that professional devs need on a daily basis.<p>From what I observed among professional engineers, there are two groups of people:<p>1. still using their old tools and just running agents in their terminals\n2. using some new tools like Herdr, T3 Code or Rex together with their old tooling<p>I had a problem with both approaches.<p>Legacy IDEs were not built for agentic coding. I no longer use 80% of their functionality, and any plugins or updates are just barely integrated add-ons.<p>All the new tooling, on the other hand, fits vibe coders better. The reality is that most professional devs working with critical software can’t work without reading the code built by agents.<p>Even if reading code in many fast-moving products is no longer needed, I don’t think it will go away anytime soon in critical, complex products where our time is much cheaper than a potential outage. This creates a gap in current tooling, which is clearly detached from the reality of engineers working with complex products.<p>It’s a gap that I feel myself, and so do many engineers that I know.\nSo I decided to build an IDE that fits my current needs, fully in Go.<p>Today, I invite you to try Bento. It’s free and open source.<p>It’s natively integrated with Claude Code, Codex and OpenCode (more coming soon). You can easily create and work with multiple worktrees and run agents in a sandbox or a VM.<p>Unlike typical vibe-coding tools, Bento has a fully working code editor, with syntax highlighting, code navigation and fast search.<p>We also make it simpler to review changes made by agents before pushing.<p>This way, you can do all your work in one window.<p>I could now write a couple of pages on why I believe Bento may make your life easier as a professional developer. But it would be easiest if you just checked Bento’s page with a detailed list of features.<p>Check it out: <a href=\"https:&#x2F;&#x2F;bento.threedots.tech&#x2F;\" rel=\"nofollow\">https:&#x2F;&#x2F;bento.threedots.tech&#x2F;</a><p>We also chose a unique way to implement Bento. It’s implemented in Go with the Gio library.\nThere are a few advantages to this approach:<p>- I know Go, so I can understand the critical code. I believe that still matters\n- Compile times are fast: Bento compiles in 30s on my laptop, and I can restart it without stopping the agents that work in the background\n- Surprisingly, layouts are stable, and we have far fewer visual glitches than we used to have with HTML and CSS\n- It’s extremely fast (0.39s from launch to a ready window, 120fps on a 120Hz screen, etc.)<p>While Rust is now a popular choice for apps, Go gives us better tooling and much faster compile times than Rust (and that matters at the pace of development we have). We are paving the way for other GPU-rendered GUI applications made in Go.<p>Bento is still in beta, so the UX may be rough in some places. But we’ve already been using it for a couple of months now for our own projects, and it has replaced our usual tools.<p>It would be great to hear your feedback if you feel the same gap as I did. Let me know if Bento is missing something.",
-        "title": "Show HN: Bento, an IDE for back end devs in agentic coding era, built in Go",
-        "updated_at": "2026-12-22T20:57:22Z",
-        "url": "https://bento.threedots.tech/"
+        "author": "aghuang",
+        "created_at": "2026-12-22T18:12:47Z",
+        "created_at_i": 1797963167,
+        "num_comments": 0,
+        "objectID": "51010733",
+        "points": 6,
+        "story_id": 51010733,
+        "title": "An ISS Cooling System Has Failed–and NASA May Need a Spacewalk to Fix It",
+        "updated_at": "2026-12-22T18:47:05Z",
+        "url": "https://gizmodo.com/an-iss-cooling-system-has-failed-and-nasa-may-need-a-spacewalk-to-fix-it-2000855165"
       },
       "source": "hackernews",
-      "summary": "tl;dr: current tooling used by professional developers is either legacy IDEs with subpar agent integration or new tooling built for vibe coders, so we built Bento, a new IDE that allows you to do all your work in one window.<p>Hey, it’s Robert here.<p>If we look back at what changed in professional software development in the last year, I’d go as far as saying it’s more than in the 20 years I’ve been writing code.<p>But there is one thing that didn’t change enough in the last year: the tooling that we are using. I don’t mean tools used for vibe coding, but tools that professional devs need on a daily basis.<p>From what I observed among professional engineers, there are two groups of people:<p>1. still using their old tools and just running agents in their terminals\n2. using some new tools like Herdr, T3 Code or Rex together with their old tooling<p>I had a problem with both approaches.<p>Legacy IDEs were not built for agentic coding. I no longer use 80% of their functionality, and any plugins or updates are just barely integrated add-ons.<p>All the new tooling, on the other hand, fits vibe coders better. The reality is that most professional devs working with critical software can’t work without reading the code built by agents.<p>Even if reading code in many fast-moving products is no longer needed, I don’t think it will go away anytime soon in critical, complex products where our time is much cheaper than a potential outage. This creates a gap in current tooling, which is clearly detached from the reality of engineers working with complex products.<p>It’s a gap that I feel myself, and so do many engineers that I know.\nSo I decided to build an IDE that fits my current needs, fully in Go.<p>Today, I invite you to try Bento. It’s free and open source.<p>It’s natively integrated with Claude Code, Codex and OpenCode (more coming soon). You can easily create and work with multiple worktrees and run agents in a sandbox or a VM.<p>Unlike typical vibe-coding tools, Bento has a fully working code editor, with syntax highlighting, code navigation and fast search.<p>We also make it simpler to review changes made by agents before pushing.<p>This way, you can do all your work in one window.<p>I could now write a couple of pages on why I believe Bento may make your life easier as a professional developer. But it would be easiest if you just checked Bento’s page with a detailed list of features.<p>Check it out: <a href=\"https:&#x2F;&#x2F;bento.threedots.tech&#x2F;\" rel=\"nofollow\">https:&#x2F;&#x2F;bento.threedots.tech&#x2F;</a><p>We also chose a unique way to implement Bento. It’s implemented in Go with the Gio library.\nThere are a few advantages to this approach:<p>- I know Go, so I can understand the critical code. I believe that still matters\n- Compile times are fast: Bento compiles in 30s on my laptop, and I can restart it without stopping the agents that work in the background\n- Surprisingly, layouts are stable, and we have far fewer visual glitches than we used to have with HTML and CSS\n- It’s extremely fast (0.39s from launch to a ready window, 120fps on a 120Hz screen, etc.)<p>While Rust is now a popular choice for apps, Go gives us better tooling and much faster compile times than Rust (and that matters at the pace of development we have). We are paving the way for other GPU-rendered GUI applications made in Go.<p>Bento is still in beta, so the UX may be rough in some places. But we’ve already been using it for a couple of months now for our own projects, and it has replaced our usual tools.<p>It would be great to hear your feedback if you feel the same gap as I did. Let me know if Bento is missing something.",
-      "title": "Show HN: Bento, an IDE for back end devs in agentic coding era, built in Go",
-      "url": "https://bento.threedots.tech/"
+      "summary": "",
+      "title": "An ISS Cooling System Has Failed–and NASA May Need a Spacewalk to Fix It",
+      "url": "https://gizmodo.com/an-iss-cooling-system-has-failed-and-nasa-may-need-a-spacewalk-to-fix-it-2000855165"
     },
     {
       "analysis": {
-        "category": "javascript_library",
+        "category": "javascript_framework",
         "recommendation": "пропустить",
         "relevance_score": 0,
         "status": "ok",
         "summary": "Show HN: Surveil.watch – Magic: The Gathering Meta Viewer (Node.js, SQLite)",
         "tags": [
-          "surveil",
-          "watch",
-          "meta viewer"
+          "javascript_framework",
+          "surveil.watch",
+          "magic the gathering"
         ],
-        "why_it_matters": "This is a JavaScript library that allows developers to create a Meta Viewer for Magic: The Gathering"
+        "why_it_matters": "The new tool Surveil.watch – Magic: The Gathering Meta Viewer (Node.js, SQLite) allows developers "
       },
       "id": "hackernews:50867547",
       "metadata": {
@@ -694,74 +691,80 @@
     },
     {
       "analysis": {
-        "category": "javascript_library",
+        "category": "javascript_framework",
         "recommendation": "пропустить",
         "relevance_score": 0,
         "status": "ok",
-        "summary": "Show HN: A voice agent that has to prove what it booked",
+        "summary": "Show HN: A construction intelligence system for professionals",
         "tags": [
-          "voice agent",
-          "proof",
-          "voice"
+          "javascript_framework",
+          "construction",
+          "intelligence system"
         ],
-        "why_it_matters": "This is a JavaScript library that allows developers to create a voice agent that can prove its"
+        "why_it_matters": "The new tool A construction intelligence system for professionals allows developers "
       },
-      "id": "hackernews:50994638",
+      "id": "hackernews:51004441",
       "metadata": {
-        "author": "rishi-20",
+        "author": "humbu-ndou",
         "comments": 0,
-        "hn_url": "https://news.ycombinator.com/item?id=50994638",
+        "hn_url": "https://news.ycombinator.com/item?id=51004441",
         "points": 1,
         "topics": [
           "web_technologies"
         ]
       },
-      "published_at": "2026-12-21T18:34:54Z",
+      "published_at": "2026-12-22T10:20:58Z",
       "raw": {
         "_highlightResult": {
           "author": {
             "matchLevel": "none",
             "matchedWords": [],
-            "value": "rishi-20"
+            "value": "humbu-ndou"
           },
-          "title": {
-            "matchLevel": "none",
-            "matchedWords": [],
-            "value": "Show HN: A voice agent that has to prove what it booked"
-          },
-          "url": {
+          "story_text": {
             "fullyHighlighted": false,
             "matchLevel": "full",
             "matchedWords": [
               "frontend"
             ],
-            "value": "https://github.com/rishi-sangare/<em>frontd</em>esk-ledger"
+            "value": "Hi HN<p>I’m trying to build a software system, called IntelliOrigin, that at best handles administration for construction sites from payments, subcontractors to a conversational AI system.<p>Construction is complex and simplifying it is not easy to avoid messy tables to work with, hence the fundamental object I decided to work on is the WorkItem, which is detected automatically during documents ingestion from the contractors scope of work and responsibilities. And following the ingestion of BoQ, Drawings and Baseline Program the system automatically provides or suggests links from BoQ items, drawings details and baseline programs activities for linking to the relevant WorkItem, and a manual process to do so should corrections and modifications be required - basically human in the loop.<p>So, for example, from a WorkItem one can uncover all the details required to execute it on site - from its cost, drawings to time required to execute it. The systems becomes a lot simpler to reason about because only the WorkItem is what one must <em>contend</em> with.<p>It also flags potential risks automatically if ingested information is contradictory and calls for an investigation of the issues.<p>The other object is just the Project itself which just houses all the other documents like Safety, Notices, etc.<p>The conversational AI merely extracts the documents as context and analyses from them. This avoids creating many links between various documents which ultimately become unmanageable.<p>The tool is adapted to the South African construction market but the ideas can be ported across board I think.<p>The link has a project demo to browse around."
+          },
+          "title": {
+            "matchLevel": "none",
+            "matchedWords": [],
+            "value": "Show HN: A construction intelligence system for professionals"
+          },
+          "url": {
+            "matchLevel": "none",
+            "matchedWords": [],
+            "value": "https://origintracer.app/static/intelli/"
           }
         },
         "_tags": [
           "story",
-          "author_rishi-20",
-          "story_50994638",
+          "author_humbu-ndou",
+          "story_51004441",
           "show_hn"
         ],
-        "author": "rishi-20",
+        "author": "humbu-ndou",
         "children": [
-          50994647
+          51019689
         ],
-        "created_at": "2026-12-21T18:34:54Z",
-        "created_at_i": 1797878094,
+        "created_at": "2026-12-22T10:20:58Z",
+        "created_at_i": 1797934858,
         "num_comments": 0,
-        "objectID": "50994638",
+        "objectID": "51004441",
         "points": 1,
-        "story_id": 50994638,
-        "title": "Show HN: A voice agent that has to prove what it booked",
-        "updated_at": "2026-12-21T18:39:30Z",
-        "url": "https://github.com/rishi-sangare/frontdesk-ledger"
+        "story_id": 51004441,
+        "story_text": "Hi HN<p>I’m trying to build a software system, called IntelliOrigin, that at best handles administration for construction sites from payments, subcontractors to a conversational AI system.<p>Construction is complex and simplifying it is not easy to avoid messy tables to work with, hence the fundamental object I decided to work on is the WorkItem, which is detected automatically during documents ingestion from the contractors scope of work and responsibilities. And following the ingestion of BoQ, Drawings and Baseline Program the system automatically provides or suggests links from BoQ items, drawings details and baseline programs activities for linking to the relevant WorkItem, and a manual process to do so should corrections and modifications be required - basically human in the loop.<p>So, for example, from a WorkItem one can uncover all the details required to execute it on site - from its cost, drawings to time required to execute it. The systems becomes a lot simpler to reason about because only the WorkItem is what one must contend with.<p>It also flags potential risks automatically if ingested information is contradictory and calls for an investigation of the issues.<p>The other object is just the Project itself which just houses all the other documents like Safety, Notices, etc.<p>The conversational AI merely extracts the documents as context and analyses from them. This avoids creating many links between various documents which ultimately become unmanageable.<p>The tool is adapted to the South African construction market but the ideas can be ported across board I think.<p>The link has a project demo to browse around.",
+        "title": "Show HN: A construction intelligence system for professionals",
+        "updated_at": "2026-12-23T07:34:38Z",
+        "url": "https://origintracer.app/static/intelli/"
       },
       "source": "hackernews",
-      "summary": "",
-      "title": "Show HN: A voice agent that has to prove what it booked",
-      "url": "https://github.com/rishi-sangare/frontdesk-ledger"
+      "summary": "Hi HN<p>I’m trying to build a software system, called IntelliOrigin, that at best handles administration for construction sites from payments, subcontractors to a conversational AI system.<p>Construction is complex and simplifying it is not easy to avoid messy tables to work with, hence the fundamental object I decided to work on is the WorkItem, which is detected automatically during documents ingestion from the contractors scope of work and responsibilities. And following the ingestion of BoQ, Drawings and Baseline Program the system automatically provides or suggests links from BoQ items, drawings details and baseline programs activities for linking to the relevant WorkItem, and a manual process to do so should corrections and modifications be required - basically human in the loop.<p>So, for example, from a WorkItem one can uncover all the details required to execute it on site - from its cost, drawings to time required to execute it. The systems becomes a lot simpler to reason about because only the WorkItem is what one must contend with.<p>It also flags potential risks automatically if ingested information is contradictory and calls for an investigation of the issues.<p>The other object is just the Project itself which just houses all the other documents like Safety, Notices, etc.<p>The conversational AI merely extracts the documents as context and analyses from them. This avoids creating many links between various documents which ultimately become unmanageable.<p>The tool is adapted to the South African construction market but the ideas can be ported across board I think.<p>The link has a project demo to browse around.",
+      "title": "Show HN: A construction intelligence system for professionals",
+      "url": "https://origintracer.app/static/intelli/"
     },
     {
       "analysis": {
@@ -775,7 +778,7 @@
           "markdown",
           "scratchpad"
         ],
-        "why_it_matters": "This is a 300KiB Vim-Style Markdown Scratchpad for Linux / Wayland, which is a popular tool for text"
+        "why_it_matters": "This is a markdown scratchpad for Linux and Wayland that can be useful for keeping notes and ideas. "
       },
       "id": "hackernews:50456803",
       "metadata": {
@@ -847,10 +850,10 @@
         "summary": "Show HN: Quark – native apps with react. no webview or Chromium",
         "tags": [
           "react",
-          "native apps",
-          "native apps with"
+          "native_app",
+          "framework"
         ],
-        "why_it_matters": "This is a native apps with react. no webview or Chromium, which is a popular tool for building cross"
+        "why_it_matters": "This is a native app framework with React that can be useful for building desktop apps.  "
       },
       "id": "hackernews:50678367",
       "metadata": {
@@ -921,17 +924,382 @@
     },
     {
       "analysis": {
-        "category": "css_tool",
+        "category": "javascript_framework",
         "recommendation": "наблюдать",
+        "relevance_score": 0,
+        "status": "ok",
+        "summary": "Show HN: Bento, an IDE for back end devs in agentic coding era, built in Go",
+        "tags": [
+          "go",
+          "ide",
+          "back_end"
+        ],
+        "why_it_matters": "This is an IDE for back-end developers built in Go that can be useful for coding and debugging.  "
+      },
+      "id": "hackernews:51007067",
+      "metadata": {
+        "author": "roblaszczak",
+        "comments": 3,
+        "hn_url": "https://news.ycombinator.com/item?id=51007067",
+        "points": 5,
+        "topics": [
+          "css_tools"
+        ]
+      },
+      "published_at": "2026-12-22T14:18:34Z",
+      "raw": {
+        "_highlightResult": {
+          "author": {
+            "matchLevel": "none",
+            "matchedWords": [],
+            "value": "roblaszczak"
+          },
+          "story_text": {
+            "fullyHighlighted": false,
+            "matchLevel": "full",
+            "matchedWords": [
+              "css",
+              "tool"
+            ],
+            "value": "tl;dr: current <em>tool</em>ing used by professional developers is either legacy IDEs with subpar agent integration or new <em>tool</em>ing built for vibe coders, so we built Bento, a new IDE that allows you to do all your work in one window.<p>Hey, it’s Robert here.<p>If we look back at what changed in professional software development in the last year, I’d go as far as saying it’s more than in the 20 years I’ve been writing code.<p>But there is one thing that didn’t change enough in the last year: the <em>tool</em>ing that we are using. I don’t mean <em>tool</em>s used for vibe coding, but <em>tool</em>s that professional devs need on a daily basis.<p>From what I observed among professional engineers, there are two groups of people:<p>1. still using their old <em>tool</em>s and just running agents in their terminals\n2. using some new <em>tool</em>s like Herdr, T3 Code or Rex together with their old <em>tool</em>ing<p>I had a problem with both approaches.<p>Legacy IDEs were not built for agentic coding. I no longer use 80% of their functionality, and any plugins or updates are just barely integrated add-ons.<p>All the new <em>tool</em>ing, on the other hand, fits vibe coders better. The reality is that most professional devs working with critical software can’t work without reading the code built by agents.<p>Even if reading code in many fast-moving products is no longer needed, I don’t think it will go away anytime soon in critical, complex products where our time is much cheaper than a potential outage. This creates a gap in current <em>tool</em>ing, which is clearly detached from the reality of engineers working with complex products.<p>It’s a gap that I feel myself, and so do many engineers that I know.\nSo I decided to build an IDE that fits my current needs, fully in Go.<p>Today, I invite you to try Bento. It’s free and open source.<p>It’s natively integrated with Claude Code, Codex and OpenCode (more coming soon). You can easily create and work with multiple worktrees and run agents in a sandbox or a VM.<p>Unlike typical vibe-coding <em>tool</em>s, Bento has a fully working code editor, with syntax highlighting, code navigation and fast search.<p>We also make it simpler to review changes made by agents before pushing.<p>This way, you can do all your work in one window.<p>I could now write a couple of pages on why I believe Bento may make your life easier as a professional developer. But it would be easiest if you just checked Bento’s page with a detailed list of features.<p>Check it out: <a href=\"https://bento.threedots.tech/\" rel=\"nofollow\">https://bento.threedots.tech/</a><p>We also chose a unique way to implement Bento. It’s implemented in Go with the Gio library.\nThere are a few advantages to this approach:<p>- I know Go, so I can understand the critical code. I believe that still matters\n- Compile times are fast: Bento compiles in 30s on my laptop, and I can restart it without stopping the agents that work in the background\n- Surprisingly, layouts are stable, and we have far fewer visual glitches than we used to have with HTML and <em>CSS</em>\n- It’s extremely fast (0.39s from launch to a ready window, 120fps on a 120Hz screen, etc.)<p>While Rust is now a popular choice for apps, Go gives us better <em>tool</em>ing and much faster compile times than Rust (and that matters at the pace of development we have). We are paving the way for other GPU-rendered GUI applications made in Go.<p>Bento is still in beta, so the UX may be rough in some places. But we’ve already been using it for a couple of months now for our own projects, and it has replaced our usual <em>tool</em>s.<p>It would be great to hear your feedback if you feel the same gap as I did. Let me know if Bento is missing something."
+          },
+          "title": {
+            "matchLevel": "none",
+            "matchedWords": [],
+            "value": "Show HN: Bento, an IDE for back end devs in agentic coding era, built in Go"
+          },
+          "url": {
+            "matchLevel": "none",
+            "matchedWords": [],
+            "value": "https://bento.threedots.tech/"
+          }
+        },
+        "_tags": [
+          "story",
+          "author_roblaszczak",
+          "story_51007067",
+          "show_hn"
+        ],
+        "author": "roblaszczak",
+        "children": [
+          51007983,
+          51007414,
+          51007143,
+          51009652,
+          51013358
+        ],
+        "created_at": "2026-12-22T14:18:34Z",
+        "created_at_i": 1797949114,
+        "num_comments": 3,
+        "objectID": "51007067",
+        "points": 5,
+        "story_id": 51007067,
+        "story_text": "tl;dr: current tooling used by professional developers is either legacy IDEs with subpar agent integration or new tooling built for vibe coders, so we built Bento, a new IDE that allows you to do all your work in one window.<p>Hey, it’s Robert here.<p>If we look back at what changed in professional software development in the last year, I’d go as far as saying it’s more than in the 20 years I’ve been writing code.<p>But there is one thing that didn’t change enough in the last year: the tooling that we are using. I don’t mean tools used for vibe coding, but tools that professional devs need on a daily basis.<p>From what I observed among professional engineers, there are two groups of people:<p>1. still using their old tools and just running agents in their terminals\n2. using some new tools like Herdr, T3 Code or Rex together with their old tooling<p>I had a problem with both approaches.<p>Legacy IDEs were not built for agentic coding. I no longer use 80% of their functionality, and any plugins or updates are just barely integrated add-ons.<p>All the new tooling, on the other hand, fits vibe coders better. The reality is that most professional devs working with critical software can’t work without reading the code built by agents.<p>Even if reading code in many fast-moving products is no longer needed, I don’t think it will go away anytime soon in critical, complex products where our time is much cheaper than a potential outage. This creates a gap in current tooling, which is clearly detached from the reality of engineers working with complex products.<p>It’s a gap that I feel myself, and so do many engineers that I know.\nSo I decided to build an IDE that fits my current needs, fully in Go.<p>Today, I invite you to try Bento. It’s free and open source.<p>It’s natively integrated with Claude Code, Codex and OpenCode (more coming soon). You can easily create and work with multiple worktrees and run agents in a sandbox or a VM.<p>Unlike typical vibe-coding tools, Bento has a fully working code editor, with syntax highlighting, code navigation and fast search.<p>We also make it simpler to review changes made by agents before pushing.<p>This way, you can do all your work in one window.<p>I could now write a couple of pages on why I believe Bento may make your life easier as a professional developer. But it would be easiest if you just checked Bento’s page with a detailed list of features.<p>Check it out: <a href=\"https:&#x2F;&#x2F;bento.threedots.tech&#x2F;\" rel=\"nofollow\">https:&#x2F;&#x2F;bento.threedots.tech&#x2F;</a><p>We also chose a unique way to implement Bento. It’s implemented in Go with the Gio library.\nThere are a few advantages to this approach:<p>- I know Go, so I can understand the critical code. I believe that still matters\n- Compile times are fast: Bento compiles in 30s on my laptop, and I can restart it without stopping the agents that work in the background\n- Surprisingly, layouts are stable, and we have far fewer visual glitches than we used to have with HTML and CSS\n- It’s extremely fast (0.39s from launch to a ready window, 120fps on a 120Hz screen, etc.)<p>While Rust is now a popular choice for apps, Go gives us better tooling and much faster compile times than Rust (and that matters at the pace of development we have). We are paving the way for other GPU-rendered GUI applications made in Go.<p>Bento is still in beta, so the UX may be rough in some places. But we’ve already been using it for a couple of months now for our own projects, and it has replaced our usual tools.<p>It would be great to hear your feedback if you feel the same gap as I did. Let me know if Bento is missing something.",
+        "title": "Show HN: Bento, an IDE for back end devs in agentic coding era, built in Go",
+        "updated_at": "2026-12-23T06:21:38Z",
+        "url": "https://bento.threedots.tech/"
+      },
+      "source": "hackernews",
+      "summary": "tl;dr: current tooling used by professional developers is either legacy IDEs with subpar agent integration or new tooling built for vibe coders, so we built Bento, a new IDE that allows you to do all your work in one window.<p>Hey, it’s Robert here.<p>If we look back at what changed in professional software development in the last year, I’d go as far as saying it’s more than in the 20 years I’ve been writing code.<p>But there is one thing that didn’t change enough in the last year: the tooling that we are using. I don’t mean tools used for vibe coding, but tools that professional devs need on a daily basis.<p>From what I observed among professional engineers, there are two groups of people:<p>1. still using their old tools and just running agents in their terminals\n2. using some new tools like Herdr, T3 Code or Rex together with their old tooling<p>I had a problem with both approaches.<p>Legacy IDEs were not built for agentic coding. I no longer use 80% of their functionality, and any plugins or updates are just barely integrated add-ons.<p>All the new tooling, on the other hand, fits vibe coders better. The reality is that most professional devs working with critical software can’t work without reading the code built by agents.<p>Even if reading code in many fast-moving products is no longer needed, I don’t think it will go away anytime soon in critical, complex products where our time is much cheaper than a potential outage. This creates a gap in current tooling, which is clearly detached from the reality of engineers working with complex products.<p>It’s a gap that I feel myself, and so do many engineers that I know.\nSo I decided to build an IDE that fits my current needs, fully in Go.<p>Today, I invite you to try Bento. It’s free and open source.<p>It’s natively integrated with Claude Code, Codex and OpenCode (more coming soon). You can easily create and work with multiple worktrees and run agents in a sandbox or a VM.<p>Unlike typical vibe-coding tools, Bento has a fully working code editor, with syntax highlighting, code navigation and fast search.<p>We also make it simpler to review changes made by agents before pushing.<p>This way, you can do all your work in one window.<p>I could now write a couple of pages on why I believe Bento may make your life easier as a professional developer. But it would be easiest if you just checked Bento’s page with a detailed list of features.<p>Check it out: <a href=\"https:&#x2F;&#x2F;bento.threedots.tech&#x2F;\" rel=\"nofollow\">https:&#x2F;&#x2F;bento.threedots.tech&#x2F;</a><p>We also chose a unique way to implement Bento. It’s implemented in Go with the Gio library.\nThere are a few advantages to this approach:<p>- I know Go, so I can understand the critical code. I believe that still matters\n- Compile times are fast: Bento compiles in 30s on my laptop, and I can restart it without stopping the agents that work in the background\n- Surprisingly, layouts are stable, and we have far fewer visual glitches than we used to have with HTML and CSS\n- It’s extremely fast (0.39s from launch to a ready window, 120fps on a 120Hz screen, etc.)<p>While Rust is now a popular choice for apps, Go gives us better tooling and much faster compile times than Rust (and that matters at the pace of development we have). We are paving the way for other GPU-rendered GUI applications made in Go.<p>Bento is still in beta, so the UX may be rough in some places. But we’ve already been using it for a couple of months now for our own projects, and it has replaced our usual tools.<p>It would be great to hear your feedback if you feel the same gap as I did. Let me know if Bento is missing something.",
+      "title": "Show HN: Bento, an IDE for back end devs in agentic coding era, built in Go",
+      "url": "https://bento.threedots.tech/"
+    },
+    {
+      "analysis": {
+        "category": "css_framework",
+        "recommendation": "наблюдать",
+        "relevance_score": 0,
+        "status": "ok",
+        "summary": "Show HN: Kerf – a CSS framework that fails the build on accessibility errors",
+        "tags": [
+          "css",
+          "framework",
+          "build"
+        ],
+        "why_it_matters": "This is a CSS framework that fails to build on accessibility errors.  "
+      },
+      "id": "hackernews:50795839",
+      "metadata": {
+        "author": "SourceCodeES",
+        "comments": 1,
+        "hn_url": "https://news.ycombinator.com/item?id=50795839",
+        "points": 3,
+        "topics": [
+          "css_frameworks"
+        ]
+      },
+      "published_at": "2026-12-07T14:47:32Z",
+      "raw": {
+        "_highlightResult": {
+          "author": {
+            "matchLevel": "none",
+            "matchedWords": [],
+            "value": "SourceCodeES"
+          },
+          "title": {
+            "fullyHighlighted": false,
+            "matchLevel": "full",
+            "matchedWords": [
+              "css",
+              "framework"
+            ],
+            "value": "Show HN: Kerf – a <em>CSS</em> <em>framework</em> that fails the build on accessibility errors"
+          },
+          "url": {
+            "matchLevel": "none",
+            "matchedWords": [],
+            "value": "https://kerfcss.dev/"
+          }
+        },
+        "_tags": [
+          "story",
+          "author_SourceCodeES",
+          "story_50795839",
+          "show_hn"
+        ],
+        "author": "SourceCodeES",
+        "children": [
+          50805532,
+          50887421
+        ],
+        "created_at": "2026-12-07T14:47:32Z",
+        "created_at_i": 1796654852,
+        "num_comments": 1,
+        "objectID": "50795839",
+        "points": 3,
+        "story_id": 50795839,
+        "title": "Show HN: Kerf – a CSS framework that fails the build on accessibility errors",
+        "updated_at": "2026-12-14T14:08:10Z",
+        "url": "https://kerfcss.dev/"
+      },
+      "source": "hackernews",
+      "summary": "",
+      "title": "Show HN: Kerf – a CSS framework that fails the build on accessibility errors",
+      "url": "https://kerfcss.dev/"
+    },
+    {
+      "analysis": {
+        "category": "other",
+        "recommendation": "наблюдать",
+        "relevance_score": 0,
+        "status": "ok",
+        "summary": "NRF2240 RF Front-End Module",
+        "tags": [
+          "rf",
+          "front-end",
+          "module"
+        ],
+        "why_it_matters": "This is a RF front-end module for a specific application.  "
+      },
+      "id": "hackernews:50988998",
+      "metadata": {
+        "author": "hasheddan",
+        "comments": 0,
+        "hn_url": "https://news.ycombinator.com/item?id=50988998",
+        "points": 4,
+        "topics": [
+          "web_technologies"
+        ]
+      },
+      "published_at": "2026-12-21T11:17:24Z",
+      "raw": {
+        "_highlightResult": {
+          "author": {
+            "matchLevel": "none",
+            "matchedWords": [],
+            "value": "hasheddan"
+          },
+          "title": {
+            "fullyHighlighted": false,
+            "matchLevel": "full",
+            "matchedWords": [
+              "frontend"
+            ],
+            "value": "NRF2240 RF <em>Front-End</em> Module"
+          },
+          "url": {
+            "matchLevel": "none",
+            "matchedWords": [],
+            "value": "https://www.nordicsemi.com/Nordic-news/2026/12/Nordic-launches-new-RF-FEM-enabling-easy-range-extension-for-all-nRF54L-Series-designs"
+          }
+        },
+        "_tags": [
+          "story",
+          "author_hasheddan",
+          "story_50988998"
+        ],
+        "author": "hasheddan",
+        "created_at": "2026-12-21T11:17:24Z",
+        "created_at_i": 1797851844,
+        "num_comments": 0,
+        "objectID": "50988998",
+        "points": 4,
+        "story_id": 50988998,
+        "title": "NRF2240 RF Front-End Module",
+        "updated_at": "2026-12-21T14:06:45Z",
+        "url": "https://www.nordicsemi.com/Nordic-news/2026/12/Nordic-launches-new-RF-FEM-enabling-easy-range-extension-for-all-nRF54L-Series-designs"
+      },
+      "source": "hackernews",
+      "summary": "",
+      "title": "NRF2240 RF Front-End Module",
+      "url": "https://www.nordicsemi.com/Nordic-news/2026/12/Nordic-launches-new-RF-FEM-enabling-easy-range-extension-for-all-nRF54L-Series-designs"
+    },
+    {
+      "analysis": {
+        "category": "javascript_framework",
+        "recommendation": "пропустить",
+        "relevance_score": 0,
+        "status": "ok",
+        "summary": "Tinkering with reveal.js: a slick, JavaScript-based, FOSS presentation framework",
+        "tags": [
+          "reveal.js",
+          "presentation",
+          "FOSS framework"
+        ],
+        "why_it_matters": "JavaScript-based, FOSS framework for creating interactive presentations"
+      },
+      "id": "hackernews:50428858",
+      "metadata": {
+        "author": "mooreds",
+        "comments": 0,
+        "hn_url": "https://news.ycombinator.com/item?id=50428858",
+        "points": 1,
+        "topics": [
+          "javascript_frameworks"
+        ]
+      },
+      "published_at": "2026-11-09T17:47:16Z",
+      "raw": {
+        "_highlightResult": {
+          "author": {
+            "matchLevel": "none",
+            "matchedWords": [],
+            "value": "mooreds"
+          },
+          "title": {
+            "fullyHighlighted": false,
+            "matchLevel": "full",
+            "matchedWords": [
+              "javascript",
+              "framework"
+            ],
+            "value": "Tinkering with reveal.js: a slick, <em>JavaScript</em>-based, FOSS presentation <em>framework</em>"
+          },
+          "url": {
+            "fullyHighlighted": false,
+            "matchLevel": "full",
+            "matchedWords": [
+              "javascript",
+              "framework"
+            ],
+            "value": "https://neilzone.co.uk/2022/05/tinkering-with-revealjs-a-slick-<em>javascript</em>-based-foss-presentation-<em>framework</em>/"
+          }
+        },
+        "_tags": [
+          "story",
+          "author_mooreds",
+          "story_50428858"
+        ],
+        "author": "mooreds",
+        "created_at": "2026-11-09T17:47:16Z",
+        "created_at_i": 1794246436,
+        "num_comments": 0,
+        "objectID": "50428858",
+        "points": 1,
+        "story_id": 50428858,
+        "title": "Tinkering with reveal.js: a slick, JavaScript-based, FOSS presentation framework",
+        "updated_at": "2026-11-09T17:49:53Z",
+        "url": "https://neilzone.co.uk/2022/05/tinkering-with-revealjs-a-slick-javascript-based-foss-presentation-framework/"
+      },
+      "source": "hackernews",
+      "summary": "",
+      "title": "Tinkering with reveal.js: a slick, JavaScript-based, FOSS presentation framework",
+      "url": "https://neilzone.co.uk/2022/05/tinkering-with-revealjs-a-slick-javascript-based-foss-presentation-framework/"
+    },
+    {
+      "analysis": {
+        "category": "javascript_library",
+        "recommendation": "пропустить",
+        "relevance_score": 0,
+        "status": "ok",
+        "summary": "What's the best JavaScript table library",
+        "tags": [
+          "JavaScript",
+          "table",
+          "library"
+        ],
+        "why_it_matters": "best JavaScript table library"
+      },
+      "id": "hackernews:50646030",
+      "metadata": {
+        "author": "rufuspollock",
+        "comments": 1,
+        "hn_url": "https://news.ycombinator.com/item?id=50646030",
+        "points": 7,
+        "topics": [
+          "javascript_libraries"
+        ]
+      },
+      "published_at": "2026-11-25T19:04:01Z",
+      "raw": {
+        "_highlightResult": {
+          "author": {
+            "matchLevel": "none",
+            "matchedWords": [],
+            "value": "rufuspollock"
+          },
+          "title": {
+            "fullyHighlighted": false,
+            "matchLevel": "full",
+            "matchedWords": [
+              "javascript",
+              "library"
+            ],
+            "value": "What's the best <em>JavaScript</em> table <em>library</em>"
+          },
+          "url": {
+            "matchLevel": "none",
+            "matchedWords": [],
+            "value": "https://tables.datahub.io/"
+          }
+        },
+        "_tags": [
+          "story",
+          "author_rufuspollock",
+          "story_50646030"
+        ],
+        "author": "rufuspollock",
+        "children": [
+          50647054
+        ],
+        "created_at": "2026-11-25T19:04:01Z",
+        "created_at_i": 1795633441,
+        "num_comments": 1,
+        "objectID": "50646030",
+        "points": 7,
+        "story_id": 50646030,
+        "title": "What's the best JavaScript table library",
+        "updated_at": "2026-11-26T14:06:43Z",
+        "url": "https://tables.datahub.io/"
+      },
+      "source": "hackernews",
+      "summary": "",
+      "title": "What's the best JavaScript table library",
+      "url": "https://tables.datahub.io/"
+    },
+    {
+      "analysis": {
+        "category": "css_tool",
+        "recommendation": "пропустить",
         "relevance_score": 0,
         "status": "ok",
         "summary": "Show HN: Fold.page – Turn HTML/CSS/JS into 3D web pages",
         "tags": [
-          "html",
-          "css",
-          "3D web pages"
+          "Fold.page",
+          "3D",
+          "web pages"
         ],
-        "why_it_matters": "This is a tool that turns HTML/CSS/JS into 3D web pages, which is a popular tool for creating 3D web"
+        "why_it_matters": "3D rendering system for standard web pages"
       },
       "id": "hackernews:50937787",
       "metadata": {
@@ -1005,378 +1373,16 @@
     {
       "analysis": {
         "category": "css_framework",
-        "recommendation": "наблюдать",
-        "relevance_score": 0,
-        "status": "ok",
-        "summary": "Show HN: Kerf – a CSS framework that fails the build on accessibility errors",
-        "tags": [
-          "css",
-          "framework",
-          "build"
-        ],
-        "why_it_matters": "This is a CSS framework that fails the build on accessibility errors, which is a popular tool for"
-      },
-      "id": "hackernews:50795839",
-      "metadata": {
-        "author": "SourceCodeES",
-        "comments": 1,
-        "hn_url": "https://news.ycombinator.com/item?id=50795839",
-        "points": 3,
-        "topics": [
-          "css_frameworks"
-        ]
-      },
-      "published_at": "2026-12-07T14:47:32Z",
-      "raw": {
-        "_highlightResult": {
-          "author": {
-            "matchLevel": "none",
-            "matchedWords": [],
-            "value": "SourceCodeES"
-          },
-          "title": {
-            "fullyHighlighted": false,
-            "matchLevel": "full",
-            "matchedWords": [
-              "css",
-              "framework"
-            ],
-            "value": "Show HN: Kerf – a <em>CSS</em> <em>framework</em> that fails the build on accessibility errors"
-          },
-          "url": {
-            "matchLevel": "none",
-            "matchedWords": [],
-            "value": "https://kerfcss.dev/"
-          }
-        },
-        "_tags": [
-          "story",
-          "author_SourceCodeES",
-          "story_50795839",
-          "show_hn"
-        ],
-        "author": "SourceCodeES",
-        "children": [
-          50805532,
-          50887421
-        ],
-        "created_at": "2026-12-07T14:47:32Z",
-        "created_at_i": 1796654852,
-        "num_comments": 1,
-        "objectID": "50795839",
-        "points": 3,
-        "story_id": 50795839,
-        "title": "Show HN: Kerf – a CSS framework that fails the build on accessibility errors",
-        "updated_at": "2026-12-14T14:08:10Z",
-        "url": "https://kerfcss.dev/"
-      },
-      "source": "hackernews",
-      "summary": "",
-      "title": "Show HN: Kerf – a CSS framework that fails the build on accessibility errors",
-      "url": "https://kerfcss.dev/"
-    },
-    {
-      "analysis": {
-        "category": "javascript_framework",
-        "recommendation": "изучить",
-        "relevance_score": 0,
-        "status": "ok",
-        "summary": "NRF2240 RF Front-End Module",
-        "tags": [
-          "javascript",
-          "web development",
-          "javascript framework"
-        ],
-        "why_it_matters": "This is a new and interesting development in the field of web development, specifically in the area"
-      },
-      "id": "hackernews:50988998",
-      "metadata": {
-        "author": "hasheddan",
-        "comments": 0,
-        "hn_url": "https://news.ycombinator.com/item?id=50988998",
-        "points": 4,
-        "topics": [
-          "web_technologies"
-        ]
-      },
-      "published_at": "2026-12-21T11:17:24Z",
-      "raw": {
-        "_highlightResult": {
-          "author": {
-            "matchLevel": "none",
-            "matchedWords": [],
-            "value": "hasheddan"
-          },
-          "title": {
-            "fullyHighlighted": false,
-            "matchLevel": "full",
-            "matchedWords": [
-              "frontend"
-            ],
-            "value": "NRF2240 RF <em>Front-End</em> Module"
-          },
-          "url": {
-            "matchLevel": "none",
-            "matchedWords": [],
-            "value": "https://www.nordicsemi.com/Nordic-news/2026/12/Nordic-launches-new-RF-FEM-enabling-easy-range-extension-for-all-nRF54L-Series-designs"
-          }
-        },
-        "_tags": [
-          "story",
-          "author_hasheddan",
-          "story_50988998"
-        ],
-        "author": "hasheddan",
-        "created_at": "2026-12-21T11:17:24Z",
-        "created_at_i": 1797851844,
-        "num_comments": 0,
-        "objectID": "50988998",
-        "points": 4,
-        "story_id": 50988998,
-        "title": "NRF2240 RF Front-End Module",
-        "updated_at": "2026-12-21T14:06:45Z",
-        "url": "https://www.nordicsemi.com/Nordic-news/2026/12/Nordic-launches-new-RF-FEM-enabling-easy-range-extension-for-all-nRF54L-Series-designs"
-      },
-      "source": "hackernews",
-      "summary": "",
-      "title": "NRF2240 RF Front-End Module",
-      "url": "https://www.nordicsemi.com/Nordic-news/2026/12/Nordic-launches-new-RF-FEM-enabling-easy-range-extension-for-all-nRF54L-Series-designs"
-    },
-    {
-      "analysis": {
-        "category": "javascript_framework",
-        "recommendation": "пропустить",
-        "relevance_score": 0,
-        "status": "ok",
-        "summary": "Tinkering with reveal.js: a slick, JavaScript-based, FOSS presentation framework",
-        "tags": [
-          "reveal.js",
-          "JavaScript",
-          "FOSS framework"
-        ],
-        "why_it_matters": "JavaScript-based, FOSS framework for creating interactive and visually appealing presentations"
-      },
-      "id": "hackernews:50428858",
-      "metadata": {
-        "author": "mooreds",
-        "comments": 0,
-        "hn_url": "https://news.ycombinator.com/item?id=50428858",
-        "points": 1,
-        "topics": [
-          "javascript_frameworks"
-        ]
-      },
-      "published_at": "2026-11-09T17:47:16Z",
-      "raw": {
-        "_highlightResult": {
-          "author": {
-            "matchLevel": "none",
-            "matchedWords": [],
-            "value": "mooreds"
-          },
-          "title": {
-            "fullyHighlighted": false,
-            "matchLevel": "full",
-            "matchedWords": [
-              "javascript",
-              "framework"
-            ],
-            "value": "Tinkering with reveal.js: a slick, <em>JavaScript</em>-based, FOSS presentation <em>framework</em>"
-          },
-          "url": {
-            "fullyHighlighted": false,
-            "matchLevel": "full",
-            "matchedWords": [
-              "javascript",
-              "framework"
-            ],
-            "value": "https://neilzone.co.uk/2022/05/tinkering-with-revealjs-a-slick-<em>javascript</em>-based-foss-presentation-<em>framework</em>/"
-          }
-        },
-        "_tags": [
-          "story",
-          "author_mooreds",
-          "story_50428858"
-        ],
-        "author": "mooreds",
-        "created_at": "2026-11-09T17:47:16Z",
-        "created_at_i": 1794246436,
-        "num_comments": 0,
-        "objectID": "50428858",
-        "points": 1,
-        "story_id": 50428858,
-        "title": "Tinkering with reveal.js: a slick, JavaScript-based, FOSS presentation framework",
-        "updated_at": "2026-11-09T17:49:53Z",
-        "url": "https://neilzone.co.uk/2022/05/tinkering-with-revealjs-a-slick-javascript-based-foss-presentation-framework/"
-      },
-      "source": "hackernews",
-      "summary": "",
-      "title": "Tinkering with reveal.js: a slick, JavaScript-based, FOSS presentation framework",
-      "url": "https://neilzone.co.uk/2022/05/tinkering-with-revealjs-a-slick-javascript-based-foss-presentation-framework/"
-    },
-    {
-      "analysis": {
-        "category": "javascript_library",
-        "recommendation": "пропустить",
-        "relevance_score": 0,
-        "status": "ok",
-        "summary": "What's the best JavaScript table library",
-        "tags": [
-          "JavaScript",
-          "table",
-          "library"
-        ],
-        "why_it_matters": "Best JavaScript table library"
-      },
-      "id": "hackernews:50646030",
-      "metadata": {
-        "author": "rufuspollock",
-        "comments": 1,
-        "hn_url": "https://news.ycombinator.com/item?id=50646030",
-        "points": 7,
-        "topics": [
-          "javascript_libraries"
-        ]
-      },
-      "published_at": "2026-11-25T19:04:01Z",
-      "raw": {
-        "_highlightResult": {
-          "author": {
-            "matchLevel": "none",
-            "matchedWords": [],
-            "value": "rufuspollock"
-          },
-          "title": {
-            "fullyHighlighted": false,
-            "matchLevel": "full",
-            "matchedWords": [
-              "javascript",
-              "library"
-            ],
-            "value": "What's the best <em>JavaScript</em> table <em>library</em>"
-          },
-          "url": {
-            "matchLevel": "none",
-            "matchedWords": [],
-            "value": "https://tables.datahub.io/"
-          }
-        },
-        "_tags": [
-          "story",
-          "author_rufuspollock",
-          "story_50646030"
-        ],
-        "author": "rufuspollock",
-        "children": [
-          50647054
-        ],
-        "created_at": "2026-11-25T19:04:01Z",
-        "created_at_i": 1795633441,
-        "num_comments": 1,
-        "objectID": "50646030",
-        "points": 7,
-        "story_id": 50646030,
-        "title": "What's the best JavaScript table library",
-        "updated_at": "2026-11-26T14:06:43Z",
-        "url": "https://tables.datahub.io/"
-      },
-      "source": "hackernews",
-      "summary": "",
-      "title": "What's the best JavaScript table library",
-      "url": "https://tables.datahub.io/"
-    },
-    {
-      "analysis": {
-        "category": "css_tool",
-        "recommendation": "пропустить",
-        "relevance_score": 0,
-        "status": "ok",
-        "summary": "Show HN: GTFS.media – Open-source live displays, maps, and schedules, from GTFS",
-        "tags": [
-          "GTFS",
-          "media",
-          "CSS"
-        ],
-        "why_it_matters": "Open-source live displays, maps, and schedules from GTFS"
-      },
-      "id": "hackernews:50936750",
-      "metadata": {
-        "author": "tylershuster",
-        "comments": 0,
-        "hn_url": "https://news.ycombinator.com/item?id=50936750",
-        "points": 4,
-        "topics": [
-          "css_tools"
-        ]
-      },
-      "published_at": "2026-12-17T15:00:54Z",
-      "raw": {
-        "_highlightResult": {
-          "author": {
-            "matchLevel": "none",
-            "matchedWords": [],
-            "value": "tylershuster"
-          },
-          "story_text": {
-            "fullyHighlighted": false,
-            "matchLevel": "full",
-            "matchedWords": [
-              "css",
-              "tool"
-            ],
-            "value": "Hi HN,<p>For those unfamiliar, GTFS, and GTFS-RT, the realtime equivalent, are the file formats that transit agencies use to distribute their routes, stops, departures, and other information to Google/Apple Maps. Pretty much every transit agency already produces them from their planning software. The GTFS format is basically just a ZIP of <em>CSV</em> files and GTFS-RT a protocol buffer for realtime transit data (eg. bus positions), so they resist any kind of programmatic access without a layer of interpretation.<p>Eight years ago SFMTA* (Muni) asked us to make a web page to get realtime transit displays running in the new Salesforce Transit Center, because their existing vendor was taking too long. We are a web shop that works on very large sets of content (SFMTA's website has more than 30,000 pages), and we are pretty allergic to over-built application solutions where a simple webpage will do. We saw an opportunity to solve our client's problem and create a general-purpose solution with the <em>tool</em> we already love using to manage large sets of content.<p>We built a custom module that imports GTFS feeds into Drupal, which allows them to be fielded with annotations, such as &quot;This stop is closed from X to Y&quot; or to have different &quot;skins&quot; applied to stops at different locations. Over time, this one module grew into several as SFMTA wanted to add realtime data to their website's stop pages, and custom maps. We then developed Caltrain and SMCTD's websites using the same tools (all open-sourced as Drupal modules).<p>GTFS.media now gives transit agencies the tools to leverage their existing GTFS data to solve problems that have been handled manually for years: Instead of hand-entering times into schedule tables, they can automatically generate them. Instead of manually drawing print maps in Illustrator, they can use their own branded map styles to create them from data. Instead of hiring another vendor to manage software running on their shelter displays, they can just point the display's browser at their own webpage. The list goes on, and these are built from actual use cases, not imagined ones.<p>The whole suite is free and open-source, and if an agency is already running Drupal (many are), it integrates into their existing site. It can also be run on its own and exposes data via a permissioned API to select consumers (or the whole world). It's solved a lot of problems for us and our clients, and we hope that it can be used for a lot more use cases we've never considered before. We strongly believe in the open-source ideology and community, and if you're working for a transit agency and have ideas, we would love to hear from you.<p>Oh, and the transit center displays are still running the suite, eight years later.<p>Check it out at <a href=\"https://gtfs.media\" rel=\"nofollow\">https://gtfs.media</a><p>* Mention of SFMTA, Caltrain, or SMCTD  does not imply endorsement"
-          },
-          "title": {
-            "matchLevel": "none",
-            "matchedWords": [],
-            "value": "Show HN: GTFS.media – Open-source live displays, maps, and schedules, from GTFS"
-          },
-          "url": {
-            "matchLevel": "none",
-            "matchedWords": [],
-            "value": "https://gtfs.media/"
-          }
-        },
-        "_tags": [
-          "story",
-          "author_tylershuster",
-          "story_50936750",
-          "show_hn"
-        ],
-        "author": "tylershuster",
-        "children": [
-          50938627,
-          50965785
-        ],
-        "created_at": "2026-12-17T15:00:54Z",
-        "created_at_i": 1797519654,
-        "num_comments": 0,
-        "objectID": "50936750",
-        "points": 4,
-        "story_id": 50936750,
-        "story_text": "Hi HN,<p>For those unfamiliar, GTFS, and GTFS-RT, the realtime equivalent, are the file formats that transit agencies use to distribute their routes, stops, departures, and other information to Google&#x2F;Apple Maps. Pretty much every transit agency already produces them from their planning software. The GTFS format is basically just a ZIP of CSV files and GTFS-RT a protocol buffer for realtime transit data (eg. bus positions), so they resist any kind of programmatic access without a layer of interpretation.<p>Eight years ago SFMTA* (Muni) asked us to make a web page to get realtime transit displays running in the new Salesforce Transit Center, because their existing vendor was taking too long. We are a web shop that works on very large sets of content (SFMTA&#x27;s website has more than 30,000 pages), and we are pretty allergic to over-built application solutions where a simple webpage will do. We saw an opportunity to solve our client&#x27;s problem and create a general-purpose solution with the tool we already love using to manage large sets of content.<p>We built a custom module that imports GTFS feeds into Drupal, which allows them to be fielded with annotations, such as &quot;This stop is closed from X to Y&quot; or to have different &quot;skins&quot; applied to stops at different locations. Over time, this one module grew into several as SFMTA wanted to add realtime data to their website&#x27;s stop pages, and custom maps. We then developed Caltrain and SMCTD&#x27;s websites using the same tools (all open-sourced as Drupal modules).<p>GTFS.media now gives transit agencies the tools to leverage their existing GTFS data to solve problems that have been handled manually for years: Instead of hand-entering times into schedule tables, they can automatically generate them. Instead of manually drawing print maps in Illustrator, they can use their own branded map styles to create them from data. Instead of hiring another vendor to manage software running on their shelter displays, they can just point the display&#x27;s browser at their own webpage. The list goes on, and these are built from actual use cases, not imagined ones.<p>The whole suite is free and open-source, and if an agency is already running Drupal (many are), it integrates into their existing site. It can also be run on its own and exposes data via a permissioned API to select consumers (or the whole world). It&#x27;s solved a lot of problems for us and our clients, and we hope that it can be used for a lot more use cases we&#x27;ve never considered before. We strongly believe in the open-source ideology and community, and if you&#x27;re working for a transit agency and have ideas, we would love to hear from you.<p>Oh, and the transit center displays are still running the suite, eight years later.<p>Check it out at <a href=\"https:&#x2F;&#x2F;gtfs.media\" rel=\"nofollow\">https:&#x2F;&#x2F;gtfs.media</a><p>* Mention of SFMTA, Caltrain, or SMCTD  does not imply endorsement",
-        "title": "Show HN: GTFS.media – Open-source live displays, maps, and schedules, from GTFS",
-        "updated_at": "2026-12-22T20:07:34Z",
-        "url": "https://gtfs.media/"
-      },
-      "source": "hackernews",
-      "summary": "Hi HN,<p>For those unfamiliar, GTFS, and GTFS-RT, the realtime equivalent, are the file formats that transit agencies use to distribute their routes, stops, departures, and other information to Google&#x2F;Apple Maps. Pretty much every transit agency already produces them from their planning software. The GTFS format is basically just a ZIP of CSV files and GTFS-RT a protocol buffer for realtime transit data (eg. bus positions), so they resist any kind of programmatic access without a layer of interpretation.<p>Eight years ago SFMTA* (Muni) asked us to make a web page to get realtime transit displays running in the new Salesforce Transit Center, because their existing vendor was taking too long. We are a web shop that works on very large sets of content (SFMTA&#x27;s website has more than 30,000 pages), and we are pretty allergic to over-built application solutions where a simple webpage will do. We saw an opportunity to solve our client&#x27;s problem and create a general-purpose solution with the tool we already love using to manage large sets of content.<p>We built a custom module that imports GTFS feeds into Drupal, which allows them to be fielded with annotations, such as &quot;This stop is closed from X to Y&quot; or to have different &quot;skins&quot; applied to stops at different locations. Over time, this one module grew into several as SFMTA wanted to add realtime data to their website&#x27;s stop pages, and custom maps. We then developed Caltrain and SMCTD&#x27;s websites using the same tools (all open-sourced as Drupal modules).<p>GTFS.media now gives transit agencies the tools to leverage their existing GTFS data to solve problems that have been handled manually for years: Instead of hand-entering times into schedule tables, they can automatically generate them. Instead of manually drawing print maps in Illustrator, they can use their own branded map styles to create them from data. Instead of hiring another vendor to manage software running on their shelter displays, they can just point the display&#x27;s browser at their own webpage. The list goes on, and these are built from actual use cases, not imagined ones.<p>The whole suite is free and open-source, and if an agency is already running Drupal (many are), it integrates into their existing site. It can also be run on its own and exposes data via a permissioned API to select consumers (or the whole world). It&#x27;s solved a lot of problems for us and our clients, and we hope that it can be used for a lot more use cases we&#x27;ve never considered before. We strongly believe in the open-source ideology and community, and if you&#x27;re working for a transit agency and have ideas, we would love to hear from you.<p>Oh, and the transit center displays are still running the suite, eight years later.<p>Check it out at <a href=\"https:&#x2F;&#x2F;gtfs.media\" rel=\"nofollow\">https:&#x2F;&#x2F;gtfs.media</a><p>* Mention of SFMTA, Caltrain, or SMCTD  does not imply endorsement",
-      "title": "Show HN: GTFS.media – Open-source live displays, maps, and schedules, from GTFS",
-      "url": "https://gtfs.media/"
-    },
-    {
-      "analysis": {
-        "category": "css_framework",
         "recommendation": "пропустить",
         "relevance_score": 0,
         "status": "ok",
         "summary": "Olive CSS: Utility class vanilla CSS framework, Lisp powered, Tailwind syntax",
         "tags": [
           "Olive CSS",
-          "CSS",
-          "vanilla CSS"
+          "vanilla CSS",
+          "framework"
         ],
-        "why_it_matters": "Olive CSS: Utility class vanilla CSS framework"
+        "why_it_matters": "Olive CSS utility class vanilla CSS framework"
       },
       "id": "hackernews:50757717",
       "metadata": {
@@ -1448,10 +1454,10 @@
         "summary": "Show HN: Z5 CODE – UI components and templates for front-end developers",
         "tags": [
           "Z5 CODE",
-          "UI",
-          "components"
+          "UI components",
+          "templates"
         ],
-        "why_it_matters": "Z5 CODE – UI components and templates for front-end developers"
+        "why_it_matters": "Z5 CODE UI components and templates"
       },
       "id": "hackernews:50973172",
       "metadata": {
@@ -1511,7 +1517,7 @@
       "url": "https://www.z5code.com"
     }
   ],
-  "generated_at": "2026-12-23T01:00:29.659177+00:00",
+  "generated_at": "2026-12-23T09:32:16.925749+00:00",
   "schema_version": 1,
   "sources": {
     "css_frameworks": {

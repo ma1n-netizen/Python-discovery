@@ -10,16 +10,16 @@
     {
       "analysis": {
         "category": "javascript_framework",
-        "recommendation": "пропустить",
+        "recommendation": "изучить",
         "relevance_score": 0,
         "status": "ok",
-        "summary": "JavaScript-фреймворки и библиотеки: YC, Yahoo, MySpace, SQLite, web.py, web.py, QR and barcode",
+        "summary": "JavaScript-фреймворки и библиотеки: Яндекс.Метрика, Webpack, ESLint, ESLint",
         "tags": [
-          "javascript",
-          "framework",
-          "web.py"
+          "webpack",
+          "eslint",
+          "javascript"
         ],
-        "why_it_matters": "JavaScript-фреймворки и библиотеки: YC, Yahoo, MySpace, SQLite, web.py, web.py, QR and barcode - это"
+        "why_it_matters": "JavaScript-фреймворки и библиотеки: Яндекс.Метрика, Webpack, ESLint, ESLint - это важные технологии,"
       },
       "id": "hackernews:51031691",
       "metadata": {
@@ -82,16 +82,16 @@
     {
       "analysis": {
         "category": "javascript_framework",
-        "recommendation": "пропустить",
+        "recommendation": "изучить",
         "relevance_score": 0,
         "status": "ok",
-        "summary": "JavaScript-фреймворки и библиотеки: SQLite, web.py, web.py, QR and barcode",
+        "summary": "JavaScript-фреймворки и библиотеки: SQLite, web.py, Reddit, QR, barcode",
         "tags": [
-          "javascript",
-          "framework",
-          "web.py"
+          "sqlite",
+          "web.py",
+          "reddit"
         ],
-        "why_it_matters": "JavaScript-фреймворки и библиотеки: SQLite, web.py, web.py, QR and barcode - это"
+        "why_it_matters": "JavaScript-фреймворки и библиотеки: SQLite, web.py, Reddit, QR, barcode - это важные технологии,"
       },
       "id": "hackernews:50947108",
       "metadata": {
@@ -179,7 +179,7 @@
         "author": "sfraise",
         "comments": 0,
         "hn_url": "https://news.ycombinator.com/item?id=51031704",
-        "points": 4,
+        "points": 5,
         "topics": [
           "css_tools"
         ]
@@ -218,11 +218,11 @@
         "created_at_i": 1798075600,
         "num_comments": 0,
         "objectID": "51031704",
-        "points": 4,
+        "points": 5,
         "story_id": 51031704,
         "story_text": "That brings me down to if anyone remembers Aaron Swartz?<p>Have you ever heard of RSS or web.py?<p>If Python is really your main stack, web.py might be familiar.<p>Even though it wasn&#x27;t his initial project going into that first YC batch, Aaron jumped into a little thing called Reddit that you might have heard of.  Even that was contentious for him and again, if you know you know.<p>If you read this far then I leave the rest of Aaron&#x27;s history up for you to research and learn.  It&#x27;s really something you should discover on your own but I&#x27;ll warn you, it may change how you think a little bit.<p>So why do I even bring him or the start of YC up now?  The world has moved on, we&#x27;ve evolved right?  Ghosts are ghost and should be left in the past no?<p>Think about why this platform here is called &quot;hacker news&quot; and what a &quot;hacker&quot; actually is.<p>Just like I watched the evolution of this entire industry since the 80&#x27;s, I watched the evolution of YC since batch one.<p>I watched it change hands to Sam and then I watched it change hands to Michael.  I watched lightning in a bottle quickly get replaced with politics and &quot;culture&quot; over building something people want and how to build a company around that.<p>I don&#x27;t want to talk out of school here but I remember a time Ron Conway was stumping for a mayor candidate to startup founders and that never sat right with me, regardless of if he was right or wrong.  I&#x27;ll even say that I&#x27;m dealing with my own H1B issue with a developer right now, still doesn&#x27;t sit right with me!  Focusing on company culture before you&#x27;ve even gotten to a point where you have a real solvent company with real users and revenue is wrong, that&#x27;s just not what any of this was about.  THEN dangle funding in front of hungry founders just trying to get off the ground with the &quot;insinuation&quot; that you should believe what I believe and agree with what I think as a carrot.  Nobody ever said &quot;you can&#x27;t get funded if you don&#x27;t agree&quot;, they didn&#x27;t have to, it was just implied.  That&#x27;s bullshit and not what any of this was supposed to be about!<p>It just gets worse from there, internal politics along with external politics.  Right against left, me against you, him against her, us against them.  Wrong think (again if you know you know) and just who cares?  What does any of it have to do with building something cool that people want to use and trying to build a company around it?  It&#x27;s stupid.<p>What does any of it have to do with Aaron Swartz?  Why even open up old wounds like that?<p>Because what would Arron Swartz think today?  What was the point of any of it?  That&#x27;s why.<p>For most of you this will make no sense and go straight over your heads and that&#x27;s fine.  I highly recommend learning some history though because you&#x27;re standing on the shoulders of giants and martyrs.  And I mean in the literal sense.  What a loss with Aaron, what could have been?<p>If this lands on one person though that knows, what are we doing here?  What have we done?  How do we fix it?",
         "title": "Anyone Remember How YC Started and Aaron Swartz? Part 3",
-        "updated_at": "2026-12-24T03:45:41Z"
+        "updated_at": "2026-12-24T14:22:29Z"
       },
       "source": "hackernews",
       "summary": "That brings me down to if anyone remembers Aaron Swartz?<p>Have you ever heard of RSS or web.py?<p>If Python is really your main stack, web.py might be familiar.<p>Even though it wasn&#x27;t his initial project going into that first YC batch, Aaron jumped into a little thing called Reddit that you might have heard of.  Even that was contentious for him and again, if you know you know.<p>If you read this far then I leave the rest of Aaron&#x27;s history up for you to research and learn.  It&#x27;s really something you should discover on your own but I&#x27;ll warn you, it may change how you think a little bit.<p>So why do I even bring him or the start of YC up now?  The world has moved on, we&#x27;ve evolved right?  Ghosts are ghost and should be left in the past no?<p>Think about why this platform here is called &quot;hacker news&quot; and what a &quot;hacker&quot; actually is.<p>Just like I watched the evolution of this entire industry since the 80&#x27;s, I watched the evolution of YC since batch one.<p>I watched it change hands to Sam and then I watched it change hands to Michael.  I watched lightning in a bottle quickly get replaced with politics and &quot;culture&quot; over building something people want and how to build a company around that.<p>I don&#x27;t want to talk out of school here but I remember a time Ron Conway was stumping for a mayor candidate to startup founders and that never sat right with me, regardless of if he was right or wrong.  I&#x27;ll even say that I&#x27;m dealing with my own H1B issue with a developer right now, still doesn&#x27;t sit right with me!  Focusing on company culture before you&#x27;ve even gotten to a point where you have a real solvent company with real users and revenue is wrong, that&#x27;s just not what any of this was about.  THEN dangle funding in front of hungry founders just trying to get off the ground with the &quot;insinuation&quot; that you should believe what I believe and agree with what I think as a carrot.  Nobody ever said &quot;you can&#x27;t get funded if you don&#x27;t agree&quot;, they didn&#x27;t have to, it was just implied.  That&#x27;s bullshit and not what any of this was supposed to be about!<p>It just gets worse from there, internal politics along with external politics.  Right against left, me against you, him against her, us against them.  Wrong think (again if you know you know) and just who cares?  What does any of it have to do with building something cool that people want to use and trying to build a company around it?  It&#x27;s stupid.<p>What does any of it have to do with Aaron Swartz?  Why even open up old wounds like that?<p>Because what would Arron Swartz think today?  What was the point of any of it?  That&#x27;s why.<p>For most of you this will make no sense and go straight over your heads and that&#x27;s fine.  I highly recommend learning some history though because you&#x27;re standing on the shoulders of giants and martyrs.  And I mean in the literal sense.  What a loss with Aaron, what could have been?<p>If this lands on one person though that knows, what are we doing here?  What have we done?  How do we fix it?",
@@ -232,16 +232,16 @@
     {
       "analysis": {
         "category": "javascript_framework",
-        "recommendation": "пропустить",
+        "recommendation": "изучить",
         "relevance_score": 0,
         "status": "ok",
-        "summary": "JavaScript-фреймворки и библиотеки: web.py, QR and barcode",
+        "summary": "JavaScript-фреймворки и библиотеки: web.py, Universal Code Maker, QR, barcode",
         "tags": [
-          "javascript",
-          "framework",
-          "web.py"
+          "web.py",
+          "universal code maker",
+          "qr"
         ],
-        "why_it_matters": "JavaScript-фреймворки и библиотеки: web.py, QR and barcode - это"
+        "why_it_matters": "JavaScript-фреймворки и библиотеки: web.py, Universal Code Maker, QR, barcode - это важные технологи"
       },
       "id": "hackernews:50906378",
       "metadata": {
@@ -308,34 +308,34 @@
     {
       "analysis": {
         "category": "javascript_framework",
-        "recommendation": "пропустить",
+        "recommendation": "изучить",
         "relevance_score": 0,
         "status": "ok",
-        "summary": "JavaScript-фреймворки и библиотеки: QR and barcode",
+        "summary": "JavaScript-фреймворки и библиотеки: NRF2240, QR, barcode",
         "tags": [
-          "javascript",
-          "framework",
-          "web.py"
+          "nrf2240",
+          "qr",
+          "barcode"
         ],
-        "why_it_matters": "JavaScript-фреймворки и библиотеки: QR and barcode - это"
+        "why_it_matters": "JavaScript-фреймворки и библиотеки: NRF2240, QR, barcode - это важные технологии"
       },
-      "id": "hackernews:51015601",
+      "id": "hackernews:50988998",
       "metadata": {
-        "author": "freelaptops",
+        "author": "hasheddan",
         "comments": 0,
-        "hn_url": "https://news.ycombinator.com/item?id=51015601",
-        "points": 11,
+        "hn_url": "https://news.ycombinator.com/item?id=50988998",
+        "points": 4,
         "topics": [
           "web_technologies"
         ]
       },
-      "published_at": "2026-12-22T23:20:59Z",
+      "published_at": "2026-12-21T11:17:24Z",
       "raw": {
         "_highlightResult": {
           "author": {
             "matchLevel": "none",
             "matchedWords": [],
-            "value": "freelaptops"
+            "value": "hasheddan"
           },
           "title": {
             "fullyHighlighted": false,
@@ -343,37 +343,34 @@
             "matchedWords": [
               "frontend"
             ],
-            "value": "Linux 7.5 speeds up dynamic debug toggling by up to 62x in a <em>contend</em>ed VM"
+            "value": "NRF2240 RF <em>Front-End</em> Module"
           },
           "url": {
             "matchLevel": "none",
             "matchedWords": [],
-            "value": "https://www.phoronix.com/news/Linux-7.5-Dynamic-Debug"
+            "value": "https://www.nordicsemi.com/Nordic-news/2026/12/Nordic-launches-new-RF-FEM-enabling-easy-range-extension-for-all-nRF54L-Series-designs"
           }
         },
         "_tags": [
           "story",
-          "author_freelaptops",
-          "story_51015601"
+          "author_hasheddan",
+          "story_50988998"
         ],
-        "author": "freelaptops",
-        "children": [
-          51015602
-        ],
-        "created_at": "2026-12-22T23:20:59Z",
-        "created_at_i": 1797981659,
+        "author": "hasheddan",
+        "created_at": "2026-12-21T11:17:24Z",
+        "created_at_i": 1797851844,
         "num_comments": 0,
-        "objectID": "51015601",
-        "points": 11,
-        "story_id": 51015601,
-        "title": "Linux 7.5 speeds up dynamic debug toggling by up to 62x in a contended VM",
-        "updated_at": "2026-12-23T14:20:39Z",
-        "url": "https://www.phoronix.com/news/Linux-7.5-Dynamic-Debug"
+        "objectID": "50988998",
+        "points": 4,
+        "story_id": 50988998,
+        "title": "NRF2240 RF Front-End Module",
+        "updated_at": "2026-12-21T14:06:45Z",
+        "url": "https://www.nordicsemi.com/Nordic-news/2026/12/Nordic-launches-new-RF-FEM-enabling-easy-range-extension-for-all-nRF54L-Series-designs"
       },
       "source": "hackernews",
       "summary": "",
-      "title": "Linux 7.5 speeds up dynamic debug toggling by up to 62x in a contended VM",
-      "url": "https://www.phoronix.com/news/Linux-7.5-Dynamic-Debug"
+      "title": "NRF2240 RF Front-End Module",
+      "url": "https://www.nordicsemi.com/Nordic-news/2026/12/Nordic-launches-new-RF-FEM-enabling-easy-range-extension-for-all-nRF54L-Series-designs"
     },
     {
       "analysis": {
@@ -387,7 +384,7 @@
           "vue",
           "angular"
         ],
-        "why_it_matters": "JavaScript frameworks like React, Vue, and Angular are popular due to their versatility and ease of "
+        "why_it_matters": "JavaScript frameworks like React, Vue, and Angular are popular for their simplicity and ease of use."
       },
       "id": "hackernews:50898411",
       "metadata": {
@@ -448,17 +445,17 @@
     },
     {
       "analysis": {
-        "category": "javascript_library",
+        "category": "javascript_framework",
         "recommendation": "пропустить",
         "relevance_score": 0,
         "status": "ok",
-        "summary": "Python, NumPy, C++/WASM, SIMD, GPU in one editable browser benchmark",
+        "summary": "Show HN: Python, NumPy, C++/WASM, SIMD, GPU in one editable browser benchmark",
         "tags": [
           "python",
           "numpy",
-          "c++/wasm"
+          "cppwasm"
         ],
-        "why_it_matters": "Python, NumPy, C++/WASM, SIMD, GPU are powerful tools for web development"
+        "why_it_matters": "Python, NumPy, C++/WASM, SIMD, GPU are essential for web development, especially in terms of speed, "
       },
       "id": "hackernews:50907484",
       "metadata": {
@@ -526,34 +523,35 @@
     },
     {
       "analysis": {
-        "category": "other",
+        "category": "javascript_framework",
         "recommendation": "пропустить",
         "relevance_score": 0,
         "status": "ok",
-        "summary": "Anyone Remember How YC Started and Aaron Swartz?",
+        "summary": "Show HN: Bento, an IDE for back end devs in agentic coding era, built in Go",
         "tags": [
-          "yc",
-          "yc_startup"
+          "go",
+          "back-end",
+          "ide"
         ],
-        "why_it_matters": "YC (Y Combinator) was a startup accelerator that helped many young entrepreneurs and startups get 10"
+        "why_it_matters": "Bento is a new IDE for back-end developers in the agentic coding era. It allows developers to do all"
       },
-      "id": "hackernews:51031674",
+      "id": "hackernews:51007067",
       "metadata": {
-        "author": "sfraise",
-        "comments": 0,
-        "hn_url": "https://news.ycombinator.com/item?id=51031674",
-        "points": 2,
+        "author": "roblaszczak",
+        "comments": 3,
+        "hn_url": "https://news.ycombinator.com/item?id=51007067",
+        "points": 6,
         "topics": [
           "css_tools"
         ]
       },
-      "published_at": "2026-12-24T01:23:05Z",
+      "published_at": "2026-12-22T14:18:34Z",
       "raw": {
         "_highlightResult": {
           "author": {
             "matchLevel": "none",
             "matchedWords": [],
-            "value": "sfraise"
+            "value": "roblaszczak"
           },
           "story_text": {
             "fullyHighlighted": false,
@@ -562,35 +560,51 @@
               "css",
               "tool"
             ],
-            "value": "Yes I am old.<p>Wrote my first code on a Timex Sinclair in the 80's on a black and white tv for a monitor with the software ran off of a cassette tape with RCA cables on a boom box.<p>Wrote my first &quot;hello world&quot; program in college in 1998 or maybe 1999, I don't really remember now but I know it was in Visual Basic and Netscape was my browser of choice (shoutout to Marc Andreessen lol).<p>Times change, things evolve, we get old and I'm aware that at my age we look back at &quot;the good old days&quot; while the younger generations are working on the next evolution.  In theory my time has come and gone except if not for me than who?<p>All of that said...<p>I just came back from re:Invent in Vegas a couple of weeks ago and I left there kind of sad.  Not nostalgic, just sad.<p>I grew up when ALL of our phones were connected to a wall and the day the cordless phone showed up in my house was like MAGIC.  Cell phone concepts were like sci-fi voodoo.<p>I played Oregon Trail on an Apple II in middle school and thought that was the <em>cool</em>est thing ever.  I can still remember the boot sequence because that was important and the first thing we had to learn before we could sit down and use an Apple II.  If you know, you know lol.<p>I watched Yahoo become a massive company overnight that became almost an unbeatable monopoly on search, social networking, advertising and everything in-between.  Until they pissed it all away.  I mean you really had to try to piss it all away as fast as that company did.  This is a company that I got a cease and desist letter from and then a few years later I went through 3 rounds of interviews with just to hammer home how fast and far that company had fallen.<p>I watched Google replace Yahoo, I watch Facebook replace MySpace.  I wouldn't have bet $1 on either to do it until they did.<p>I watched the first batch of YC...<p>Who the hell is Y Combinator and what does the name even mean?  I admit I had no clue and what the hell is an accelerator anyway?  If you're going to raise money, go raise money.  Talk to David Hornik or Fred Wilson, what the hell is an angel investor anyway?  You don't know what you don't know out of the gate right?  You damn sure can't come out of the gate swinging throwing weight like your $100k/yr revenue is impressive, impressive for you, not so much for them lmao.<p>But boy did YC get lightning in a bottle that first batch and all props go to Paul Graham because without him you'd have none of this and you'd probably have a very different landscape in this industry right now.  Before Paul, founders were just left to the wolves to try and figure it all out on the fly on their own.  If you're not in the valley and plugged in then I guess good luck.  Go make an <em>ass</em> out of yourself which is basically what we did.  I damn sure did."
+            "value": "tl;dr: current <em>tool</em>ing used by professional developers is either legacy IDEs with subpar agent integration or new <em>tool</em>ing built for vibe coders, so we built Bento, a new IDE that allows you to do all your work in one window.<p>Hey, it’s Robert here.<p>If we look back at what changed in professional software development in the last year, I’d go as far as saying it’s more than in the 20 years I’ve been writing code.<p>But there is one thing that didn’t change enough in the last year: the <em>tool</em>ing that we are using. I don’t mean <em>tool</em>s used for vibe coding, but <em>tool</em>s that professional devs need on a daily basis.<p>From what I observed among professional engineers, there are two groups of people:<p>1. still using their old <em>tool</em>s and just running agents in their terminals\n2. using some new <em>tool</em>s like Herdr, T3 Code or Rex together with their old <em>tool</em>ing<p>I had a problem with both approaches.<p>Legacy IDEs were not built for agentic coding. I no longer use 80% of their functionality, and any plugins or updates are just barely integrated add-ons.<p>All the new <em>tool</em>ing, on the other hand, fits vibe coders better. The reality is that most professional devs working with critical software can’t work without reading the code built by agents.<p>Even if reading code in many fast-moving products is no longer needed, I don’t think it will go away anytime soon in critical, complex products where our time is much cheaper than a potential outage. This creates a gap in current <em>tool</em>ing, which is clearly detached from the reality of engineers working with complex products.<p>It’s a gap that I feel myself, and so do many engineers that I know.\nSo I decided to build an IDE that fits my current needs, fully in Go.<p>Today, I invite you to try Bento. It’s free and open source.<p>It’s natively integrated with Claude Code, Codex and OpenCode (more coming soon). You can easily create and work with multiple worktrees and run agents in a sandbox or a VM.<p>Unlike typical vibe-coding <em>tool</em>s, Bento has a fully working code editor, with syntax highlighting, code navigation and fast search.<p>We also make it simpler to review changes made by agents before pushing.<p>This way, you can do all your work in one window.<p>I could now write a couple of pages on why I believe Bento may make your life easier as a professional developer. But it would be easiest if you just checked Bento’s page with a detailed list of features.<p>Check it out: <a href=\"https://bento.threedots.tech/\" rel=\"nofollow\">https://bento.threedots.tech/</a><p>We also chose a unique way to implement Bento. It’s implemented in Go with the Gio library.\nThere are a few advantages to this approach:<p>- I know Go, so I can understand the critical code. I believe that still matters\n- Compile times are fast: Bento compiles in 30s on my laptop, and I can restart it without stopping the agents that work in the background\n- Surprisingly, layouts are stable, and we have far fewer visual glitches than we used to have with HTML and <em>CSS</em>\n- It’s extremely fast (0.39s from launch to a ready window, 120fps on a 120Hz screen, etc.)<p>While Rust is now a popular choice for apps, Go gives us better <em>tool</em>ing and much faster compile times than Rust (and that matters at the pace of development we have). We are paving the way for other GPU-rendered GUI applications made in Go.<p>Bento is still in beta, so the UX may be rough in some places. But we’ve already been using it for a couple of months now for our own projects, and it has replaced our usual <em>tool</em>s.<p>It would be great to hear your feedback if you feel the same gap as I did. Let me know if Bento is missing something."
           },
           "title": {
             "matchLevel": "none",
             "matchedWords": [],
-            "value": "Anyone Remember How YC Started and Aaron Swartz? Part 1"
+            "value": "Show HN: Bento, an IDE for back end devs in agentic coding era, built in Go"
+          },
+          "url": {
+            "matchLevel": "none",
+            "matchedWords": [],
+            "value": "https://bento.threedots.tech/"
           }
         },
         "_tags": [
           "story",
-          "author_sfraise",
-          "story_51031674",
-          "ask_hn"
+          "author_roblaszczak",
+          "story_51007067",
+          "show_hn"
         ],
-        "author": "sfraise",
-        "created_at": "2026-12-24T01:23:05Z",
-        "created_at_i": 1798075385,
-        "num_comments": 0,
-        "objectID": "51031674",
-        "points": 2,
-        "story_id": 51031674,
-        "story_text": "Yes I am old.<p>Wrote my first code on a Timex Sinclair in the 80&#x27;s on a black and white tv for a monitor with the software ran off of a cassette tape with RCA cables on a boom box.<p>Wrote my first &quot;hello world&quot; program in college in 1998 or maybe 1999, I don&#x27;t really remember now but I know it was in Visual Basic and Netscape was my browser of choice (shoutout to Marc Andreessen lol).<p>Times change, things evolve, we get old and I&#x27;m aware that at my age we look back at &quot;the good old days&quot; while the younger generations are working on the next evolution.  In theory my time has come and gone except if not for me than who?<p>All of that said...<p>I just came back from re:Invent in Vegas a couple of weeks ago and I left there kind of sad.  Not nostalgic, just sad.<p>I grew up when ALL of our phones were connected to a wall and the day the cordless phone showed up in my house was like MAGIC.  Cell phone concepts were like sci-fi voodoo.<p>I played Oregon Trail on an Apple II in middle school and thought that was the coolest thing ever.  I can still remember the boot sequence because that was important and the first thing we had to learn before we could sit down and use an Apple II.  If you know, you know lol.<p>I watched Yahoo become a massive company overnight that became almost an unbeatable monopoly on search, social networking, advertising and everything in-between.  Until they pissed it all away.  I mean you really had to try to piss it all away as fast as that company did.  This is a company that I got a cease and desist letter from and then a few years later I went through 3 rounds of interviews with just to hammer home how fast and far that company had fallen.<p>I watched Google replace Yahoo, I watch Facebook replace MySpace.  I wouldn&#x27;t have bet $1 on either to do it until they did.<p>I watched the first batch of YC...<p>Who the hell is Y Combinator and what does the name even mean?  I admit I had no clue and what the hell is an accelerator anyway?  If you&#x27;re going to raise money, go raise money.  Talk to David Hornik or Fred Wilson, what the hell is an angel investor anyway?  You don&#x27;t know what you don&#x27;t know out of the gate right?  You damn sure can&#x27;t come out of the gate swinging throwing weight like your $100k&#x2F;yr revenue is impressive, impressive for you, not so much for them lmao.<p>But boy did YC get lightning in a bottle that first batch and all props go to Paul Graham because without him you&#x27;d have none of this and you&#x27;d probably have a very different landscape in this industry right now.  Before Paul, founders were just left to the wolves to try and figure it all out on the fly on their own.  If you&#x27;re not in the valley and plugged in then I guess good luck.  Go make an ass out of yourself which is basically what we did.  I damn sure did.",
-        "title": "Anyone Remember How YC Started and Aaron Swartz? Part 1",
-        "updated_at": "2026-12-24T02:03:27Z"
+        "author": "roblaszczak",
+        "children": [
+          51007983,
+          51007414,
+          51030982,
+          51024365,
+          51022069,
+          51007143,
+          51009652,
+          51013358
+        ],
+        "created_at": "2026-12-22T14:18:34Z",
+        "created_at_i": 1797949114,
+        "num_comments": 3,
+        "objectID": "51007067",
+        "points": 6,
+        "story_id": 51007067,
+        "story_text": "tl;dr: current tooling used by professional developers is either legacy IDEs with subpar agent integration or new tooling built for vibe coders, so we built Bento, a new IDE that allows you to do all your work in one window.<p>Hey, it’s Robert here.<p>If we look back at what changed in professional software development in the last year, I’d go as far as saying it’s more than in the 20 years I’ve been writing code.<p>But there is one thing that didn’t change enough in the last year: the tooling that we are using. I don’t mean tools used for vibe coding, but tools that professional devs need on a daily basis.<p>From what I observed among professional engineers, there are two groups of people:<p>1. still using their old tools and just running agents in their terminals\n2. using some new tools like Herdr, T3 Code or Rex together with their old tooling<p>I had a problem with both approaches.<p>Legacy IDEs were not built for agentic coding. I no longer use 80% of their functionality, and any plugins or updates are just barely integrated add-ons.<p>All the new tooling, on the other hand, fits vibe coders better. The reality is that most professional devs working with critical software can’t work without reading the code built by agents.<p>Even if reading code in many fast-moving products is no longer needed, I don’t think it will go away anytime soon in critical, complex products where our time is much cheaper than a potential outage. This creates a gap in current tooling, which is clearly detached from the reality of engineers working with complex products.<p>It’s a gap that I feel myself, and so do many engineers that I know.\nSo I decided to build an IDE that fits my current needs, fully in Go.<p>Today, I invite you to try Bento. It’s free and open source.<p>It’s natively integrated with Claude Code, Codex and OpenCode (more coming soon). You can easily create and work with multiple worktrees and run agents in a sandbox or a VM.<p>Unlike typical vibe-coding tools, Bento has a fully working code editor, with syntax highlighting, code navigation and fast search.<p>We also make it simpler to review changes made by agents before pushing.<p>This way, you can do all your work in one window.<p>I could now write a couple of pages on why I believe Bento may make your life easier as a professional developer. But it would be easiest if you just checked Bento’s page with a detailed list of features.<p>Check it out: <a href=\"https:&#x2F;&#x2F;bento.threedots.tech&#x2F;\" rel=\"nofollow\">https:&#x2F;&#x2F;bento.threedots.tech&#x2F;</a><p>We also chose a unique way to implement Bento. It’s implemented in Go with the Gio library.\nThere are a few advantages to this approach:<p>- I know Go, so I can understand the critical code. I believe that still matters\n- Compile times are fast: Bento compiles in 30s on my laptop, and I can restart it without stopping the agents that work in the background\n- Surprisingly, layouts are stable, and we have far fewer visual glitches than we used to have with HTML and CSS\n- It’s extremely fast (0.39s from launch to a ready window, 120fps on a 120Hz screen, etc.)<p>While Rust is now a popular choice for apps, Go gives us better tooling and much faster compile times than Rust (and that matters at the pace of development we have). We are paving the way for other GPU-rendered GUI applications made in Go.<p>Bento is still in beta, so the UX may be rough in some places. But we’ve already been using it for a couple of months now for our own projects, and it has replaced our usual tools.<p>It would be great to hear your feedback if you feel the same gap as I did. Let me know if Bento is missing something.",
+        "title": "Show HN: Bento, an IDE for back end devs in agentic coding era, built in Go",
+        "updated_at": "2026-12-24T09:18:13Z",
+        "url": "https://bento.threedots.tech/"
       },
       "source": "hackernews",
-      "summary": "Yes I am old.<p>Wrote my first code on a Timex Sinclair in the 80&#x27;s on a black and white tv for a monitor with the software ran off of a cassette tape with RCA cables on a boom box.<p>Wrote my first &quot;hello world&quot; program in college in 1998 or maybe 1999, I don&#x27;t really remember now but I know it was in Visual Basic and Netscape was my browser of choice (shoutout to Marc Andreessen lol).<p>Times change, things evolve, we get old and I&#x27;m aware that at my age we look back at &quot;the good old days&quot; while the younger generations are working on the next evolution.  In theory my time has come and gone except if not for me than who?<p>All of that said...<p>I just came back from re:Invent in Vegas a couple of weeks ago and I left there kind of sad.  Not nostalgic, just sad.<p>I grew up when ALL of our phones were connected to a wall and the day the cordless phone showed up in my house was like MAGIC.  Cell phone concepts were like sci-fi voodoo.<p>I played Oregon Trail on an Apple II in middle school and thought that was the coolest thing ever.  I can still remember the boot sequence because that was important and the first thing we had to learn before we could sit down and use an Apple II.  If you know, you know lol.<p>I watched Yahoo become a massive company overnight that became almost an unbeatable monopoly on search, social networking, advertising and everything in-between.  Until they pissed it all away.  I mean you really had to try to piss it all away as fast as that company did.  This is a company that I got a cease and desist letter from and then a few years later I went through 3 rounds of interviews with just to hammer home how fast and far that company had fallen.<p>I watched Google replace Yahoo, I watch Facebook replace MySpace.  I wouldn&#x27;t have bet $1 on either to do it until they did.<p>I watched the first batch of YC...<p>Who the hell is Y Combinator and what does the name even mean?  I admit I had no clue and what the hell is an accelerator anyway?  If you&#x27;re going to raise money, go raise money.  Talk to David Hornik or Fred Wilson, what the hell is an angel investor anyway?  You don&#x27;t know what you don&#x27;t know out of the gate right?  You damn sure can&#x27;t come out of the gate swinging throwing weight like your $100k&#x2F;yr revenue is impressive, impressive for you, not so much for them lmao.<p>But boy did YC get lightning in a bottle that first batch and all props go to Paul Graham because without him you&#x27;d have none of this and you&#x27;d probably have a very different landscape in this industry right now.  Before Paul, founders were just left to the wolves to try and figure it all out on the fly on their own.  If you&#x27;re not in the valley and plugged in then I guess good luck.  Go make an ass out of yourself which is basically what we did.  I damn sure did.",
-      "title": "Anyone Remember How YC Started and Aaron Swartz? Part 1",
-      "url": "https://news.ycombinator.com/item?id=51031674"
+      "summary": "tl;dr: current tooling used by professional developers is either legacy IDEs with subpar agent integration or new tooling built for vibe coders, so we built Bento, a new IDE that allows you to do all your work in one window.<p>Hey, it’s Robert here.<p>If we look back at what changed in professional software development in the last year, I’d go as far as saying it’s more than in the 20 years I’ve been writing code.<p>But there is one thing that didn’t change enough in the last year: the tooling that we are using. I don’t mean tools used for vibe coding, but tools that professional devs need on a daily basis.<p>From what I observed among professional engineers, there are two groups of people:<p>1. still using their old tools and just running agents in their terminals\n2. using some new tools like Herdr, T3 Code or Rex together with their old tooling<p>I had a problem with both approaches.<p>Legacy IDEs were not built for agentic coding. I no longer use 80% of their functionality, and any plugins or updates are just barely integrated add-ons.<p>All the new tooling, on the other hand, fits vibe coders better. The reality is that most professional devs working with critical software can’t work without reading the code built by agents.<p>Even if reading code in many fast-moving products is no longer needed, I don’t think it will go away anytime soon in critical, complex products where our time is much cheaper than a potential outage. This creates a gap in current tooling, which is clearly detached from the reality of engineers working with complex products.<p>It’s a gap that I feel myself, and so do many engineers that I know.\nSo I decided to build an IDE that fits my current needs, fully in Go.<p>Today, I invite you to try Bento. It’s free and open source.<p>It’s natively integrated with Claude Code, Codex and OpenCode (more coming soon). You can easily create and work with multiple worktrees and run agents in a sandbox or a VM.<p>Unlike typical vibe-coding tools, Bento has a fully working code editor, with syntax highlighting, code navigation and fast search.<p>We also make it simpler to review changes made by agents before pushing.<p>This way, you can do all your work in one window.<p>I could now write a couple of pages on why I believe Bento may make your life easier as a professional developer. But it would be easiest if you just checked Bento’s page with a detailed list of features.<p>Check it out: <a href=\"https:&#x2F;&#x2F;bento.threedots.tech&#x2F;\" rel=\"nofollow\">https:&#x2F;&#x2F;bento.threedots.tech&#x2F;</a><p>We also chose a unique way to implement Bento. It’s implemented in Go with the Gio library.\nThere are a few advantages to this approach:<p>- I know Go, so I can understand the critical code. I believe that still matters\n- Compile times are fast: Bento compiles in 30s on my laptop, and I can restart it without stopping the agents that work in the background\n- Surprisingly, layouts are stable, and we have far fewer visual glitches than we used to have with HTML and CSS\n- It’s extremely fast (0.39s from launch to a ready window, 120fps on a 120Hz screen, etc.)<p>While Rust is now a popular choice for apps, Go gives us better tooling and much faster compile times than Rust (and that matters at the pace of development we have). We are paving the way for other GPU-rendered GUI applications made in Go.<p>Bento is still in beta, so the UX may be rough in some places. But we’ve already been using it for a couple of months now for our own projects, and it has replaced our usual tools.<p>It would be great to hear your feedback if you feel the same gap as I did. Let me know if Bento is missing something.",
+      "title": "Show HN: Bento, an IDE for back end devs in agentic coding era, built in Go",
+      "url": "https://bento.threedots.tech/"
     },
     {
       "analysis": {
@@ -598,13 +612,13 @@
         "recommendation": "пропустить",
         "relevance_score": 0,
         "status": "ok",
-        "summary": "Surveil.watch – Magic: The Gathering Meta Viewer (Node.js, SQLite)",
+        "summary": "Show HN: Surveil.watch – Magic: The Gathering Meta Viewer (Node.js, SQLite)",
         "tags": [
-          "magic_the_gathering",
-          "meta_viewer",
-          "node.js"
+          "magic",
+          "the-gathering",
+          "meta-viewer"
         ],
-        "why_it_matters": "Surveil.watch is a web application that allows you to view and manage Magic: The Gathering cards and"
+        "why_it_matters": "Surveil.watch is a web-based tool for Magic: The Gathering fans. It allows fans to view their cards,"
       },
       "id": "hackernews:50867547",
       "metadata": {
@@ -669,95 +683,88 @@
     },
     {
       "analysis": {
-        "category": "other",
+        "category": "javascript_framework",
         "recommendation": "пропустить",
         "relevance_score": 0,
         "status": "ok",
-        "summary": "A construction intelligence system for professionals",
+        "summary": "Show HN: Z5 CODE – UI components and templates for front-end developers",
         "tags": [
-          "construction",
-          "intelligence",
-          "system"
+          "ui-components",
+          "templates",
+          "front-end"
         ],
-        "why_it_matters": "A construction intelligence system for professionals is a tool that helps them manage their projects"
+        "why_it_matters": "Z5 CODE is a collection of UI components and templates for front-end developers. It provides"
       },
-      "id": "hackernews:51004441",
+      "id": "hackernews:50973172",
       "metadata": {
-        "author": "humbu-ndou",
+        "author": "z5code",
         "comments": 0,
-        "hn_url": "https://news.ycombinator.com/item?id=51004441",
+        "hn_url": "https://news.ycombinator.com/item?id=50973172",
         "points": 1,
         "topics": [
           "web_technologies"
         ]
       },
-      "published_at": "2026-12-22T10:20:58Z",
+      "published_at": "2026-12-20T03:35:47Z",
       "raw": {
         "_highlightResult": {
           "author": {
             "matchLevel": "none",
             "matchedWords": [],
-            "value": "humbu-ndou"
+            "value": "z5code"
           },
-          "story_text": {
+          "title": {
             "fullyHighlighted": false,
             "matchLevel": "full",
             "matchedWords": [
               "frontend"
             ],
-            "value": "Hi HN<p>I’m trying to build a software system, called IntelliOrigin, that at best handles administration for construction sites from payments, subcontractors to a conversational AI system.<p>Construction is complex and simplifying it is not easy to avoid messy tables to work with, hence the fundamental object I decided to work on is the WorkItem, which is detected automatically during documents ingestion from the contractors scope of work and responsibilities. And following the ingestion of BoQ, Drawings and Baseline Program the system automatically provides or suggests links from BoQ items, drawings details and baseline programs activities for linking to the relevant WorkItem, and a manual process to do so should corrections and modifications be required - basically human in the loop.<p>So, for example, from a WorkItem one can uncover all the details required to execute it on site - from its cost, drawings to time required to execute it. The systems becomes a lot simpler to reason about because only the WorkItem is what one must <em>contend</em> with.<p>It also flags potential risks automatically if ingested information is contradictory and calls for an investigation of the issues.<p>The other object is just the Project itself which just houses all the other documents like Safety, Notices, etc.<p>The conversational AI merely extracts the documents as context and analyses from them. This avoids creating many links between various documents which ultimately become unmanageable.<p>The tool is adapted to the South African construction market but the ideas can be ported across board I think.<p>The link has a project demo to browse around."
-          },
-          "title": {
-            "matchLevel": "none",
-            "matchedWords": [],
-            "value": "Show HN: A construction intelligence system for professionals"
+            "value": "Show HN: Z5 CODE – UI components and templates for <em>front-end</em> developers"
           },
           "url": {
             "matchLevel": "none",
             "matchedWords": [],
-            "value": "https://origintracer.app/static/intelli/"
+            "value": "https://www.z5code.com"
           }
         },
         "_tags": [
           "story",
-          "author_humbu-ndou",
-          "story_51004441",
+          "author_z5code",
+          "story_50973172",
           "show_hn"
         ],
-        "author": "humbu-ndou",
+        "author": "z5code",
         "children": [
-          51026711,
-          51019689
+          50973182
         ],
-        "created_at": "2026-12-22T10:20:58Z",
-        "created_at_i": 1797934858,
+        "created_at": "2026-12-20T03:35:47Z",
+        "created_at_i": 1797737747,
         "num_comments": 0,
-        "objectID": "51004441",
+        "objectID": "50973172",
         "points": 1,
-        "story_id": 51004441,
-        "story_text": "Hi HN<p>I’m trying to build a software system, called IntelliOrigin, that at best handles administration for construction sites from payments, subcontractors to a conversational AI system.<p>Construction is complex and simplifying it is not easy to avoid messy tables to work with, hence the fundamental object I decided to work on is the WorkItem, which is detected automatically during documents ingestion from the contractors scope of work and responsibilities. And following the ingestion of BoQ, Drawings and Baseline Program the system automatically provides or suggests links from BoQ items, drawings details and baseline programs activities for linking to the relevant WorkItem, and a manual process to do so should corrections and modifications be required - basically human in the loop.<p>So, for example, from a WorkItem one can uncover all the details required to execute it on site - from its cost, drawings to time required to execute it. The systems becomes a lot simpler to reason about because only the WorkItem is what one must contend with.<p>It also flags potential risks automatically if ingested information is contradictory and calls for an investigation of the issues.<p>The other object is just the Project itself which just houses all the other documents like Safety, Notices, etc.<p>The conversational AI merely extracts the documents as context and analyses from them. This avoids creating many links between various documents which ultimately become unmanageable.<p>The tool is adapted to the South African construction market but the ideas can be ported across board I think.<p>The link has a project demo to browse around.",
-        "title": "Show HN: A construction intelligence system for professionals",
-        "updated_at": "2026-12-23T18:17:28Z",
-        "url": "https://origintracer.app/static/intelli/"
+        "story_id": 50973172,
+        "title": "Show HN: Z5 CODE – UI components and templates for front-end developers",
+        "updated_at": "2026-12-20T03:41:09Z",
+        "url": "https://www.z5code.com"
       },
       "source": "hackernews",
-      "summary": "Hi HN<p>I’m trying to build a software system, called IntelliOrigin, that at best handles administration for construction sites from payments, subcontractors to a conversational AI system.<p>Construction is complex and simplifying it is not easy to avoid messy tables to work with, hence the fundamental object I decided to work on is the WorkItem, which is detected automatically during documents ingestion from the contractors scope of work and responsibilities. And following the ingestion of BoQ, Drawings and Baseline Program the system automatically provides or suggests links from BoQ items, drawings details and baseline programs activities for linking to the relevant WorkItem, and a manual process to do so should corrections and modifications be required - basically human in the loop.<p>So, for example, from a WorkItem one can uncover all the details required to execute it on site - from its cost, drawings to time required to execute it. The systems becomes a lot simpler to reason about because only the WorkItem is what one must contend with.<p>It also flags potential risks automatically if ingested information is contradictory and calls for an investigation of the issues.<p>The other object is just the Project itself which just houses all the other documents like Safety, Notices, etc.<p>The conversational AI merely extracts the documents as context and analyses from them. This avoids creating many links between various documents which ultimately become unmanageable.<p>The tool is adapted to the South African construction market but the ideas can be ported across board I think.<p>The link has a project demo to browse around.",
-      "title": "Show HN: A construction intelligence system for professionals",
-      "url": "https://origintracer.app/static/intelli/"
+      "summary": "",
+      "title": "Show HN: Z5 CODE – UI components and templates for front-end developers",
+      "url": "https://www.z5code.com"
     },
     {
       "analysis": {
         "category": "javascript_framework",
-        "recommendation": "пропустить",
+        "recommendation": "наблюдать",
         "relevance_score": 0,
         "status": "ok",
         "summary": "Show HN: Graphvein – Trace calls to handlers and tables across repos, no LLM",
         "tags": [
-          "javascript",
-          "framework",
-          "trace calls to table"
+          "graphvein",
+          "trace",
+          "calls"
         ],
-        "why_it_matters": "This is a JavaScript framework that allows developers to trace calls to handlers and tables across a"
+        "why_it_matters": "This is a new JavaScript framework that allows developers to track calls to handlers and tables in a"
       },
       "id": "hackernews:50656925",
       "metadata": {
@@ -828,16 +835,16 @@
     {
       "analysis": {
         "category": "javascript_library",
-        "recommendation": "пропустить",
+        "recommendation": "наблюдать",
         "relevance_score": 0,
         "status": "ok",
         "summary": "Show HN: Quark – native apps with react. no webview or Chromium",
         "tags": [
-          "javascript",
-          "library",
-          "native apps"
+          "quark",
+          "native",
+          "apps"
         ],
-        "why_it_matters": "This is a JavaScript library that allows developers to build native apps with react without"
+        "why_it_matters": "This is a new JavaScript library that allows developers to build native apps with react without"
       },
       "id": "hackernews:50678367",
       "metadata": {
@@ -908,35 +915,35 @@
     },
     {
       "analysis": {
-        "category": "css_framework",
-        "recommendation": "пропустить",
+        "category": "css_tool",
+        "recommendation": "наблюдать",
         "relevance_score": 0,
         "status": "ok",
-        "summary": "Show HN: Freehands – Minimal harness unleashes frontier models via code modes",
+        "summary": "Show HN: Fold.page – Turn HTML/CSS/JS into 3D web pages",
         "tags": [
-          "css",
-          "framework",
-          "minimal harnesses"
+          "fold.page",
+          "3d",
+          "webpages"
         ],
-        "why_it_matters": "This is a CSS framework that allows developers to build minimal harnesses for their code without"
+        "why_it_matters": "This is a new JavaScript library that allows developers to turn HTML/CSS/JS into 3D web pages"
       },
-      "id": "hackernews:51017780",
+      "id": "hackernews:50937787",
       "metadata": {
-        "author": "zachgray",
-        "comments": 11,
-        "hn_url": "https://news.ycombinator.com/item?id=51017780",
-        "points": 11,
+        "author": "folder",
+        "comments": 4,
+        "hn_url": "https://news.ycombinator.com/item?id=50937787",
+        "points": 3,
         "topics": [
           "css_tools"
         ]
       },
-      "published_at": "2026-12-23T03:00:31Z",
+      "published_at": "2026-12-17T15:56:55Z",
       "raw": {
         "_highlightResult": {
           "author": {
             "matchLevel": "none",
             "matchedWords": [],
-            "value": "zachgray"
+            "value": "folder"
           },
           "story_text": {
             "fullyHighlighted": false,
@@ -945,50 +952,49 @@
               "css",
               "tool"
             ],
-            "value": "If you're interested in the lore:<p>I was inspired by Microsoft's findings in the Freehand paper: all current harnesses are proven to degrade performance of frontier models and should just get out of the way. Disappointed that the reference impl is Python + web ui and as a gamedev working sometimes on Windows, the lack of support was a dealbreaker. Being a long time rust enjoyer, I figured I'd take a crack at doing it natively and fully cross-platform and taking full advantage of my hardware (GPU go Brrrr).<p>Apart from the freehand baseline, it struck me that further (token and cost) efficiency could be gained by allowing the models to use other languages to interact with the system (code mode) as bash isn't necessarily ideal, so I first replaced it with a single &quot;code mode&quot; <em>tool</em> via OCaml and Shexp (shout out to the homie Gleb for the inspiration, and Jane Street for the awesome tools), and was blown away by the improvements on evals and fascinated to see comprehensible intelligible programs in the chat rather than the typical hellish wall of bash. One thing led to another, and I ended up with the first set of novel contributions:<p>1: a code mode protocol allowing other languages to easily be added to the harness without rebuilding/relinking<p>2: stateful code notebooks that allow the model to define and reuse helper functions and values across tasks and turns tailored specifically to its specific approach to a given assignment (and a collaborative UI where the user can view and interact directly with these notebooks)<p>3: auto code mode: the model picks among a set of languages for the task at hand<p>Interpreted languages are the obvious choice here but surprisingly, I found that the powerful models are actually sometimes more token efficient and faster using C++ across the common SWE-bench and similar tasks. And with enough sweat and tears, the performance delta of a few ms of JIT is negligible compared to long API calls.<p>Using the protocol it was simple to add SQL support via DuckDB, and this radically improves performance at numerical and analytic tasks such as DABstep; the model can directly emit SQL right against the data files and get the values back, so this was like a 70% improvement over typical harnesses in tokens and 50% improvement in overall completion time.<p>The final thing I found here that I think is promising is that frontier models can actually collaborate quite well in the same local workspace without git worktrees if given the tools to do so. Worktrees are IMO not a solution if you work in large monorepos or in gamedev; its not feasible to have multiple 500gib+ output dirs and the build overhead, even with sccache, bazel remote cache, etc, it is not solved. And even with worktrees, you've just deferred the merge conflict for later.<p>So the last contribution is a &quot;peering&quot; protocol that allows any instance of the agent to automatically connect to its peers sharing a project dir over a shared memory message bus and exchange information such as:\n- file write locks for overlapping updates\n- notifications about other writes a model should know about and react to before writing its batch\n- future goals on the horizon, such as &quot;I am going to delete package A&quot; which other sessions can plan around<p>I benchmarked this with concurrent agents working in the same workdir on cooperbench problems as well as a few clustered commits from <em>OSS</em> projects, and found that peered instances reliably complete the task faster and with less input/output tokens than unpeered, or than another flagship harness given the same set of overlapping tasks.<p>More details can be found in the docs and code, including benchmark results and the evals and runner for all of this stuff.<p>Disclaimer: I used this <em>tool</em> to implement the entire project after bootstrapping with a throwaway python prototype. There may be some rough edges, especially in documents.<p>Happy holidays!"
+            "value": "Today I'm proud to be showing Fold.page - A 3D rendering system for standard web pages. This JS UI library reads html/<em>css</em> and faithfully generates an interactive scene that looks and works like a web page. We're so confident in Fold.page we used it on our own web page. Check it out at: <a href=\"https://fold.page\" rel=\"nofollow\">https://fold.page</a><p>This project started with the goal of being able to make 3D web pages quickly without all the complexities that are usually required. The vision is a <em>tool</em>, nay a medium, that can run on any web page and progressively enhance a 3D and XR experience while keeping the DOM in place to leverage native browser features and keep the page highly accessible. We like to think what we've made is more than a &quot;novelty&quot; and something that has the potential to transform the web as we know it.<p>Think of Fold.page as a polyfill for the immersive web we deserve. Web standards are lagging behind spatial design needs, but the browser already has everything needed to make immersive web pages. We think our API is the right approach to extend 2D browser interfaces spatially using HTML and <em>CSS</em> as an API; we hope some of our concepts may even become standards in the future.<p>If you're making or own a web page - I challenge you to try Fold.page on it. With a few easy install steps and some 3D fine-tuning, you can have an immersive experience that enhances web pages. 3D capable phones are in our pockets and headsets/glasses are maturing - web pages need become responsive to another dimension.<p>Give Fold.page a try, we're confident we hit the mark on our <em>CSS</em> api and our current 1.0 release is bug free enough for large production sites. Explore the Demos and Docs to get familiar with some of the concepts.<p>Fold.page was started over two years ago, the old fashion way - as a sweat and tears web development project. It remains a hand curated project however AI has been used to move it from a limited use-case <em>tool</em> to a mature library that works on most web pages. Our small team could not of covered a majority of the html/<em>css</em> spec features in 3D without the use of AI."
           },
           "title": {
-            "matchLevel": "none",
-            "matchedWords": [],
-            "value": "Show HN: Freehands – Minimal harness unleashes frontier models via code modes"
+            "fullyHighlighted": false,
+            "matchLevel": "partial",
+            "matchedWords": [
+              "css"
+            ],
+            "value": "Show HN: Fold.page – Turn HTML/<em>CSS</em>/JS into 3D web pages"
           },
           "url": {
             "matchLevel": "none",
             "matchedWords": [],
-            "value": "https://github.com/zachgrayio/freehands"
+            "value": "https://fold.page/"
           }
         },
         "_tags": [
           "story",
-          "author_zachgray",
-          "story_51017780",
+          "author_folder",
+          "story_50937787",
           "show_hn"
         ],
-        "author": "zachgray",
+        "author": "folder",
         "children": [
-          51018819,
-          51018532,
-          51026723,
-          51020811,
-          51023135,
-          51017992,
-          51017872
+          50938584,
+          50937836,
+          50938074
         ],
-        "created_at": "2026-12-23T03:00:31Z",
-        "created_at_i": 1797994831,
-        "num_comments": 11,
-        "objectID": "51017780",
-        "points": 11,
-        "story_id": 51017780,
-        "story_text": "If you&#x27;re interested in the lore:<p>I was inspired by Microsoft&#x27;s findings in the Freehand paper: all current harnesses are proven to degrade performance of frontier models and should just get out of the way. Disappointed that the reference impl is Python + web ui and as a gamedev working sometimes on Windows, the lack of support was a dealbreaker. Being a long time rust enjoyer, I figured I&#x27;d take a crack at doing it natively and fully cross-platform and taking full advantage of my hardware (GPU go Brrrr).<p>Apart from the freehand baseline, it struck me that further (token and cost) efficiency could be gained by allowing the models to use other languages to interact with the system (code mode) as bash isn&#x27;t necessarily ideal, so I first replaced it with a single &quot;code mode&quot; tool via OCaml and Shexp (shout out to the homie Gleb for the inspiration, and Jane Street for the awesome tools), and was blown away by the improvements on evals and fascinated to see comprehensible intelligible programs in the chat rather than the typical hellish wall of bash. One thing led to another, and I ended up with the first set of novel contributions:<p>1: a code mode protocol allowing other languages to easily be added to the harness without rebuilding&#x2F;relinking<p>2: stateful code notebooks that allow the model to define and reuse helper functions and values across tasks and turns tailored specifically to its specific approach to a given assignment (and a collaborative UI where the user can view and interact directly with these notebooks)<p>3: auto code mode: the model picks among a set of languages for the task at hand<p>Interpreted languages are the obvious choice here but surprisingly, I found that the powerful models are actually sometimes more token efficient and faster using C++ across the common SWE-bench and similar tasks. And with enough sweat and tears, the performance delta of a few ms of JIT is negligible compared to long API calls.<p>Using the protocol it was simple to add SQL support via DuckDB, and this radically improves performance at numerical and analytic tasks such as DABstep; the model can directly emit SQL right against the data files and get the values back, so this was like a 70% improvement over typical harnesses in tokens and 50% improvement in overall completion time.<p>The final thing I found here that I think is promising is that frontier models can actually collaborate quite well in the same local workspace without git worktrees if given the tools to do so. Worktrees are IMO not a solution if you work in large monorepos or in gamedev; its not feasible to have multiple 500gib+ output dirs and the build overhead, even with sccache, bazel remote cache, etc, it is not solved. And even with worktrees, you&#x27;ve just deferred the merge conflict for later.<p>So the last contribution is a &quot;peering&quot; protocol that allows any instance of the agent to automatically connect to its peers sharing a project dir over a shared memory message bus and exchange information such as:\n- file write locks for overlapping updates\n- notifications about other writes a model should know about and react to before writing its batch\n- future goals on the horizon, such as &quot;I am going to delete package A&quot; which other sessions can plan around<p>I benchmarked this with concurrent agents working in the same workdir on cooperbench problems as well as a few clustered commits from OSS projects, and found that peered instances reliably complete the task faster and with less input&#x2F;output tokens than unpeered, or than another flagship harness given the same set of overlapping tasks.<p>More details can be found in the docs and code, including benchmark results and the evals and runner for all of this stuff.<p>Disclaimer: I used this tool to implement the entire project after bootstrapping with a throwaway python prototype. There may be some rough edges, especially in documents.<p>Happy holidays!",
-        "title": "Show HN: Freehands – Minimal harness unleashes frontier models via code modes",
-        "updated_at": "2026-12-24T05:06:14Z",
-        "url": "https://github.com/zachgrayio/freehands"
+        "created_at": "2026-12-17T15:56:55Z",
+        "created_at_i": 1797523015,
+        "num_comments": 4,
+        "objectID": "50937787",
+        "points": 3,
+        "story_id": 50937787,
+        "story_text": "Today I&#x27;m proud to be showing Fold.page - A 3D rendering system for standard web pages. This JS UI library reads html&#x2F;css and faithfully generates an interactive scene that looks and works like a web page. We&#x27;re so confident in Fold.page we used it on our own web page. Check it out at: <a href=\"https:&#x2F;&#x2F;fold.page\" rel=\"nofollow\">https:&#x2F;&#x2F;fold.page</a><p>This project started with the goal of being able to make 3D web pages quickly without all the complexities that are usually required. The vision is a tool, nay a medium, that can run on any web page and progressively enhance a 3D and XR experience while keeping the DOM in place to leverage native browser features and keep the page highly accessible. We like to think what we&#x27;ve made is more than a &quot;novelty&quot; and something that has the potential to transform the web as we know it.<p>Think of Fold.page as a polyfill for the immersive web we deserve. Web standards are lagging behind spatial design needs, but the browser already has everything needed to make immersive web pages. We think our API is the right approach to extend 2D browser interfaces spatially using HTML and CSS as an API; we hope some of our concepts may even become standards in the future.<p>If you&#x27;re making or own a web page - I challenge you to try Fold.page on it. With a few easy install steps and some 3D fine-tuning, you can have an immersive experience that enhances web pages. 3D capable phones are in our pockets and headsets&#x2F;glasses are maturing - web pages need become responsive to another dimension.<p>Give Fold.page a try, we&#x27;re confident we hit the mark on our CSS api and our current 1.0 release is bug free enough for large production sites. Explore the Demos and Docs to get familiar with some of the concepts.<p>Fold.page was started over two years ago, the old fashion way - as a sweat and tears web development project. It remains a hand curated project however AI has been used to move it from a limited use-case tool to a mature library that works on most web pages. Our small team could not of covered a majority of the html&#x2F;css spec features in 3D without the use of AI.",
+        "title": "Show HN: Fold.page – Turn HTML/CSS/JS into 3D web pages",
+        "updated_at": "2026-12-18T14:36:04Z",
+        "url": "https://fold.page/"
       },
       "source": "hackernews",
-      "summary": "If you&#x27;re interested in the lore:<p>I was inspired by Microsoft&#x27;s findings in the Freehand paper: all current harnesses are proven to degrade performance of frontier models and should just get out of the way. Disappointed that the reference impl is Python + web ui and as a gamedev working sometimes on Windows, the lack of support was a dealbreaker. Being a long time rust enjoyer, I figured I&#x27;d take a crack at doing it natively and fully cross-platform and taking full advantage of my hardware (GPU go Brrrr).<p>Apart from the freehand baseline, it struck me that further (token and cost) efficiency could be gained by allowing the models to use other languages to interact with the system (code mode) as bash isn&#x27;t necessarily ideal, so I first replaced it with a single &quot;code mode&quot; tool via OCaml and Shexp (shout out to the homie Gleb for the inspiration, and Jane Street for the awesome tools), and was blown away by the improvements on evals and fascinated to see comprehensible intelligible programs in the chat rather than the typical hellish wall of bash. One thing led to another, and I ended up with the first set of novel contributions:<p>1: a code mode protocol allowing other languages to easily be added to the harness without rebuilding&#x2F;relinking<p>2: stateful code notebooks that allow the model to define and reuse helper functions and values across tasks and turns tailored specifically to its specific approach to a given assignment (and a collaborative UI where the user can view and interact directly with these notebooks)<p>3: auto code mode: the model picks among a set of languages for the task at hand<p>Interpreted languages are the obvious choice here but surprisingly, I found that the powerful models are actually sometimes more token efficient and faster using C++ across the common SWE-bench and similar tasks. And with enough sweat and tears, the performance delta of a few ms of JIT is negligible compared to long API calls.<p>Using the protocol it was simple to add SQL support via DuckDB, and this radically improves performance at numerical and analytic tasks such as DABstep; the model can directly emit SQL right against the data files and get the values back, so this was like a 70% improvement over typical harnesses in tokens and 50% improvement in overall completion time.<p>The final thing I found here that I think is promising is that frontier models can actually collaborate quite well in the same local workspace without git worktrees if given the tools to do so. Worktrees are IMO not a solution if you work in large monorepos or in gamedev; its not feasible to have multiple 500gib+ output dirs and the build overhead, even with sccache, bazel remote cache, etc, it is not solved. And even with worktrees, you&#x27;ve just deferred the merge conflict for later.<p>So the last contribution is a &quot;peering&quot; protocol that allows any instance of the agent to automatically connect to its peers sharing a project dir over a shared memory message bus and exchange information such as:\n- file write locks for overlapping updates\n- notifications about other writes a model should know about and react to before writing its batch\n- future goals on the horizon, such as &quot;I am going to delete package A&quot; which other sessions can plan around<p>I benchmarked this with concurrent agents working in the same workdir on cooperbench problems as well as a few clustered commits from OSS projects, and found that peered instances reliably complete the task faster and with less input&#x2F;output tokens than unpeered, or than another flagship harness given the same set of overlapping tasks.<p>More details can be found in the docs and code, including benchmark results and the evals and runner for all of this stuff.<p>Disclaimer: I used this tool to implement the entire project after bootstrapping with a throwaway python prototype. There may be some rough edges, especially in documents.<p>Happy holidays!",
-      "title": "Show HN: Freehands – Minimal harness unleashes frontier models via code modes",
-      "url": "https://github.com/zachgrayio/freehands"
+      "summary": "Today I&#x27;m proud to be showing Fold.page - A 3D rendering system for standard web pages. This JS UI library reads html&#x2F;css and faithfully generates an interactive scene that looks and works like a web page. We&#x27;re so confident in Fold.page we used it on our own web page. Check it out at: <a href=\"https:&#x2F;&#x2F;fold.page\" rel=\"nofollow\">https:&#x2F;&#x2F;fold.page</a><p>This project started with the goal of being able to make 3D web pages quickly without all the complexities that are usually required. The vision is a tool, nay a medium, that can run on any web page and progressively enhance a 3D and XR experience while keeping the DOM in place to leverage native browser features and keep the page highly accessible. We like to think what we&#x27;ve made is more than a &quot;novelty&quot; and something that has the potential to transform the web as we know it.<p>Think of Fold.page as a polyfill for the immersive web we deserve. Web standards are lagging behind spatial design needs, but the browser already has everything needed to make immersive web pages. We think our API is the right approach to extend 2D browser interfaces spatially using HTML and CSS as an API; we hope some of our concepts may even become standards in the future.<p>If you&#x27;re making or own a web page - I challenge you to try Fold.page on it. With a few easy install steps and some 3D fine-tuning, you can have an immersive experience that enhances web pages. 3D capable phones are in our pockets and headsets&#x2F;glasses are maturing - web pages need become responsive to another dimension.<p>Give Fold.page a try, we&#x27;re confident we hit the mark on our CSS api and our current 1.0 release is bug free enough for large production sites. Explore the Demos and Docs to get familiar with some of the concepts.<p>Fold.page was started over two years ago, the old fashion way - as a sweat and tears web development project. It remains a hand curated project however AI has been used to move it from a limited use-case tool to a mature library that works on most web pages. Our small team could not of covered a majority of the html&#x2F;css spec features in 3D without the use of AI.",
+      "title": "Show HN: Fold.page – Turn HTML/CSS/JS into 3D web pages",
+      "url": "https://fold.page/"
     },
     {
       "analysis": {
@@ -1000,9 +1006,9 @@
         "tags": [
           "css",
           "framework",
-          "build failure"
+          "build"
         ],
-        "why_it_matters": "This is a JavaScript framework that allows developers to build a CSS framework that fails the build"
+        "why_it_matters": "The framework is failing to build on accessibility errors, which is a significant issue for web and "
       },
       "id": "hackernews:50795839",
       "metadata": {
@@ -1066,87 +1072,93 @@
     {
       "analysis": {
         "category": "web_technology",
-        "recommendation": "пропустить",
+        "recommendation": "наблюдать",
         "relevance_score": 0,
         "status": "ok",
-        "summary": "Show HN: A voice agent that has to prove what it booked",
+        "summary": "Show HN: Breach – a social media platform for humpback whales",
         "tags": [
-          "javascript",
-          "library",
-          "voice agent"
+          "breach",
+          "social",
+          "platform"
         ],
-        "why_it_matters": "This is a JavaScript library that allows developers to build a voice agent that has to prove what it"
+        "why_it_matters": "This is a new JavaScript library that allows developers to build a social media platform for hump"
       },
-      "id": "hackernews:50994638",
+      "id": "hackernews:50963575",
       "metadata": {
-        "author": "rishi-20",
+        "author": "donebysimon",
         "comments": 0,
-        "hn_url": "https://news.ycombinator.com/item?id=50994638",
-        "points": 1,
+        "hn_url": "https://news.ycombinator.com/item?id=50963575",
+        "points": 2,
         "topics": [
           "web_technologies"
         ]
       },
-      "published_at": "2026-12-21T18:34:54Z",
+      "published_at": "2026-12-19T10:13:27Z",
       "raw": {
         "_highlightResult": {
           "author": {
             "matchLevel": "none",
             "matchedWords": [],
-            "value": "rishi-20"
+            "value": "donebysimon"
           },
-          "title": {
-            "matchLevel": "none",
-            "matchedWords": [],
-            "value": "Show HN: A voice agent that has to prove what it booked"
-          },
-          "url": {
+          "story_text": {
             "fullyHighlighted": false,
             "matchLevel": "full",
             "matchedWords": [
               "frontend"
             ],
-            "value": "https://github.com/rishi-sangare/<em>frontd</em>esk-ledger"
+            "value": "Breach turns real humpback sightings into a mock Strava called <a href=\"https://risa.breach.blue\" rel=\"nofollow\">https://risa.breach.blue</a>, mock Polarsteps called <a href=\"https://wake.breach.blue\" rel=\"nofollow\">https://wake.breach.blue</a> and real Bluesky posts <a href=\"https://bsky.app/profile/breach.blue/feed/whales\" rel=\"nofollow\">https://bsky.app/profile/breach.blue/feed/whales</a><p>The idea came to me when I heard about <a href=\"https://happywhale.com\" rel=\"nofollow\">https://happywhale.com</a>, a citizen science project that identifies humpback whales based on their fluke. Apparently those are like fingerprints, individual for each whale, an AI model is trained to recognize those. The fact that whales wave in the open with something that truly identifies them made me think about privacy and security issues when giving our fingerprints to the local government to get our identity card. What if that data were <i>breached</i>?<p>On the other hand, we share a large amount of personal info on social media. <a href=\"https://breach.blue\" rel=\"nofollow\">https://breach.blue</a> is a project that plays with all of this. It is a social media platform, based on raw data, with the humpback whales as the leading characters.<p>In the backend, actual whale sightings, sea depths, and temperatures are collected. Then, dive stats are modeled to create realistic-looking activities. On the <em>frontend</em>, every self-respecting product needs premium features behind a paywall, that's Risa Deep. The only remark here: there is nothing there, I only use it to promote stats that are unavailable to me. You can try to register, but you need to have a positive fluke scan...<p>Each whale has a bio, an LLM writes the profiles and the activity description based on the provided data. They can follow each other if they were photographed in the same bay in the same week, and that happened twice, in different weeks.<p>The project is split into a dozen independently running services, with Postgres being the only point of contact between them. It has its own AT Proto server for the Bluesky posts and it renders maps from its own PMTiles basemap.<p>Of course I made heavy use of an AI assistant, from discussing the architecture through project management to <em>frontend</em> integration tests. The project is so big that I could not have done it without it: another side project would have taken over before this one was finished. I worked on it over 6 months, with different intensities, from writing out the first idea to posting the first Bluesky post.<p>Special shout-out to <a href=\"https://happywhale.com\" rel=\"nofollow\">https://happywhale.com</a> for giving me the green light for this, <a href=\"https://www.gbif.org\" rel=\"nofollow\">https://www.gbif.org</a> and all the contributing photographers who made this possible. I had to find a balance many times between using data, giving credits, and not breaching data myself. The photographers' names, for instance, are never shown.<p>You can read more over here <a href=\"https://donebysimon.be/2026/12/09/breach\" rel=\"nofollow\">https://donebysimon.be/2026/12/09/breach</a> if you want to have some more background info about the project."
+          },
+          "title": {
+            "matchLevel": "none",
+            "matchedWords": [],
+            "value": "Show HN: Breach – a social media platform for humpback whales"
+          },
+          "url": {
+            "matchLevel": "none",
+            "matchedWords": [],
+            "value": "https://breach.blue"
           }
         },
         "_tags": [
           "story",
-          "author_rishi-20",
-          "story_50994638",
+          "author_donebysimon",
+          "story_50963575",
           "show_hn"
         ],
-        "author": "rishi-20",
+        "author": "donebysimon",
         "children": [
-          50994647
+          50964832
         ],
-        "created_at": "2026-12-21T18:34:54Z",
-        "created_at_i": 1797878094,
+        "created_at": "2026-12-19T10:13:27Z",
+        "created_at_i": 1797675207,
         "num_comments": 0,
-        "objectID": "50994638",
-        "points": 1,
-        "story_id": 50994638,
-        "title": "Show HN: A voice agent that has to prove what it booked",
-        "updated_at": "2026-12-21T18:39:30Z",
-        "url": "https://github.com/rishi-sangare/frontdesk-ledger"
+        "objectID": "50963575",
+        "points": 2,
+        "story_id": 50963575,
+        "story_text": "Breach turns real humpback sightings into a mock Strava called <a href=\"https:&#x2F;&#x2F;risa.breach.blue\" rel=\"nofollow\">https:&#x2F;&#x2F;risa.breach.blue</a>, mock Polarsteps called <a href=\"https:&#x2F;&#x2F;wake.breach.blue\" rel=\"nofollow\">https:&#x2F;&#x2F;wake.breach.blue</a> and real Bluesky posts <a href=\"https:&#x2F;&#x2F;bsky.app&#x2F;profile&#x2F;breach.blue&#x2F;feed&#x2F;whales\" rel=\"nofollow\">https:&#x2F;&#x2F;bsky.app&#x2F;profile&#x2F;breach.blue&#x2F;feed&#x2F;whales</a><p>The idea came to me when I heard about <a href=\"https:&#x2F;&#x2F;happywhale.com\" rel=\"nofollow\">https:&#x2F;&#x2F;happywhale.com</a>, a citizen science project that identifies humpback whales based on their fluke. Apparently those are like fingerprints, individual for each whale, an AI model is trained to recognize those. The fact that whales wave in the open with something that truly identifies them made me think about privacy and security issues when giving our fingerprints to the local government to get our identity card. What if that data were <i>breached</i>?<p>On the other hand, we share a large amount of personal info on social media. <a href=\"https:&#x2F;&#x2F;breach.blue\" rel=\"nofollow\">https:&#x2F;&#x2F;breach.blue</a> is a project that plays with all of this. It is a social media platform, based on raw data, with the humpback whales as the leading characters.<p>In the backend, actual whale sightings, sea depths, and temperatures are collected. Then, dive stats are modeled to create realistic-looking activities. On the frontend, every self-respecting product needs premium features behind a paywall, that&#x27;s Risa Deep. The only remark here: there is nothing there, I only use it to promote stats that are unavailable to me. You can try to register, but you need to have a positive fluke scan...<p>Each whale has a bio, an LLM writes the profiles and the activity description based on the provided data. They can follow each other if they were photographed in the same bay in the same week, and that happened twice, in different weeks.<p>The project is split into a dozen independently running services, with Postgres being the only point of contact between them. It has its own AT Proto server for the Bluesky posts and it renders maps from its own PMTiles basemap.<p>Of course I made heavy use of an AI assistant, from discussing the architecture through project management to frontend integration tests. The project is so big that I could not have done it without it: another side project would have taken over before this one was finished. I worked on it over 6 months, with different intensities, from writing out the first idea to posting the first Bluesky post.<p>Special shout-out to <a href=\"https:&#x2F;&#x2F;happywhale.com\" rel=\"nofollow\">https:&#x2F;&#x2F;happywhale.com</a> for giving me the green light for this, <a href=\"https:&#x2F;&#x2F;www.gbif.org\" rel=\"nofollow\">https:&#x2F;&#x2F;www.gbif.org</a> and all the contributing photographers who made this possible. I had to find a balance many times between using data, giving credits, and not breaching data myself. The photographers&#x27; names, for instance, are never shown.<p>You can read more over here <a href=\"https:&#x2F;&#x2F;donebysimon.be&#x2F;2026&#x2F;12&#x2F;09&#x2F;breach\" rel=\"nofollow\">https:&#x2F;&#x2F;donebysimon.be&#x2F;2026&#x2F;12&#x2F;09&#x2F;breach</a> if you want to have some more background info about the project.",
+        "title": "Show HN: Breach – a social media platform for humpback whales",
+        "updated_at": "2026-12-19T17:01:40Z",
+        "url": "https://breach.blue"
       },
       "source": "hackernews",
-      "summary": "",
-      "title": "Show HN: A voice agent that has to prove what it booked",
-      "url": "https://github.com/rishi-sangare/frontdesk-ledger"
+      "summary": "Breach turns real humpback sightings into a mock Strava called <a href=\"https:&#x2F;&#x2F;risa.breach.blue\" rel=\"nofollow\">https:&#x2F;&#x2F;risa.breach.blue</a>, mock Polarsteps called <a href=\"https:&#x2F;&#x2F;wake.breach.blue\" rel=\"nofollow\">https:&#x2F;&#x2F;wake.breach.blue</a> and real Bluesky posts <a href=\"https:&#x2F;&#x2F;bsky.app&#x2F;profile&#x2F;breach.blue&#x2F;feed&#x2F;whales\" rel=\"nofollow\">https:&#x2F;&#x2F;bsky.app&#x2F;profile&#x2F;breach.blue&#x2F;feed&#x2F;whales</a><p>The idea came to me when I heard about <a href=\"https:&#x2F;&#x2F;happywhale.com\" rel=\"nofollow\">https:&#x2F;&#x2F;happywhale.com</a>, a citizen science project that identifies humpback whales based on their fluke. Apparently those are like fingerprints, individual for each whale, an AI model is trained to recognize those. The fact that whales wave in the open with something that truly identifies them made me think about privacy and security issues when giving our fingerprints to the local government to get our identity card. What if that data were <i>breached</i>?<p>On the other hand, we share a large amount of personal info on social media. <a href=\"https:&#x2F;&#x2F;breach.blue\" rel=\"nofollow\">https:&#x2F;&#x2F;breach.blue</a> is a project that plays with all of this. It is a social media platform, based on raw data, with the humpback whales as the leading characters.<p>In the backend, actual whale sightings, sea depths, and temperatures are collected. Then, dive stats are modeled to create realistic-looking activities. On the frontend, every self-respecting product needs premium features behind a paywall, that&#x27;s Risa Deep. The only remark here: there is nothing there, I only use it to promote stats that are unavailable to me. You can try to register, but you need to have a positive fluke scan...<p>Each whale has a bio, an LLM writes the profiles and the activity description based on the provided data. They can follow each other if they were photographed in the same bay in the same week, and that happened twice, in different weeks.<p>The project is split into a dozen independently running services, with Postgres being the only point of contact between them. It has its own AT Proto server for the Bluesky posts and it renders maps from its own PMTiles basemap.<p>Of course I made heavy use of an AI assistant, from discussing the architecture through project management to frontend integration tests. The project is so big that I could not have done it without it: another side project would have taken over before this one was finished. I worked on it over 6 months, with different intensities, from writing out the first idea to posting the first Bluesky post.<p>Special shout-out to <a href=\"https:&#x2F;&#x2F;happywhale.com\" rel=\"nofollow\">https:&#x2F;&#x2F;happywhale.com</a> for giving me the green light for this, <a href=\"https:&#x2F;&#x2F;www.gbif.org\" rel=\"nofollow\">https:&#x2F;&#x2F;www.gbif.org</a> and all the contributing photographers who made this possible. I had to find a balance many times between using data, giving credits, and not breaching data myself. The photographers&#x27; names, for instance, are never shown.<p>You can read more over here <a href=\"https:&#x2F;&#x2F;donebysimon.be&#x2F;2026&#x2F;12&#x2F;09&#x2F;breach\" rel=\"nofollow\">https:&#x2F;&#x2F;donebysimon.be&#x2F;2026&#x2F;12&#x2F;09&#x2F;breach</a> if you want to have some more background info about the project.",
+      "title": "Show HN: Breach – a social media platform for humpback whales",
+      "url": "https://breach.blue"
     },
     {
       "analysis": {
         "category": "javascript_framework",
-        "recommendation": "наблюдать",
+        "recommendation": "пропустить",
         "relevance_score": 0,
         "status": "ok",
         "summary": "Show HN: mib – A 300KiB Vim-Style Markdown Scratchpad for Linux / Wayland",
         "tags": [
-          "vim",
+          "vim-style",
           "markdown",
           "scratchpad"
         ],
-        "why_it_matters": "This is a 300KiB Vim-Style Markdown Scratchpad for Linux / Wayland, which is a great tool for making"
+        "why_it_matters": "This is a Markdown scratchpad for Linux and Wayland, which is a popular Linux desktop environment. A"
       },
       "id": "hackernews:50456803",
       "metadata": {
@@ -1212,15 +1224,16 @@
     {
       "analysis": {
         "category": "javascript_library",
-        "recommendation": "наблюдать",
+        "recommendation": "пропустить",
         "relevance_score": 0,
         "status": "ok",
         "summary": "What's the best JavaScript table library",
         "tags": [
+          "javascript",
           "table",
           "library"
         ],
-        "why_it_matters": "This is a question about the best JavaScript table library, which is a great tool for"
+        "why_it_matters": "This is a question about the best JavaScript table library, which is a popular JavaScript library. A"
       },
       "id": "hackernews:50646030",
       "metadata": {
@@ -1281,89 +1294,96 @@
     },
     {
       "analysis": {
-        "category": "web_technology",
-        "recommendation": "наблюдать",
+        "category": "css_tool",
+        "recommendation": "пропустить",
         "relevance_score": 0,
         "status": "ok",
-        "summary": "An ISS Cooling System Has Failed–and NASA May Need a Spacewalk to Fix It",
+        "summary": "Show HN: TasteLab, iterative UI design with agents",
         "tags": [
-          "ISS",
-          "spacewalk",
-          "NASA"
+          "css",
+          "design",
+          "tool"
         ],
-        "why_it_matters": "This is a news article about an ISS cooling system failure and NASA's need for a spacewalk, which is"
+        "why_it_matters": "This is a question about the best UI design tool, which is a popular UI design tool. A"
       },
-      "id": "hackernews:51010733",
+      "id": "hackernews:50922646",
       "metadata": {
-        "author": "aghuang",
+        "author": "cerol",
         "comments": 0,
-        "hn_url": "https://news.ycombinator.com/item?id=51010733",
-        "points": 6,
+        "hn_url": "https://news.ycombinator.com/item?id=50922646",
+        "points": 4,
         "topics": [
           "css_tools"
         ]
       },
-      "published_at": "2026-12-22T18:12:47Z",
+      "published_at": "2026-12-16T17:21:26Z",
       "raw": {
         "_highlightResult": {
           "author": {
             "matchLevel": "none",
             "matchedWords": [],
-            "value": "aghuang"
+            "value": "cerol"
+          },
+          "story_text": {
+            "fullyHighlighted": false,
+            "matchLevel": "full",
+            "matchedWords": [
+              "css",
+              "tool"
+            ],
+            "value": "I've been doing a lot of UI work at PostHog, and I've built this little <em>tool</em> to help me quickly explore and develop creative ideas for designing UIs.<p>Instead of asking agents for edits, you can create &quot;taste rounds&quot;. Let's say you're designing a data table. It will give you a couple of high level designs for it, and you can choose the one you like the most. It will then do another round based on that. If you explain why you didn't like something, it will take into consideration for the next round. If you decide you've gone too far and you want to start from scratch, you can just &quot;zoom out&quot;.<p>It generates each round on demand, and it only stops when you tell it to build it. It renders things with pure HTML/<em>CSS</em>/JS, so don't expect it to follow your brand pixel-perfect. It's pretty good to just iterate on ideas quickly."
           },
           "title": {
-            "fullyHighlighted": false,
-            "matchLevel": "full",
-            "matchedWords": [
-              "css",
-              "tool"
-            ],
-            "value": "An <em>ISS</em> <em>Cool</em>ing System Has Failed–and NASA May Need a Spacewalk to Fix It"
+            "matchLevel": "none",
+            "matchedWords": [],
+            "value": "Show HN: TasteLab, iterative UI design with agents"
           },
           "url": {
-            "fullyHighlighted": false,
-            "matchLevel": "full",
-            "matchedWords": [
-              "css",
-              "tool"
-            ],
-            "value": "https://gizmodo.com/an-<em>iss</em>-<em>cool</em>ing-system-has-failed-and-nasa-may-need-a-spacewalk-to-fix-it-2000855165"
+            "matchLevel": "none",
+            "matchedWords": [],
+            "value": "https://github.com/posthog/tastelab"
           }
         },
         "_tags": [
           "story",
-          "author_aghuang",
-          "story_51010733"
+          "author_cerol",
+          "story_50922646",
+          "show_hn"
         ],
-        "author": "aghuang",
-        "created_at": "2026-12-22T18:12:47Z",
-        "created_at_i": 1797963167,
+        "author": "cerol",
+        "children": [
+          50922820,
+          50928565
+        ],
+        "created_at": "2026-12-16T17:21:26Z",
+        "created_at_i": 1797441686,
         "num_comments": 0,
-        "objectID": "51010733",
-        "points": 6,
-        "story_id": 51010733,
-        "title": "An ISS Cooling System Has Failed–and NASA May Need a Spacewalk to Fix It",
-        "updated_at": "2026-12-22T18:47:05Z",
-        "url": "https://gizmodo.com/an-iss-cooling-system-has-failed-and-nasa-may-need-a-spacewalk-to-fix-it-2000855165"
+        "objectID": "50922646",
+        "points": 4,
+        "story_id": 50922646,
+        "story_text": "I&#x27;ve been doing a lot of UI work at PostHog, and I&#x27;ve built this little tool to help me quickly explore and develop creative ideas for designing UIs.<p>Instead of asking agents for edits, you can create &quot;taste rounds&quot;. Let&#x27;s say you&#x27;re designing a data table. It will give you a couple of high level designs for it, and you can choose the one you like the most. It will then do another round based on that. If you explain why you didn&#x27;t like something, it will take into consideration for the next round. If you decide you&#x27;ve gone too far and you want to start from scratch, you can just &quot;zoom out&quot;.<p>It generates each round on demand, and it only stops when you tell it to build it. It renders things with pure HTML&#x2F;CSS&#x2F;JS, so don&#x27;t expect it to follow your brand pixel-perfect. It&#x27;s pretty good to just iterate on ideas quickly.",
+        "title": "Show HN: TasteLab, iterative UI design with agents",
+        "updated_at": "2026-12-18T12:24:47Z",
+        "url": "https://github.com/posthog/tastelab"
       },
       "source": "hackernews",
-      "summary": "",
-      "title": "An ISS Cooling System Has Failed–and NASA May Need a Spacewalk to Fix It",
-      "url": "https://gizmodo.com/an-iss-cooling-system-has-failed-and-nasa-may-need-a-spacewalk-to-fix-it-2000855165"
+      "summary": "I&#x27;ve been doing a lot of UI work at PostHog, and I&#x27;ve built this little tool to help me quickly explore and develop creative ideas for designing UIs.<p>Instead of asking agents for edits, you can create &quot;taste rounds&quot;. Let&#x27;s say you&#x27;re designing a data table. It will give you a couple of high level designs for it, and you can choose the one you like the most. It will then do another round based on that. If you explain why you didn&#x27;t like something, it will take into consideration for the next round. If you decide you&#x27;ve gone too far and you want to start from scratch, you can just &quot;zoom out&quot;.<p>It generates each round on demand, and it only stops when you tell it to build it. It renders things with pure HTML&#x2F;CSS&#x2F;JS, so don&#x27;t expect it to follow your brand pixel-perfect. It&#x27;s pretty good to just iterate on ideas quickly.",
+      "title": "Show HN: TasteLab, iterative UI design with agents",
+      "url": "https://github.com/posthog/tastelab"
     },
     {
       "analysis": {
         "category": "css_framework",
-        "recommendation": "наблюдать",
+        "recommendation": "пропустить",
         "relevance_score": 0,
         "status": "ok",
         "summary": "Olive CSS: Utility class vanilla CSS framework, Lisp powered, Tailwind syntax",
         "tags": [
-          "CSS",
+          "css",
           "framework",
           "utility"
         ],
-        "why_it_matters": "This is a news article about Olive CSS, which is a utility class vanilla CSS framework, which is"
+        "why_it_matters": "This is a question about the best CSS framework, which is a popular CSS framework. A"
       },
       "id": "hackernews:50757717",
       "metadata": {
@@ -1428,73 +1448,80 @@
     },
     {
       "analysis": {
-        "category": "javascript_framework",
-        "recommendation": "наблюдать",
+        "category": "web_technology",
+        "recommendation": "пропустить",
         "relevance_score": 0,
         "status": "ok",
-        "summary": "NRF2240 RF Front-End Module",
+        "summary": "Show HN: Bare-metal Ring-0 Rust LLM engine on Nvidia or B70 (no Linux, no CUDA)",
         "tags": [
-          "javascript",
-          "front-end",
-          "module"
+          "rust",
+          "llm",
+          "engine"
         ],
-        "why_it_matters": "This is a new front-end module for the NRF2240 RF front-end module, which is a popular open-source 8"
+        "why_it_matters": "This is a question about the best Rust LLM engine, which is a popular Rust LLM engine. A"
       },
-      "id": "hackernews:50988998",
+      "id": "hackernews:50961785",
       "metadata": {
-        "author": "hasheddan",
+        "author": "sub_net",
         "comments": 0,
-        "hn_url": "https://news.ycombinator.com/item?id=50988998",
-        "points": 4,
+        "hn_url": "https://news.ycombinator.com/item?id=50961785",
+        "points": 2,
         "topics": [
           "web_technologies"
         ]
       },
-      "published_at": "2026-12-21T11:17:24Z",
+      "published_at": "2026-12-19T05:22:59Z",
       "raw": {
         "_highlightResult": {
           "author": {
             "matchLevel": "none",
             "matchedWords": [],
-            "value": "hasheddan"
+            "value": "sub_net"
           },
-          "title": {
+          "story_text": {
             "fullyHighlighted": false,
             "matchLevel": "full",
             "matchedWords": [
               "frontend"
             ],
-            "value": "NRF2240 RF <em>Front-End</em> Module"
+            "value": "We built a bare-metal Rust Ring-0 unikernel (chaOS) that talks directly to Nvidia's Blackwell GB202 GPUs over VFIO PCIe passthrough without a Linux guest OS, Nvidia kernel module, or CUDA runtime. Made one for the Intel Arc Pro B70 too, btw.<p>So you can, let's say, boot in Proxmox as a guest via PVH ELF in ~50 ms, or just bare metal. We serve it via our Rust host proxy over /dev/shm/ (<em>fronted</em> by Switchyard), which saves good latency.<p>Currently built it for 4 full models end-to-end, including PagedKV COW prefix caching, continuous batching, streaming tool calls, looping, and vision. We also made other unikernel tools on chaOS like a Valkey clone, a blobstore for our infra, and an Anubis clone.<p>Huge thanks to the nvdriver folks, wouldn't have been possible without their work, and to the open-source inference and research community and everyone publishing endless open papers, software, and kernel breakdowns.<p>Happy to answer questions, but since most of it is LLM-built, I don't understand most of the arcane code myself.<p>Everything is MIT-licensed:<p>- Primary repo (Blackwell): <a href=\"https://git.exil.es/chaos/chaOS-sn-mc-blackwell\" rel=\"nofollow\">https://git.exil.es/chaos/chaOS-sn-mc-blackwell</a><p>- Intel Arc Pro B70 repo: <a href=\"https://git.exil.es/chaos/chaOS-sn-mc-battlemage\" rel=\"nofollow\">https://git.exil.es/chaos/chaOS-sn-mc-battlemage</a><p>- Base repo for chaOS: <a href=\"https://git.exil.es/chaos/chaOS\" rel=\"nofollow\">https://git.exil.es/chaos/chaOS</a><p>- GitHub mirrors: <a href=\"https://github.com/sub-net/\" rel=\"nofollow\">https://github.com/sub-net/</a><p>- Benchmarks &amp; writeups: <a href=\"https://www.localmaxxing.com/en/user/Sub\" rel=\"nofollow\">https://www.localmaxxing.com/en/user/Sub</a><p>- Built in-house by Sub-Net e.U.: <a href=\"https://sub-net.at\" rel=\"nofollow\">https://sub-net.at</a><p>--<p>Here are the stats the LLM wanted me to post:<p><i>Low-level sm_120a lessons from writing kernels from scratch:</i><p>- Static SASS PDL auditor enforces zero pre-wait LDG.CONSTANT loads before ACQBULK and zero stack spills across every kernel.<p>- On RTX 5090 GDDR7, L2::256B evict_first must match 256 B/row (BK=512) 1:1; non-coalesced 16B-64B loads caused 4x-16x overfetch.<p>- For Muse-Glimmer's 202,048-token vocab, we boot-pack a 400.8 MiB 2-bit LM-head proxy on-GPU in 2.2 ms, scan all 16 tokens in 423 us via INT8 Tensor Cores (mma.sync.aligned.m16n8k32), and rescore top-128 in exact NVFP4 (-3.5 ms/step across target + DFlash-2, zero accuracy drop).<p><i>Blackwell GB202 (chaOS-sn-mc-blackwell, all at 450W cap):</i><p>1. RTX PRO 6000 (96 GB) - Mistral 5 NemoChonk-Nano-95B-A7B (MXFP4/MXFP8 + MTP-3..7 + Pixtral-1540 ViT): 395.7 tok/s verified solo (257 raw), 16.6K tok/s prefill, 1,574 tok/s GPU at B=8 (1,060 HTTP), 24.7 ms Ring-0 ViT, 93.3% / 98.2% HumanEval-164, 256K ctx + 16 GiB host DDR5 prefix cache.<p>2. RTX PRO 6000 (96 GB) - Qwen3.8-Flash-Next NVFP4 (48L / 512E / K=10 + Looped T=2 + DFlash-2 + r=16 LoRA + Ring-0 ViT): 386.5 tok/s solo (T=1), 9.7K tok/s prefill, 17.3 ms Ring-0 ViT, 524K ctx (~2.38M token PagedKV pool), 77.1K 5-needle recall (0.31 s warm).<p>3. RTX 5090 (32 GB) - Meta Muse-Glimmer-1.5-30B-NVFP4 (30B dense + DFlash-2 block_size=16): 16.1-16.5 ms/step (1,466 GB/s GDDR7 on w_gu), 354.6 tok/s verified cold (61.9 ms TTFT, 5.3K prefill), 155/164 (94.5%) HumanEval-164 in 59.1 s (685.8 tok/s GPU / 526.5 E2E), 570 tok/s tool calls, 314 tok/s at B=4, 128K ctx in 31.0 GiB.<p>4. RTX 5090 (32 GB) - Qwen4-35B-A3B NVFP4 (Looped T=3 + DFlash-2 + Qwen4-VL Ring-0 ViT): 462.6 tok/s verified solo, 13.8K tok/s prefill, 18.8 ms Ring-0 ViT.<p><i>Intel Arc Pro B70 32 GB (chaOS-sn-mc-battlemage, Xe2-HPG / BMG-G31):</i><p>5. Same chaOS Ring-0 OS bare-metal on Arc Pro B70: 119.4 TFLOPS FP16 XMX GEMM (131.6 active), 202.8 TOPS INT8 W8A8; runs Qwen3-4B (57-59 ms) + FLUX.2-klein-4B (MMDiT + LoRA) + 4-ch AlphaVAE in Ring-0 for 512x512 RGBA (18.8 s 20-step CFG=4 + 6-step RGBA, 1.37 s ConceptAttention masks)."
+          },
+          "title": {
+            "matchLevel": "none",
+            "matchedWords": [],
+            "value": "Show HN: Bare-metal Ring-0 Rust LLM engine on Nvidia or B70 (no Linux, no CUDA)"
           },
           "url": {
             "matchLevel": "none",
             "matchedWords": [],
-            "value": "https://www.nordicsemi.com/Nordic-news/2026/12/Nordic-launches-new-RF-FEM-enabling-easy-range-extension-for-all-nRF54L-Series-designs"
+            "value": "https://git.exil.es/chaos/chaOS-sn-mc-blackwell"
           }
         },
         "_tags": [
           "story",
-          "author_hasheddan",
-          "story_50988998"
+          "author_sub_net",
+          "story_50961785",
+          "show_hn"
         ],
-        "author": "hasheddan",
-        "created_at": "2026-12-21T11:17:24Z",
-        "created_at_i": 1797851844,
+        "author": "sub_net",
+        "created_at": "2026-12-19T05:22:59Z",
+        "created_at_i": 1797657779,
         "num_comments": 0,
-        "objectID": "50988998",
-        "points": 4,
-        "story_id": 50988998,
-        "title": "NRF2240 RF Front-End Module",
-        "updated_at": "2026-12-21T14:06:45Z",
-        "url": "https://www.nordicsemi.com/Nordic-news/2026/12/Nordic-launches-new-RF-FEM-enabling-easy-range-extension-for-all-nRF54L-Series-designs"
+        "objectID": "50961785",
+        "points": 2,
+        "story_id": 50961785,
+        "story_text": "We built a bare-metal Rust Ring-0 unikernel (chaOS) that talks directly to Nvidia&#x27;s Blackwell GB202 GPUs over VFIO PCIe passthrough without a Linux guest OS, Nvidia kernel module, or CUDA runtime. Made one for the Intel Arc Pro B70 too, btw.<p>So you can, let&#x27;s say, boot in Proxmox as a guest via PVH ELF in ~50 ms, or just bare metal. We serve it via our Rust host proxy over &#x2F;dev&#x2F;shm&#x2F; (fronted by Switchyard), which saves good latency.<p>Currently built it for 4 full models end-to-end, including PagedKV COW prefix caching, continuous batching, streaming tool calls, looping, and vision. We also made other unikernel tools on chaOS like a Valkey clone, a blobstore for our infra, and an Anubis clone.<p>Huge thanks to the nvdriver folks, wouldn&#x27;t have been possible without their work, and to the open-source inference and research community and everyone publishing endless open papers, software, and kernel breakdowns.<p>Happy to answer questions, but since most of it is LLM-built, I don&#x27;t understand most of the arcane code myself.<p>Everything is MIT-licensed:<p>- Primary repo (Blackwell): <a href=\"https:&#x2F;&#x2F;git.exil.es&#x2F;chaos&#x2F;chaOS-sn-mc-blackwell\" rel=\"nofollow\">https:&#x2F;&#x2F;git.exil.es&#x2F;chaos&#x2F;chaOS-sn-mc-blackwell</a><p>- Intel Arc Pro B70 repo: <a href=\"https:&#x2F;&#x2F;git.exil.es&#x2F;chaos&#x2F;chaOS-sn-mc-battlemage\" rel=\"nofollow\">https:&#x2F;&#x2F;git.exil.es&#x2F;chaos&#x2F;chaOS-sn-mc-battlemage</a><p>- Base repo for chaOS: <a href=\"https:&#x2F;&#x2F;git.exil.es&#x2F;chaos&#x2F;chaOS\" rel=\"nofollow\">https:&#x2F;&#x2F;git.exil.es&#x2F;chaos&#x2F;chaOS</a><p>- GitHub mirrors: <a href=\"https:&#x2F;&#x2F;github.com&#x2F;sub-net&#x2F;\" rel=\"nofollow\">https:&#x2F;&#x2F;github.com&#x2F;sub-net&#x2F;</a><p>- Benchmarks &amp; writeups: <a href=\"https:&#x2F;&#x2F;www.localmaxxing.com&#x2F;en&#x2F;user&#x2F;Sub\" rel=\"nofollow\">https:&#x2F;&#x2F;www.localmaxxing.com&#x2F;en&#x2F;user&#x2F;Sub</a><p>- Built in-house by Sub-Net e.U.: <a href=\"https:&#x2F;&#x2F;sub-net.at\" rel=\"nofollow\">https:&#x2F;&#x2F;sub-net.at</a><p>--<p>Here are the stats the LLM wanted me to post:<p><i>Low-level sm_120a lessons from writing kernels from scratch:</i><p>- Static SASS PDL auditor enforces zero pre-wait LDG.CONSTANT loads before ACQBULK and zero stack spills across every kernel.<p>- On RTX 5090 GDDR7, L2::256B evict_first must match 256 B&#x2F;row (BK=512) 1:1; non-coalesced 16B-64B loads caused 4x-16x overfetch.<p>- For Muse-Glimmer&#x27;s 202,048-token vocab, we boot-pack a 400.8 MiB 2-bit LM-head proxy on-GPU in 2.2 ms, scan all 16 tokens in 423 us via INT8 Tensor Cores (mma.sync.aligned.m16n8k32), and rescore top-128 in exact NVFP4 (-3.5 ms&#x2F;step across target + DFlash-2, zero accuracy drop).<p><i>Blackwell GB202 (chaOS-sn-mc-blackwell, all at 450W cap):</i><p>1. RTX PRO 6000 (96 GB) - Mistral 5 NemoChonk-Nano-95B-A7B (MXFP4&#x2F;MXFP8 + MTP-3..7 + Pixtral-1540 ViT): 395.7 tok&#x2F;s verified solo (257 raw), 16.6K tok&#x2F;s prefill, 1,574 tok&#x2F;s GPU at B=8 (1,060 HTTP), 24.7 ms Ring-0 ViT, 93.3% &#x2F; 98.2% HumanEval-164, 256K ctx + 16 GiB host DDR5 prefix cache.<p>2. RTX PRO 6000 (96 GB) - Qwen3.8-Flash-Next NVFP4 (48L &#x2F; 512E &#x2F; K=10 + Looped T=2 + DFlash-2 + r=16 LoRA + Ring-0 ViT): 386.5 tok&#x2F;s solo (T=1), 9.7K tok&#x2F;s prefill, 17.3 ms Ring-0 ViT, 524K ctx (~2.38M token PagedKV pool), 77.1K 5-needle recall (0.31 s warm).<p>3. RTX 5090 (32 GB) - Meta Muse-Glimmer-1.5-30B-NVFP4 (30B dense + DFlash-2 block_size=16): 16.1-16.5 ms&#x2F;step (1,466 GB&#x2F;s GDDR7 on w_gu), 354.6 tok&#x2F;s verified cold (61.9 ms TTFT, 5.3K prefill), 155&#x2F;164 (94.5%) HumanEval-164 in 59.1 s (685.8 tok&#x2F;s GPU &#x2F; 526.5 E2E), 570 tok&#x2F;s tool calls, 314 tok&#x2F;s at B=4, 128K ctx in 31.0 GiB.<p>4. RTX 5090 (32 GB) - Qwen4-35B-A3B NVFP4 (Looped T=3 + DFlash-2 + Qwen4-VL Ring-0 ViT): 462.6 tok&#x2F;s verified solo, 13.8K tok&#x2F;s prefill, 18.8 ms Ring-0 ViT.<p><i>Intel Arc Pro B70 32 GB (chaOS-sn-mc-battlemage, Xe2-HPG &#x2F; BMG-G31):</i><p>5. Same chaOS Ring-0 OS bare-metal on Arc Pro B70: 119.4 TFLOPS FP16 XMX GEMM (131.6 active), 202.8 TOPS INT8 W8A8; runs Qwen3-4B (57-59 ms) + FLUX.2-klein-4B (MMDiT + LoRA) + 4-ch AlphaVAE in Ring-0 for 512x512 RGBA (18.8 s 20-step CFG=4 + 6-step RGBA, 1.37 s ConceptAttention masks).",
+        "title": "Show HN: Bare-metal Ring-0 Rust LLM engine on Nvidia or B70 (no Linux, no CUDA)",
+        "updated_at": "2026-12-19T05:29:35Z",
+        "url": "https://git.exil.es/chaos/chaOS-sn-mc-blackwell"
       },
       "source": "hackernews",
-      "summary": "",
-      "title": "NRF2240 RF Front-End Module",
-      "url": "https://www.nordicsemi.com/Nordic-news/2026/12/Nordic-launches-new-RF-FEM-enabling-easy-range-extension-for-all-nRF54L-Series-designs"
+      "summary": "We built a bare-metal Rust Ring-0 unikernel (chaOS) that talks directly to Nvidia&#x27;s Blackwell GB202 GPUs over VFIO PCIe passthrough without a Linux guest OS, Nvidia kernel module, or CUDA runtime. Made one for the Intel Arc Pro B70 too, btw.<p>So you can, let&#x27;s say, boot in Proxmox as a guest via PVH ELF in ~50 ms, or just bare metal. We serve it via our Rust host proxy over &#x2F;dev&#x2F;shm&#x2F; (fronted by Switchyard), which saves good latency.<p>Currently built it for 4 full models end-to-end, including PagedKV COW prefix caching, continuous batching, streaming tool calls, looping, and vision. We also made other unikernel tools on chaOS like a Valkey clone, a blobstore for our infra, and an Anubis clone.<p>Huge thanks to the nvdriver folks, wouldn&#x27;t have been possible without their work, and to the open-source inference and research community and everyone publishing endless open papers, software, and kernel breakdowns.<p>Happy to answer questions, but since most of it is LLM-built, I don&#x27;t understand most of the arcane code myself.<p>Everything is MIT-licensed:<p>- Primary repo (Blackwell): <a href=\"https:&#x2F;&#x2F;git.exil.es&#x2F;chaos&#x2F;chaOS-sn-mc-blackwell\" rel=\"nofollow\">https:&#x2F;&#x2F;git.exil.es&#x2F;chaos&#x2F;chaOS-sn-mc-blackwell</a><p>- Intel Arc Pro B70 repo: <a href=\"https:&#x2F;&#x2F;git.exil.es&#x2F;chaos&#x2F;chaOS-sn-mc-battlemage\" rel=\"nofollow\">https:&#x2F;&#x2F;git.exil.es&#x2F;chaos&#x2F;chaOS-sn-mc-battlemage</a><p>- Base repo for chaOS: <a href=\"https:&#x2F;&#x2F;git.exil.es&#x2F;chaos&#x2F;chaOS\" rel=\"nofollow\">https:&#x2F;&#x2F;git.exil.es&#x2F;chaos&#x2F;chaOS</a><p>- GitHub mirrors: <a href=\"https:&#x2F;&#x2F;github.com&#x2F;sub-net&#x2F;\" rel=\"nofollow\">https:&#x2F;&#x2F;github.com&#x2F;sub-net&#x2F;</a><p>- Benchmarks &amp; writeups: <a href=\"https:&#x2F;&#x2F;www.localmaxxing.com&#x2F;en&#x2F;user&#x2F;Sub\" rel=\"nofollow\">https:&#x2F;&#x2F;www.localmaxxing.com&#x2F;en&#x2F;user&#x2F;Sub</a><p>- Built in-house by Sub-Net e.U.: <a href=\"https:&#x2F;&#x2F;sub-net.at\" rel=\"nofollow\">https:&#x2F;&#x2F;sub-net.at</a><p>--<p>Here are the stats the LLM wanted me to post:<p><i>Low-level sm_120a lessons from writing kernels from scratch:</i><p>- Static SASS PDL auditor enforces zero pre-wait LDG.CONSTANT loads before ACQBULK and zero stack spills across every kernel.<p>- On RTX 5090 GDDR7, L2::256B evict_first must match 256 B&#x2F;row (BK=512) 1:1; non-coalesced 16B-64B loads caused 4x-16x overfetch.<p>- For Muse-Glimmer&#x27;s 202,048-token vocab, we boot-pack a 400.8 MiB 2-bit LM-head proxy on-GPU in 2.2 ms, scan all 16 tokens in 423 us via INT8 Tensor Cores (mma.sync.aligned.m16n8k32), and rescore top-128 in exact NVFP4 (-3.5 ms&#x2F;step across target + DFlash-2, zero accuracy drop).<p><i>Blackwell GB202 (chaOS-sn-mc-blackwell, all at 450W cap):</i><p>1. RTX PRO 6000 (96 GB) - Mistral 5 NemoChonk-Nano-95B-A7B (MXFP4&#x2F;MXFP8 + MTP-3..7 + Pixtral-1540 ViT): 395.7 tok&#x2F;s verified solo (257 raw), 16.6K tok&#x2F;s prefill, 1,574 tok&#x2F;s GPU at B=8 (1,060 HTTP), 24.7 ms Ring-0 ViT, 93.3% &#x2F; 98.2% HumanEval-164, 256K ctx + 16 GiB host DDR5 prefix cache.<p>2. RTX PRO 6000 (96 GB) - Qwen3.8-Flash-Next NVFP4 (48L &#x2F; 512E &#x2F; K=10 + Looped T=2 + DFlash-2 + r=16 LoRA + Ring-0 ViT): 386.5 tok&#x2F;s solo (T=1), 9.7K tok&#x2F;s prefill, 17.3 ms Ring-0 ViT, 524K ctx (~2.38M token PagedKV pool), 77.1K 5-needle recall (0.31 s warm).<p>3. RTX 5090 (32 GB) - Meta Muse-Glimmer-1.5-30B-NVFP4 (30B dense + DFlash-2 block_size=16): 16.1-16.5 ms&#x2F;step (1,466 GB&#x2F;s GDDR7 on w_gu), 354.6 tok&#x2F;s verified cold (61.9 ms TTFT, 5.3K prefill), 155&#x2F;164 (94.5%) HumanEval-164 in 59.1 s (685.8 tok&#x2F;s GPU &#x2F; 526.5 E2E), 570 tok&#x2F;s tool calls, 314 tok&#x2F;s at B=4, 128K ctx in 31.0 GiB.<p>4. RTX 5090 (32 GB) - Qwen4-35B-A3B NVFP4 (Looped T=3 + DFlash-2 + Qwen4-VL Ring-0 ViT): 462.6 tok&#x2F;s verified solo, 13.8K tok&#x2F;s prefill, 18.8 ms Ring-0 ViT.<p><i>Intel Arc Pro B70 32 GB (chaOS-sn-mc-battlemage, Xe2-HPG &#x2F; BMG-G31):</i><p>5. Same chaOS Ring-0 OS bare-metal on Arc Pro B70: 119.4 TFLOPS FP16 XMX GEMM (131.6 active), 202.8 TOPS INT8 W8A8; runs Qwen3-4B (57-59 ms) + FLUX.2-klein-4B (MMDiT + LoRA) + 4-ch AlphaVAE in Ring-0 for 512x512 RGBA (18.8 s 20-step CFG=4 + 6-step RGBA, 1.37 s ConceptAttention masks).",
+      "title": "Show HN: Bare-metal Ring-0 Rust LLM engine on Nvidia or B70 (no Linux, no CUDA)",
+      "url": "https://git.exil.es/chaos/chaOS-sn-mc-blackwell"
     }
   ],
-  "generated_at": "2026-12-24T09:47:56.822657+00:00",
+  "generated_at": "2026-12-24T18:16:17.757422+00:00",
   "schema_version": 1,
   "sources": {
     "css_frameworks": {

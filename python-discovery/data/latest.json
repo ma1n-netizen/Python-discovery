@@ -19,7 +19,7 @@
           "eslint",
           "javascript"
         ],
-        "why_it_matters": "JavaScript-фреймворки и библиотеки: Яндекс.Метрика, Webpack, ESLint, ESLint - это важные технологии,"
+        "why_it_matters": "JavaScript-фреймворки и библиотеки: Яндекс.Метрика, Webpack, ESLint, ESLint - это JavaScript-фреймов"
       },
       "id": "hackernews:51031691",
       "metadata": {
@@ -85,13 +85,13 @@
         "recommendation": "изучить",
         "relevance_score": 0,
         "status": "ok",
-        "summary": "JavaScript-фреймворки и библиотеки: SQLite, web.py, Reddit, QR, barcode",
+        "summary": "JavaScript-фреймворки и библиотеки: SQLite, Webpack, ESLint, ESLint",
         "tags": [
           "sqlite",
-          "web.py",
-          "reddit"
+          "webpack",
+          "eslint"
         ],
-        "why_it_matters": "JavaScript-фреймворки и библиотеки: SQLite, web.py, Reddit, QR, barcode - это важные технологии,"
+        "why_it_matters": "JavaScript-фреймворки и библиотеки: SQLite, Webpack, ESLint, ESLint - это JavaScript-фреймов - это б"
       },
       "id": "hackernews:50947108",
       "metadata": {
@@ -166,13 +166,13 @@
         "recommendation": "пропустить",
         "relevance_score": 0,
         "status": "ok",
-        "summary": "Авторы YC 2010: Aaron Swartz и RSS",
+        "summary": "Авторы YC 2011: Aaron Swartz и RSS",
         "tags": [
           "web.py",
           "RSS",
           "web.py"
         ],
-        "why_it_matters": "Авторы YC 2010: Aaron Swartz и RSS"
+        "why_it_matters": "Авторы YC 2011: Aaron Swartz и RSS"
       },
       "id": "hackernews:51031704",
       "metadata": {
@@ -235,13 +235,13 @@
         "recommendation": "изучить",
         "relevance_score": 0,
         "status": "ok",
-        "summary": "JavaScript-фреймворки и библиотеки: web.py, Universal Code Maker, QR, barcode",
+        "summary": "JavaScript-фреймворки и библиотеки: Web.py, QR, barcode generators",
         "tags": [
           "web.py",
-          "universal code maker",
-          "qr"
+          "qr",
+          "barcode"
         ],
-        "why_it_matters": "JavaScript-фреймворки и библиотеки: web.py, Universal Code Maker, QR, barcode - это важные технологи"
+        "why_it_matters": "JavaScript-фреймворки и библиотеки: Web.py, QR, barcode generators - это JavaScript-фреймов - это би"
       },
       "id": "hackernews:50906378",
       "metadata": {
@@ -311,13 +311,13 @@
         "recommendation": "изучить",
         "relevance_score": 0,
         "status": "ok",
-        "summary": "JavaScript-фреймворки и библиотеки: NRF2240, QR, barcode",
+        "summary": "JavaScript-фреймворки и библиотеки: NRF2240 RF Front-End Module",
         "tags": [
           "nrf2240",
-          "qr",
-          "barcode"
+          "rf",
+          "front-end"
         ],
-        "why_it_matters": "JavaScript-фреймворки и библиотеки: NRF2240, QR, barcode - это важные технологии"
+        "why_it_matters": "JavaScript-фреймворки и библиотеки: NRF2240 RF Front-End Module - это JavaScript-фреймов - это би"
       },
       "id": "hackernews:50988998",
       "metadata": {
@@ -384,7 +384,7 @@
           "vue",
           "angular"
         ],
-        "why_it_matters": "JavaScript frameworks like React, Vue, and Angular are popular for their simplicity and ease of use."
+        "why_it_matters": "This question is about the current state of JavaScript frameworks and their potential replacements. "
       },
       "id": "hackernews:50898411",
       "metadata": {
@@ -453,9 +453,9 @@
         "tags": [
           "python",
           "numpy",
-          "cppwasm"
+          "c++/wasm"
         ],
-        "why_it_matters": "Python, NumPy, C++/WASM, SIMD, GPU are essential for web development, especially in terms of speed, "
+        "why_it_matters": "This question is about the current state of web development technologies and their potential use in "
       },
       "id": "hackernews:50907484",
       "metadata": {
@@ -527,13 +527,391 @@
         "recommendation": "пропустить",
         "relevance_score": 0,
         "status": "ok",
+        "summary": "Anyone Remember How YC Started and Aaron Swartz? Part 1",
+        "tags": [
+          "yc",
+          "aaron swartz"
+        ],
+        "why_it_matters": "This question is about the history of the Y Combinator and the contributions of Aaron Swartz, a key"
+      },
+      "id": "hackernews:51031674",
+      "metadata": {
+        "author": "sfraise",
+        "comments": 1,
+        "hn_url": "https://news.ycombinator.com/item?id=51031674",
+        "points": 3,
+        "topics": [
+          "css_tools"
+        ]
+      },
+      "published_at": "2026-12-24T01:23:05Z",
+      "raw": {
+        "_highlightResult": {
+          "author": {
+            "matchLevel": "none",
+            "matchedWords": [],
+            "value": "sfraise"
+          },
+          "story_text": {
+            "fullyHighlighted": false,
+            "matchLevel": "full",
+            "matchedWords": [
+              "css",
+              "tool"
+            ],
+            "value": "Yes I am old.<p>Wrote my first code on a Timex Sinclair in the 80's on a black and white tv for a monitor with the software ran off of a cassette tape with RCA cables on a boom box.<p>Wrote my first &quot;hello world&quot; program in college in 1998 or maybe 1999, I don't really remember now but I know it was in Visual Basic and Netscape was my browser of choice (shoutout to Marc Andreessen lol).<p>Times change, things evolve, we get old and I'm aware that at my age we look back at &quot;the good old days&quot; while the younger generations are working on the next evolution.  In theory my time has come and gone except if not for me than who?<p>All of that said...<p>I just came back from re:Invent in Vegas a couple of weeks ago and I left there kind of sad.  Not nostalgic, just sad.<p>I grew up when ALL of our phones were connected to a wall and the day the cordless phone showed up in my house was like MAGIC.  Cell phone concepts were like sci-fi voodoo.<p>I played Oregon Trail on an Apple II in middle school and thought that was the <em>cool</em>est thing ever.  I can still remember the boot sequence because that was important and the first thing we had to learn before we could sit down and use an Apple II.  If you know, you know lol.<p>I watched Yahoo become a massive company overnight that became almost an unbeatable monopoly on search, social networking, advertising and everything in-between.  Until they pissed it all away.  I mean you really had to try to piss it all away as fast as that company did.  This is a company that I got a cease and desist letter from and then a few years later I went through 3 rounds of interviews with just to hammer home how fast and far that company had fallen.<p>I watched Google replace Yahoo, I watch Facebook replace MySpace.  I wouldn't have bet $1 on either to do it until they did.<p>I watched the first batch of YC...<p>Who the hell is Y Combinator and what does the name even mean?  I admit I had no clue and what the hell is an accelerator anyway?  If you're going to raise money, go raise money.  Talk to David Hornik or Fred Wilson, what the hell is an angel investor anyway?  You don't know what you don't know out of the gate right?  You damn sure can't come out of the gate swinging throwing weight like your $100k/yr revenue is impressive, impressive for you, not so much for them lmao.<p>But boy did YC get lightning in a bottle that first batch and all props go to Paul Graham because without him you'd have none of this and you'd probably have a very different landscape in this industry right now.  Before Paul, founders were just left to the wolves to try and figure it all out on the fly on their own.  If you're not in the valley and plugged in then I guess good luck.  Go make an <em>ass</em> out of yourself which is basically what we did.  I damn sure did."
+          },
+          "title": {
+            "matchLevel": "none",
+            "matchedWords": [],
+            "value": "Anyone Remember How YC Started and Aaron Swartz? Part 1"
+          }
+        },
+        "_tags": [
+          "story",
+          "author_sfraise",
+          "story_51031674",
+          "ask_hn"
+        ],
+        "author": "sfraise",
+        "children": [
+          51041436
+        ],
+        "created_at": "2026-12-24T01:23:05Z",
+        "created_at_i": 1798075385,
+        "num_comments": 1,
+        "objectID": "51031674",
+        "points": 3,
+        "story_id": 51031674,
+        "story_text": "Yes I am old.<p>Wrote my first code on a Timex Sinclair in the 80&#x27;s on a black and white tv for a monitor with the software ran off of a cassette tape with RCA cables on a boom box.<p>Wrote my first &quot;hello world&quot; program in college in 1998 or maybe 1999, I don&#x27;t really remember now but I know it was in Visual Basic and Netscape was my browser of choice (shoutout to Marc Andreessen lol).<p>Times change, things evolve, we get old and I&#x27;m aware that at my age we look back at &quot;the good old days&quot; while the younger generations are working on the next evolution.  In theory my time has come and gone except if not for me than who?<p>All of that said...<p>I just came back from re:Invent in Vegas a couple of weeks ago and I left there kind of sad.  Not nostalgic, just sad.<p>I grew up when ALL of our phones were connected to a wall and the day the cordless phone showed up in my house was like MAGIC.  Cell phone concepts were like sci-fi voodoo.<p>I played Oregon Trail on an Apple II in middle school and thought that was the coolest thing ever.  I can still remember the boot sequence because that was important and the first thing we had to learn before we could sit down and use an Apple II.  If you know, you know lol.<p>I watched Yahoo become a massive company overnight that became almost an unbeatable monopoly on search, social networking, advertising and everything in-between.  Until they pissed it all away.  I mean you really had to try to piss it all away as fast as that company did.  This is a company that I got a cease and desist letter from and then a few years later I went through 3 rounds of interviews with just to hammer home how fast and far that company had fallen.<p>I watched Google replace Yahoo, I watch Facebook replace MySpace.  I wouldn&#x27;t have bet $1 on either to do it until they did.<p>I watched the first batch of YC...<p>Who the hell is Y Combinator and what does the name even mean?  I admit I had no clue and what the hell is an accelerator anyway?  If you&#x27;re going to raise money, go raise money.  Talk to David Hornik or Fred Wilson, what the hell is an angel investor anyway?  You don&#x27;t know what you don&#x27;t know out of the gate right?  You damn sure can&#x27;t come out of the gate swinging throwing weight like your $100k&#x2F;yr revenue is impressive, impressive for you, not so much for them lmao.<p>But boy did YC get lightning in a bottle that first batch and all props go to Paul Graham because without him you&#x27;d have none of this and you&#x27;d probably have a very different landscape in this industry right now.  Before Paul, founders were just left to the wolves to try and figure it all out on the fly on their own.  If you&#x27;re not in the valley and plugged in then I guess good luck.  Go make an ass out of yourself which is basically what we did.  I damn sure did.",
+        "title": "Anyone Remember How YC Started and Aaron Swartz? Part 1",
+        "updated_at": "2026-12-24T19:13:30Z"
+      },
+      "source": "hackernews",
+      "summary": "Yes I am old.<p>Wrote my first code on a Timex Sinclair in the 80&#x27;s on a black and white tv for a monitor with the software ran off of a cassette tape with RCA cables on a boom box.<p>Wrote my first &quot;hello world&quot; program in college in 1998 or maybe 1999, I don&#x27;t really remember now but I know it was in Visual Basic and Netscape was my browser of choice (shoutout to Marc Andreessen lol).<p>Times change, things evolve, we get old and I&#x27;m aware that at my age we look back at &quot;the good old days&quot; while the younger generations are working on the next evolution.  In theory my time has come and gone except if not for me than who?<p>All of that said...<p>I just came back from re:Invent in Vegas a couple of weeks ago and I left there kind of sad.  Not nostalgic, just sad.<p>I grew up when ALL of our phones were connected to a wall and the day the cordless phone showed up in my house was like MAGIC.  Cell phone concepts were like sci-fi voodoo.<p>I played Oregon Trail on an Apple II in middle school and thought that was the coolest thing ever.  I can still remember the boot sequence because that was important and the first thing we had to learn before we could sit down and use an Apple II.  If you know, you know lol.<p>I watched Yahoo become a massive company overnight that became almost an unbeatable monopoly on search, social networking, advertising and everything in-between.  Until they pissed it all away.  I mean you really had to try to piss it all away as fast as that company did.  This is a company that I got a cease and desist letter from and then a few years later I went through 3 rounds of interviews with just to hammer home how fast and far that company had fallen.<p>I watched Google replace Yahoo, I watch Facebook replace MySpace.  I wouldn&#x27;t have bet $1 on either to do it until they did.<p>I watched the first batch of YC...<p>Who the hell is Y Combinator and what does the name even mean?  I admit I had no clue and what the hell is an accelerator anyway?  If you&#x27;re going to raise money, go raise money.  Talk to David Hornik or Fred Wilson, what the hell is an angel investor anyway?  You don&#x27;t know what you don&#x27;t know out of the gate right?  You damn sure can&#x27;t come out of the gate swinging throwing weight like your $100k&#x2F;yr revenue is impressive, impressive for you, not so much for them lmao.<p>But boy did YC get lightning in a bottle that first batch and all props go to Paul Graham because without him you&#x27;d have none of this and you&#x27;d probably have a very different landscape in this industry right now.  Before Paul, founders were just left to the wolves to try and figure it all out on the fly on their own.  If you&#x27;re not in the valley and plugged in then I guess good luck.  Go make an ass out of yourself which is basically what we did.  I damn sure did.",
+      "title": "Anyone Remember How YC Started and Aaron Swartz? Part 1",
+      "url": "https://news.ycombinator.com/item?id=51031674"
+    },
+    {
+      "analysis": {
+        "category": "javascript_framework",
+        "recommendation": "пропустить",
+        "relevance_score": 0,
+        "status": "ok",
+        "summary": "Show HN: Surveil.watch – Magic: The Gathering Meta Viewer (Node.js, SQLite)",
+        "tags": [
+          "surveil.watch",
+          "magic-the-gathering",
+          "meta-viewer"
+        ],
+        "why_it_matters": "This question is about the current state of web development technologies and their potential use in "
+      },
+      "id": "hackernews:50867547",
+      "metadata": {
+        "author": "Otman77",
+        "comments": 0,
+        "hn_url": "https://news.ycombinator.com/item?id=50867547",
+        "points": 2,
+        "topics": [
+          "css_frameworks"
+        ]
+      },
+      "published_at": "2026-12-12T17:39:26Z",
+      "raw": {
+        "_highlightResult": {
+          "author": {
+            "matchLevel": "none",
+            "matchedWords": [],
+            "value": "Otman77"
+          },
+          "story_text": {
+            "fullyHighlighted": false,
+            "matchLevel": "full",
+            "matchedWords": [
+              "css",
+              "framework"
+            ],
+            "value": "Hello, I'm Otman.<p>I've made a website about Magic: The Gathering and I wanted to share it to get feedback and such.<p>I've done it because I enjoy MTG and I do programming as a hobbyist. I tried to do a scraper that I published on NPM like two or three years ago (mtg-scraper2), and after abandoning it at some point, I thought of making a website directly.<p>My goal is to have a simple and direct website about the metagame of MTG, and adding more features over time. Also I wanted it to be fast.<p>My tech stack is: Node.js (26+), Zod, Fastify, EtaJS, SQLite (node:sqlite) and as few deps as possible outside of that (mostly fastify plugins).<p>I also use BunnyNet for CDN/DNS and main storage, Ionos for VPS because it is cheap (Tho I hesitate for moving on Hetzner or OVH) with Debian on it, Porkbun for the domain. I also have Google Cloud for &quot;Archive Cloud storage&quot; and I plan to use more stuff there (I want to learn to use data stuff more, and Vertex too).<p>The views are pure HTML/<em>CSS</em> because I don't need a JS <em>framework</em> nor <em>CSS</em> <em>framework</em>, I wrote most of the HTML but I let Gemini deal with the <em>CSS</em> mostly. (It is hard for me to &quot;see things&quot; and I tend to do the bare minimum)<p>For the website in itself I have tried to make the archetypes as correct as possible but I'm not into certain formats so it will be enhanced over time, there are probably a few bugs here and there but I'm happy with the overall result.<p>At the moment the data comes from Magic Online mostly, but I want to expand to IRL events.<p>I made a prototype the past summer about the website and decided to give it a real go late September and first published late October. Gemini helped a lot on which indexes in the DB and explaining concepts to me I was not even aware of (for the FTS-ish thing for the card search, as an example).<p>It is a lot of fun to experiment and do that thing really and I plan to make more stuff.<p>Happy to get feedback about the project if you're interested."
+          },
+          "title": {
+            "matchLevel": "none",
+            "matchedWords": [],
+            "value": "Show HN: Surveil.watch – Magic: The Gathering Meta Viewer (Node.js, SQLite)"
+          },
+          "url": {
+            "matchLevel": "none",
+            "matchedWords": [],
+            "value": "https://surveil.watch/"
+          }
+        },
+        "_tags": [
+          "story",
+          "author_Otman77",
+          "story_50867547",
+          "show_hn"
+        ],
+        "author": "Otman77",
+        "created_at": "2026-12-12T17:39:26Z",
+        "created_at_i": 1797097166,
+        "num_comments": 0,
+        "objectID": "50867547",
+        "points": 2,
+        "story_id": 50867547,
+        "story_text": "Hello, I&#x27;m Otman.<p>I&#x27;ve made a website about Magic: The Gathering and I wanted to share it to get feedback and such.<p>I&#x27;ve done it because I enjoy MTG and I do programming as a hobbyist. I tried to do a scraper that I published on NPM like two or three years ago (mtg-scraper2), and after abandoning it at some point, I thought of making a website directly.<p>My goal is to have a simple and direct website about the metagame of MTG, and adding more features over time. Also I wanted it to be fast.<p>My tech stack is: Node.js (26+), Zod, Fastify, EtaJS, SQLite (node:sqlite) and as few deps as possible outside of that (mostly fastify plugins).<p>I also use BunnyNet for CDN&#x2F;DNS and main storage, Ionos for VPS because it is cheap (Tho I hesitate for moving on Hetzner or OVH) with Debian on it, Porkbun for the domain. I also have Google Cloud for &quot;Archive Cloud storage&quot; and I plan to use more stuff there (I want to learn to use data stuff more, and Vertex too).<p>The views are pure HTML&#x2F;CSS because I don&#x27;t need a JS framework nor CSS framework, I wrote most of the HTML but I let Gemini deal with the CSS mostly. (It is hard for me to &quot;see things&quot; and I tend to do the bare minimum)<p>For the website in itself I have tried to make the archetypes as correct as possible but I&#x27;m not into certain formats so it will be enhanced over time, there are probably a few bugs here and there but I&#x27;m happy with the overall result.<p>At the moment the data comes from Magic Online mostly, but I want to expand to IRL events.<p>I made a prototype the past summer about the website and decided to give it a real go late September and first published late October. Gemini helped a lot on which indexes in the DB and explaining concepts to me I was not even aware of (for the FTS-ish thing for the card search, as an example).<p>It is a lot of fun to experiment and do that thing really and I plan to make more stuff.<p>Happy to get feedback about the project if you&#x27;re interested.",
+        "title": "Show HN: Surveil.watch – Magic: The Gathering Meta Viewer (Node.js, SQLite)",
+        "updated_at": "2026-12-12T21:50:30Z",
+        "url": "https://surveil.watch/"
+      },
+      "source": "hackernews",
+      "summary": "Hello, I&#x27;m Otman.<p>I&#x27;ve made a website about Magic: The Gathering and I wanted to share it to get feedback and such.<p>I&#x27;ve done it because I enjoy MTG and I do programming as a hobbyist. I tried to do a scraper that I published on NPM like two or three years ago (mtg-scraper2), and after abandoning it at some point, I thought of making a website directly.<p>My goal is to have a simple and direct website about the metagame of MTG, and adding more features over time. Also I wanted it to be fast.<p>My tech stack is: Node.js (26+), Zod, Fastify, EtaJS, SQLite (node:sqlite) and as few deps as possible outside of that (mostly fastify plugins).<p>I also use BunnyNet for CDN&#x2F;DNS and main storage, Ionos for VPS because it is cheap (Tho I hesitate for moving on Hetzner or OVH) with Debian on it, Porkbun for the domain. I also have Google Cloud for &quot;Archive Cloud storage&quot; and I plan to use more stuff there (I want to learn to use data stuff more, and Vertex too).<p>The views are pure HTML&#x2F;CSS because I don&#x27;t need a JS framework nor CSS framework, I wrote most of the HTML but I let Gemini deal with the CSS mostly. (It is hard for me to &quot;see things&quot; and I tend to do the bare minimum)<p>For the website in itself I have tried to make the archetypes as correct as possible but I&#x27;m not into certain formats so it will be enhanced over time, there are probably a few bugs here and there but I&#x27;m happy with the overall result.<p>At the moment the data comes from Magic Online mostly, but I want to expand to IRL events.<p>I made a prototype the past summer about the website and decided to give it a real go late September and first published late October. Gemini helped a lot on which indexes in the DB and explaining concepts to me I was not even aware of (for the FTS-ish thing for the card search, as an example).<p>It is a lot of fun to experiment and do that thing really and I plan to make more stuff.<p>Happy to get feedback about the project if you&#x27;re interested.",
+      "title": "Show HN: Surveil.watch – Magic: The Gathering Meta Viewer (Node.js, SQLite)",
+      "url": "https://surveil.watch/"
+    },
+    {
+      "analysis": {
+        "category": "javascript_framework",
+        "recommendation": "пропустить",
+        "relevance_score": 0,
+        "status": "ok",
+        "summary": "Show HN: Z5 CODE – UI components and templates for front-end developers",
+        "tags": [
+          "z5-code",
+          "ui-components",
+          "templates"
+        ],
+        "why_it_matters": "This question is about the current state of web development technologies and their potential use in "
+      },
+      "id": "hackernews:50973172",
+      "metadata": {
+        "author": "z5code",
+        "comments": 0,
+        "hn_url": "https://news.ycombinator.com/item?id=50973172",
+        "points": 2,
+        "topics": [
+          "web_technologies"
+        ]
+      },
+      "published_at": "2026-12-20T03:35:47Z",
+      "raw": {
+        "_highlightResult": {
+          "author": {
+            "matchLevel": "none",
+            "matchedWords": [],
+            "value": "z5code"
+          },
+          "title": {
+            "fullyHighlighted": false,
+            "matchLevel": "full",
+            "matchedWords": [
+              "frontend"
+            ],
+            "value": "Show HN: Z5 CODE – UI components and templates for <em>front-end</em> developers"
+          },
+          "url": {
+            "matchLevel": "none",
+            "matchedWords": [],
+            "value": "https://www.z5code.com"
+          }
+        },
+        "_tags": [
+          "story",
+          "author_z5code",
+          "story_50973172",
+          "show_hn"
+        ],
+        "author": "z5code",
+        "children": [
+          50973182
+        ],
+        "created_at": "2026-12-20T03:35:47Z",
+        "created_at_i": 1797737747,
+        "num_comments": 0,
+        "objectID": "50973172",
+        "points": 2,
+        "story_id": 50973172,
+        "title": "Show HN: Z5 CODE – UI components and templates for front-end developers",
+        "updated_at": "2026-12-24T23:45:29Z",
+        "url": "https://www.z5code.com"
+      },
+      "source": "hackernews",
+      "summary": "",
+      "title": "Show HN: Z5 CODE – UI components and templates for front-end developers",
+      "url": "https://www.z5code.com"
+    },
+    {
+      "analysis": {
+        "category": "javascript_framework",
+        "recommendation": "пропустить",
+        "relevance_score": 0,
+        "status": "ok",
+        "summary": "Show HN: Graphvein – Trace calls to handlers and tables across repos, no LLM",
+        "tags": [
+          "graphvein",
+          "trace",
+          "calls to handlers"
+        ],
+        "why_it_matters": "This is a JavaScript framework that uses a new approach to tracing calls to handlers and tables in a"
+      },
+      "id": "hackernews:50656925",
+      "metadata": {
+        "author": "saptashwa",
+        "comments": 1,
+        "hn_url": "https://news.ycombinator.com/item?id=50656925",
+        "points": 3,
+        "topics": [
+          "javascript_frameworks"
+        ]
+      },
+      "published_at": "2026-11-26T16:36:38Z",
+      "raw": {
+        "_highlightResult": {
+          "author": {
+            "matchLevel": "none",
+            "matchedWords": [],
+            "value": "saptashwa"
+          },
+          "story_text": {
+            "fullyHighlighted": false,
+            "matchLevel": "full",
+            "matchedWords": [
+              "javascript",
+              "framework"
+            ],
+            "value": "As I started developing more projects using AI assistance over this year, I started facing the problem that most people have voiced against using AI - the overall architecture/design of the project becomes known only to the agent, and you lose control of the project. I thought what if we could map the architecture, calls, routes, table schemas etc. from the code - that is how this project was born in October.<p>Now I searched a little bit and came upon a few different projects, but none of them did what I wanted to do - at least in full. And quite a few of them used LLMs themselves to do that - which could be plausibly wrong (hallucinated) and non deterministic. Therefore I have built this over the last 2 months to create a base which:<p>1. Extracts routes, table schema, request and response bodies across HTTP requests, Tauri calls etc.<p>2. Gives you an overview of the architecture which you can dive into including how each handler is linked to routes or tables - it works in both directions in a fan out mode from any layer<p>3. Gives you an overview of the table schema extracted from the project and how they link together<p>4. An OpenAPI spec extracted from the project, with a try-it mode like Swagger<p>5. Change impact and what changing a particular piece of code might impact across the stack<p>6. It supports zero or more frontends, and one or more backends together in a project and how they all link together<p>It supports TypeScript / <em>JavaScript</em> (Express, Next.js, Angular, Angular HttpClient, hey-api, fetch, axios, Prisma, Drizzle, Sequelize, TypeORM, Orval and Supabase clients), Python (FastAPI, SQLModel), Go (net/http, chi, gin, GORM), and Rust (Axum, Tauri commands, Diesel). Database support is for SQL (tested with Postgres) and Java, C# and Dart get structure only in this preview release. It also has a read-only MCP server which agents can use to get Graphvein-verified information and not have to grep around files to figure things out.<p>No data leaves your computer (other than the try it environments you configure yourself), and everything is done locally, without any LLM (not even local LLMs). I do plan on adding LLM support in the future, but only building upon this base - for gap-filling, generation of wikis and other features which can use the deterministic core and build upon it. And it will remain opt-in even then.<p>Please feel free to check out the GitHub repo or the website (<a href=\"https://graphvein.com/\" rel=\"nofollow\">https://graphvein.com/</a>) to get more details. Please let me know which language support/<em>framework</em> would make this more appealing to use, or if you have any other feature requests."
+          },
+          "title": {
+            "matchLevel": "none",
+            "matchedWords": [],
+            "value": "Show HN: Graphvein – Trace calls to handlers and tables across repos, no LLM"
+          },
+          "url": {
+            "matchLevel": "none",
+            "matchedWords": [],
+            "value": "https://github.com/graphvein/graphvein/"
+          }
+        },
+        "_tags": [
+          "story",
+          "author_saptashwa",
+          "story_50656925",
+          "show_hn"
+        ],
+        "author": "saptashwa",
+        "children": [
+          50656945,
+          50690016,
+          50660556
+        ],
+        "created_at": "2026-11-26T16:36:38Z",
+        "created_at_i": 1795710998,
+        "num_comments": 1,
+        "objectID": "50656925",
+        "points": 3,
+        "story_id": 50656925,
+        "story_text": "As I started developing more projects using AI assistance over this year, I started facing the problem that most people have voiced against using AI - the overall architecture&#x2F;design of the project becomes known only to the agent, and you lose control of the project. I thought what if we could map the architecture, calls, routes, table schemas etc. from the code - that is how this project was born in October.<p>Now I searched a little bit and came upon a few different projects, but none of them did what I wanted to do - at least in full. And quite a few of them used LLMs themselves to do that - which could be plausibly wrong (hallucinated) and non deterministic. Therefore I have built this over the last 2 months to create a base which:<p>1. Extracts routes, table schema, request and response bodies across HTTP requests, Tauri calls etc.<p>2. Gives you an overview of the architecture which you can dive into including how each handler is linked to routes or tables - it works in both directions in a fan out mode from any layer<p>3. Gives you an overview of the table schema extracted from the project and how they link together<p>4. An OpenAPI spec extracted from the project, with a try-it mode like Swagger<p>5. Change impact and what changing a particular piece of code might impact across the stack<p>6. It supports zero or more frontends, and one or more backends together in a project and how they all link together<p>It supports TypeScript &#x2F; JavaScript (Express, Next.js, Angular, Angular HttpClient, hey-api, fetch, axios, Prisma, Drizzle, Sequelize, TypeORM, Orval and Supabase clients), Python (FastAPI, SQLModel), Go (net&#x2F;http, chi, gin, GORM), and Rust (Axum, Tauri commands, Diesel). Database support is for SQL (tested with Postgres) and Java, C# and Dart get structure only in this preview release. It also has a read-only MCP server which agents can use to get Graphvein-verified information and not have to grep around files to figure things out.<p>No data leaves your computer (other than the try it environments you configure yourself), and everything is done locally, without any LLM (not even local LLMs). I do plan on adding LLM support in the future, but only building upon this base - for gap-filling, generation of wikis and other features which can use the deterministic core and build upon it. And it will remain opt-in even then.<p>Please feel free to check out the GitHub repo or the website (<a href=\"https:&#x2F;&#x2F;graphvein.com&#x2F;\" rel=\"nofollow\">https:&#x2F;&#x2F;graphvein.com&#x2F;</a>) to get more details. Please let me know which language support&#x2F;framework would make this more appealing to use, or if you have any other feature requests.",
+        "title": "Show HN: Graphvein – Trace calls to handlers and tables across repos, no LLM",
+        "updated_at": "2026-11-29T19:49:39Z",
+        "url": "https://github.com/graphvein/graphvein/"
+      },
+      "source": "hackernews",
+      "summary": "As I started developing more projects using AI assistance over this year, I started facing the problem that most people have voiced against using AI - the overall architecture&#x2F;design of the project becomes known only to the agent, and you lose control of the project. I thought what if we could map the architecture, calls, routes, table schemas etc. from the code - that is how this project was born in October.<p>Now I searched a little bit and came upon a few different projects, but none of them did what I wanted to do - at least in full. And quite a few of them used LLMs themselves to do that - which could be plausibly wrong (hallucinated) and non deterministic. Therefore I have built this over the last 2 months to create a base which:<p>1. Extracts routes, table schema, request and response bodies across HTTP requests, Tauri calls etc.<p>2. Gives you an overview of the architecture which you can dive into including how each handler is linked to routes or tables - it works in both directions in a fan out mode from any layer<p>3. Gives you an overview of the table schema extracted from the project and how they link together<p>4. An OpenAPI spec extracted from the project, with a try-it mode like Swagger<p>5. Change impact and what changing a particular piece of code might impact across the stack<p>6. It supports zero or more frontends, and one or more backends together in a project and how they all link together<p>It supports TypeScript &#x2F; JavaScript (Express, Next.js, Angular, Angular HttpClient, hey-api, fetch, axios, Prisma, Drizzle, Sequelize, TypeORM, Orval and Supabase clients), Python (FastAPI, SQLModel), Go (net&#x2F;http, chi, gin, GORM), and Rust (Axum, Tauri commands, Diesel). Database support is for SQL (tested with Postgres) and Java, C# and Dart get structure only in this preview release. It also has a read-only MCP server which agents can use to get Graphvein-verified information and not have to grep around files to figure things out.<p>No data leaves your computer (other than the try it environments you configure yourself), and everything is done locally, without any LLM (not even local LLMs). I do plan on adding LLM support in the future, but only building upon this base - for gap-filling, generation of wikis and other features which can use the deterministic core and build upon it. And it will remain opt-in even then.<p>Please feel free to check out the GitHub repo or the website (<a href=\"https:&#x2F;&#x2F;graphvein.com&#x2F;\" rel=\"nofollow\">https:&#x2F;&#x2F;graphvein.com&#x2F;</a>) to get more details. Please let me know which language support&#x2F;framework would make this more appealing to use, or if you have any other feature requests.",
+      "title": "Show HN: Graphvein – Trace calls to handlers and tables across repos, no LLM",
+      "url": "https://github.com/graphvein/graphvein/"
+    },
+    {
+      "analysis": {
+        "category": "javascript_library",
+        "recommendation": "пропустить",
+        "relevance_score": 0,
+        "status": "ok",
+        "summary": "Show HN: Quark – native apps with react. no webview or Chromium",
+        "tags": [
+          "quark",
+          "native apps",
+          "react"
+        ],
+        "why_it_matters": "This is a JavaScript library that provides a native app development experience with react"
+      },
+      "id": "hackernews:50678367",
+      "metadata": {
+        "author": "sinisterMage",
+        "comments": 1,
+        "hn_url": "https://news.ycombinator.com/item?id=50678367",
+        "points": 2,
+        "topics": [
+          "javascript_libraries",
+          "css_tools"
+        ]
+      },
+      "published_at": "2026-11-28T15:02:05Z",
+      "raw": {
+        "_highlightResult": {
+          "author": {
+            "matchLevel": "none",
+            "matchedWords": [],
+            "value": "sinisterMage"
+          },
+          "story_text": {
+            "fullyHighlighted": false,
+            "matchLevel": "full",
+            "matchedWords": [
+              "javascript",
+              "library"
+            ],
+            "value": "Hi HN! i got Excalidraw running on the desktop without a webview or source changes to upstream using strange quark, (note that collaboration was off for my testing)\ni built it because it should be easy to build native desktop apps that are cross platform without learning a whole new stack, or 3 for that matter if you are using the native toolchains for each platform<p>for each platform Strange Quark keeps the parts of a browser that React apps depend on and replaces the rest with native code:\n1. Your app and react-dom run unmodified in V8.\n2. react-dom talks to squark-dom, a DOM written in <em>JavaScript</em>. React and\n   <em>libraries</em> see ordinary DOM nodes, events and CSSOM objects.\n3. Every DOM change becomes a 16-byte record in a journal. The journal\n   streams into a Rust copy of the document.\n4. Stylo(the CSS engine Servo and\n   Firefox share) styles that document.\n   Taffy and\n   Parley lay it out.\n5. A GPU renderer draws it through wgpu and\n   Vello, on its own thread.\ni would love to hear technical feedback and criticism!"
+          },
+          "title": {
+            "matchLevel": "none",
+            "matchedWords": [],
+            "value": "Show HN: Quark – native apps with react. no webview or Chromium"
+          },
+          "url": {
+            "matchLevel": "none",
+            "matchedWords": [],
+            "value": "https://github.com/project-strange-quark/strange-quark"
+          }
+        },
+        "_tags": [
+          "story",
+          "author_sinisterMage",
+          "story_50678367",
+          "show_hn"
+        ],
+        "author": "sinisterMage",
+        "children": [
+          50678500,
+          50728448,
+          50698734
+        ],
+        "created_at": "2026-11-28T15:02:05Z",
+        "created_at_i": 1795878125,
+        "num_comments": 1,
+        "objectID": "50678367",
+        "points": 2,
+        "story_id": 50678367,
+        "story_text": "Hi HN! i got Excalidraw running on the desktop without a webview or source changes to upstream using strange quark, (note that collaboration was off for my testing)\ni built it because it should be easy to build native desktop apps that are cross platform without learning a whole new stack, or 3 for that matter if you are using the native toolchains for each platform<p>for each platform Strange Quark keeps the parts of a browser that React apps depend on and replaces the rest with native code:\n1. Your app and react-dom run unmodified in V8.\n2. react-dom talks to squark-dom, a DOM written in JavaScript. React and\n   libraries see ordinary DOM nodes, events and CSSOM objects.\n3. Every DOM change becomes a 16-byte record in a journal. The journal\n   streams into a Rust copy of the document.\n4. Stylo(the CSS engine Servo and\n   Firefox share) styles that document.\n   Taffy and\n   Parley lay it out.\n5. A GPU renderer draws it through wgpu and\n   Vello, on its own thread.\ni would love to hear technical feedback and criticism!",
+        "title": "Show HN: Quark – native apps with react. no webview or Chromium",
+        "updated_at": "2026-12-02T13:33:48Z",
+        "url": "https://github.com/project-strange-quark/strange-quark"
+      },
+      "source": "hackernews",
+      "summary": "Hi HN! i got Excalidraw running on the desktop without a webview or source changes to upstream using strange quark, (note that collaboration was off for my testing)\ni built it because it should be easy to build native desktop apps that are cross platform without learning a whole new stack, or 3 for that matter if you are using the native toolchains for each platform<p>for each platform Strange Quark keeps the parts of a browser that React apps depend on and replaces the rest with native code:\n1. Your app and react-dom run unmodified in V8.\n2. react-dom talks to squark-dom, a DOM written in JavaScript. React and\n   libraries see ordinary DOM nodes, events and CSSOM objects.\n3. Every DOM change becomes a 16-byte record in a journal. The journal\n   streams into a Rust copy of the document.\n4. Stylo(the CSS engine Servo and\n   Firefox share) styles that document.\n   Taffy and\n   Parley lay it out.\n5. A GPU renderer draws it through wgpu and\n   Vello, on its own thread.\ni would love to hear technical feedback and criticism!",
+      "title": "Show HN: Quark – native apps with react. no webview or Chromium",
+      "url": "https://github.com/project-strange-quark/strange-quark"
+    },
+    {
+      "analysis": {
+        "category": "css_tool",
+        "recommendation": "пропустить",
+        "relevance_score": 0,
+        "status": "ok",
         "summary": "Show HN: Bento, an IDE for back end devs in agentic coding era, built in Go",
         "tags": [
-          "go",
-          "back-end",
-          "ide"
+          "bento",
+          "ide",
+          "back-end"
         ],
-        "why_it_matters": "Bento is a new IDE for back-end developers in the agentic coding era. It allows developers to do all"
+        "why_it_matters": "This is a JavaScript IDE that allows developers to work on back-end projects in a single window"
       },
       "id": "hackernews:51007067",
       "metadata": {
@@ -608,78 +986,153 @@
     },
     {
       "analysis": {
-        "category": "javascript_framework",
+        "category": "css_framework",
         "recommendation": "пропустить",
         "relevance_score": 0,
         "status": "ok",
-        "summary": "Show HN: Surveil.watch – Magic: The Gathering Meta Viewer (Node.js, SQLite)",
+        "summary": "Show HN: Kerf – a CSS framework that fails the build on accessibility errors",
         "tags": [
-          "magic",
-          "the-gathering",
-          "meta-viewer"
+          "kerf",
+          "css",
+          "framework"
         ],
-        "why_it_matters": "Surveil.watch is a web-based tool for Magic: The Gathering fans. It allows fans to view their cards,"
+        "why_it_matters": "This is a JavaScript framework that uses a new approach to building a CSS framework with a focus on"
       },
-      "id": "hackernews:50867547",
+      "id": "hackernews:50795839",
       "metadata": {
-        "author": "Otman77",
-        "comments": 0,
-        "hn_url": "https://news.ycombinator.com/item?id=50867547",
-        "points": 2,
+        "author": "SourceCodeES",
+        "comments": 1,
+        "hn_url": "https://news.ycombinator.com/item?id=50795839",
+        "points": 3,
         "topics": [
           "css_frameworks"
         ]
       },
-      "published_at": "2026-12-12T17:39:26Z",
+      "published_at": "2026-12-07T14:47:32Z",
       "raw": {
         "_highlightResult": {
           "author": {
             "matchLevel": "none",
             "matchedWords": [],
-            "value": "Otman77"
+            "value": "SourceCodeES"
           },
-          "story_text": {
+          "title": {
             "fullyHighlighted": false,
             "matchLevel": "full",
             "matchedWords": [
               "css",
               "framework"
             ],
-            "value": "Hello, I'm Otman.<p>I've made a website about Magic: The Gathering and I wanted to share it to get feedback and such.<p>I've done it because I enjoy MTG and I do programming as a hobbyist. I tried to do a scraper that I published on NPM like two or three years ago (mtg-scraper2), and after abandoning it at some point, I thought of making a website directly.<p>My goal is to have a simple and direct website about the metagame of MTG, and adding more features over time. Also I wanted it to be fast.<p>My tech stack is: Node.js (26+), Zod, Fastify, EtaJS, SQLite (node:sqlite) and as few deps as possible outside of that (mostly fastify plugins).<p>I also use BunnyNet for CDN/DNS and main storage, Ionos for VPS because it is cheap (Tho I hesitate for moving on Hetzner or OVH) with Debian on it, Porkbun for the domain. I also have Google Cloud for &quot;Archive Cloud storage&quot; and I plan to use more stuff there (I want to learn to use data stuff more, and Vertex too).<p>The views are pure HTML/<em>CSS</em> because I don't need a JS <em>framework</em> nor <em>CSS</em> <em>framework</em>, I wrote most of the HTML but I let Gemini deal with the <em>CSS</em> mostly. (It is hard for me to &quot;see things&quot; and I tend to do the bare minimum)<p>For the website in itself I have tried to make the archetypes as correct as possible but I'm not into certain formats so it will be enhanced over time, there are probably a few bugs here and there but I'm happy with the overall result.<p>At the moment the data comes from Magic Online mostly, but I want to expand to IRL events.<p>I made a prototype the past summer about the website and decided to give it a real go late September and first published late October. Gemini helped a lot on which indexes in the DB and explaining concepts to me I was not even aware of (for the FTS-ish thing for the card search, as an example).<p>It is a lot of fun to experiment and do that thing really and I plan to make more stuff.<p>Happy to get feedback about the project if you're interested."
-          },
-          "title": {
-            "matchLevel": "none",
-            "matchedWords": [],
-            "value": "Show HN: Surveil.watch – Magic: The Gathering Meta Viewer (Node.js, SQLite)"
+            "value": "Show HN: Kerf – a <em>CSS</em> <em>framework</em> that fails the build on accessibility errors"
           },
           "url": {
             "matchLevel": "none",
             "matchedWords": [],
-            "value": "https://surveil.watch/"
+            "value": "https://kerfcss.dev/"
           }
         },
         "_tags": [
           "story",
-          "author_Otman77",
-          "story_50867547",
+          "author_SourceCodeES",
+          "story_50795839",
           "show_hn"
         ],
-        "author": "Otman77",
-        "created_at": "2026-12-12T17:39:26Z",
-        "created_at_i": 1797097166,
-        "num_comments": 0,
-        "objectID": "50867547",
-        "points": 2,
-        "story_id": 50867547,
-        "story_text": "Hello, I&#x27;m Otman.<p>I&#x27;ve made a website about Magic: The Gathering and I wanted to share it to get feedback and such.<p>I&#x27;ve done it because I enjoy MTG and I do programming as a hobbyist. I tried to do a scraper that I published on NPM like two or three years ago (mtg-scraper2), and after abandoning it at some point, I thought of making a website directly.<p>My goal is to have a simple and direct website about the metagame of MTG, and adding more features over time. Also I wanted it to be fast.<p>My tech stack is: Node.js (26+), Zod, Fastify, EtaJS, SQLite (node:sqlite) and as few deps as possible outside of that (mostly fastify plugins).<p>I also use BunnyNet for CDN&#x2F;DNS and main storage, Ionos for VPS because it is cheap (Tho I hesitate for moving on Hetzner or OVH) with Debian on it, Porkbun for the domain. I also have Google Cloud for &quot;Archive Cloud storage&quot; and I plan to use more stuff there (I want to learn to use data stuff more, and Vertex too).<p>The views are pure HTML&#x2F;CSS because I don&#x27;t need a JS framework nor CSS framework, I wrote most of the HTML but I let Gemini deal with the CSS mostly. (It is hard for me to &quot;see things&quot; and I tend to do the bare minimum)<p>For the website in itself I have tried to make the archetypes as correct as possible but I&#x27;m not into certain formats so it will be enhanced over time, there are probably a few bugs here and there but I&#x27;m happy with the overall result.<p>At the moment the data comes from Magic Online mostly, but I want to expand to IRL events.<p>I made a prototype the past summer about the website and decided to give it a real go late September and first published late October. Gemini helped a lot on which indexes in the DB and explaining concepts to me I was not even aware of (for the FTS-ish thing for the card search, as an example).<p>It is a lot of fun to experiment and do that thing really and I plan to make more stuff.<p>Happy to get feedback about the project if you&#x27;re interested.",
-        "title": "Show HN: Surveil.watch – Magic: The Gathering Meta Viewer (Node.js, SQLite)",
-        "updated_at": "2026-12-12T21:50:30Z",
-        "url": "https://surveil.watch/"
+        "author": "SourceCodeES",
+        "children": [
+          50805532,
+          50887421
+        ],
+        "created_at": "2026-12-07T14:47:32Z",
+        "created_at_i": 1796654852,
+        "num_comments": 1,
+        "objectID": "50795839",
+        "points": 3,
+        "story_id": 50795839,
+        "title": "Show HN: Kerf – a CSS framework that fails the build on accessibility errors",
+        "updated_at": "2026-12-14T14:08:10Z",
+        "url": "https://kerfcss.dev/"
       },
       "source": "hackernews",
-      "summary": "Hello, I&#x27;m Otman.<p>I&#x27;ve made a website about Magic: The Gathering and I wanted to share it to get feedback and such.<p>I&#x27;ve done it because I enjoy MTG and I do programming as a hobbyist. I tried to do a scraper that I published on NPM like two or three years ago (mtg-scraper2), and after abandoning it at some point, I thought of making a website directly.<p>My goal is to have a simple and direct website about the metagame of MTG, and adding more features over time. Also I wanted it to be fast.<p>My tech stack is: Node.js (26+), Zod, Fastify, EtaJS, SQLite (node:sqlite) and as few deps as possible outside of that (mostly fastify plugins).<p>I also use BunnyNet for CDN&#x2F;DNS and main storage, Ionos for VPS because it is cheap (Tho I hesitate for moving on Hetzner or OVH) with Debian on it, Porkbun for the domain. I also have Google Cloud for &quot;Archive Cloud storage&quot; and I plan to use more stuff there (I want to learn to use data stuff more, and Vertex too).<p>The views are pure HTML&#x2F;CSS because I don&#x27;t need a JS framework nor CSS framework, I wrote most of the HTML but I let Gemini deal with the CSS mostly. (It is hard for me to &quot;see things&quot; and I tend to do the bare minimum)<p>For the website in itself I have tried to make the archetypes as correct as possible but I&#x27;m not into certain formats so it will be enhanced over time, there are probably a few bugs here and there but I&#x27;m happy with the overall result.<p>At the moment the data comes from Magic Online mostly, but I want to expand to IRL events.<p>I made a prototype the past summer about the website and decided to give it a real go late September and first published late October. Gemini helped a lot on which indexes in the DB and explaining concepts to me I was not even aware of (for the FTS-ish thing for the card search, as an example).<p>It is a lot of fun to experiment and do that thing really and I plan to make more stuff.<p>Happy to get feedback about the project if you&#x27;re interested.",
-      "title": "Show HN: Surveil.watch – Magic: The Gathering Meta Viewer (Node.js, SQLite)",
-      "url": "https://surveil.watch/"
+      "summary": "",
+      "title": "Show HN: Kerf – a CSS framework that fails the build on accessibility errors",
+      "url": "https://kerfcss.dev/"
+    },
+    {
+      "analysis": {
+        "category": "web_technology",
+        "recommendation": "пропустить",
+        "relevance_score": 0,
+        "status": "ok",
+        "summary": "Show HN: Breach – a social media platform for humpback whales",
+        "tags": [
+          "breach",
+          "social media",
+          "platform"
+        ],
+        "why_it_matters": "This is a JavaScript platform that allows users to interact with humpback whales"
+      },
+      "id": "hackernews:50963575",
+      "metadata": {
+        "author": "donebysimon",
+        "comments": 0,
+        "hn_url": "https://news.ycombinator.com/item?id=50963575",
+        "points": 2,
+        "topics": [
+          "web_technologies"
+        ]
+      },
+      "published_at": "2026-12-19T10:13:27Z",
+      "raw": {
+        "_highlightResult": {
+          "author": {
+            "matchLevel": "none",
+            "matchedWords": [],
+            "value": "donebysimon"
+          },
+          "story_text": {
+            "fullyHighlighted": false,
+            "matchLevel": "full",
+            "matchedWords": [
+              "frontend"
+            ],
+            "value": "Breach turns real humpback sightings into a mock Strava called <a href=\"https://risa.breach.blue\" rel=\"nofollow\">https://risa.breach.blue</a>, mock Polarsteps called <a href=\"https://wake.breach.blue\" rel=\"nofollow\">https://wake.breach.blue</a> and real Bluesky posts <a href=\"https://bsky.app/profile/breach.blue/feed/whales\" rel=\"nofollow\">https://bsky.app/profile/breach.blue/feed/whales</a><p>The idea came to me when I heard about <a href=\"https://happywhale.com\" rel=\"nofollow\">https://happywhale.com</a>, a citizen science project that identifies humpback whales based on their fluke. Apparently those are like fingerprints, individual for each whale, an AI model is trained to recognize those. The fact that whales wave in the open with something that truly identifies them made me think about privacy and security issues when giving our fingerprints to the local government to get our identity card. What if that data were <i>breached</i>?<p>On the other hand, we share a large amount of personal info on social media. <a href=\"https://breach.blue\" rel=\"nofollow\">https://breach.blue</a> is a project that plays with all of this. It is a social media platform, based on raw data, with the humpback whales as the leading characters.<p>In the backend, actual whale sightings, sea depths, and temperatures are collected. Then, dive stats are modeled to create realistic-looking activities. On the <em>frontend</em>, every self-respecting product needs premium features behind a paywall, that's Risa Deep. The only remark here: there is nothing there, I only use it to promote stats that are unavailable to me. You can try to register, but you need to have a positive fluke scan...<p>Each whale has a bio, an LLM writes the profiles and the activity description based on the provided data. They can follow each other if they were photographed in the same bay in the same week, and that happened twice, in different weeks.<p>The project is split into a dozen independently running services, with Postgres being the only point of contact between them. It has its own AT Proto server for the Bluesky posts and it renders maps from its own PMTiles basemap.<p>Of course I made heavy use of an AI assistant, from discussing the architecture through project management to <em>frontend</em> integration tests. The project is so big that I could not have done it without it: another side project would have taken over before this one was finished. I worked on it over 6 months, with different intensities, from writing out the first idea to posting the first Bluesky post.<p>Special shout-out to <a href=\"https://happywhale.com\" rel=\"nofollow\">https://happywhale.com</a> for giving me the green light for this, <a href=\"https://www.gbif.org\" rel=\"nofollow\">https://www.gbif.org</a> and all the contributing photographers who made this possible. I had to find a balance many times between using data, giving credits, and not breaching data myself. The photographers' names, for instance, are never shown.<p>You can read more over here <a href=\"https://donebysimon.be/2026/12/09/breach\" rel=\"nofollow\">https://donebysimon.be/2026/12/09/breach</a> if you want to have some more background info about the project."
+          },
+          "title": {
+            "matchLevel": "none",
+            "matchedWords": [],
+            "value": "Show HN: Breach – a social media platform for humpback whales"
+          },
+          "url": {
+            "matchLevel": "none",
+            "matchedWords": [],
+            "value": "https://breach.blue"
+          }
+        },
+        "_tags": [
+          "story",
+          "author_donebysimon",
+          "story_50963575",
+          "show_hn"
+        ],
+        "author": "donebysimon",
+        "children": [
+          50964832
+        ],
+        "created_at": "2026-12-19T10:13:27Z",
+        "created_at_i": 1797675207,
+        "num_comments": 0,
+        "objectID": "50963575",
+        "points": 2,
+        "story_id": 50963575,
+        "story_text": "Breach turns real humpback sightings into a mock Strava called <a href=\"https:&#x2F;&#x2F;risa.breach.blue\" rel=\"nofollow\">https:&#x2F;&#x2F;risa.breach.blue</a>, mock Polarsteps called <a href=\"https:&#x2F;&#x2F;wake.breach.blue\" rel=\"nofollow\">https:&#x2F;&#x2F;wake.breach.blue</a> and real Bluesky posts <a href=\"https:&#x2F;&#x2F;bsky.app&#x2F;profile&#x2F;breach.blue&#x2F;feed&#x2F;whales\" rel=\"nofollow\">https:&#x2F;&#x2F;bsky.app&#x2F;profile&#x2F;breach.blue&#x2F;feed&#x2F;whales</a><p>The idea came to me when I heard about <a href=\"https:&#x2F;&#x2F;happywhale.com\" rel=\"nofollow\">https:&#x2F;&#x2F;happywhale.com</a>, a citizen science project that identifies humpback whales based on their fluke. Apparently those are like fingerprints, individual for each whale, an AI model is trained to recognize those. The fact that whales wave in the open with something that truly identifies them made me think about privacy and security issues when giving our fingerprints to the local government to get our identity card. What if that data were <i>breached</i>?<p>On the other hand, we share a large amount of personal info on social media. <a href=\"https:&#x2F;&#x2F;breach.blue\" rel=\"nofollow\">https:&#x2F;&#x2F;breach.blue</a> is a project that plays with all of this. It is a social media platform, based on raw data, with the humpback whales as the leading characters.<p>In the backend, actual whale sightings, sea depths, and temperatures are collected. Then, dive stats are modeled to create realistic-looking activities. On the frontend, every self-respecting product needs premium features behind a paywall, that&#x27;s Risa Deep. The only remark here: there is nothing there, I only use it to promote stats that are unavailable to me. You can try to register, but you need to have a positive fluke scan...<p>Each whale has a bio, an LLM writes the profiles and the activity description based on the provided data. They can follow each other if they were photographed in the same bay in the same week, and that happened twice, in different weeks.<p>The project is split into a dozen independently running services, with Postgres being the only point of contact between them. It has its own AT Proto server for the Bluesky posts and it renders maps from its own PMTiles basemap.<p>Of course I made heavy use of an AI assistant, from discussing the architecture through project management to frontend integration tests. The project is so big that I could not have done it without it: another side project would have taken over before this one was finished. I worked on it over 6 months, with different intensities, from writing out the first idea to posting the first Bluesky post.<p>Special shout-out to <a href=\"https:&#x2F;&#x2F;happywhale.com\" rel=\"nofollow\">https:&#x2F;&#x2F;happywhale.com</a> for giving me the green light for this, <a href=\"https:&#x2F;&#x2F;www.gbif.org\" rel=\"nofollow\">https:&#x2F;&#x2F;www.gbif.org</a> and all the contributing photographers who made this possible. I had to find a balance many times between using data, giving credits, and not breaching data myself. The photographers&#x27; names, for instance, are never shown.<p>You can read more over here <a href=\"https:&#x2F;&#x2F;donebysimon.be&#x2F;2026&#x2F;12&#x2F;09&#x2F;breach\" rel=\"nofollow\">https:&#x2F;&#x2F;donebysimon.be&#x2F;2026&#x2F;12&#x2F;09&#x2F;breach</a> if you want to have some more background info about the project.",
+        "title": "Show HN: Breach – a social media platform for humpback whales",
+        "updated_at": "2026-12-19T17:01:40Z",
+        "url": "https://breach.blue"
+      },
+      "source": "hackernews",
+      "summary": "Breach turns real humpback sightings into a mock Strava called <a href=\"https:&#x2F;&#x2F;risa.breach.blue\" rel=\"nofollow\">https:&#x2F;&#x2F;risa.breach.blue</a>, mock Polarsteps called <a href=\"https:&#x2F;&#x2F;wake.breach.blue\" rel=\"nofollow\">https:&#x2F;&#x2F;wake.breach.blue</a> and real Bluesky posts <a href=\"https:&#x2F;&#x2F;bsky.app&#x2F;profile&#x2F;breach.blue&#x2F;feed&#x2F;whales\" rel=\"nofollow\">https:&#x2F;&#x2F;bsky.app&#x2F;profile&#x2F;breach.blue&#x2F;feed&#x2F;whales</a><p>The idea came to me when I heard about <a href=\"https:&#x2F;&#x2F;happywhale.com\" rel=\"nofollow\">https:&#x2F;&#x2F;happywhale.com</a>, a citizen science project that identifies humpback whales based on their fluke. Apparently those are like fingerprints, individual for each whale, an AI model is trained to recognize those. The fact that whales wave in the open with something that truly identifies them made me think about privacy and security issues when giving our fingerprints to the local government to get our identity card. What if that data were <i>breached</i>?<p>On the other hand, we share a large amount of personal info on social media. <a href=\"https:&#x2F;&#x2F;breach.blue\" rel=\"nofollow\">https:&#x2F;&#x2F;breach.blue</a> is a project that plays with all of this. It is a social media platform, based on raw data, with the humpback whales as the leading characters.<p>In the backend, actual whale sightings, sea depths, and temperatures are collected. Then, dive stats are modeled to create realistic-looking activities. On the frontend, every self-respecting product needs premium features behind a paywall, that&#x27;s Risa Deep. The only remark here: there is nothing there, I only use it to promote stats that are unavailable to me. You can try to register, but you need to have a positive fluke scan...<p>Each whale has a bio, an LLM writes the profiles and the activity description based on the provided data. They can follow each other if they were photographed in the same bay in the same week, and that happened twice, in different weeks.<p>The project is split into a dozen independently running services, with Postgres being the only point of contact between them. It has its own AT Proto server for the Bluesky posts and it renders maps from its own PMTiles basemap.<p>Of course I made heavy use of an AI assistant, from discussing the architecture through project management to frontend integration tests. The project is so big that I could not have done it without it: another side project would have taken over before this one was finished. I worked on it over 6 months, with different intensities, from writing out the first idea to posting the first Bluesky post.<p>Special shout-out to <a href=\"https:&#x2F;&#x2F;happywhale.com\" rel=\"nofollow\">https:&#x2F;&#x2F;happywhale.com</a> for giving me the green light for this, <a href=\"https:&#x2F;&#x2F;www.gbif.org\" rel=\"nofollow\">https:&#x2F;&#x2F;www.gbif.org</a> and all the contributing photographers who made this possible. I had to find a balance many times between using data, giving credits, and not breaching data myself. The photographers&#x27; names, for instance, are never shown.<p>You can read more over here <a href=\"https:&#x2F;&#x2F;donebysimon.be&#x2F;2026&#x2F;12&#x2F;09&#x2F;breach\" rel=\"nofollow\">https:&#x2F;&#x2F;donebysimon.be&#x2F;2026&#x2F;12&#x2F;09&#x2F;breach</a> if you want to have some more background info about the project.",
+      "title": "Show HN: Breach – a social media platform for humpback whales",
+      "url": "https://breach.blue"
     },
     {
       "analysis": {
@@ -687,102 +1140,31 @@
         "recommendation": "пропустить",
         "relevance_score": 0,
         "status": "ok",
-        "summary": "Show HN: Z5 CODE – UI components and templates for front-end developers",
+        "summary": "Show HN: mib – A 300KiB Vim-Style Markdown Scratchpad for Linux / Wayland",
         "tags": [
-          "ui-components",
-          "templates",
-          "front-end"
+          "vim",
+          "markdown",
+          "scratchpad"
         ],
-        "why_it_matters": "Z5 CODE is a collection of UI components and templates for front-end developers. It provides"
+        "why_it_matters": "This is a Markdown scratchpad for Linux and Wayland, which is a popular desktop environment for Unix"
       },
-      "id": "hackernews:50973172",
+      "id": "hackernews:50456803",
       "metadata": {
-        "author": "z5code",
+        "author": "osigurdson",
         "comments": 0,
-        "hn_url": "https://news.ycombinator.com/item?id=50973172",
-        "points": 1,
-        "topics": [
-          "web_technologies"
-        ]
-      },
-      "published_at": "2026-12-20T03:35:47Z",
-      "raw": {
-        "_highlightResult": {
-          "author": {
-            "matchLevel": "none",
-            "matchedWords": [],
-            "value": "z5code"
-          },
-          "title": {
-            "fullyHighlighted": false,
-            "matchLevel": "full",
-            "matchedWords": [
-              "frontend"
-            ],
-            "value": "Show HN: Z5 CODE – UI components and templates for <em>front-end</em> developers"
-          },
-          "url": {
-            "matchLevel": "none",
-            "matchedWords": [],
-            "value": "https://www.z5code.com"
-          }
-        },
-        "_tags": [
-          "story",
-          "author_z5code",
-          "story_50973172",
-          "show_hn"
-        ],
-        "author": "z5code",
-        "children": [
-          50973182
-        ],
-        "created_at": "2026-12-20T03:35:47Z",
-        "created_at_i": 1797737747,
-        "num_comments": 0,
-        "objectID": "50973172",
-        "points": 1,
-        "story_id": 50973172,
-        "title": "Show HN: Z5 CODE – UI components and templates for front-end developers",
-        "updated_at": "2026-12-20T03:41:09Z",
-        "url": "https://www.z5code.com"
-      },
-      "source": "hackernews",
-      "summary": "",
-      "title": "Show HN: Z5 CODE – UI components and templates for front-end developers",
-      "url": "https://www.z5code.com"
-    },
-    {
-      "analysis": {
-        "category": "javascript_framework",
-        "recommendation": "наблюдать",
-        "relevance_score": 0,
-        "status": "ok",
-        "summary": "Show HN: Graphvein – Trace calls to handlers and tables across repos, no LLM",
-        "tags": [
-          "graphvein",
-          "trace",
-          "calls"
-        ],
-        "why_it_matters": "This is a new JavaScript framework that allows developers to track calls to handlers and tables in a"
-      },
-      "id": "hackernews:50656925",
-      "metadata": {
-        "author": "saptashwa",
-        "comments": 1,
-        "hn_url": "https://news.ycombinator.com/item?id=50656925",
-        "points": 3,
+        "hn_url": "https://news.ycombinator.com/item?id=50456803",
+        "points": 4,
         "topics": [
           "javascript_frameworks"
         ]
       },
-      "published_at": "2026-11-26T16:36:38Z",
+      "published_at": "2026-11-11T18:33:24Z",
       "raw": {
         "_highlightResult": {
           "author": {
             "matchLevel": "none",
             "matchedWords": [],
-            "value": "saptashwa"
+            "value": "osigurdson"
           },
           "story_text": {
             "fullyHighlighted": false,
@@ -791,141 +1173,125 @@
               "javascript",
               "framework"
             ],
-            "value": "As I started developing more projects using AI assistance over this year, I started facing the problem that most people have voiced against using AI - the overall architecture/design of the project becomes known only to the agent, and you lose control of the project. I thought what if we could map the architecture, calls, routes, table schemas etc. from the code - that is how this project was born in October.<p>Now I searched a little bit and came upon a few different projects, but none of them did what I wanted to do - at least in full. And quite a few of them used LLMs themselves to do that - which could be plausibly wrong (hallucinated) and non deterministic. Therefore I have built this over the last 2 months to create a base which:<p>1. Extracts routes, table schema, request and response bodies across HTTP requests, Tauri calls etc.<p>2. Gives you an overview of the architecture which you can dive into including how each handler is linked to routes or tables - it works in both directions in a fan out mode from any layer<p>3. Gives you an overview of the table schema extracted from the project and how they link together<p>4. An OpenAPI spec extracted from the project, with a try-it mode like Swagger<p>5. Change impact and what changing a particular piece of code might impact across the stack<p>6. It supports zero or more frontends, and one or more backends together in a project and how they all link together<p>It supports TypeScript / <em>JavaScript</em> (Express, Next.js, Angular, Angular HttpClient, hey-api, fetch, axios, Prisma, Drizzle, Sequelize, TypeORM, Orval and Supabase clients), Python (FastAPI, SQLModel), Go (net/http, chi, gin, GORM), and Rust (Axum, Tauri commands, Diesel). Database support is for SQL (tested with Postgres) and Java, C# and Dart get structure only in this preview release. It also has a read-only MCP server which agents can use to get Graphvein-verified information and not have to grep around files to figure things out.<p>No data leaves your computer (other than the try it environments you configure yourself), and everything is done locally, without any LLM (not even local LLMs). I do plan on adding LLM support in the future, but only building upon this base - for gap-filling, generation of wikis and other features which can use the deterministic core and build upon it. And it will remain opt-in even then.<p>Please feel free to check out the GitHub repo or the website (<a href=\"https://graphvein.com/\" rel=\"nofollow\">https://graphvein.com/</a>) to get more details. Please let me know which language support/<em>framework</em> would make this more appealing to use, or if you have any other feature requests."
+            "value": "I tend to make a lot of scratch notes as a way to help me think. These usually don't last very long and what does survive usually ends up in a git repo, a wiki or (most often) just gets thrown away.<p>I was using Obsidian for this, but gosh, 4 or 5 Electron processes just for throwaway notes seemed like overkill. Neovim is a better fit but I like it just the way it is for coding and didn't want to install any image plug-ins for that.<p>mib is a bit like a basic Vim editor, with a few Obsidian features cherry-picked and a workflow optimized around scratch notes (with just 9 glorious pages - no files or folders to organize).<p>It's called &quot;mib&quot; because it is, and always will be under 1MiB (currently &lt; 300KiB). Its a fully local, native app that is smaller than some <em>JavaScript</em> <em>frameworks</em>.<p>Disclosure: I still write a lot of code by hand but this project is 100% AI generated (Claude and Codex). I was a tough taskmaster though - we worked through a lot of approaches to arrive at something this small."
           },
           "title": {
             "matchLevel": "none",
             "matchedWords": [],
-            "value": "Show HN: Graphvein – Trace calls to handlers and tables across repos, no LLM"
+            "value": "Show HN: mib – A 300KiB Vim-Style Markdown Scratchpad for Linux / Wayland"
           },
           "url": {
             "matchLevel": "none",
             "matchedWords": [],
-            "value": "https://github.com/graphvein/graphvein/"
+            "value": "https://github.com/osigurdson/mib"
           }
         },
         "_tags": [
           "story",
-          "author_saptashwa",
-          "story_50656925",
+          "author_osigurdson",
+          "story_50456803",
           "show_hn"
         ],
-        "author": "saptashwa",
-        "children": [
-          50656945,
-          50690016,
-          50660556
-        ],
-        "created_at": "2026-11-26T16:36:38Z",
-        "created_at_i": 1795710998,
-        "num_comments": 1,
-        "objectID": "50656925",
-        "points": 3,
-        "story_id": 50656925,
-        "story_text": "As I started developing more projects using AI assistance over this year, I started facing the problem that most people have voiced against using AI - the overall architecture&#x2F;design of the project becomes known only to the agent, and you lose control of the project. I thought what if we could map the architecture, calls, routes, table schemas etc. from the code - that is how this project was born in October.<p>Now I searched a little bit and came upon a few different projects, but none of them did what I wanted to do - at least in full. And quite a few of them used LLMs themselves to do that - which could be plausibly wrong (hallucinated) and non deterministic. Therefore I have built this over the last 2 months to create a base which:<p>1. Extracts routes, table schema, request and response bodies across HTTP requests, Tauri calls etc.<p>2. Gives you an overview of the architecture which you can dive into including how each handler is linked to routes or tables - it works in both directions in a fan out mode from any layer<p>3. Gives you an overview of the table schema extracted from the project and how they link together<p>4. An OpenAPI spec extracted from the project, with a try-it mode like Swagger<p>5. Change impact and what changing a particular piece of code might impact across the stack<p>6. It supports zero or more frontends, and one or more backends together in a project and how they all link together<p>It supports TypeScript &#x2F; JavaScript (Express, Next.js, Angular, Angular HttpClient, hey-api, fetch, axios, Prisma, Drizzle, Sequelize, TypeORM, Orval and Supabase clients), Python (FastAPI, SQLModel), Go (net&#x2F;http, chi, gin, GORM), and Rust (Axum, Tauri commands, Diesel). Database support is for SQL (tested with Postgres) and Java, C# and Dart get structure only in this preview release. It also has a read-only MCP server which agents can use to get Graphvein-verified information and not have to grep around files to figure things out.<p>No data leaves your computer (other than the try it environments you configure yourself), and everything is done locally, without any LLM (not even local LLMs). I do plan on adding LLM support in the future, but only building upon this base - for gap-filling, generation of wikis and other features which can use the deterministic core and build upon it. And it will remain opt-in even then.<p>Please feel free to check out the GitHub repo or the website (<a href=\"https:&#x2F;&#x2F;graphvein.com&#x2F;\" rel=\"nofollow\">https:&#x2F;&#x2F;graphvein.com&#x2F;</a>) to get more details. Please let me know which language support&#x2F;framework would make this more appealing to use, or if you have any other feature requests.",
-        "title": "Show HN: Graphvein – Trace calls to handlers and tables across repos, no LLM",
-        "updated_at": "2026-11-29T19:49:39Z",
-        "url": "https://github.com/graphvein/graphvein/"
+        "author": "osigurdson",
+        "created_at": "2026-11-11T18:33:24Z",
+        "created_at_i": 1794422004,
+        "num_comments": 0,
+        "objectID": "50456803",
+        "points": 4,
+        "story_id": 50456803,
+        "story_text": "I tend to make a lot of scratch notes as a way to help me think. These usually don&#x27;t last very long and what does survive usually ends up in a git repo, a wiki or (most often) just gets thrown away.<p>I was using Obsidian for this, but gosh, 4 or 5 Electron processes just for throwaway notes seemed like overkill. Neovim is a better fit but I like it just the way it is for coding and didn&#x27;t want to install any image plug-ins for that.<p>mib is a bit like a basic Vim editor, with a few Obsidian features cherry-picked and a workflow optimized around scratch notes (with just 9 glorious pages - no files or folders to organize).<p>It&#x27;s called &quot;mib&quot; because it is, and always will be under 1MiB (currently &lt; 300KiB). Its a fully local, native app that is smaller than some JavaScript frameworks.<p>Disclosure: I still write a lot of code by hand but this project is 100% AI generated (Claude and Codex). I was a tough taskmaster though - we worked through a lot of approaches to arrive at something this small.",
+        "title": "Show HN: mib – A 300KiB Vim-Style Markdown Scratchpad for Linux / Wayland",
+        "updated_at": "2026-11-27T01:35:13Z",
+        "url": "https://github.com/osigurdson/mib"
       },
       "source": "hackernews",
-      "summary": "As I started developing more projects using AI assistance over this year, I started facing the problem that most people have voiced against using AI - the overall architecture&#x2F;design of the project becomes known only to the agent, and you lose control of the project. I thought what if we could map the architecture, calls, routes, table schemas etc. from the code - that is how this project was born in October.<p>Now I searched a little bit and came upon a few different projects, but none of them did what I wanted to do - at least in full. And quite a few of them used LLMs themselves to do that - which could be plausibly wrong (hallucinated) and non deterministic. Therefore I have built this over the last 2 months to create a base which:<p>1. Extracts routes, table schema, request and response bodies across HTTP requests, Tauri calls etc.<p>2. Gives you an overview of the architecture which you can dive into including how each handler is linked to routes or tables - it works in both directions in a fan out mode from any layer<p>3. Gives you an overview of the table schema extracted from the project and how they link together<p>4. An OpenAPI spec extracted from the project, with a try-it mode like Swagger<p>5. Change impact and what changing a particular piece of code might impact across the stack<p>6. It supports zero or more frontends, and one or more backends together in a project and how they all link together<p>It supports TypeScript &#x2F; JavaScript (Express, Next.js, Angular, Angular HttpClient, hey-api, fetch, axios, Prisma, Drizzle, Sequelize, TypeORM, Orval and Supabase clients), Python (FastAPI, SQLModel), Go (net&#x2F;http, chi, gin, GORM), and Rust (Axum, Tauri commands, Diesel). Database support is for SQL (tested with Postgres) and Java, C# and Dart get structure only in this preview release. It also has a read-only MCP server which agents can use to get Graphvein-verified information and not have to grep around files to figure things out.<p>No data leaves your computer (other than the try it environments you configure yourself), and everything is done locally, without any LLM (not even local LLMs). I do plan on adding LLM support in the future, but only building upon this base - for gap-filling, generation of wikis and other features which can use the deterministic core and build upon it. And it will remain opt-in even then.<p>Please feel free to check out the GitHub repo or the website (<a href=\"https:&#x2F;&#x2F;graphvein.com&#x2F;\" rel=\"nofollow\">https:&#x2F;&#x2F;graphvein.com&#x2F;</a>) to get more details. Please let me know which language support&#x2F;framework would make this more appealing to use, or if you have any other feature requests.",
-      "title": "Show HN: Graphvein – Trace calls to handlers and tables across repos, no LLM",
-      "url": "https://github.com/graphvein/graphvein/"
+      "summary": "I tend to make a lot of scratch notes as a way to help me think. These usually don&#x27;t last very long and what does survive usually ends up in a git repo, a wiki or (most often) just gets thrown away.<p>I was using Obsidian for this, but gosh, 4 or 5 Electron processes just for throwaway notes seemed like overkill. Neovim is a better fit but I like it just the way it is for coding and didn&#x27;t want to install any image plug-ins for that.<p>mib is a bit like a basic Vim editor, with a few Obsidian features cherry-picked and a workflow optimized around scratch notes (with just 9 glorious pages - no files or folders to organize).<p>It&#x27;s called &quot;mib&quot; because it is, and always will be under 1MiB (currently &lt; 300KiB). Its a fully local, native app that is smaller than some JavaScript frameworks.<p>Disclosure: I still write a lot of code by hand but this project is 100% AI generated (Claude and Codex). I was a tough taskmaster though - we worked through a lot of approaches to arrive at something this small.",
+      "title": "Show HN: mib – A 300KiB Vim-Style Markdown Scratchpad for Linux / Wayland",
+      "url": "https://github.com/osigurdson/mib"
     },
     {
       "analysis": {
         "category": "javascript_library",
-        "recommendation": "наблюдать",
+        "recommendation": "пропустить",
         "relevance_score": 0,
         "status": "ok",
-        "summary": "Show HN: Quark – native apps with react. no webview or Chromium",
+        "summary": "What's the best JavaScript table library",
         "tags": [
-          "quark",
-          "native",
-          "apps"
+          "table",
+          "library"
         ],
-        "why_it_matters": "This is a new JavaScript library that allows developers to build native apps with react without"
+        "why_it_matters": "This is a JavaScript table library that can be used for web development"
       },
-      "id": "hackernews:50678367",
+      "id": "hackernews:50646030",
       "metadata": {
-        "author": "sinisterMage",
+        "author": "rufuspollock",
         "comments": 1,
-        "hn_url": "https://news.ycombinator.com/item?id=50678367",
-        "points": 2,
+        "hn_url": "https://news.ycombinator.com/item?id=50646030",
+        "points": 7,
         "topics": [
-          "javascript_libraries",
-          "css_tools"
+          "javascript_libraries"
         ]
       },
-      "published_at": "2026-11-28T15:02:05Z",
+      "published_at": "2026-11-25T19:04:01Z",
       "raw": {
         "_highlightResult": {
           "author": {
             "matchLevel": "none",
             "matchedWords": [],
-            "value": "sinisterMage"
+            "value": "rufuspollock"
           },
-          "story_text": {
+          "title": {
             "fullyHighlighted": false,
             "matchLevel": "full",
             "matchedWords": [
               "javascript",
               "library"
             ],
-            "value": "Hi HN! i got Excalidraw running on the desktop without a webview or source changes to upstream using strange quark, (note that collaboration was off for my testing)\ni built it because it should be easy to build native desktop apps that are cross platform without learning a whole new stack, or 3 for that matter if you are using the native toolchains for each platform<p>for each platform Strange Quark keeps the parts of a browser that React apps depend on and replaces the rest with native code:\n1. Your app and react-dom run unmodified in V8.\n2. react-dom talks to squark-dom, a DOM written in <em>JavaScript</em>. React and\n   <em>libraries</em> see ordinary DOM nodes, events and CSSOM objects.\n3. Every DOM change becomes a 16-byte record in a journal. The journal\n   streams into a Rust copy of the document.\n4. Stylo(the CSS engine Servo and\n   Firefox share) styles that document.\n   Taffy and\n   Parley lay it out.\n5. A GPU renderer draws it through wgpu and\n   Vello, on its own thread.\ni would love to hear technical feedback and criticism!"
-          },
-          "title": {
-            "matchLevel": "none",
-            "matchedWords": [],
-            "value": "Show HN: Quark – native apps with react. no webview or Chromium"
+            "value": "What's the best <em>JavaScript</em> table <em>library</em>"
           },
           "url": {
             "matchLevel": "none",
             "matchedWords": [],
-            "value": "https://github.com/project-strange-quark/strange-quark"
+            "value": "https://tables.datahub.io/"
           }
         },
         "_tags": [
           "story",
-          "author_sinisterMage",
-          "story_50678367",
-          "show_hn"
+          "author_rufuspollock",
+          "story_50646030"
         ],
-        "author": "sinisterMage",
+        "author": "rufuspollock",
         "children": [
-          50678500,
-          50728448,
-          50698734
+          50647054
         ],
-        "created_at": "2026-11-28T15:02:05Z",
-        "created_at_i": 1795878125,
+        "created_at": "2026-11-25T19:04:01Z",
+        "created_at_i": 1795633441,
         "num_comments": 1,
-        "objectID": "50678367",
-        "points": 2,
-        "story_id": 50678367,
-        "story_text": "Hi HN! i got Excalidraw running on the desktop without a webview or source changes to upstream using strange quark, (note that collaboration was off for my testing)\ni built it because it should be easy to build native desktop apps that are cross platform without learning a whole new stack, or 3 for that matter if you are using the native toolchains for each platform<p>for each platform Strange Quark keeps the parts of a browser that React apps depend on and replaces the rest with native code:\n1. Your app and react-dom run unmodified in V8.\n2. react-dom talks to squark-dom, a DOM written in JavaScript. React and\n   libraries see ordinary DOM nodes, events and CSSOM objects.\n3. Every DOM change becomes a 16-byte record in a journal. The journal\n   streams into a Rust copy of the document.\n4. Stylo(the CSS engine Servo and\n   Firefox share) styles that document.\n   Taffy and\n   Parley lay it out.\n5. A GPU renderer draws it through wgpu and\n   Vello, on its own thread.\ni would love to hear technical feedback and criticism!",
-        "title": "Show HN: Quark – native apps with react. no webview or Chromium",
-        "updated_at": "2026-12-02T13:33:48Z",
-        "url": "https://github.com/project-strange-quark/strange-quark"
+        "objectID": "50646030",
+        "points": 7,
+        "story_id": 50646030,
+        "title": "What's the best JavaScript table library",
+        "updated_at": "2026-11-26T14:06:43Z",
+        "url": "https://tables.datahub.io/"
       },
       "source": "hackernews",
-      "summary": "Hi HN! i got Excalidraw running on the desktop without a webview or source changes to upstream using strange quark, (note that collaboration was off for my testing)\ni built it because it should be easy to build native desktop apps that are cross platform without learning a whole new stack, or 3 for that matter if you are using the native toolchains for each platform<p>for each platform Strange Quark keeps the parts of a browser that React apps depend on and replaces the rest with native code:\n1. Your app and react-dom run unmodified in V8.\n2. react-dom talks to squark-dom, a DOM written in JavaScript. React and\n   libraries see ordinary DOM nodes, events and CSSOM objects.\n3. Every DOM change becomes a 16-byte record in a journal. The journal\n   streams into a Rust copy of the document.\n4. Stylo(the CSS engine Servo and\n   Firefox share) styles that document.\n   Taffy and\n   Parley lay it out.\n5. A GPU renderer draws it through wgpu and\n   Vello, on its own thread.\ni would love to hear technical feedback and criticism!",
-      "title": "Show HN: Quark – native apps with react. no webview or Chromium",
-      "url": "https://github.com/project-strange-quark/strange-quark"
+      "summary": "",
+      "title": "What's the best JavaScript table library",
+      "url": "https://tables.datahub.io/"
     },
     {
       "analysis": {
         "category": "css_tool",
-        "recommendation": "наблюдать",
+        "recommendation": "пропустить",
         "relevance_score": 0,
         "status": "ok",
         "summary": "Show HN: Fold.page – Turn HTML/CSS/JS into 3D web pages",
         "tags": [
-          "fold.page",
-          "3d",
-          "webpages"
+          "html",
+          "css",
+          "javascript"
         ],
-        "why_it_matters": "This is a new JavaScript library that allows developers to turn HTML/CSS/JS into 3D web pages"
+        "why_it_matters": "This is a JavaScript library that can be used for web development"
       },
       "id": "hackernews:50937787",
       "metadata": {
@@ -1002,388 +1368,13 @@
         "recommendation": "пропустить",
         "relevance_score": 0,
         "status": "ok",
-        "summary": "Show HN: Kerf – a CSS framework that fails the build on accessibility errors",
-        "tags": [
-          "css",
-          "framework",
-          "build"
-        ],
-        "why_it_matters": "The framework is failing to build on accessibility errors, which is a significant issue for web and "
-      },
-      "id": "hackernews:50795839",
-      "metadata": {
-        "author": "SourceCodeES",
-        "comments": 1,
-        "hn_url": "https://news.ycombinator.com/item?id=50795839",
-        "points": 3,
-        "topics": [
-          "css_frameworks"
-        ]
-      },
-      "published_at": "2026-12-07T14:47:32Z",
-      "raw": {
-        "_highlightResult": {
-          "author": {
-            "matchLevel": "none",
-            "matchedWords": [],
-            "value": "SourceCodeES"
-          },
-          "title": {
-            "fullyHighlighted": false,
-            "matchLevel": "full",
-            "matchedWords": [
-              "css",
-              "framework"
-            ],
-            "value": "Show HN: Kerf – a <em>CSS</em> <em>framework</em> that fails the build on accessibility errors"
-          },
-          "url": {
-            "matchLevel": "none",
-            "matchedWords": [],
-            "value": "https://kerfcss.dev/"
-          }
-        },
-        "_tags": [
-          "story",
-          "author_SourceCodeES",
-          "story_50795839",
-          "show_hn"
-        ],
-        "author": "SourceCodeES",
-        "children": [
-          50805532,
-          50887421
-        ],
-        "created_at": "2026-12-07T14:47:32Z",
-        "created_at_i": 1796654852,
-        "num_comments": 1,
-        "objectID": "50795839",
-        "points": 3,
-        "story_id": 50795839,
-        "title": "Show HN: Kerf – a CSS framework that fails the build on accessibility errors",
-        "updated_at": "2026-12-14T14:08:10Z",
-        "url": "https://kerfcss.dev/"
-      },
-      "source": "hackernews",
-      "summary": "",
-      "title": "Show HN: Kerf – a CSS framework that fails the build on accessibility errors",
-      "url": "https://kerfcss.dev/"
-    },
-    {
-      "analysis": {
-        "category": "web_technology",
-        "recommendation": "наблюдать",
-        "relevance_score": 0,
-        "status": "ok",
-        "summary": "Show HN: Breach – a social media platform for humpback whales",
-        "tags": [
-          "breach",
-          "social",
-          "platform"
-        ],
-        "why_it_matters": "This is a new JavaScript library that allows developers to build a social media platform for hump"
-      },
-      "id": "hackernews:50963575",
-      "metadata": {
-        "author": "donebysimon",
-        "comments": 0,
-        "hn_url": "https://news.ycombinator.com/item?id=50963575",
-        "points": 2,
-        "topics": [
-          "web_technologies"
-        ]
-      },
-      "published_at": "2026-12-19T10:13:27Z",
-      "raw": {
-        "_highlightResult": {
-          "author": {
-            "matchLevel": "none",
-            "matchedWords": [],
-            "value": "donebysimon"
-          },
-          "story_text": {
-            "fullyHighlighted": false,
-            "matchLevel": "full",
-            "matchedWords": [
-              "frontend"
-            ],
-            "value": "Breach turns real humpback sightings into a mock Strava called <a href=\"https://risa.breach.blue\" rel=\"nofollow\">https://risa.breach.blue</a>, mock Polarsteps called <a href=\"https://wake.breach.blue\" rel=\"nofollow\">https://wake.breach.blue</a> and real Bluesky posts <a href=\"https://bsky.app/profile/breach.blue/feed/whales\" rel=\"nofollow\">https://bsky.app/profile/breach.blue/feed/whales</a><p>The idea came to me when I heard about <a href=\"https://happywhale.com\" rel=\"nofollow\">https://happywhale.com</a>, a citizen science project that identifies humpback whales based on their fluke. Apparently those are like fingerprints, individual for each whale, an AI model is trained to recognize those. The fact that whales wave in the open with something that truly identifies them made me think about privacy and security issues when giving our fingerprints to the local government to get our identity card. What if that data were <i>breached</i>?<p>On the other hand, we share a large amount of personal info on social media. <a href=\"https://breach.blue\" rel=\"nofollow\">https://breach.blue</a> is a project that plays with all of this. It is a social media platform, based on raw data, with the humpback whales as the leading characters.<p>In the backend, actual whale sightings, sea depths, and temperatures are collected. Then, dive stats are modeled to create realistic-looking activities. On the <em>frontend</em>, every self-respecting product needs premium features behind a paywall, that's Risa Deep. The only remark here: there is nothing there, I only use it to promote stats that are unavailable to me. You can try to register, but you need to have a positive fluke scan...<p>Each whale has a bio, an LLM writes the profiles and the activity description based on the provided data. They can follow each other if they were photographed in the same bay in the same week, and that happened twice, in different weeks.<p>The project is split into a dozen independently running services, with Postgres being the only point of contact between them. It has its own AT Proto server for the Bluesky posts and it renders maps from its own PMTiles basemap.<p>Of course I made heavy use of an AI assistant, from discussing the architecture through project management to <em>frontend</em> integration tests. The project is so big that I could not have done it without it: another side project would have taken over before this one was finished. I worked on it over 6 months, with different intensities, from writing out the first idea to posting the first Bluesky post.<p>Special shout-out to <a href=\"https://happywhale.com\" rel=\"nofollow\">https://happywhale.com</a> for giving me the green light for this, <a href=\"https://www.gbif.org\" rel=\"nofollow\">https://www.gbif.org</a> and all the contributing photographers who made this possible. I had to find a balance many times between using data, giving credits, and not breaching data myself. The photographers' names, for instance, are never shown.<p>You can read more over here <a href=\"https://donebysimon.be/2026/12/09/breach\" rel=\"nofollow\">https://donebysimon.be/2026/12/09/breach</a> if you want to have some more background info about the project."
-          },
-          "title": {
-            "matchLevel": "none",
-            "matchedWords": [],
-            "value": "Show HN: Breach – a social media platform for humpback whales"
-          },
-          "url": {
-            "matchLevel": "none",
-            "matchedWords": [],
-            "value": "https://breach.blue"
-          }
-        },
-        "_tags": [
-          "story",
-          "author_donebysimon",
-          "story_50963575",
-          "show_hn"
-        ],
-        "author": "donebysimon",
-        "children": [
-          50964832
-        ],
-        "created_at": "2026-12-19T10:13:27Z",
-        "created_at_i": 1797675207,
-        "num_comments": 0,
-        "objectID": "50963575",
-        "points": 2,
-        "story_id": 50963575,
-        "story_text": "Breach turns real humpback sightings into a mock Strava called <a href=\"https:&#x2F;&#x2F;risa.breach.blue\" rel=\"nofollow\">https:&#x2F;&#x2F;risa.breach.blue</a>, mock Polarsteps called <a href=\"https:&#x2F;&#x2F;wake.breach.blue\" rel=\"nofollow\">https:&#x2F;&#x2F;wake.breach.blue</a> and real Bluesky posts <a href=\"https:&#x2F;&#x2F;bsky.app&#x2F;profile&#x2F;breach.blue&#x2F;feed&#x2F;whales\" rel=\"nofollow\">https:&#x2F;&#x2F;bsky.app&#x2F;profile&#x2F;breach.blue&#x2F;feed&#x2F;whales</a><p>The idea came to me when I heard about <a href=\"https:&#x2F;&#x2F;happywhale.com\" rel=\"nofollow\">https:&#x2F;&#x2F;happywhale.com</a>, a citizen science project that identifies humpback whales based on their fluke. Apparently those are like fingerprints, individual for each whale, an AI model is trained to recognize those. The fact that whales wave in the open with something that truly identifies them made me think about privacy and security issues when giving our fingerprints to the local government to get our identity card. What if that data were <i>breached</i>?<p>On the other hand, we share a large amount of personal info on social media. <a href=\"https:&#x2F;&#x2F;breach.blue\" rel=\"nofollow\">https:&#x2F;&#x2F;breach.blue</a> is a project that plays with all of this. It is a social media platform, based on raw data, with the humpback whales as the leading characters.<p>In the backend, actual whale sightings, sea depths, and temperatures are collected. Then, dive stats are modeled to create realistic-looking activities. On the frontend, every self-respecting product needs premium features behind a paywall, that&#x27;s Risa Deep. The only remark here: there is nothing there, I only use it to promote stats that are unavailable to me. You can try to register, but you need to have a positive fluke scan...<p>Each whale has a bio, an LLM writes the profiles and the activity description based on the provided data. They can follow each other if they were photographed in the same bay in the same week, and that happened twice, in different weeks.<p>The project is split into a dozen independently running services, with Postgres being the only point of contact between them. It has its own AT Proto server for the Bluesky posts and it renders maps from its own PMTiles basemap.<p>Of course I made heavy use of an AI assistant, from discussing the architecture through project management to frontend integration tests. The project is so big that I could not have done it without it: another side project would have taken over before this one was finished. I worked on it over 6 months, with different intensities, from writing out the first idea to posting the first Bluesky post.<p>Special shout-out to <a href=\"https:&#x2F;&#x2F;happywhale.com\" rel=\"nofollow\">https:&#x2F;&#x2F;happywhale.com</a> for giving me the green light for this, <a href=\"https:&#x2F;&#x2F;www.gbif.org\" rel=\"nofollow\">https:&#x2F;&#x2F;www.gbif.org</a> and all the contributing photographers who made this possible. I had to find a balance many times between using data, giving credits, and not breaching data myself. The photographers&#x27; names, for instance, are never shown.<p>You can read more over here <a href=\"https:&#x2F;&#x2F;donebysimon.be&#x2F;2026&#x2F;12&#x2F;09&#x2F;breach\" rel=\"nofollow\">https:&#x2F;&#x2F;donebysimon.be&#x2F;2026&#x2F;12&#x2F;09&#x2F;breach</a> if you want to have some more background info about the project.",
-        "title": "Show HN: Breach – a social media platform for humpback whales",
-        "updated_at": "2026-12-19T17:01:40Z",
-        "url": "https://breach.blue"
-      },
-      "source": "hackernews",
-      "summary": "Breach turns real humpback sightings into a mock Strava called <a href=\"https:&#x2F;&#x2F;risa.breach.blue\" rel=\"nofollow\">https:&#x2F;&#x2F;risa.breach.blue</a>, mock Polarsteps called <a href=\"https:&#x2F;&#x2F;wake.breach.blue\" rel=\"nofollow\">https:&#x2F;&#x2F;wake.breach.blue</a> and real Bluesky posts <a href=\"https:&#x2F;&#x2F;bsky.app&#x2F;profile&#x2F;breach.blue&#x2F;feed&#x2F;whales\" rel=\"nofollow\">https:&#x2F;&#x2F;bsky.app&#x2F;profile&#x2F;breach.blue&#x2F;feed&#x2F;whales</a><p>The idea came to me when I heard about <a href=\"https:&#x2F;&#x2F;happywhale.com\" rel=\"nofollow\">https:&#x2F;&#x2F;happywhale.com</a>, a citizen science project that identifies humpback whales based on their fluke. Apparently those are like fingerprints, individual for each whale, an AI model is trained to recognize those. The fact that whales wave in the open with something that truly identifies them made me think about privacy and security issues when giving our fingerprints to the local government to get our identity card. What if that data were <i>breached</i>?<p>On the other hand, we share a large amount of personal info on social media. <a href=\"https:&#x2F;&#x2F;breach.blue\" rel=\"nofollow\">https:&#x2F;&#x2F;breach.blue</a> is a project that plays with all of this. It is a social media platform, based on raw data, with the humpback whales as the leading characters.<p>In the backend, actual whale sightings, sea depths, and temperatures are collected. Then, dive stats are modeled to create realistic-looking activities. On the frontend, every self-respecting product needs premium features behind a paywall, that&#x27;s Risa Deep. The only remark here: there is nothing there, I only use it to promote stats that are unavailable to me. You can try to register, but you need to have a positive fluke scan...<p>Each whale has a bio, an LLM writes the profiles and the activity description based on the provided data. They can follow each other if they were photographed in the same bay in the same week, and that happened twice, in different weeks.<p>The project is split into a dozen independently running services, with Postgres being the only point of contact between them. It has its own AT Proto server for the Bluesky posts and it renders maps from its own PMTiles basemap.<p>Of course I made heavy use of an AI assistant, from discussing the architecture through project management to frontend integration tests. The project is so big that I could not have done it without it: another side project would have taken over before this one was finished. I worked on it over 6 months, with different intensities, from writing out the first idea to posting the first Bluesky post.<p>Special shout-out to <a href=\"https:&#x2F;&#x2F;happywhale.com\" rel=\"nofollow\">https:&#x2F;&#x2F;happywhale.com</a> for giving me the green light for this, <a href=\"https:&#x2F;&#x2F;www.gbif.org\" rel=\"nofollow\">https:&#x2F;&#x2F;www.gbif.org</a> and all the contributing photographers who made this possible. I had to find a balance many times between using data, giving credits, and not breaching data myself. The photographers&#x27; names, for instance, are never shown.<p>You can read more over here <a href=\"https:&#x2F;&#x2F;donebysimon.be&#x2F;2026&#x2F;12&#x2F;09&#x2F;breach\" rel=\"nofollow\">https:&#x2F;&#x2F;donebysimon.be&#x2F;2026&#x2F;12&#x2F;09&#x2F;breach</a> if you want to have some more background info about the project.",
-      "title": "Show HN: Breach – a social media platform for humpback whales",
-      "url": "https://breach.blue"
-    },
-    {
-      "analysis": {
-        "category": "javascript_framework",
-        "recommendation": "пропустить",
-        "relevance_score": 0,
-        "status": "ok",
-        "summary": "Show HN: mib – A 300KiB Vim-Style Markdown Scratchpad for Linux / Wayland",
-        "tags": [
-          "vim-style",
-          "markdown",
-          "scratchpad"
-        ],
-        "why_it_matters": "This is a Markdown scratchpad for Linux and Wayland, which is a popular Linux desktop environment. A"
-      },
-      "id": "hackernews:50456803",
-      "metadata": {
-        "author": "osigurdson",
-        "comments": 0,
-        "hn_url": "https://news.ycombinator.com/item?id=50456803",
-        "points": 4,
-        "topics": [
-          "javascript_frameworks"
-        ]
-      },
-      "published_at": "2026-11-11T18:33:24Z",
-      "raw": {
-        "_highlightResult": {
-          "author": {
-            "matchLevel": "none",
-            "matchedWords": [],
-            "value": "osigurdson"
-          },
-          "story_text": {
-            "fullyHighlighted": false,
-            "matchLevel": "full",
-            "matchedWords": [
-              "javascript",
-              "framework"
-            ],
-            "value": "I tend to make a lot of scratch notes as a way to help me think. These usually don't last very long and what does survive usually ends up in a git repo, a wiki or (most often) just gets thrown away.<p>I was using Obsidian for this, but gosh, 4 or 5 Electron processes just for throwaway notes seemed like overkill. Neovim is a better fit but I like it just the way it is for coding and didn't want to install any image plug-ins for that.<p>mib is a bit like a basic Vim editor, with a few Obsidian features cherry-picked and a workflow optimized around scratch notes (with just 9 glorious pages - no files or folders to organize).<p>It's called &quot;mib&quot; because it is, and always will be under 1MiB (currently &lt; 300KiB). Its a fully local, native app that is smaller than some <em>JavaScript</em> <em>frameworks</em>.<p>Disclosure: I still write a lot of code by hand but this project is 100% AI generated (Claude and Codex). I was a tough taskmaster though - we worked through a lot of approaches to arrive at something this small."
-          },
-          "title": {
-            "matchLevel": "none",
-            "matchedWords": [],
-            "value": "Show HN: mib – A 300KiB Vim-Style Markdown Scratchpad for Linux / Wayland"
-          },
-          "url": {
-            "matchLevel": "none",
-            "matchedWords": [],
-            "value": "https://github.com/osigurdson/mib"
-          }
-        },
-        "_tags": [
-          "story",
-          "author_osigurdson",
-          "story_50456803",
-          "show_hn"
-        ],
-        "author": "osigurdson",
-        "created_at": "2026-11-11T18:33:24Z",
-        "created_at_i": 1794422004,
-        "num_comments": 0,
-        "objectID": "50456803",
-        "points": 4,
-        "story_id": 50456803,
-        "story_text": "I tend to make a lot of scratch notes as a way to help me think. These usually don&#x27;t last very long and what does survive usually ends up in a git repo, a wiki or (most often) just gets thrown away.<p>I was using Obsidian for this, but gosh, 4 or 5 Electron processes just for throwaway notes seemed like overkill. Neovim is a better fit but I like it just the way it is for coding and didn&#x27;t want to install any image plug-ins for that.<p>mib is a bit like a basic Vim editor, with a few Obsidian features cherry-picked and a workflow optimized around scratch notes (with just 9 glorious pages - no files or folders to organize).<p>It&#x27;s called &quot;mib&quot; because it is, and always will be under 1MiB (currently &lt; 300KiB). Its a fully local, native app that is smaller than some JavaScript frameworks.<p>Disclosure: I still write a lot of code by hand but this project is 100% AI generated (Claude and Codex). I was a tough taskmaster though - we worked through a lot of approaches to arrive at something this small.",
-        "title": "Show HN: mib – A 300KiB Vim-Style Markdown Scratchpad for Linux / Wayland",
-        "updated_at": "2026-11-27T01:35:13Z",
-        "url": "https://github.com/osigurdson/mib"
-      },
-      "source": "hackernews",
-      "summary": "I tend to make a lot of scratch notes as a way to help me think. These usually don&#x27;t last very long and what does survive usually ends up in a git repo, a wiki or (most often) just gets thrown away.<p>I was using Obsidian for this, but gosh, 4 or 5 Electron processes just for throwaway notes seemed like overkill. Neovim is a better fit but I like it just the way it is for coding and didn&#x27;t want to install any image plug-ins for that.<p>mib is a bit like a basic Vim editor, with a few Obsidian features cherry-picked and a workflow optimized around scratch notes (with just 9 glorious pages - no files or folders to organize).<p>It&#x27;s called &quot;mib&quot; because it is, and always will be under 1MiB (currently &lt; 300KiB). Its a fully local, native app that is smaller than some JavaScript frameworks.<p>Disclosure: I still write a lot of code by hand but this project is 100% AI generated (Claude and Codex). I was a tough taskmaster though - we worked through a lot of approaches to arrive at something this small.",
-      "title": "Show HN: mib – A 300KiB Vim-Style Markdown Scratchpad for Linux / Wayland",
-      "url": "https://github.com/osigurdson/mib"
-    },
-    {
-      "analysis": {
-        "category": "javascript_library",
-        "recommendation": "пропустить",
-        "relevance_score": 0,
-        "status": "ok",
-        "summary": "What's the best JavaScript table library",
-        "tags": [
-          "javascript",
-          "table",
-          "library"
-        ],
-        "why_it_matters": "This is a question about the best JavaScript table library, which is a popular JavaScript library. A"
-      },
-      "id": "hackernews:50646030",
-      "metadata": {
-        "author": "rufuspollock",
-        "comments": 1,
-        "hn_url": "https://news.ycombinator.com/item?id=50646030",
-        "points": 7,
-        "topics": [
-          "javascript_libraries"
-        ]
-      },
-      "published_at": "2026-11-25T19:04:01Z",
-      "raw": {
-        "_highlightResult": {
-          "author": {
-            "matchLevel": "none",
-            "matchedWords": [],
-            "value": "rufuspollock"
-          },
-          "title": {
-            "fullyHighlighted": false,
-            "matchLevel": "full",
-            "matchedWords": [
-              "javascript",
-              "library"
-            ],
-            "value": "What's the best <em>JavaScript</em> table <em>library</em>"
-          },
-          "url": {
-            "matchLevel": "none",
-            "matchedWords": [],
-            "value": "https://tables.datahub.io/"
-          }
-        },
-        "_tags": [
-          "story",
-          "author_rufuspollock",
-          "story_50646030"
-        ],
-        "author": "rufuspollock",
-        "children": [
-          50647054
-        ],
-        "created_at": "2026-11-25T19:04:01Z",
-        "created_at_i": 1795633441,
-        "num_comments": 1,
-        "objectID": "50646030",
-        "points": 7,
-        "story_id": 50646030,
-        "title": "What's the best JavaScript table library",
-        "updated_at": "2026-11-26T14:06:43Z",
-        "url": "https://tables.datahub.io/"
-      },
-      "source": "hackernews",
-      "summary": "",
-      "title": "What's the best JavaScript table library",
-      "url": "https://tables.datahub.io/"
-    },
-    {
-      "analysis": {
-        "category": "css_tool",
-        "recommendation": "пропустить",
-        "relevance_score": 0,
-        "status": "ok",
-        "summary": "Show HN: TasteLab, iterative UI design with agents",
-        "tags": [
-          "css",
-          "design",
-          "tool"
-        ],
-        "why_it_matters": "This is a question about the best UI design tool, which is a popular UI design tool. A"
-      },
-      "id": "hackernews:50922646",
-      "metadata": {
-        "author": "cerol",
-        "comments": 0,
-        "hn_url": "https://news.ycombinator.com/item?id=50922646",
-        "points": 4,
-        "topics": [
-          "css_tools"
-        ]
-      },
-      "published_at": "2026-12-16T17:21:26Z",
-      "raw": {
-        "_highlightResult": {
-          "author": {
-            "matchLevel": "none",
-            "matchedWords": [],
-            "value": "cerol"
-          },
-          "story_text": {
-            "fullyHighlighted": false,
-            "matchLevel": "full",
-            "matchedWords": [
-              "css",
-              "tool"
-            ],
-            "value": "I've been doing a lot of UI work at PostHog, and I've built this little <em>tool</em> to help me quickly explore and develop creative ideas for designing UIs.<p>Instead of asking agents for edits, you can create &quot;taste rounds&quot;. Let's say you're designing a data table. It will give you a couple of high level designs for it, and you can choose the one you like the most. It will then do another round based on that. If you explain why you didn't like something, it will take into consideration for the next round. If you decide you've gone too far and you want to start from scratch, you can just &quot;zoom out&quot;.<p>It generates each round on demand, and it only stops when you tell it to build it. It renders things with pure HTML/<em>CSS</em>/JS, so don't expect it to follow your brand pixel-perfect. It's pretty good to just iterate on ideas quickly."
-          },
-          "title": {
-            "matchLevel": "none",
-            "matchedWords": [],
-            "value": "Show HN: TasteLab, iterative UI design with agents"
-          },
-          "url": {
-            "matchLevel": "none",
-            "matchedWords": [],
-            "value": "https://github.com/posthog/tastelab"
-          }
-        },
-        "_tags": [
-          "story",
-          "author_cerol",
-          "story_50922646",
-          "show_hn"
-        ],
-        "author": "cerol",
-        "children": [
-          50922820,
-          50928565
-        ],
-        "created_at": "2026-12-16T17:21:26Z",
-        "created_at_i": 1797441686,
-        "num_comments": 0,
-        "objectID": "50922646",
-        "points": 4,
-        "story_id": 50922646,
-        "story_text": "I&#x27;ve been doing a lot of UI work at PostHog, and I&#x27;ve built this little tool to help me quickly explore and develop creative ideas for designing UIs.<p>Instead of asking agents for edits, you can create &quot;taste rounds&quot;. Let&#x27;s say you&#x27;re designing a data table. It will give you a couple of high level designs for it, and you can choose the one you like the most. It will then do another round based on that. If you explain why you didn&#x27;t like something, it will take into consideration for the next round. If you decide you&#x27;ve gone too far and you want to start from scratch, you can just &quot;zoom out&quot;.<p>It generates each round on demand, and it only stops when you tell it to build it. It renders things with pure HTML&#x2F;CSS&#x2F;JS, so don&#x27;t expect it to follow your brand pixel-perfect. It&#x27;s pretty good to just iterate on ideas quickly.",
-        "title": "Show HN: TasteLab, iterative UI design with agents",
-        "updated_at": "2026-12-18T12:24:47Z",
-        "url": "https://github.com/posthog/tastelab"
-      },
-      "source": "hackernews",
-      "summary": "I&#x27;ve been doing a lot of UI work at PostHog, and I&#x27;ve built this little tool to help me quickly explore and develop creative ideas for designing UIs.<p>Instead of asking agents for edits, you can create &quot;taste rounds&quot;. Let&#x27;s say you&#x27;re designing a data table. It will give you a couple of high level designs for it, and you can choose the one you like the most. It will then do another round based on that. If you explain why you didn&#x27;t like something, it will take into consideration for the next round. If you decide you&#x27;ve gone too far and you want to start from scratch, you can just &quot;zoom out&quot;.<p>It generates each round on demand, and it only stops when you tell it to build it. It renders things with pure HTML&#x2F;CSS&#x2F;JS, so don&#x27;t expect it to follow your brand pixel-perfect. It&#x27;s pretty good to just iterate on ideas quickly.",
-      "title": "Show HN: TasteLab, iterative UI design with agents",
-      "url": "https://github.com/posthog/tastelab"
-    },
-    {
-      "analysis": {
-        "category": "css_framework",
-        "recommendation": "пропустить",
-        "relevance_score": 0,
-        "status": "ok",
         "summary": "Olive CSS: Utility class vanilla CSS framework, Lisp powered, Tailwind syntax",
         "tags": [
           "css",
           "framework",
           "utility"
         ],
-        "why_it_matters": "This is a question about the best CSS framework, which is a popular CSS framework. A"
+        "why_it_matters": "This is a CSS framework that can be used for web development"
       },
       "id": "hackernews:50757717",
       "metadata": {
@@ -1454,11 +1445,11 @@
         "status": "ok",
         "summary": "Show HN: Bare-metal Ring-0 Rust LLM engine on Nvidia or B70 (no Linux, no CUDA)",
         "tags": [
-          "rust",
+          "llama",
           "llm",
-          "engine"
+          "web"
         ],
-        "why_it_matters": "This is a question about the best Rust LLM engine, which is a popular Rust LLM engine. A"
+        "why_it_matters": "This is a Rust LLM engine that can be used for web development"
       },
       "id": "hackernews:50961785",
       "metadata": {
@@ -1521,7 +1512,7 @@
       "url": "https://git.exil.es/chaos/chaOS-sn-mc-blackwell"
     }
   ],
-  "generated_at": "2026-12-24T18:16:17.757422+00:00",
+  "generated_at": "2026-12-25T01:04:14.958933+00:00",
   "schema_version": 1,
   "sources": {
     "css_frameworks": {

@@ -13,13 +13,13 @@
         "recommendation": "пропустить",
         "relevance_score": 0,
         "status": "ok",
-        "summary": "Anyone Remember How YC Started and Aaron Swartz?",
+        "summary": "JavaScript-фреймворки и библиотеки: Яндекс.МоиСайты, SQLite, Universal Code Maker, Lightkeeper",
         "tags": [
           "javascript",
-          "web development",
-          "javascript_framework"
+          "framework",
+          "web"
         ],
-        "why_it_matters": "The article discusses the history of the Y Combinator, Aaron Swartz, and the impact of the Y Combin'"
+        "why_it_matters": "JavaScript-фреймворки и библиотеки: Яндекс.МоиСайты, SQLite, Universal Code Maker, Lightkeeper - это"
       },
       "id": "hackernews:51031691",
       "metadata": {
@@ -81,17 +81,17 @@
     },
     {
       "analysis": {
-        "category": "javascript_library",
+        "category": "javascript_framework",
         "recommendation": "пропустить",
         "relevance_score": 0,
         "status": "ok",
-        "summary": "Show HN: SQLite's canonical JavaScript/WASM now builds without Emscripten",
+        "summary": "JavaScript-фреймворки и библиотеки: SQLite, Universal Code Maker, Lightkeeper",
         "tags": [
           "javascript",
-          "web development",
-          "javascript_library"
+          "framework",
+          "web"
         ],
-        "why_it_matters": "The article discusses the improvements made to SQLite's canonical JavaScript/WASM build"
+        "why_it_matters": "JavaScript-фреймворки и библиотеки: SQLite, Universal Code Maker, Lightkeeper - это"
       },
       "id": "hackernews:50947108",
       "metadata": {
@@ -163,89 +163,94 @@
     {
       "analysis": {
         "category": "javascript_framework",
-        "recommendation": "наблюдать",
+        "recommendation": "пропустить",
         "relevance_score": 0,
         "status": "ok",
-        "summary": "Astronauts on Christmas Eve spacewalk begin ISS cooling system fix but are thwar",
+        "summary": "JavaScript-фреймворки и библиотеки: SQLite, Universal Code Maker, Lightkeeper",
         "tags": [
-          "javascript_framework"
+          "javascript",
+          "framework",
+          "web"
         ],
-        "why_it_matters": "The summary is a brief description of the news item, which is not provided in the JSON. It is not a "
+        "why_it_matters": "JavaScript-фреймворки и библиотеки: SQLite, Universal Code Maker, Lightkeeper - это"
       },
-      "id": "hackernews:51045604",
+      "id": "hackernews:51048064",
       "metadata": {
-        "author": "bookmtn",
-        "comments": 1,
-        "hn_url": "https://news.ycombinator.com/item?id=51045604",
-        "points": 1,
+        "author": "stranger-ss",
+        "comments": 0,
+        "hn_url": "https://news.ycombinator.com/item?id=51048064",
+        "points": 2,
         "topics": [
           "css_tools"
         ]
       },
-      "published_at": "2026-12-25T02:57:38Z",
+      "published_at": "2026-12-25T10:29:57Z",
       "raw": {
         "_highlightResult": {
           "author": {
-            "matchLevel": "none",
-            "matchedWords": [],
-            "value": "bookmtn"
+            "fullyHighlighted": false,
+            "matchLevel": "partial",
+            "matchedWords": [
+              "css"
+            ],
+            "value": "stranger-<em>ss</em>"
           },
           "title": {
             "fullyHighlighted": false,
-            "matchLevel": "full",
+            "matchLevel": "partial",
             "matchedWords": [
-              "css",
               "tool"
             ],
-            "value": "Astronauts on Christmas Eve spacewalk begin <em>ISS</em> <em>cool</em>ing system fix but are thwar"
+            "value": "What should an MCP <em>tool</em> do when its answer is too big?"
           },
           "url": {
             "fullyHighlighted": false,
-            "matchLevel": "full",
+            "matchLevel": "partial",
             "matchedWords": [
-              "css",
               "tool"
             ],
-            "value": "https://www.space.com/space-exploration/international-space-station/astronauts-on-christmas-eve-spacewalk-begin-<em>iss</em>-<em>cool</em>ing-system-fix-but-are-thwarted-by-stuck-fluid-line"
+            "value": "https://serhiisoldatov.dev/blog/mcp-<em>tool</em>-response-too-large/"
           }
         },
         "_tags": [
           "story",
-          "author_bookmtn",
-          "story_51045604"
+          "author_stranger-ss",
+          "story_51048064"
         ],
-        "author": "bookmtn",
+        "author": "stranger-ss",
         "children": [
-          51045605
+          51049979,
+          51048106,
+          51048065
         ],
-        "created_at": "2026-12-25T02:57:38Z",
-        "created_at_i": 1798167458,
-        "num_comments": 1,
-        "objectID": "51045604",
-        "points": 1,
-        "story_id": 51045604,
-        "title": "Astronauts on Christmas Eve spacewalk begin ISS cooling system fix but are thwar",
-        "updated_at": "2026-12-25T03:17:59Z",
-        "url": "https://www.space.com/space-exploration/international-space-station/astronauts-on-christmas-eve-spacewalk-begin-iss-cooling-system-fix-but-are-thwarted-by-stuck-fluid-line"
+        "created_at": "2026-12-25T10:29:57Z",
+        "created_at_i": 1798194597,
+        "num_comments": 0,
+        "objectID": "51048064",
+        "points": 2,
+        "story_id": 51048064,
+        "title": "What should an MCP tool do when its answer is too big?",
+        "updated_at": "2026-12-25T17:37:03Z",
+        "url": "https://serhiisoldatov.dev/blog/mcp-tool-response-too-large/"
       },
       "source": "hackernews",
       "summary": "",
-      "title": "Astronauts on Christmas Eve spacewalk begin ISS cooling system fix but are thwar",
-      "url": "https://www.space.com/space-exploration/international-space-station/astronauts-on-christmas-eve-spacewalk-begin-iss-cooling-system-fix-but-are-thwarted-by-stuck-fluid-line"
+      "title": "What should an MCP tool do when its answer is too big?",
+      "url": "https://serhiisoldatov.dev/blog/mcp-tool-response-too-large/"
     },
     {
       "analysis": {
-        "category": "css_tool",
+        "category": "javascript_framework",
         "recommendation": "пропустить",
         "relevance_score": 0,
         "status": "ok",
-        "summary": "Show HN: Universal Code Maker, QR and barcode generators with labels and guides",
+        "summary": "JavaScript-фреймворки и библиотеки: Universal Code Maker, QR and barcode generators with labels and",
         "tags": [
-          "css",
-          "web development",
-          "css_tool"
+          "javascript",
+          "framework",
+          "web"
         ],
-        "why_it_matters": "The article discusses the development of a universal code maker"
+        "why_it_matters": "JavaScript-фреймворки и библиотеки: Universal Code Maker, QR and barcode generators with labels and"
       },
       "id": "hackernews:50906378",
       "metadata": {
@@ -311,74 +316,80 @@
     },
     {
       "analysis": {
-        "category": "web_technology",
+        "category": "javascript_framework",
         "recommendation": "пропустить",
         "relevance_score": 0,
         "status": "ok",
-        "summary": "Show HN: A voice agent that has to prove what it booked",
+        "summary": "JavaScript-фреймворки и библиотеки: Universal Code Maker, QR and barcode generators with labels and",
         "tags": [
-          "web development",
           "javascript",
-          "web_technology"
+          "framework",
+          "web"
         ],
-        "why_it_matters": "The article discusses the development of a voice agent"
+        "why_it_matters": "JavaScript-фреймворки и библиотеки: Universal Code Maker, QR and barcode generators with labels and"
       },
-      "id": "hackernews:50994638",
+      "id": "hackernews:51048980",
       "metadata": {
-        "author": "rishi-20",
-        "comments": 0,
-        "hn_url": "https://news.ycombinator.com/item?id=50994638",
-        "points": 1,
+        "author": "kalaksi",
+        "comments": 2,
+        "hn_url": "https://news.ycombinator.com/item?id=51048980",
+        "points": 5,
         "topics": [
           "web_technologies"
         ]
       },
-      "published_at": "2026-12-21T18:34:54Z",
+      "published_at": "2026-12-25T12:50:20Z",
       "raw": {
         "_highlightResult": {
           "author": {
             "matchLevel": "none",
             "matchedWords": [],
-            "value": "rishi-20"
+            "value": "kalaksi"
           },
-          "title": {
-            "matchLevel": "none",
-            "matchedWords": [],
-            "value": "Show HN: A voice agent that has to prove what it booked"
-          },
-          "url": {
+          "story_text": {
             "fullyHighlighted": false,
             "matchLevel": "full",
             "matchedWords": [
               "frontend"
             ],
-            "value": "https://github.com/rishi-sangare/<em>frontd</em>esk-ledger"
+            "value": "I've been working on Lightkeeper for quite some time now, and I finally feel like it has most of the features that I was personally looking for in this kind of tool. The work is probably never done, though, as needs evolve and there's still improvements and maintenance to do.<p>Like the title says, Lightkeeper is a customizable server monitoring and management tool. It's written in Rust and the GUI is done with Qt QML (using qmetaobject-rs).<p>The UI is information dense on purpose. I wanted to have most of the useful information visible without having to click through menus.\nLightkeeper has a file browser, log viewer, certificate monitoring tool, integrated terminal, charts and alert notifications. \nFor a more complete feature list, see <a href=\"https://github.com/kalaksi/lightkeeper/#features\" rel=\"nofollow\">https://github.com/kalaksi/lightkeeper/#features</a><p>The recently added MCP support allows automating maintenance tasks with AI agents in a controlled way.\nAgents can not run arbitrary shell commands, but instead go through Lightkeeper Core which controls what kind of operations are allowed (known as monitoring or command modules in Lightkeeper). User can configure which hosts are visible over MCP, set global or per-host read/read-write access and toggle availability of individual operations.<p>The mentioned Lightkeeper Core is an optional backend component that can be run on a separate always-on host. A container image is also available. When using Lighkeeper Core, the GUI can instead act as just a <em>frontend</em> client to it. Multiple parallel GUI and MCP client sessions to a single Core are supported.<p>Under the hood, Lightkeeper works over SSH, acting kind of like a drop-in replacement for shell commands, so it requires no additional software on the monitored hosts. The command results are also automatically used for chart data and alerts.<p>For installation, I recommend using the sandboxed Flatpak, but Fedora and Debian 14 packages are available on GitHub.\nThe MCP binary is multi-platform, but otherwise Lightkeeper currently supports just Linux. I'm considering other OSes, but don't atm have MacOS or Windows available for development/testing.<p>GitHub: <a href=\"https://github.com/kalaksi/lightkeeper/\" rel=\"nofollow\">https://github.com/kalaksi/lightkeeper/</a>\nFlathub: <a href=\"https://flathub.org/en/apps/io.github.kalaksi.Lightkeeper\" rel=\"nofollow\">https://flathub.org/en/apps/io.github.kalaksi.Lightkeeper</a>"
+          },
+          "title": {
+            "matchLevel": "none",
+            "matchedWords": [],
+            "value": "Show HN: Lightkeeper – a server monitoring and management tool, with MCP support"
+          },
+          "url": {
+            "matchLevel": "none",
+            "matchedWords": [],
+            "value": "https://github.com/kalaksi/lightkeeper/"
           }
         },
         "_tags": [
           "story",
-          "author_rishi-20",
-          "story_50994638",
+          "author_kalaksi",
+          "story_51048980",
           "show_hn"
         ],
-        "author": "rishi-20",
+        "author": "kalaksi",
         "children": [
-          50994647
+          51049148
         ],
-        "created_at": "2026-12-21T18:34:54Z",
-        "created_at_i": 1797878094,
-        "num_comments": 0,
-        "objectID": "50994638",
-        "points": 1,
-        "story_id": 50994638,
-        "title": "Show HN: A voice agent that has to prove what it booked",
-        "updated_at": "2026-12-21T18:39:30Z",
-        "url": "https://github.com/rishi-sangare/frontdesk-ledger"
+        "created_at": "2026-12-25T12:50:20Z",
+        "created_at_i": 1798203020,
+        "num_comments": 2,
+        "objectID": "51048980",
+        "points": 5,
+        "story_id": 51048980,
+        "story_text": "I&#x27;ve been working on Lightkeeper for quite some time now, and I finally feel like it has most of the features that I was personally looking for in this kind of tool. The work is probably never done, though, as needs evolve and there&#x27;s still improvements and maintenance to do.<p>Like the title says, Lightkeeper is a customizable server monitoring and management tool. It&#x27;s written in Rust and the GUI is done with Qt QML (using qmetaobject-rs).<p>The UI is information dense on purpose. I wanted to have most of the useful information visible without having to click through menus.\nLightkeeper has a file browser, log viewer, certificate monitoring tool, integrated terminal, charts and alert notifications. \nFor a more complete feature list, see <a href=\"https:&#x2F;&#x2F;github.com&#x2F;kalaksi&#x2F;lightkeeper&#x2F;#features\" rel=\"nofollow\">https:&#x2F;&#x2F;github.com&#x2F;kalaksi&#x2F;lightkeeper&#x2F;#features</a><p>The recently added MCP support allows automating maintenance tasks with AI agents in a controlled way.\nAgents can not run arbitrary shell commands, but instead go through Lightkeeper Core which controls what kind of operations are allowed (known as monitoring or command modules in Lightkeeper). User can configure which hosts are visible over MCP, set global or per-host read&#x2F;read-write access and toggle availability of individual operations.<p>The mentioned Lightkeeper Core is an optional backend component that can be run on a separate always-on host. A container image is also available. When using Lighkeeper Core, the GUI can instead act as just a frontend client to it. Multiple parallel GUI and MCP client sessions to a single Core are supported.<p>Under the hood, Lightkeeper works over SSH, acting kind of like a drop-in replacement for shell commands, so it requires no additional software on the monitored hosts. The command results are also automatically used for chart data and alerts.<p>For installation, I recommend using the sandboxed Flatpak, but Fedora and Debian 14 packages are available on GitHub.\nThe MCP binary is multi-platform, but otherwise Lightkeeper currently supports just Linux. I&#x27;m considering other OSes, but don&#x27;t atm have MacOS or Windows available for development&#x2F;testing.<p>GitHub: <a href=\"https:&#x2F;&#x2F;github.com&#x2F;kalaksi&#x2F;lightkeeper&#x2F;\" rel=\"nofollow\">https:&#x2F;&#x2F;github.com&#x2F;kalaksi&#x2F;lightkeeper&#x2F;</a>\nFlathub: <a href=\"https:&#x2F;&#x2F;flathub.org&#x2F;en&#x2F;apps&#x2F;io.github.kalaksi.Lightkeeper\" rel=\"nofollow\">https:&#x2F;&#x2F;flathub.org&#x2F;en&#x2F;apps&#x2F;io.github.kalaksi.Lightkeeper</a>",
+        "title": "Show HN: Lightkeeper – a server monitoring and management tool, with MCP support",
+        "updated_at": "2026-12-25T14:11:16Z",
+        "url": "https://github.com/kalaksi/lightkeeper/"
       },
       "source": "hackernews",
-      "summary": "",
-      "title": "Show HN: A voice agent that has to prove what it booked",
-      "url": "https://github.com/rishi-sangare/frontdesk-ledger"
+      "summary": "I&#x27;ve been working on Lightkeeper for quite some time now, and I finally feel like it has most of the features that I was personally looking for in this kind of tool. The work is probably never done, though, as needs evolve and there&#x27;s still improvements and maintenance to do.<p>Like the title says, Lightkeeper is a customizable server monitoring and management tool. It&#x27;s written in Rust and the GUI is done with Qt QML (using qmetaobject-rs).<p>The UI is information dense on purpose. I wanted to have most of the useful information visible without having to click through menus.\nLightkeeper has a file browser, log viewer, certificate monitoring tool, integrated terminal, charts and alert notifications. \nFor a more complete feature list, see <a href=\"https:&#x2F;&#x2F;github.com&#x2F;kalaksi&#x2F;lightkeeper&#x2F;#features\" rel=\"nofollow\">https:&#x2F;&#x2F;github.com&#x2F;kalaksi&#x2F;lightkeeper&#x2F;#features</a><p>The recently added MCP support allows automating maintenance tasks with AI agents in a controlled way.\nAgents can not run arbitrary shell commands, but instead go through Lightkeeper Core which controls what kind of operations are allowed (known as monitoring or command modules in Lightkeeper). User can configure which hosts are visible over MCP, set global or per-host read&#x2F;read-write access and toggle availability of individual operations.<p>The mentioned Lightkeeper Core is an optional backend component that can be run on a separate always-on host. A container image is also available. When using Lighkeeper Core, the GUI can instead act as just a frontend client to it. Multiple parallel GUI and MCP client sessions to a single Core are supported.<p>Under the hood, Lightkeeper works over SSH, acting kind of like a drop-in replacement for shell commands, so it requires no additional software on the monitored hosts. The command results are also automatically used for chart data and alerts.<p>For installation, I recommend using the sandboxed Flatpak, but Fedora and Debian 14 packages are available on GitHub.\nThe MCP binary is multi-platform, but otherwise Lightkeeper currently supports just Linux. I&#x27;m considering other OSes, but don&#x27;t atm have MacOS or Windows available for development&#x2F;testing.<p>GitHub: <a href=\"https:&#x2F;&#x2F;github.com&#x2F;kalaksi&#x2F;lightkeeper&#x2F;\" rel=\"nofollow\">https:&#x2F;&#x2F;github.com&#x2F;kalaksi&#x2F;lightkeeper&#x2F;</a>\nFlathub: <a href=\"https:&#x2F;&#x2F;flathub.org&#x2F;en&#x2F;apps&#x2F;io.github.kalaksi.Lightkeeper\" rel=\"nofollow\">https:&#x2F;&#x2F;flathub.org&#x2F;en&#x2F;apps&#x2F;io.github.kalaksi.Lightkeeper</a>",
+      "title": "Show HN: Lightkeeper – a server monitoring and management tool, with MCP support",
+      "url": "https://github.com/kalaksi/lightkeeper/"
     },
     {
       "analysis": {
@@ -453,17 +464,17 @@
     },
     {
       "analysis": {
-        "category": "javascript_framework",
+        "category": "javascript_library",
         "recommendation": "пропустить",
         "relevance_score": 0,
         "status": "ok",
-        "summary": "Show HN: Python, NumPy, C++/WASM, SIMD, GPU in one editable browser benchmark",
+        "summary": "Python, NumPy, C++/WASM, SIMD, GPU in one editable browser benchmark",
         "tags": [
           "python",
           "numpy",
           "c++/wasm"
         ],
-        "why_it_matters": "Python is a popular language for web development, and it's a good idea to benchmark it against other"
+        "why_it_matters": "Python, NumPy, C++/WASM, SIMD, GPU are powerful tools for web development"
       },
       "id": "hackernews:50907484",
       "metadata": {
@@ -531,85 +542,92 @@
     },
     {
       "analysis": {
-        "category": "javascript_framework",
+        "category": "web_technology",
         "recommendation": "пропустить",
         "relevance_score": 0,
         "status": "ok",
-        "summary": "Anyone Remember How YC Started and Aaron Swartz?",
+        "summary": "Astronauts on Christmas Eve spacewalk begin ISS cooling system fix but are thwar",
         "tags": [
-          "yc",
-          "yc_startup"
+          "astronauts",
+          "spacewalks",
+          "web development"
         ],
-        "why_it_matters": "The YC (Y Combinator) startup community is known for its innovative and open-source culture, and it"
+        "why_it_matters": "Spacewalks are a common practice in web development, especially for web applications"
       },
-      "id": "hackernews:51031704",
+      "id": "hackernews:51045604",
       "metadata": {
-        "author": "sfraise",
-        "comments": 0,
-        "hn_url": "https://news.ycombinator.com/item?id=51031704",
-        "points": 5,
+        "author": "bookmtn",
+        "comments": 1,
+        "hn_url": "https://news.ycombinator.com/item?id=51045604",
+        "points": 1,
         "topics": [
           "css_tools"
         ]
       },
-      "published_at": "2026-12-24T01:26:40Z",
+      "published_at": "2026-12-25T02:57:38Z",
       "raw": {
         "_highlightResult": {
           "author": {
             "matchLevel": "none",
             "matchedWords": [],
-            "value": "sfraise"
+            "value": "bookmtn"
           },
-          "story_text": {
+          "title": {
             "fullyHighlighted": false,
             "matchLevel": "full",
             "matchedWords": [
               "css",
               "tool"
             ],
-            "value": "That brings me down to if anyone remembers Aaron Swartz?<p>Have you ever heard of <em>RSS</em> or web.py?<p>If Python is really your main stack, web.py might be familiar.<p>Even though it wasn't his initial project going into that first YC batch, Aaron jumped into a little thing called Reddit that you might have heard of.  Even that was contentious for him and again, if you know you know.<p>If you read this far then I leave the rest of Aaron's history up for you to research and learn.  It's really something you should discover on your own but I'll warn you, it may change how you think a little bit.<p>So why do I even bring him or the start of YC up now?  The world has moved on, we've evolved right?  Ghosts are ghost and should be left in the past no?<p>Think about why this platform here is called &quot;hacker news&quot; and what a &quot;hacker&quot; actually is.<p>Just like I watched the evolution of this entire industry since the 80's, I watched the evolution of YC since batch one.<p>I watched it change hands to Sam and then I watched it change hands to Michael.  I watched lightning in a bottle quickly get replaced with politics and &quot;culture&quot; over building something people want and how to build a company around that.<p>I don't want to talk out of school here but I remember a time Ron Conway was stumping for a mayor candidate to startup founders and that never sat right with me, regardless of if he was right or wrong.  I'll even say that I'm dealing with my own H1B issue with a developer right now, still doesn't sit right with me!  Focusing on company culture before you've even gotten to a point where you have a real solvent company with real users and revenue is wrong, that's just not what any of this was about.  THEN dangle funding in front of hungry founders just trying to get off the ground with the &quot;insinuation&quot; that you should believe what I believe and agree with what I think as a carrot.  Nobody ever said &quot;you can't get funded if you don't agree&quot;, they didn't have to, it was just implied.  That's bullshit and not what any of this was supposed to be about!<p>It just gets worse from there, internal politics along with external politics.  Right against left, me against you, him against her, us against them.  Wrong think (again if you know you know) and just who cares?  What does any of it have to do with building something <em>cool</em> that people want to use and trying to build a company around it?  It's stupid.<p>What does any of it have to do with Aaron Swartz?  Why even open up old wounds like that?<p>Because what would Arron Swartz think today?  What was the point of any of it?  That's why.<p>For most of you this will make no sense and go straight over your heads and that's fine.  I highly recommend learning some history though because you're standing on the shoulders of giants and martyrs.  And I mean in the literal sense.  What a loss with Aaron, what could have been?<p>If this lands on one person though that knows, what are we doing here?  What have we done?  How do we fix it?"
+            "value": "Astronauts on Christmas Eve spacewalk begin <em>ISS</em> <em>cool</em>ing system fix but are thwar"
           },
-          "title": {
-            "matchLevel": "none",
-            "matchedWords": [],
-            "value": "Anyone Remember How YC Started and Aaron Swartz? Part 3"
+          "url": {
+            "fullyHighlighted": false,
+            "matchLevel": "full",
+            "matchedWords": [
+              "css",
+              "tool"
+            ],
+            "value": "https://www.space.com/space-exploration/international-space-station/astronauts-on-christmas-eve-spacewalk-begin-<em>iss</em>-<em>cool</em>ing-system-fix-but-are-thwarted-by-stuck-fluid-line"
           }
         },
         "_tags": [
           "story",
-          "author_sfraise",
-          "story_51031704",
-          "ask_hn"
+          "author_bookmtn",
+          "story_51045604"
         ],
-        "author": "sfraise",
-        "created_at": "2026-12-24T01:26:40Z",
-        "created_at_i": 1798075600,
-        "num_comments": 0,
-        "objectID": "51031704",
-        "points": 5,
-        "story_id": 51031704,
-        "story_text": "That brings me down to if anyone remembers Aaron Swartz?<p>Have you ever heard of RSS or web.py?<p>If Python is really your main stack, web.py might be familiar.<p>Even though it wasn&#x27;t his initial project going into that first YC batch, Aaron jumped into a little thing called Reddit that you might have heard of.  Even that was contentious for him and again, if you know you know.<p>If you read this far then I leave the rest of Aaron&#x27;s history up for you to research and learn.  It&#x27;s really something you should discover on your own but I&#x27;ll warn you, it may change how you think a little bit.<p>So why do I even bring him or the start of YC up now?  The world has moved on, we&#x27;ve evolved right?  Ghosts are ghost and should be left in the past no?<p>Think about why this platform here is called &quot;hacker news&quot; and what a &quot;hacker&quot; actually is.<p>Just like I watched the evolution of this entire industry since the 80&#x27;s, I watched the evolution of YC since batch one.<p>I watched it change hands to Sam and then I watched it change hands to Michael.  I watched lightning in a bottle quickly get replaced with politics and &quot;culture&quot; over building something people want and how to build a company around that.<p>I don&#x27;t want to talk out of school here but I remember a time Ron Conway was stumping for a mayor candidate to startup founders and that never sat right with me, regardless of if he was right or wrong.  I&#x27;ll even say that I&#x27;m dealing with my own H1B issue with a developer right now, still doesn&#x27;t sit right with me!  Focusing on company culture before you&#x27;ve even gotten to a point where you have a real solvent company with real users and revenue is wrong, that&#x27;s just not what any of this was about.  THEN dangle funding in front of hungry founders just trying to get off the ground with the &quot;insinuation&quot; that you should believe what I believe and agree with what I think as a carrot.  Nobody ever said &quot;you can&#x27;t get funded if you don&#x27;t agree&quot;, they didn&#x27;t have to, it was just implied.  That&#x27;s bullshit and not what any of this was supposed to be about!<p>It just gets worse from there, internal politics along with external politics.  Right against left, me against you, him against her, us against them.  Wrong think (again if you know you know) and just who cares?  What does any of it have to do with building something cool that people want to use and trying to build a company around it?  It&#x27;s stupid.<p>What does any of it have to do with Aaron Swartz?  Why even open up old wounds like that?<p>Because what would Arron Swartz think today?  What was the point of any of it?  That&#x27;s why.<p>For most of you this will make no sense and go straight over your heads and that&#x27;s fine.  I highly recommend learning some history though because you&#x27;re standing on the shoulders of giants and martyrs.  And I mean in the literal sense.  What a loss with Aaron, what could have been?<p>If this lands on one person though that knows, what are we doing here?  What have we done?  How do we fix it?",
-        "title": "Anyone Remember How YC Started and Aaron Swartz? Part 3",
-        "updated_at": "2026-12-24T14:22:29Z"
+        "author": "bookmtn",
+        "children": [
+          51045605
+        ],
+        "created_at": "2026-12-25T02:57:38Z",
+        "created_at_i": 1798167458,
+        "num_comments": 1,
+        "objectID": "51045604",
+        "points": 1,
+        "story_id": 51045604,
+        "title": "Astronauts on Christmas Eve spacewalk begin ISS cooling system fix but are thwar",
+        "updated_at": "2026-12-25T03:17:59Z",
+        "url": "https://www.space.com/space-exploration/international-space-station/astronauts-on-christmas-eve-spacewalk-begin-iss-cooling-system-fix-but-are-thwarted-by-stuck-fluid-line"
       },
       "source": "hackernews",
-      "summary": "That brings me down to if anyone remembers Aaron Swartz?<p>Have you ever heard of RSS or web.py?<p>If Python is really your main stack, web.py might be familiar.<p>Even though it wasn&#x27;t his initial project going into that first YC batch, Aaron jumped into a little thing called Reddit that you might have heard of.  Even that was contentious for him and again, if you know you know.<p>If you read this far then I leave the rest of Aaron&#x27;s history up for you to research and learn.  It&#x27;s really something you should discover on your own but I&#x27;ll warn you, it may change how you think a little bit.<p>So why do I even bring him or the start of YC up now?  The world has moved on, we&#x27;ve evolved right?  Ghosts are ghost and should be left in the past no?<p>Think about why this platform here is called &quot;hacker news&quot; and what a &quot;hacker&quot; actually is.<p>Just like I watched the evolution of this entire industry since the 80&#x27;s, I watched the evolution of YC since batch one.<p>I watched it change hands to Sam and then I watched it change hands to Michael.  I watched lightning in a bottle quickly get replaced with politics and &quot;culture&quot; over building something people want and how to build a company around that.<p>I don&#x27;t want to talk out of school here but I remember a time Ron Conway was stumping for a mayor candidate to startup founders and that never sat right with me, regardless of if he was right or wrong.  I&#x27;ll even say that I&#x27;m dealing with my own H1B issue with a developer right now, still doesn&#x27;t sit right with me!  Focusing on company culture before you&#x27;ve even gotten to a point where you have a real solvent company with real users and revenue is wrong, that&#x27;s just not what any of this was about.  THEN dangle funding in front of hungry founders just trying to get off the ground with the &quot;insinuation&quot; that you should believe what I believe and agree with what I think as a carrot.  Nobody ever said &quot;you can&#x27;t get funded if you don&#x27;t agree&quot;, they didn&#x27;t have to, it was just implied.  That&#x27;s bullshit and not what any of this was supposed to be about!<p>It just gets worse from there, internal politics along with external politics.  Right against left, me against you, him against her, us against them.  Wrong think (again if you know you know) and just who cares?  What does any of it have to do with building something cool that people want to use and trying to build a company around it?  It&#x27;s stupid.<p>What does any of it have to do with Aaron Swartz?  Why even open up old wounds like that?<p>Because what would Arron Swartz think today?  What was the point of any of it?  That&#x27;s why.<p>For most of you this will make no sense and go straight over your heads and that&#x27;s fine.  I highly recommend learning some history though because you&#x27;re standing on the shoulders of giants and martyrs.  And I mean in the literal sense.  What a loss with Aaron, what could have been?<p>If this lands on one person though that knows, what are we doing here?  What have we done?  How do we fix it?",
-      "title": "Anyone Remember How YC Started and Aaron Swartz? Part 3",
-      "url": "https://news.ycombinator.com/item?id=51031704"
+      "summary": "",
+      "title": "Astronauts on Christmas Eve spacewalk begin ISS cooling system fix but are thwar",
+      "url": "https://www.space.com/space-exploration/international-space-station/astronauts-on-christmas-eve-spacewalk-begin-iss-cooling-system-fix-but-are-thwarted-by-stuck-fluid-line"
     },
     {
       "analysis": {
-        "category": "javascript_framework",
+        "category": "web_technology",
         "recommendation": "пропустить",
         "relevance_score": 0,
         "status": "ok",
         "summary": "Surveil.watch – Magic: The Gathering Meta Viewer (Node.js, SQLite)",
         "tags": [
-          "surveil",
-          "watch",
-          "magic_the_gathering"
+          "surveil.watch",
+          "magic:the-gathering",
+          "meta-viewer"
         ],
-        "why_it_matters": "Surveil.watch is a web-based application that displays information about Magic: The Gathering cards,"
+        "why_it_matters": "Surveil.watch is a web application that provides information about Magic: The Gathering"
       },
       "id": "hackernews:50867547",
       "metadata": {
@@ -674,84 +692,87 @@
     },
     {
       "analysis": {
-        "category": "web_technology",
+        "category": "javascript_framework",
         "recommendation": "пропустить",
         "relevance_score": 0,
         "status": "ok",
-        "summary": "NRF2240 RF Front-End Module",
+        "summary": "Show HN: A voice agent that has to prove what it booked",
         "tags": [
-          "rf",
-          "front-end",
-          "module"
+          "javascript",
+          "voice",
+          "agent"
         ],
-        "why_it_matters": "The NRF2240 RF front-end module is a hardware component that allows for the development of web-based"
+        "why_it_matters": "show_hn: A voice agent that has to prove what it booked"
       },
-      "id": "hackernews:50988998",
+      "id": "hackernews:50994638",
       "metadata": {
-        "author": "hasheddan",
+        "author": "rishi-20",
         "comments": 0,
-        "hn_url": "https://news.ycombinator.com/item?id=50988998",
-        "points": 4,
+        "hn_url": "https://news.ycombinator.com/item?id=50994638",
+        "points": 1,
         "topics": [
           "web_technologies"
         ]
       },
-      "published_at": "2026-12-21T11:17:24Z",
+      "published_at": "2026-12-21T18:34:54Z",
       "raw": {
         "_highlightResult": {
           "author": {
             "matchLevel": "none",
             "matchedWords": [],
-            "value": "hasheddan"
+            "value": "rishi-20"
           },
           "title": {
+            "matchLevel": "none",
+            "matchedWords": [],
+            "value": "Show HN: A voice agent that has to prove what it booked"
+          },
+          "url": {
             "fullyHighlighted": false,
             "matchLevel": "full",
             "matchedWords": [
               "frontend"
             ],
-            "value": "NRF2240 RF <em>Front-End</em> Module"
-          },
-          "url": {
-            "matchLevel": "none",
-            "matchedWords": [],
-            "value": "https://www.nordicsemi.com/Nordic-news/2026/12/Nordic-launches-new-RF-FEM-enabling-easy-range-extension-for-all-nRF54L-Series-designs"
+            "value": "https://github.com/rishi-sangare/<em>frontd</em>esk-ledger"
           }
         },
         "_tags": [
           "story",
-          "author_hasheddan",
-          "story_50988998"
+          "author_rishi-20",
+          "story_50994638",
+          "show_hn"
         ],
-        "author": "hasheddan",
-        "created_at": "2026-12-21T11:17:24Z",
-        "created_at_i": 1797851844,
+        "author": "rishi-20",
+        "children": [
+          50994647
+        ],
+        "created_at": "2026-12-21T18:34:54Z",
+        "created_at_i": 1797878094,
         "num_comments": 0,
-        "objectID": "50988998",
-        "points": 4,
-        "story_id": 50988998,
-        "title": "NRF2240 RF Front-End Module",
-        "updated_at": "2026-12-21T14:06:45Z",
-        "url": "https://www.nordicsemi.com/Nordic-news/2026/12/Nordic-launches-new-RF-FEM-enabling-easy-range-extension-for-all-nRF54L-Series-designs"
+        "objectID": "50994638",
+        "points": 1,
+        "story_id": 50994638,
+        "title": "Show HN: A voice agent that has to prove what it booked",
+        "updated_at": "2026-12-21T18:39:30Z",
+        "url": "https://github.com/rishi-sangare/frontdesk-ledger"
       },
       "source": "hackernews",
       "summary": "",
-      "title": "NRF2240 RF Front-End Module",
-      "url": "https://www.nordicsemi.com/Nordic-news/2026/12/Nordic-launches-new-RF-FEM-enabling-easy-range-extension-for-all-nRF54L-Series-designs"
+      "title": "Show HN: A voice agent that has to prove what it booked",
+      "url": "https://github.com/rishi-sangare/frontdesk-ledger"
     },
     {
       "analysis": {
         "category": "javascript_framework",
-        "recommendation": "пропустить",
+        "recommendation": "наблюдать",
         "relevance_score": 0,
         "status": "ok",
         "summary": "Show HN: Graphvein – Trace calls to handlers and tables across repos, no LLM",
         "tags": [
-          "graphvein",
-          "trace calls",
-          "lambdas"
+          "javascript_framework",
+          "graphvein"
         ],
-        "why_it_matters": "This is a JavaScript framework that allows developers to trace calls to handlers and tables across a"
+        "why_it_matters": "The author of this article is discussing a new JavaScript framework called Graphvein, which aims to "
       },
       "id": "hackernews:50656925",
       "metadata": {
@@ -821,17 +842,16 @@
     },
     {
       "analysis": {
-        "category": "javascript_library",
-        "recommendation": "пропустить",
+        "category": "javascript_framework",
+        "recommendation": "наблюдать",
         "relevance_score": 0,
         "status": "ok",
         "summary": "Show HN: Quark – native apps with react. no webview or Chromium",
         "tags": [
-          "react",
-          "native apps",
+          "javascript_framework",
           "quark"
         ],
-        "why_it_matters": "This is a JavaScript library that allows developers to build native apps with React without the need"
+        "why_it_matters": "The author of this article is discussing a new JavaScript framework called Quark, which aims to "
       },
       "id": "hackernews:50678367",
       "metadata": {
@@ -902,29 +922,28 @@
     },
     {
       "analysis": {
-        "category": "other",
-        "recommendation": "пропустить",
+        "category": "javascript_framework",
+        "recommendation": "наблюдать",
         "relevance_score": 0,
         "status": "ok",
-        "summary": "Anyone Remember How YC Started and Aaron Swartz? Part 1",
+        "summary": "Anyone Remember How YC Started and Aaron Swartz? Part 3",
         "tags": [
-          "yc",
-          "startup",
-          "history"
+          "javascript_framework",
+          "kerf"
         ],
-        "why_it_matters": "This is a blog post that discusses the history of the YC (Y Combinator) startup incubator"
+        "why_it_matters": "The author of this article is discussing a new JavaScript framework called Kerf, which aims to "
       },
-      "id": "hackernews:51031674",
+      "id": "hackernews:51031704",
       "metadata": {
         "author": "sfraise",
-        "comments": 1,
-        "hn_url": "https://news.ycombinator.com/item?id=51031674",
-        "points": 3,
+        "comments": 0,
+        "hn_url": "https://news.ycombinator.com/item?id=51031704",
+        "points": 5,
         "topics": [
           "css_tools"
         ]
       },
-      "published_at": "2026-12-24T01:23:05Z",
+      "published_at": "2026-12-24T01:26:40Z",
       "raw": {
         "_highlightResult": {
           "author": {
@@ -939,52 +958,48 @@
               "css",
               "tool"
             ],
-            "value": "Yes I am old.<p>Wrote my first code on a Timex Sinclair in the 80's on a black and white tv for a monitor with the software ran off of a cassette tape with RCA cables on a boom box.<p>Wrote my first &quot;hello world&quot; program in college in 1998 or maybe 1999, I don't really remember now but I know it was in Visual Basic and Netscape was my browser of choice (shoutout to Marc Andreessen lol).<p>Times change, things evolve, we get old and I'm aware that at my age we look back at &quot;the good old days&quot; while the younger generations are working on the next evolution.  In theory my time has come and gone except if not for me than who?<p>All of that said...<p>I just came back from re:Invent in Vegas a couple of weeks ago and I left there kind of sad.  Not nostalgic, just sad.<p>I grew up when ALL of our phones were connected to a wall and the day the cordless phone showed up in my house was like MAGIC.  Cell phone concepts were like sci-fi voodoo.<p>I played Oregon Trail on an Apple II in middle school and thought that was the <em>cool</em>est thing ever.  I can still remember the boot sequence because that was important and the first thing we had to learn before we could sit down and use an Apple II.  If you know, you know lol.<p>I watched Yahoo become a massive company overnight that became almost an unbeatable monopoly on search, social networking, advertising and everything in-between.  Until they pissed it all away.  I mean you really had to try to piss it all away as fast as that company did.  This is a company that I got a cease and desist letter from and then a few years later I went through 3 rounds of interviews with just to hammer home how fast and far that company had fallen.<p>I watched Google replace Yahoo, I watch Facebook replace MySpace.  I wouldn't have bet $1 on either to do it until they did.<p>I watched the first batch of YC...<p>Who the hell is Y Combinator and what does the name even mean?  I admit I had no clue and what the hell is an accelerator anyway?  If you're going to raise money, go raise money.  Talk to David Hornik or Fred Wilson, what the hell is an angel investor anyway?  You don't know what you don't know out of the gate right?  You damn sure can't come out of the gate swinging throwing weight like your $100k/yr revenue is impressive, impressive for you, not so much for them lmao.<p>But boy did YC get lightning in a bottle that first batch and all props go to Paul Graham because without him you'd have none of this and you'd probably have a very different landscape in this industry right now.  Before Paul, founders were just left to the wolves to try and figure it all out on the fly on their own.  If you're not in the valley and plugged in then I guess good luck.  Go make an <em>ass</em> out of yourself which is basically what we did.  I damn sure did."
+            "value": "That brings me down to if anyone remembers Aaron Swartz?<p>Have you ever heard of <em>RSS</em> or web.py?<p>If Python is really your main stack, web.py might be familiar.<p>Even though it wasn't his initial project going into that first YC batch, Aaron jumped into a little thing called Reddit that you might have heard of.  Even that was contentious for him and again, if you know you know.<p>If you read this far then I leave the rest of Aaron's history up for you to research and learn.  It's really something you should discover on your own but I'll warn you, it may change how you think a little bit.<p>So why do I even bring him or the start of YC up now?  The world has moved on, we've evolved right?  Ghosts are ghost and should be left in the past no?<p>Think about why this platform here is called &quot;hacker news&quot; and what a &quot;hacker&quot; actually is.<p>Just like I watched the evolution of this entire industry since the 80's, I watched the evolution of YC since batch one.<p>I watched it change hands to Sam and then I watched it change hands to Michael.  I watched lightning in a bottle quickly get replaced with politics and &quot;culture&quot; over building something people want and how to build a company around that.<p>I don't want to talk out of school here but I remember a time Ron Conway was stumping for a mayor candidate to startup founders and that never sat right with me, regardless of if he was right or wrong.  I'll even say that I'm dealing with my own H1B issue with a developer right now, still doesn't sit right with me!  Focusing on company culture before you've even gotten to a point where you have a real solvent company with real users and revenue is wrong, that's just not what any of this was about.  THEN dangle funding in front of hungry founders just trying to get off the ground with the &quot;insinuation&quot; that you should believe what I believe and agree with what I think as a carrot.  Nobody ever said &quot;you can't get funded if you don't agree&quot;, they didn't have to, it was just implied.  That's bullshit and not what any of this was supposed to be about!<p>It just gets worse from there, internal politics along with external politics.  Right against left, me against you, him against her, us against them.  Wrong think (again if you know you know) and just who cares?  What does any of it have to do with building something <em>cool</em> that people want to use and trying to build a company around it?  It's stupid.<p>What does any of it have to do with Aaron Swartz?  Why even open up old wounds like that?<p>Because what would Arron Swartz think today?  What was the point of any of it?  That's why.<p>For most of you this will make no sense and go straight over your heads and that's fine.  I highly recommend learning some history though because you're standing on the shoulders of giants and martyrs.  And I mean in the literal sense.  What a loss with Aaron, what could have been?<p>If this lands on one person though that knows, what are we doing here?  What have we done?  How do we fix it?"
           },
           "title": {
             "matchLevel": "none",
             "matchedWords": [],
-            "value": "Anyone Remember How YC Started and Aaron Swartz? Part 1"
+            "value": "Anyone Remember How YC Started and Aaron Swartz? Part 3"
           }
         },
         "_tags": [
           "story",
           "author_sfraise",
-          "story_51031674",
+          "story_51031704",
           "ask_hn"
         ],
         "author": "sfraise",
-        "children": [
-          51041436
-        ],
-        "created_at": "2026-12-24T01:23:05Z",
-        "created_at_i": 1798075385,
-        "num_comments": 1,
-        "objectID": "51031674",
-        "points": 3,
-        "story_id": 51031674,
-        "story_text": "Yes I am old.<p>Wrote my first code on a Timex Sinclair in the 80&#x27;s on a black and white tv for a monitor with the software ran off of a cassette tape with RCA cables on a boom box.<p>Wrote my first &quot;hello world&quot; program in college in 1998 or maybe 1999, I don&#x27;t really remember now but I know it was in Visual Basic and Netscape was my browser of choice (shoutout to Marc Andreessen lol).<p>Times change, things evolve, we get old and I&#x27;m aware that at my age we look back at &quot;the good old days&quot; while the younger generations are working on the next evolution.  In theory my time has come and gone except if not for me than who?<p>All of that said...<p>I just came back from re:Invent in Vegas a couple of weeks ago and I left there kind of sad.  Not nostalgic, just sad.<p>I grew up when ALL of our phones were connected to a wall and the day the cordless phone showed up in my house was like MAGIC.  Cell phone concepts were like sci-fi voodoo.<p>I played Oregon Trail on an Apple II in middle school and thought that was the coolest thing ever.  I can still remember the boot sequence because that was important and the first thing we had to learn before we could sit down and use an Apple II.  If you know, you know lol.<p>I watched Yahoo become a massive company overnight that became almost an unbeatable monopoly on search, social networking, advertising and everything in-between.  Until they pissed it all away.  I mean you really had to try to piss it all away as fast as that company did.  This is a company that I got a cease and desist letter from and then a few years later I went through 3 rounds of interviews with just to hammer home how fast and far that company had fallen.<p>I watched Google replace Yahoo, I watch Facebook replace MySpace.  I wouldn&#x27;t have bet $1 on either to do it until they did.<p>I watched the first batch of YC...<p>Who the hell is Y Combinator and what does the name even mean?  I admit I had no clue and what the hell is an accelerator anyway?  If you&#x27;re going to raise money, go raise money.  Talk to David Hornik or Fred Wilson, what the hell is an angel investor anyway?  You don&#x27;t know what you don&#x27;t know out of the gate right?  You damn sure can&#x27;t come out of the gate swinging throwing weight like your $100k&#x2F;yr revenue is impressive, impressive for you, not so much for them lmao.<p>But boy did YC get lightning in a bottle that first batch and all props go to Paul Graham because without him you&#x27;d have none of this and you&#x27;d probably have a very different landscape in this industry right now.  Before Paul, founders were just left to the wolves to try and figure it all out on the fly on their own.  If you&#x27;re not in the valley and plugged in then I guess good luck.  Go make an ass out of yourself which is basically what we did.  I damn sure did.",
-        "title": "Anyone Remember How YC Started and Aaron Swartz? Part 1",
-        "updated_at": "2026-12-24T19:13:30Z"
+        "created_at": "2026-12-24T01:26:40Z",
+        "created_at_i": 1798075600,
+        "num_comments": 0,
+        "objectID": "51031704",
+        "points": 5,
+        "story_id": 51031704,
+        "story_text": "That brings me down to if anyone remembers Aaron Swartz?<p>Have you ever heard of RSS or web.py?<p>If Python is really your main stack, web.py might be familiar.<p>Even though it wasn&#x27;t his initial project going into that first YC batch, Aaron jumped into a little thing called Reddit that you might have heard of.  Even that was contentious for him and again, if you know you know.<p>If you read this far then I leave the rest of Aaron&#x27;s history up for you to research and learn.  It&#x27;s really something you should discover on your own but I&#x27;ll warn you, it may change how you think a little bit.<p>So why do I even bring him or the start of YC up now?  The world has moved on, we&#x27;ve evolved right?  Ghosts are ghost and should be left in the past no?<p>Think about why this platform here is called &quot;hacker news&quot; and what a &quot;hacker&quot; actually is.<p>Just like I watched the evolution of this entire industry since the 80&#x27;s, I watched the evolution of YC since batch one.<p>I watched it change hands to Sam and then I watched it change hands to Michael.  I watched lightning in a bottle quickly get replaced with politics and &quot;culture&quot; over building something people want and how to build a company around that.<p>I don&#x27;t want to talk out of school here but I remember a time Ron Conway was stumping for a mayor candidate to startup founders and that never sat right with me, regardless of if he was right or wrong.  I&#x27;ll even say that I&#x27;m dealing with my own H1B issue with a developer right now, still doesn&#x27;t sit right with me!  Focusing on company culture before you&#x27;ve even gotten to a point where you have a real solvent company with real users and revenue is wrong, that&#x27;s just not what any of this was about.  THEN dangle funding in front of hungry founders just trying to get off the ground with the &quot;insinuation&quot; that you should believe what I believe and agree with what I think as a carrot.  Nobody ever said &quot;you can&#x27;t get funded if you don&#x27;t agree&quot;, they didn&#x27;t have to, it was just implied.  That&#x27;s bullshit and not what any of this was supposed to be about!<p>It just gets worse from there, internal politics along with external politics.  Right against left, me against you, him against her, us against them.  Wrong think (again if you know you know) and just who cares?  What does any of it have to do with building something cool that people want to use and trying to build a company around it?  It&#x27;s stupid.<p>What does any of it have to do with Aaron Swartz?  Why even open up old wounds like that?<p>Because what would Arron Swartz think today?  What was the point of any of it?  That&#x27;s why.<p>For most of you this will make no sense and go straight over your heads and that&#x27;s fine.  I highly recommend learning some history though because you&#x27;re standing on the shoulders of giants and martyrs.  And I mean in the literal sense.  What a loss with Aaron, what could have been?<p>If this lands on one person though that knows, what are we doing here?  What have we done?  How do we fix it?",
+        "title": "Anyone Remember How YC Started and Aaron Swartz? Part 3",
+        "updated_at": "2026-12-24T14:22:29Z"
       },
       "source": "hackernews",
-      "summary": "Yes I am old.<p>Wrote my first code on a Timex Sinclair in the 80&#x27;s on a black and white tv for a monitor with the software ran off of a cassette tape with RCA cables on a boom box.<p>Wrote my first &quot;hello world&quot; program in college in 1998 or maybe 1999, I don&#x27;t really remember now but I know it was in Visual Basic and Netscape was my browser of choice (shoutout to Marc Andreessen lol).<p>Times change, things evolve, we get old and I&#x27;m aware that at my age we look back at &quot;the good old days&quot; while the younger generations are working on the next evolution.  In theory my time has come and gone except if not for me than who?<p>All of that said...<p>I just came back from re:Invent in Vegas a couple of weeks ago and I left there kind of sad.  Not nostalgic, just sad.<p>I grew up when ALL of our phones were connected to a wall and the day the cordless phone showed up in my house was like MAGIC.  Cell phone concepts were like sci-fi voodoo.<p>I played Oregon Trail on an Apple II in middle school and thought that was the coolest thing ever.  I can still remember the boot sequence because that was important and the first thing we had to learn before we could sit down and use an Apple II.  If you know, you know lol.<p>I watched Yahoo become a massive company overnight that became almost an unbeatable monopoly on search, social networking, advertising and everything in-between.  Until they pissed it all away.  I mean you really had to try to piss it all away as fast as that company did.  This is a company that I got a cease and desist letter from and then a few years later I went through 3 rounds of interviews with just to hammer home how fast and far that company had fallen.<p>I watched Google replace Yahoo, I watch Facebook replace MySpace.  I wouldn&#x27;t have bet $1 on either to do it until they did.<p>I watched the first batch of YC...<p>Who the hell is Y Combinator and what does the name even mean?  I admit I had no clue and what the hell is an accelerator anyway?  If you&#x27;re going to raise money, go raise money.  Talk to David Hornik or Fred Wilson, what the hell is an angel investor anyway?  You don&#x27;t know what you don&#x27;t know out of the gate right?  You damn sure can&#x27;t come out of the gate swinging throwing weight like your $100k&#x2F;yr revenue is impressive, impressive for you, not so much for them lmao.<p>But boy did YC get lightning in a bottle that first batch and all props go to Paul Graham because without him you&#x27;d have none of this and you&#x27;d probably have a very different landscape in this industry right now.  Before Paul, founders were just left to the wolves to try and figure it all out on the fly on their own.  If you&#x27;re not in the valley and plugged in then I guess good luck.  Go make an ass out of yourself which is basically what we did.  I damn sure did.",
-      "title": "Anyone Remember How YC Started and Aaron Swartz? Part 1",
-      "url": "https://news.ycombinator.com/item?id=51031674"
+      "summary": "That brings me down to if anyone remembers Aaron Swartz?<p>Have you ever heard of RSS or web.py?<p>If Python is really your main stack, web.py might be familiar.<p>Even though it wasn&#x27;t his initial project going into that first YC batch, Aaron jumped into a little thing called Reddit that you might have heard of.  Even that was contentious for him and again, if you know you know.<p>If you read this far then I leave the rest of Aaron&#x27;s history up for you to research and learn.  It&#x27;s really something you should discover on your own but I&#x27;ll warn you, it may change how you think a little bit.<p>So why do I even bring him or the start of YC up now?  The world has moved on, we&#x27;ve evolved right?  Ghosts are ghost and should be left in the past no?<p>Think about why this platform here is called &quot;hacker news&quot; and what a &quot;hacker&quot; actually is.<p>Just like I watched the evolution of this entire industry since the 80&#x27;s, I watched the evolution of YC since batch one.<p>I watched it change hands to Sam and then I watched it change hands to Michael.  I watched lightning in a bottle quickly get replaced with politics and &quot;culture&quot; over building something people want and how to build a company around that.<p>I don&#x27;t want to talk out of school here but I remember a time Ron Conway was stumping for a mayor candidate to startup founders and that never sat right with me, regardless of if he was right or wrong.  I&#x27;ll even say that I&#x27;m dealing with my own H1B issue with a developer right now, still doesn&#x27;t sit right with me!  Focusing on company culture before you&#x27;ve even gotten to a point where you have a real solvent company with real users and revenue is wrong, that&#x27;s just not what any of this was about.  THEN dangle funding in front of hungry founders just trying to get off the ground with the &quot;insinuation&quot; that you should believe what I believe and agree with what I think as a carrot.  Nobody ever said &quot;you can&#x27;t get funded if you don&#x27;t agree&quot;, they didn&#x27;t have to, it was just implied.  That&#x27;s bullshit and not what any of this was supposed to be about!<p>It just gets worse from there, internal politics along with external politics.  Right against left, me against you, him against her, us against them.  Wrong think (again if you know you know) and just who cares?  What does any of it have to do with building something cool that people want to use and trying to build a company around it?  It&#x27;s stupid.<p>What does any of it have to do with Aaron Swartz?  Why even open up old wounds like that?<p>Because what would Arron Swartz think today?  What was the point of any of it?  That&#x27;s why.<p>For most of you this will make no sense and go straight over your heads and that&#x27;s fine.  I highly recommend learning some history though because you&#x27;re standing on the shoulders of giants and martyrs.  And I mean in the literal sense.  What a loss with Aaron, what could have been?<p>If this lands on one person though that knows, what are we doing here?  What have we done?  How do we fix it?",
+      "title": "Anyone Remember How YC Started and Aaron Swartz? Part 3",
+      "url": "https://news.ycombinator.com/item?id=51031704"
     },
     {
       "analysis": {
-        "category": "css_framework",
-        "recommendation": "пропустить",
+        "category": "javascript_framework",
+        "recommendation": "наблюдать",
         "relevance_score": 0,
         "status": "ok",
         "summary": "Show HN: Kerf – a CSS framework that fails the build on accessibility errors",
         "tags": [
-          "kerf",
-          "css framework",
-          "build errors"
+          "javascript_framework",
+          "kerf"
         ],
-        "why_it_matters": "This is a JavaScript framework that allows developers to build websites with CSS and JavaScript"
+        "why_it_matters": "The author of this article is discussing a new JavaScript framework called Kerf, which aims to "
       },
       "id": "hackernews:50795839",
       "metadata": {
@@ -1047,35 +1062,34 @@
     },
     {
       "analysis": {
-        "category": "other",
-        "recommendation": "пропустить",
+        "category": "javascript_framework",
+        "recommendation": "наблюдать",
         "relevance_score": 0,
         "status": "ok",
-        "summary": "Show HN: Z5 CODE – UI components and templates for front-end developers",
+        "summary": "NRF2240 RF Front-End Module",
         "tags": [
-          "z5-code",
-          "ui components",
-          "templates"
+          "javascript_framework",
+          "nrf2240"
         ],
-        "why_it_matters": "This is a JavaScript library that allows developers to create UI components and templates for front-"
+        "why_it_matters": "The author of this article is discussing a new JavaScript framework called NRF2240, which aims to "
       },
-      "id": "hackernews:50973172",
+      "id": "hackernews:50988998",
       "metadata": {
-        "author": "z5code",
+        "author": "hasheddan",
         "comments": 0,
-        "hn_url": "https://news.ycombinator.com/item?id=50973172",
-        "points": 2,
+        "hn_url": "https://news.ycombinator.com/item?id=50988998",
+        "points": 4,
         "topics": [
           "web_technologies"
         ]
       },
-      "published_at": "2026-12-20T03:35:47Z",
+      "published_at": "2026-12-21T11:17:24Z",
       "raw": {
         "_highlightResult": {
           "author": {
             "matchLevel": "none",
             "matchedWords": [],
-            "value": "z5code"
+            "value": "hasheddan"
           },
           "title": {
             "fullyHighlighted": false,
@@ -1083,38 +1097,34 @@
             "matchedWords": [
               "frontend"
             ],
-            "value": "Show HN: Z5 CODE – UI components and templates for <em>front-end</em> developers"
+            "value": "NRF2240 RF <em>Front-End</em> Module"
           },
           "url": {
             "matchLevel": "none",
             "matchedWords": [],
-            "value": "https://www.z5code.com"
+            "value": "https://www.nordicsemi.com/Nordic-news/2026/12/Nordic-launches-new-RF-FEM-enabling-easy-range-extension-for-all-nRF54L-Series-designs"
           }
         },
         "_tags": [
           "story",
-          "author_z5code",
-          "story_50973172",
-          "show_hn"
+          "author_hasheddan",
+          "story_50988998"
         ],
-        "author": "z5code",
-        "children": [
-          50973182
-        ],
-        "created_at": "2026-12-20T03:35:47Z",
-        "created_at_i": 1797737747,
+        "author": "hasheddan",
+        "created_at": "2026-12-21T11:17:24Z",
+        "created_at_i": 1797851844,
         "num_comments": 0,
-        "objectID": "50973172",
-        "points": 2,
-        "story_id": 50973172,
-        "title": "Show HN: Z5 CODE – UI components and templates for front-end developers",
-        "updated_at": "2026-12-24T23:45:29Z",
-        "url": "https://www.z5code.com"
+        "objectID": "50988998",
+        "points": 4,
+        "story_id": 50988998,
+        "title": "NRF2240 RF Front-End Module",
+        "updated_at": "2026-12-21T14:06:45Z",
+        "url": "https://www.nordicsemi.com/Nordic-news/2026/12/Nordic-launches-new-RF-FEM-enabling-easy-range-extension-for-all-nRF54L-Series-designs"
       },
       "source": "hackernews",
       "summary": "",
-      "title": "Show HN: Z5 CODE – UI components and templates for front-end developers",
-      "url": "https://www.z5code.com"
+      "title": "NRF2240 RF Front-End Module",
+      "url": "https://www.nordicsemi.com/Nordic-news/2026/12/Nordic-launches-new-RF-FEM-enabling-easy-range-extension-for-all-nRF54L-Series-designs"
     },
     {
       "analysis": {
@@ -1124,11 +1134,11 @@
         "status": "ok",
         "summary": "Show HN: mib – A 300KiB Vim-Style Markdown Scratchpad for Linux / Wayland",
         "tags": [
-          "markdown",
           "vim",
-          "editor"
+          "markdown",
+          "scratchpad"
         ],
-        "why_it_matters": "This is a lightweight and customizable Markdown editor that can be used for writing notes, code, and"
+        "why_it_matters": "This is a 300KiB Vim-Style Markdown Scratchpad for Linux / Wayland, which is a popular tool for text"
       },
       "id": "hackernews:50456803",
       "metadata": {
@@ -1202,7 +1212,7 @@
           "table",
           "library"
         ],
-        "why_it_matters": "This is a question about the best JavaScript table library, which can be useful for developers who"
+        "why_it_matters": "This is a question about the best JavaScript table library, which is a popular tool for creating and"
       },
       "id": "hackernews:50646030",
       "metadata": {
@@ -1263,35 +1273,35 @@
     },
     {
       "analysis": {
-        "category": "css_tool",
+        "category": "web_technology",
         "recommendation": "пропустить",
         "relevance_score": 0,
         "status": "ok",
-        "summary": "Show HN: Freehands – Minimal harness unleashes frontier models via code modes",
+        "summary": "Anyone Remember How YC Started and Aaron Swartz? Part 1",
         "tags": [
-          "harness",
-          "minimal",
-          "css"
+          "YC",
+          "startup",
+          "web"
         ],
-        "why_it_matters": "This is a discussion about the Freehands – Minimal harness, which is a minimal harness that"
+        "why_it_matters": "This is a question about the history of the YC (Y Combinator) startup, which is a popular platform"
       },
-      "id": "hackernews:51017780",
+      "id": "hackernews:51031674",
       "metadata": {
-        "author": "zachgray",
-        "comments": 11,
-        "hn_url": "https://news.ycombinator.com/item?id=51017780",
-        "points": 12,
+        "author": "sfraise",
+        "comments": 1,
+        "hn_url": "https://news.ycombinator.com/item?id=51031674",
+        "points": 3,
         "topics": [
           "css_tools"
         ]
       },
-      "published_at": "2026-12-23T03:00:31Z",
+      "published_at": "2026-12-24T01:23:05Z",
       "raw": {
         "_highlightResult": {
           "author": {
             "matchLevel": "none",
             "matchedWords": [],
-            "value": "zachgray"
+            "value": "sfraise"
           },
           "story_text": {
             "fullyHighlighted": false,
@@ -1300,50 +1310,38 @@
               "css",
               "tool"
             ],
-            "value": "If you're interested in the lore:<p>I was inspired by Microsoft's findings in the Freehand paper: all current harnesses are proven to degrade performance of frontier models and should just get out of the way. Disappointed that the reference impl is Python + web ui and as a gamedev working sometimes on Windows, the lack of support was a dealbreaker. Being a long time rust enjoyer, I figured I'd take a crack at doing it natively and fully cross-platform and taking full advantage of my hardware (GPU go Brrrr).<p>Apart from the freehand baseline, it struck me that further (token and cost) efficiency could be gained by allowing the models to use other languages to interact with the system (code mode) as bash isn't necessarily ideal, so I first replaced it with a single &quot;code mode&quot; <em>tool</em> via OCaml and Shexp (shout out to the homie Gleb for the inspiration, and Jane Street for the awesome tools), and was blown away by the improvements on evals and fascinated to see comprehensible intelligible programs in the chat rather than the typical hellish wall of bash. One thing led to another, and I ended up with the first set of novel contributions:<p>1: a code mode protocol allowing other languages to easily be added to the harness without rebuilding/relinking<p>2: stateful code notebooks that allow the model to define and reuse helper functions and values across tasks and turns tailored specifically to its specific approach to a given assignment (and a collaborative UI where the user can view and interact directly with these notebooks)<p>3: auto code mode: the model picks among a set of languages for the task at hand<p>Interpreted languages are the obvious choice here but surprisingly, I found that the powerful models are actually sometimes more token efficient and faster using C++ across the common SWE-bench and similar tasks. And with enough sweat and tears, the performance delta of a few ms of JIT is negligible compared to long API calls.<p>Using the protocol it was simple to add SQL support via DuckDB, and this radically improves performance at numerical and analytic tasks such as DABstep; the model can directly emit SQL right against the data files and get the values back, so this was like a 70% improvement over typical harnesses in tokens and 50% improvement in overall completion time.<p>The final thing I found here that I think is promising is that frontier models can actually collaborate quite well in the same local workspace without git worktrees if given the tools to do so. Worktrees are IMO not a solution if you work in large monorepos or in gamedev; its not feasible to have multiple 500gib+ output dirs and the build overhead, even with sccache, bazel remote cache, etc, it is not solved. And even with worktrees, you've just deferred the merge conflict for later.<p>So the last contribution is a &quot;peering&quot; protocol that allows any instance of the agent to automatically connect to its peers sharing a project dir over a shared memory message bus and exchange information such as:\n- file write locks for overlapping updates\n- notifications about other writes a model should know about and react to before writing its batch\n- future goals on the horizon, such as &quot;I am going to delete package A&quot; which other sessions can plan around<p>I benchmarked this with concurrent agents working in the same workdir on cooperbench problems as well as a few clustered commits from <em>OSS</em> projects, and found that peered instances reliably complete the task faster and with less input/output tokens than unpeered, or than another flagship harness given the same set of overlapping tasks.<p>More details can be found in the docs and code, including benchmark results and the evals and runner for all of this stuff.<p>Disclaimer: I used this <em>tool</em> to implement the entire project after bootstrapping with a throwaway python prototype. There may be some rough edges, especially in documents.<p>Happy holidays!"
+            "value": "Yes I am old.<p>Wrote my first code on a Timex Sinclair in the 80's on a black and white tv for a monitor with the software ran off of a cassette tape with RCA cables on a boom box.<p>Wrote my first &quot;hello world&quot; program in college in 1998 or maybe 1999, I don't really remember now but I know it was in Visual Basic and Netscape was my browser of choice (shoutout to Marc Andreessen lol).<p>Times change, things evolve, we get old and I'm aware that at my age we look back at &quot;the good old days&quot; while the younger generations are working on the next evolution.  In theory my time has come and gone except if not for me than who?<p>All of that said...<p>I just came back from re:Invent in Vegas a couple of weeks ago and I left there kind of sad.  Not nostalgic, just sad.<p>I grew up when ALL of our phones were connected to a wall and the day the cordless phone showed up in my house was like MAGIC.  Cell phone concepts were like sci-fi voodoo.<p>I played Oregon Trail on an Apple II in middle school and thought that was the <em>cool</em>est thing ever.  I can still remember the boot sequence because that was important and the first thing we had to learn before we could sit down and use an Apple II.  If you know, you know lol.<p>I watched Yahoo become a massive company overnight that became almost an unbeatable monopoly on search, social networking, advertising and everything in-between.  Until they pissed it all away.  I mean you really had to try to piss it all away as fast as that company did.  This is a company that I got a cease and desist letter from and then a few years later I went through 3 rounds of interviews with just to hammer home how fast and far that company had fallen.<p>I watched Google replace Yahoo, I watch Facebook replace MySpace.  I wouldn't have bet $1 on either to do it until they did.<p>I watched the first batch of YC...<p>Who the hell is Y Combinator and what does the name even mean?  I admit I had no clue and what the hell is an accelerator anyway?  If you're going to raise money, go raise money.  Talk to David Hornik or Fred Wilson, what the hell is an angel investor anyway?  You don't know what you don't know out of the gate right?  You damn sure can't come out of the gate swinging throwing weight like your $100k/yr revenue is impressive, impressive for you, not so much for them lmao.<p>But boy did YC get lightning in a bottle that first batch and all props go to Paul Graham because without him you'd have none of this and you'd probably have a very different landscape in this industry right now.  Before Paul, founders were just left to the wolves to try and figure it all out on the fly on their own.  If you're not in the valley and plugged in then I guess good luck.  Go make an <em>ass</em> out of yourself which is basically what we did.  I damn sure did."
           },
           "title": {
             "matchLevel": "none",
             "matchedWords": [],
-            "value": "Show HN: Freehands – Minimal harness unleashes frontier models via code modes"
-          },
-          "url": {
-            "matchLevel": "none",
-            "matchedWords": [],
-            "value": "https://github.com/zachgrayio/freehands"
+            "value": "Anyone Remember How YC Started and Aaron Swartz? Part 1"
           }
         },
         "_tags": [
           "story",
-          "author_zachgray",
-          "story_51017780",
-          "show_hn"
+          "author_sfraise",
+          "story_51031674",
+          "ask_hn"
         ],
-        "author": "zachgray",
+        "author": "sfraise",
         "children": [
-          51018819,
-          51018532,
-          51026723,
-          51020811,
-          51023135,
-          51017992,
-          51017872
+          51041436
         ],
-        "created_at": "2026-12-23T03:00:31Z",
-        "created_at_i": 1797994831,
-        "num_comments": 11,
-        "objectID": "51017780",
-        "points": 12,
-        "story_id": 51017780,
-        "story_text": "If you&#x27;re interested in the lore:<p>I was inspired by Microsoft&#x27;s findings in the Freehand paper: all current harnesses are proven to degrade performance of frontier models and should just get out of the way. Disappointed that the reference impl is Python + web ui and as a gamedev working sometimes on Windows, the lack of support was a dealbreaker. Being a long time rust enjoyer, I figured I&#x27;d take a crack at doing it natively and fully cross-platform and taking full advantage of my hardware (GPU go Brrrr).<p>Apart from the freehand baseline, it struck me that further (token and cost) efficiency could be gained by allowing the models to use other languages to interact with the system (code mode) as bash isn&#x27;t necessarily ideal, so I first replaced it with a single &quot;code mode&quot; tool via OCaml and Shexp (shout out to the homie Gleb for the inspiration, and Jane Street for the awesome tools), and was blown away by the improvements on evals and fascinated to see comprehensible intelligible programs in the chat rather than the typical hellish wall of bash. One thing led to another, and I ended up with the first set of novel contributions:<p>1: a code mode protocol allowing other languages to easily be added to the harness without rebuilding&#x2F;relinking<p>2: stateful code notebooks that allow the model to define and reuse helper functions and values across tasks and turns tailored specifically to its specific approach to a given assignment (and a collaborative UI where the user can view and interact directly with these notebooks)<p>3: auto code mode: the model picks among a set of languages for the task at hand<p>Interpreted languages are the obvious choice here but surprisingly, I found that the powerful models are actually sometimes more token efficient and faster using C++ across the common SWE-bench and similar tasks. And with enough sweat and tears, the performance delta of a few ms of JIT is negligible compared to long API calls.<p>Using the protocol it was simple to add SQL support via DuckDB, and this radically improves performance at numerical and analytic tasks such as DABstep; the model can directly emit SQL right against the data files and get the values back, so this was like a 70% improvement over typical harnesses in tokens and 50% improvement in overall completion time.<p>The final thing I found here that I think is promising is that frontier models can actually collaborate quite well in the same local workspace without git worktrees if given the tools to do so. Worktrees are IMO not a solution if you work in large monorepos or in gamedev; its not feasible to have multiple 500gib+ output dirs and the build overhead, even with sccache, bazel remote cache, etc, it is not solved. And even with worktrees, you&#x27;ve just deferred the merge conflict for later.<p>So the last contribution is a &quot;peering&quot; protocol that allows any instance of the agent to automatically connect to its peers sharing a project dir over a shared memory message bus and exchange information such as:\n- file write locks for overlapping updates\n- notifications about other writes a model should know about and react to before writing its batch\n- future goals on the horizon, such as &quot;I am going to delete package A&quot; which other sessions can plan around<p>I benchmarked this with concurrent agents working in the same workdir on cooperbench problems as well as a few clustered commits from OSS projects, and found that peered instances reliably complete the task faster and with less input&#x2F;output tokens than unpeered, or than another flagship harness given the same set of overlapping tasks.<p>More details can be found in the docs and code, including benchmark results and the evals and runner for all of this stuff.<p>Disclaimer: I used this tool to implement the entire project after bootstrapping with a throwaway python prototype. There may be some rough edges, especially in documents.<p>Happy holidays!",
-        "title": "Show HN: Freehands – Minimal harness unleashes frontier models via code modes",
-        "updated_at": "2026-12-25T07:58:00Z",
-        "url": "https://github.com/zachgrayio/freehands"
+        "created_at": "2026-12-24T01:23:05Z",
+        "created_at_i": 1798075385,
+        "num_comments": 1,
+        "objectID": "51031674",
+        "points": 3,
+        "story_id": 51031674,
+        "story_text": "Yes I am old.<p>Wrote my first code on a Timex Sinclair in the 80&#x27;s on a black and white tv for a monitor with the software ran off of a cassette tape with RCA cables on a boom box.<p>Wrote my first &quot;hello world&quot; program in college in 1998 or maybe 1999, I don&#x27;t really remember now but I know it was in Visual Basic and Netscape was my browser of choice (shoutout to Marc Andreessen lol).<p>Times change, things evolve, we get old and I&#x27;m aware that at my age we look back at &quot;the good old days&quot; while the younger generations are working on the next evolution.  In theory my time has come and gone except if not for me than who?<p>All of that said...<p>I just came back from re:Invent in Vegas a couple of weeks ago and I left there kind of sad.  Not nostalgic, just sad.<p>I grew up when ALL of our phones were connected to a wall and the day the cordless phone showed up in my house was like MAGIC.  Cell phone concepts were like sci-fi voodoo.<p>I played Oregon Trail on an Apple II in middle school and thought that was the coolest thing ever.  I can still remember the boot sequence because that was important and the first thing we had to learn before we could sit down and use an Apple II.  If you know, you know lol.<p>I watched Yahoo become a massive company overnight that became almost an unbeatable monopoly on search, social networking, advertising and everything in-between.  Until they pissed it all away.  I mean you really had to try to piss it all away as fast as that company did.  This is a company that I got a cease and desist letter from and then a few years later I went through 3 rounds of interviews with just to hammer home how fast and far that company had fallen.<p>I watched Google replace Yahoo, I watch Facebook replace MySpace.  I wouldn&#x27;t have bet $1 on either to do it until they did.<p>I watched the first batch of YC...<p>Who the hell is Y Combinator and what does the name even mean?  I admit I had no clue and what the hell is an accelerator anyway?  If you&#x27;re going to raise money, go raise money.  Talk to David Hornik or Fred Wilson, what the hell is an angel investor anyway?  You don&#x27;t know what you don&#x27;t know out of the gate right?  You damn sure can&#x27;t come out of the gate swinging throwing weight like your $100k&#x2F;yr revenue is impressive, impressive for you, not so much for them lmao.<p>But boy did YC get lightning in a bottle that first batch and all props go to Paul Graham because without him you&#x27;d have none of this and you&#x27;d probably have a very different landscape in this industry right now.  Before Paul, founders were just left to the wolves to try and figure it all out on the fly on their own.  If you&#x27;re not in the valley and plugged in then I guess good luck.  Go make an ass out of yourself which is basically what we did.  I damn sure did.",
+        "title": "Anyone Remember How YC Started and Aaron Swartz? Part 1",
+        "updated_at": "2026-12-24T19:13:30Z"
       },
       "source": "hackernews",
-      "summary": "If you&#x27;re interested in the lore:<p>I was inspired by Microsoft&#x27;s findings in the Freehand paper: all current harnesses are proven to degrade performance of frontier models and should just get out of the way. Disappointed that the reference impl is Python + web ui and as a gamedev working sometimes on Windows, the lack of support was a dealbreaker. Being a long time rust enjoyer, I figured I&#x27;d take a crack at doing it natively and fully cross-platform and taking full advantage of my hardware (GPU go Brrrr).<p>Apart from the freehand baseline, it struck me that further (token and cost) efficiency could be gained by allowing the models to use other languages to interact with the system (code mode) as bash isn&#x27;t necessarily ideal, so I first replaced it with a single &quot;code mode&quot; tool via OCaml and Shexp (shout out to the homie Gleb for the inspiration, and Jane Street for the awesome tools), and was blown away by the improvements on evals and fascinated to see comprehensible intelligible programs in the chat rather than the typical hellish wall of bash. One thing led to another, and I ended up with the first set of novel contributions:<p>1: a code mode protocol allowing other languages to easily be added to the harness without rebuilding&#x2F;relinking<p>2: stateful code notebooks that allow the model to define and reuse helper functions and values across tasks and turns tailored specifically to its specific approach to a given assignment (and a collaborative UI where the user can view and interact directly with these notebooks)<p>3: auto code mode: the model picks among a set of languages for the task at hand<p>Interpreted languages are the obvious choice here but surprisingly, I found that the powerful models are actually sometimes more token efficient and faster using C++ across the common SWE-bench and similar tasks. And with enough sweat and tears, the performance delta of a few ms of JIT is negligible compared to long API calls.<p>Using the protocol it was simple to add SQL support via DuckDB, and this radically improves performance at numerical and analytic tasks such as DABstep; the model can directly emit SQL right against the data files and get the values back, so this was like a 70% improvement over typical harnesses in tokens and 50% improvement in overall completion time.<p>The final thing I found here that I think is promising is that frontier models can actually collaborate quite well in the same local workspace without git worktrees if given the tools to do so. Worktrees are IMO not a solution if you work in large monorepos or in gamedev; its not feasible to have multiple 500gib+ output dirs and the build overhead, even with sccache, bazel remote cache, etc, it is not solved. And even with worktrees, you&#x27;ve just deferred the merge conflict for later.<p>So the last contribution is a &quot;peering&quot; protocol that allows any instance of the agent to automatically connect to its peers sharing a project dir over a shared memory message bus and exchange information such as:\n- file write locks for overlapping updates\n- notifications about other writes a model should know about and react to before writing its batch\n- future goals on the horizon, such as &quot;I am going to delete package A&quot; which other sessions can plan around<p>I benchmarked this with concurrent agents working in the same workdir on cooperbench problems as well as a few clustered commits from OSS projects, and found that peered instances reliably complete the task faster and with less input&#x2F;output tokens than unpeered, or than another flagship harness given the same set of overlapping tasks.<p>More details can be found in the docs and code, including benchmark results and the evals and runner for all of this stuff.<p>Disclaimer: I used this tool to implement the entire project after bootstrapping with a throwaway python prototype. There may be some rough edges, especially in documents.<p>Happy holidays!",
-      "title": "Show HN: Freehands – Minimal harness unleashes frontier models via code modes",
-      "url": "https://github.com/zachgrayio/freehands"
+      "summary": "Yes I am old.<p>Wrote my first code on a Timex Sinclair in the 80&#x27;s on a black and white tv for a monitor with the software ran off of a cassette tape with RCA cables on a boom box.<p>Wrote my first &quot;hello world&quot; program in college in 1998 or maybe 1999, I don&#x27;t really remember now but I know it was in Visual Basic and Netscape was my browser of choice (shoutout to Marc Andreessen lol).<p>Times change, things evolve, we get old and I&#x27;m aware that at my age we look back at &quot;the good old days&quot; while the younger generations are working on the next evolution.  In theory my time has come and gone except if not for me than who?<p>All of that said...<p>I just came back from re:Invent in Vegas a couple of weeks ago and I left there kind of sad.  Not nostalgic, just sad.<p>I grew up when ALL of our phones were connected to a wall and the day the cordless phone showed up in my house was like MAGIC.  Cell phone concepts were like sci-fi voodoo.<p>I played Oregon Trail on an Apple II in middle school and thought that was the coolest thing ever.  I can still remember the boot sequence because that was important and the first thing we had to learn before we could sit down and use an Apple II.  If you know, you know lol.<p>I watched Yahoo become a massive company overnight that became almost an unbeatable monopoly on search, social networking, advertising and everything in-between.  Until they pissed it all away.  I mean you really had to try to piss it all away as fast as that company did.  This is a company that I got a cease and desist letter from and then a few years later I went through 3 rounds of interviews with just to hammer home how fast and far that company had fallen.<p>I watched Google replace Yahoo, I watch Facebook replace MySpace.  I wouldn&#x27;t have bet $1 on either to do it until they did.<p>I watched the first batch of YC...<p>Who the hell is Y Combinator and what does the name even mean?  I admit I had no clue and what the hell is an accelerator anyway?  If you&#x27;re going to raise money, go raise money.  Talk to David Hornik or Fred Wilson, what the hell is an angel investor anyway?  You don&#x27;t know what you don&#x27;t know out of the gate right?  You damn sure can&#x27;t come out of the gate swinging throwing weight like your $100k&#x2F;yr revenue is impressive, impressive for you, not so much for them lmao.<p>But boy did YC get lightning in a bottle that first batch and all props go to Paul Graham because without him you&#x27;d have none of this and you&#x27;d probably have a very different landscape in this industry right now.  Before Paul, founders were just left to the wolves to try and figure it all out on the fly on their own.  If you&#x27;re not in the valley and plugged in then I guess good luck.  Go make an ass out of yourself which is basically what we did.  I damn sure did.",
+      "title": "Anyone Remember How YC Started and Aaron Swartz? Part 1",
+      "url": "https://news.ycombinator.com/item?id=51031674"
     },
     {
       "analysis": {
@@ -1351,154 +1349,170 @@
         "recommendation": "пропустить",
         "relevance_score": 0,
         "status": "ok",
-        "summary": "Olive CSS: Utility class vanilla CSS framework, Lisp powered, Tailwind syntax",
+        "summary": "Show HN: Dex by SuperDurable – Lightweight Durable Execution Zero Dependencies",
         "tags": [
-          "css",
-          "framework",
-          "utility"
+          "markdown",
+          "scratchpad",
+          "css"
         ],
-        "why_it_matters": "This is a discussion about Olive CSS, a utility class for vanilla CSS that is"
+        "why_it_matters": "This is a 300KiB Vim-Style Markdown Scratchpad for Linux / Wayland, which is a popular tool for text"
       },
-      "id": "hackernews:50757717",
+      "id": "hackernews:50767278",
       "metadata": {
-        "author": "jjba23",
-        "comments": 2,
-        "hn_url": "https://news.ycombinator.com/item?id=50757717",
-        "points": 4,
+        "author": "qlong-seattle",
+        "comments": 12,
+        "hn_url": "https://news.ycombinator.com/item?id=50767278",
+        "points": 16,
         "topics": [
           "css_frameworks"
         ]
       },
-      "published_at": "2026-12-04T07:52:06Z",
+      "published_at": "2026-12-04T21:39:40Z",
       "raw": {
         "_highlightResult": {
           "author": {
             "matchLevel": "none",
             "matchedWords": [],
-            "value": "jjba23"
+            "value": "qlong-seattle"
           },
-          "title": {
+          "story_text": {
             "fullyHighlighted": false,
             "matchLevel": "full",
             "matchedWords": [
               "css",
               "framework"
             ],
-            "value": "Olive <em>CSS</em>: Utility class vanilla <em>CSS</em> <em>framework</em>, Lisp powered, Tailwind syntax"
+            "value": "Hi HN - I am Long here with my co-founder Zane Zheng. \nToday we want to share our durable execution engine. We launched it  last month, then a few companies using it production now and gave us really good feedback.<p><a href=\"https://github.com/superdurable/dex\" rel=\"nofollow\">https://github.com/superdurable/dex</a><p>It's zero dependencies. You can use Object Storage like S3 or just local disk only. The sever is built in Rust, with only 22MB in size, and only requires tens of MB memory to run (so you can run in a device).<p>It's easy to operate - single binary with S3 dependency. Efficient &amp; performt (67K read actions or 10K write actions per second on a 16 core ec2 instance).<p>It's a different programming <em>framework</em> that I worked on for 6 years since iWF( <a href=\"https://news.ycombinator.com/item?id=34686216\">https://news.ycombinator.com/item?id=34686216</a> which I shared here 4 years ago) -- A comment there was &quot;needing to spin up an unfamiliar database (elastic) is pretty much a show stopper for me.&quot;\nNow you don't need it. \nYou don't even need Temporal (iWF was built on Temporal first which I got lots of questions why)<p>Dex doesn't replay your code(No Replay). It's unlike other &quot;Durable Execution&quot; frameworks that let you author the workflow as a single function. I did this intentionally because after building &amp; supporting Cadence &amp; Temporal for a decade, I believe that's not the future.<p>Without replay, code won't run into non deterministic error, won't have history size &amp; length performance issue, data can cache more efficiently in disk, etc etc. \nSee more: <a href=\"https://docs.superdurable.io/evaluate-dex/dex-vs-temporal/\" rel=\"nofollow\">https://docs.superdurable.io/evaluate-dex/dex-vs-temporal/</a><p>And today in AI era, it should matter less for the code looks like a fluent/monolithic function or not. Dex provides the same durable execution that Temporal can, and even more and better:\n1. The workflow can be visualized directly in a graph. Funny that this is today the most loved features from our current users -- simply they don't review code line by line anymore, reviewing the digram is a lot easier\n2. Can store more data, requires less workaround and glues with other storage systems.\n3. Much more efficient.\n4. Time travel is more friendly to use (not coupling with workflowTask) and more options. \n5. ofc, no need to versioning, or worker versions, continueAsNew, history size &amp; lenght &amp; event payload limits. etc.<p>It's Sustainable Use license like N8N/ElasticSearch. You are free to use for any business as long as you don't sell it to compete with us(like AWS would do).<p>It's hard to know the future for <em>OSS</em> projects today in this AI era. Although we got great feedback from early users, we make zero $$ for now. But still, this is my only passion in the last 6 years. There is still a long way to go -- e.g. move syncing attributes to standby node, support multiple active nodes for diffenret partitions, etc). If you have any suggestions, feel free to leave your comments.<p>I hope you can give it a try!"
+          },
+          "title": {
+            "matchLevel": "none",
+            "matchedWords": [],
+            "value": "Show HN: Dex by SuperDurable – Lightweight Durable Execution Zero Dependencies"
           },
           "url": {
-            "fullyHighlighted": false,
-            "matchLevel": "partial",
-            "matchedWords": [
-              "css"
-            ],
-            "value": "https://jointhefreeworld.org/blog/articles/development/olive-<em>css</em>-tailwinds-class-names-lisp-engine/"
+            "matchLevel": "none",
+            "matchedWords": [],
+            "value": "https://superdurable.io/"
           }
         },
         "_tags": [
           "story",
-          "author_jjba23",
-          "story_50757717"
+          "author_qlong-seattle",
+          "story_50767278",
+          "show_hn"
         ],
-        "author": "jjba23",
+        "author": "qlong-seattle",
         "children": [
-          50757859,
-          50764606
+          50770891,
+          50767399,
+          50768259,
+          50768609,
+          50775695,
+          50776108,
+          50767703,
+          50767490,
+          50768401,
+          50872013,
+          50851473,
+          50771551,
+          50767662,
+          50771107,
+          50770163,
+          50771494,
+          50782355,
+          50771296,
+          50768543,
+          50770138
         ],
-        "created_at": "2026-12-04T07:52:06Z",
-        "created_at_i": 1796370726,
-        "num_comments": 2,
-        "objectID": "50757717",
-        "points": 4,
-        "story_id": 50757717,
-        "title": "Olive CSS: Utility class vanilla CSS framework, Lisp powered, Tailwind syntax",
-        "updated_at": "2026-12-09T05:46:18Z",
-        "url": "https://jointhefreeworld.org/blog/articles/development/olive-css-tailwinds-class-names-lisp-engine/"
+        "created_at": "2026-12-04T21:39:40Z",
+        "created_at_i": 1796420380,
+        "num_comments": 12,
+        "objectID": "50767278",
+        "points": 16,
+        "story_id": 50767278,
+        "story_text": "Hi HN - I am Long here with my co-founder Zane Zheng. \nToday we want to share our durable execution engine. We launched it  last month, then a few companies using it production now and gave us really good feedback.<p><a href=\"https:&#x2F;&#x2F;github.com&#x2F;superdurable&#x2F;dex\" rel=\"nofollow\">https:&#x2F;&#x2F;github.com&#x2F;superdurable&#x2F;dex</a><p>It&#x27;s zero dependencies. You can use Object Storage like S3 or just local disk only. The sever is built in Rust, with only 22MB in size, and only requires tens of MB memory to run (so you can run in a device).<p>It&#x27;s easy to operate - single binary with S3 dependency. Efficient &amp; performt (67K read actions or 10K write actions per second on a 16 core ec2 instance).<p>It&#x27;s a different programming framework that I worked on for 6 years since iWF( <a href=\"https:&#x2F;&#x2F;news.ycombinator.com&#x2F;item?id=34686216\">https:&#x2F;&#x2F;news.ycombinator.com&#x2F;item?id=34686216</a> which I shared here 4 years ago) -- A comment there was &quot;needing to spin up an unfamiliar database (elastic) is pretty much a show stopper for me.&quot;\nNow you don&#x27;t need it. \nYou don&#x27;t even need Temporal (iWF was built on Temporal first which I got lots of questions why)<p>Dex doesn&#x27;t replay your code(No Replay). It&#x27;s unlike other &quot;Durable Execution&quot; frameworks that let you author the workflow as a single function. I did this intentionally because after building &amp; supporting Cadence &amp; Temporal for a decade, I believe that&#x27;s not the future.<p>Without replay, code won&#x27;t run into non deterministic error, won&#x27;t have history size &amp; length performance issue, data can cache more efficiently in disk, etc etc. \nSee more: <a href=\"https:&#x2F;&#x2F;docs.superdurable.io&#x2F;evaluate-dex&#x2F;dex-vs-temporal&#x2F;\" rel=\"nofollow\">https:&#x2F;&#x2F;docs.superdurable.io&#x2F;evaluate-dex&#x2F;dex-vs-temporal&#x2F;</a><p>And today in AI era, it should matter less for the code looks like a fluent&#x2F;monolithic function or not. Dex provides the same durable execution that Temporal can, and even more and better:\n1. The workflow can be visualized directly in a graph. Funny that this is today the most loved features from our current users -- simply they don&#x27;t review code line by line anymore, reviewing the digram is a lot easier\n2. Can store more data, requires less workaround and glues with other storage systems.\n3. Much more efficient.\n4. Time travel is more friendly to use (not coupling with workflowTask) and more options. \n5. ofc, no need to versioning, or worker versions, continueAsNew, history size &amp; lenght &amp; event payload limits. etc.<p>It&#x27;s Sustainable Use license like N8N&#x2F;ElasticSearch. You are free to use for any business as long as you don&#x27;t sell it to compete with us(like AWS would do).<p>It&#x27;s hard to know the future for OSS projects today in this AI era. Although we got great feedback from early users, we make zero $$ for now. But still, this is my only passion in the last 6 years. There is still a long way to go -- e.g. move syncing attributes to standby node, support multiple active nodes for diffenret partitions, etc). If you have any suggestions, feel free to leave your comments.<p>I hope you can give it a try!",
+        "title": "Show HN: Dex by SuperDurable – Lightweight Durable Execution Zero Dependencies",
+        "updated_at": "2026-12-25T16:51:46Z",
+        "url": "https://superdurable.io/"
       },
       "source": "hackernews",
-      "summary": "",
-      "title": "Olive CSS: Utility class vanilla CSS framework, Lisp powered, Tailwind syntax",
-      "url": "https://jointhefreeworld.org/blog/articles/development/olive-css-tailwinds-class-names-lisp-engine/"
+      "summary": "Hi HN - I am Long here with my co-founder Zane Zheng. \nToday we want to share our durable execution engine. We launched it  last month, then a few companies using it production now and gave us really good feedback.<p><a href=\"https:&#x2F;&#x2F;github.com&#x2F;superdurable&#x2F;dex\" rel=\"nofollow\">https:&#x2F;&#x2F;github.com&#x2F;superdurable&#x2F;dex</a><p>It&#x27;s zero dependencies. You can use Object Storage like S3 or just local disk only. The sever is built in Rust, with only 22MB in size, and only requires tens of MB memory to run (so you can run in a device).<p>It&#x27;s easy to operate - single binary with S3 dependency. Efficient &amp; performt (67K read actions or 10K write actions per second on a 16 core ec2 instance).<p>It&#x27;s a different programming framework that I worked on for 6 years since iWF( <a href=\"https:&#x2F;&#x2F;news.ycombinator.com&#x2F;item?id=34686216\">https:&#x2F;&#x2F;news.ycombinator.com&#x2F;item?id=34686216</a> which I shared here 4 years ago) -- A comment there was &quot;needing to spin up an unfamiliar database (elastic) is pretty much a show stopper for me.&quot;\nNow you don&#x27;t need it. \nYou don&#x27;t even need Temporal (iWF was built on Temporal first which I got lots of questions why)<p>Dex doesn&#x27;t replay your code(No Replay). It&#x27;s unlike other &quot;Durable Execution&quot; frameworks that let you author the workflow as a single function. I did this intentionally because after building &amp; supporting Cadence &amp; Temporal for a decade, I believe that&#x27;s not the future.<p>Without replay, code won&#x27;t run into non deterministic error, won&#x27;t have history size &amp; length performance issue, data can cache more efficiently in disk, etc etc. \nSee more: <a href=\"https:&#x2F;&#x2F;docs.superdurable.io&#x2F;evaluate-dex&#x2F;dex-vs-temporal&#x2F;\" rel=\"nofollow\">https:&#x2F;&#x2F;docs.superdurable.io&#x2F;evaluate-dex&#x2F;dex-vs-temporal&#x2F;</a><p>And today in AI era, it should matter less for the code looks like a fluent&#x2F;monolithic function or not. Dex provides the same durable execution that Temporal can, and even more and better:\n1. The workflow can be visualized directly in a graph. Funny that this is today the most loved features from our current users -- simply they don&#x27;t review code line by line anymore, reviewing the digram is a lot easier\n2. Can store more data, requires less workaround and glues with other storage systems.\n3. Much more efficient.\n4. Time travel is more friendly to use (not coupling with workflowTask) and more options. \n5. ofc, no need to versioning, or worker versions, continueAsNew, history size &amp; lenght &amp; event payload limits. etc.<p>It&#x27;s Sustainable Use license like N8N&#x2F;ElasticSearch. You are free to use for any business as long as you don&#x27;t sell it to compete with us(like AWS would do).<p>It&#x27;s hard to know the future for OSS projects today in this AI era. Although we got great feedback from early users, we make zero $$ for now. But still, this is my only passion in the last 6 years. There is still a long way to go -- e.g. move syncing attributes to standby node, support multiple active nodes for diffenret partitions, etc). If you have any suggestions, feel free to leave your comments.<p>I hope you can give it a try!",
+      "title": "Show HN: Dex by SuperDurable – Lightweight Durable Execution Zero Dependencies",
+      "url": "https://superdurable.io/"
     },
     {
       "analysis": {
-        "category": "web_technology",
+        "category": "css_framework",
         "recommendation": "пропустить",
         "relevance_score": 0,
         "status": "ok",
-        "summary": "Breach – a social media platform for humpback whales",
+        "summary": "Show HN: Z5 CODE – UI components and templates for front-end developers",
         "tags": [
-          "social_media",
-          "platform",
-          "breach"
+          "markdown",
+          "scratchpad",
+          "css"
         ],
-        "why_it_matters": "This is a news article about the Breach social media platform, which is a"
+        "why_it_matters": "This is a 300KiB Vim-Style Markdown Scratchpad for Linux / Wayland, which is a popular tool for text"
       },
-      "id": "hackernews:50963575",
+      "id": "hackernews:50973172",
       "metadata": {
-        "author": "donebysimon",
+        "author": "z5code",
         "comments": 0,
-        "hn_url": "https://news.ycombinator.com/item?id=50963575",
+        "hn_url": "https://news.ycombinator.com/item?id=50973172",
         "points": 2,
         "topics": [
           "web_technologies"
         ]
       },
-      "published_at": "2026-12-19T10:13:27Z",
+      "published_at": "2026-12-20T03:35:47Z",
       "raw": {
         "_highlightResult": {
           "author": {
             "matchLevel": "none",
             "matchedWords": [],
-            "value": "donebysimon"
+            "value": "z5code"
           },
-          "story_text": {
+          "title": {
             "fullyHighlighted": false,
             "matchLevel": "full",
             "matchedWords": [
               "frontend"
             ],
-            "value": "Breach turns real humpback sightings into a mock Strava called <a href=\"https://risa.breach.blue\" rel=\"nofollow\">https://risa.breach.blue</a>, mock Polarsteps called <a href=\"https://wake.breach.blue\" rel=\"nofollow\">https://wake.breach.blue</a> and real Bluesky posts <a href=\"https://bsky.app/profile/breach.blue/feed/whales\" rel=\"nofollow\">https://bsky.app/profile/breach.blue/feed/whales</a><p>The idea came to me when I heard about <a href=\"https://happywhale.com\" rel=\"nofollow\">https://happywhale.com</a>, a citizen science project that identifies humpback whales based on their fluke. Apparently those are like fingerprints, individual for each whale, an AI model is trained to recognize those. The fact that whales wave in the open with something that truly identifies them made me think about privacy and security issues when giving our fingerprints to the local government to get our identity card. What if that data were <i>breached</i>?<p>On the other hand, we share a large amount of personal info on social media. <a href=\"https://breach.blue\" rel=\"nofollow\">https://breach.blue</a> is a project that plays with all of this. It is a social media platform, based on raw data, with the humpback whales as the leading characters.<p>In the backend, actual whale sightings, sea depths, and temperatures are collected. Then, dive stats are modeled to create realistic-looking activities. On the <em>frontend</em>, every self-respecting product needs premium features behind a paywall, that's Risa Deep. The only remark here: there is nothing there, I only use it to promote stats that are unavailable to me. You can try to register, but you need to have a positive fluke scan...<p>Each whale has a bio, an LLM writes the profiles and the activity description based on the provided data. They can follow each other if they were photographed in the same bay in the same week, and that happened twice, in different weeks.<p>The project is split into a dozen independently running services, with Postgres being the only point of contact between them. It has its own AT Proto server for the Bluesky posts and it renders maps from its own PMTiles basemap.<p>Of course I made heavy use of an AI assistant, from discussing the architecture through project management to <em>frontend</em> integration tests. The project is so big that I could not have done it without it: another side project would have taken over before this one was finished. I worked on it over 6 months, with different intensities, from writing out the first idea to posting the first Bluesky post.<p>Special shout-out to <a href=\"https://happywhale.com\" rel=\"nofollow\">https://happywhale.com</a> for giving me the green light for this, <a href=\"https://www.gbif.org\" rel=\"nofollow\">https://www.gbif.org</a> and all the contributing photographers who made this possible. I had to find a balance many times between using data, giving credits, and not breaching data myself. The photographers' names, for instance, are never shown.<p>You can read more over here <a href=\"https://donebysimon.be/2026/12/09/breach\" rel=\"nofollow\">https://donebysimon.be/2026/12/09/breach</a> if you want to have some more background info about the project."
-          },
-          "title": {
-            "matchLevel": "none",
-            "matchedWords": [],
-            "value": "Show HN: Breach – a social media platform for humpback whales"
+            "value": "Show HN: Z5 CODE – UI components and templates for <em>front-end</em> developers"
           },
           "url": {
             "matchLevel": "none",
             "matchedWords": [],
-            "value": "https://breach.blue"
+            "value": "https://www.z5code.com"
           }
         },
         "_tags": [
           "story",
-          "author_donebysimon",
-          "story_50963575",
+          "author_z5code",
+          "story_50973172",
           "show_hn"
         ],
-        "author": "donebysimon",
+        "author": "z5code",
         "children": [
-          50964832
+          50973182
         ],
-        "created_at": "2026-12-19T10:13:27Z",
-        "created_at_i": 1797675207,
+        "created_at": "2026-12-20T03:35:47Z",
+        "created_at_i": 1797737747,
         "num_comments": 0,
-        "objectID": "50963575",
+        "objectID": "50973172",
         "points": 2,
-        "story_id": 50963575,
-        "story_text": "Breach turns real humpback sightings into a mock Strava called <a href=\"https:&#x2F;&#x2F;risa.breach.blue\" rel=\"nofollow\">https:&#x2F;&#x2F;risa.breach.blue</a>, mock Polarsteps called <a href=\"https:&#x2F;&#x2F;wake.breach.blue\" rel=\"nofollow\">https:&#x2F;&#x2F;wake.breach.blue</a> and real Bluesky posts <a href=\"https:&#x2F;&#x2F;bsky.app&#x2F;profile&#x2F;breach.blue&#x2F;feed&#x2F;whales\" rel=\"nofollow\">https:&#x2F;&#x2F;bsky.app&#x2F;profile&#x2F;breach.blue&#x2F;feed&#x2F;whales</a><p>The idea came to me when I heard about <a href=\"https:&#x2F;&#x2F;happywhale.com\" rel=\"nofollow\">https:&#x2F;&#x2F;happywhale.com</a>, a citizen science project that identifies humpback whales based on their fluke. Apparently those are like fingerprints, individual for each whale, an AI model is trained to recognize those. The fact that whales wave in the open with something that truly identifies them made me think about privacy and security issues when giving our fingerprints to the local government to get our identity card. What if that data were <i>breached</i>?<p>On the other hand, we share a large amount of personal info on social media. <a href=\"https:&#x2F;&#x2F;breach.blue\" rel=\"nofollow\">https:&#x2F;&#x2F;breach.blue</a> is a project that plays with all of this. It is a social media platform, based on raw data, with the humpback whales as the leading characters.<p>In the backend, actual whale sightings, sea depths, and temperatures are collected. Then, dive stats are modeled to create realistic-looking activities. On the frontend, every self-respecting product needs premium features behind a paywall, that&#x27;s Risa Deep. The only remark here: there is nothing there, I only use it to promote stats that are unavailable to me. You can try to register, but you need to have a positive fluke scan...<p>Each whale has a bio, an LLM writes the profiles and the activity description based on the provided data. They can follow each other if they were photographed in the same bay in the same week, and that happened twice, in different weeks.<p>The project is split into a dozen independently running services, with Postgres being the only point of contact between them. It has its own AT Proto server for the Bluesky posts and it renders maps from its own PMTiles basemap.<p>Of course I made heavy use of an AI assistant, from discussing the architecture through project management to frontend integration tests. The project is so big that I could not have done it without it: another side project would have taken over before this one was finished. I worked on it over 6 months, with different intensities, from writing out the first idea to posting the first Bluesky post.<p>Special shout-out to <a href=\"https:&#x2F;&#x2F;happywhale.com\" rel=\"nofollow\">https:&#x2F;&#x2F;happywhale.com</a> for giving me the green light for this, <a href=\"https:&#x2F;&#x2F;www.gbif.org\" rel=\"nofollow\">https:&#x2F;&#x2F;www.gbif.org</a> and all the contributing photographers who made this possible. I had to find a balance many times between using data, giving credits, and not breaching data myself. The photographers&#x27; names, for instance, are never shown.<p>You can read more over here <a href=\"https:&#x2F;&#x2F;donebysimon.be&#x2F;2026&#x2F;12&#x2F;09&#x2F;breach\" rel=\"nofollow\">https:&#x2F;&#x2F;donebysimon.be&#x2F;2026&#x2F;12&#x2F;09&#x2F;breach</a> if you want to have some more background info about the project.",
-        "title": "Show HN: Breach – a social media platform for humpback whales",
-        "updated_at": "2026-12-19T17:01:40Z",
-        "url": "https://breach.blue"
+        "story_id": 50973172,
+        "title": "Show HN: Z5 CODE – UI components and templates for front-end developers",
+        "updated_at": "2026-12-24T23:45:29Z",
+        "url": "https://www.z5code.com"
       },
       "source": "hackernews",
-      "summary": "Breach turns real humpback sightings into a mock Strava called <a href=\"https:&#x2F;&#x2F;risa.breach.blue\" rel=\"nofollow\">https:&#x2F;&#x2F;risa.breach.blue</a>, mock Polarsteps called <a href=\"https:&#x2F;&#x2F;wake.breach.blue\" rel=\"nofollow\">https:&#x2F;&#x2F;wake.breach.blue</a> and real Bluesky posts <a href=\"https:&#x2F;&#x2F;bsky.app&#x2F;profile&#x2F;breach.blue&#x2F;feed&#x2F;whales\" rel=\"nofollow\">https:&#x2F;&#x2F;bsky.app&#x2F;profile&#x2F;breach.blue&#x2F;feed&#x2F;whales</a><p>The idea came to me when I heard about <a href=\"https:&#x2F;&#x2F;happywhale.com\" rel=\"nofollow\">https:&#x2F;&#x2F;happywhale.com</a>, a citizen science project that identifies humpback whales based on their fluke. Apparently those are like fingerprints, individual for each whale, an AI model is trained to recognize those. The fact that whales wave in the open with something that truly identifies them made me think about privacy and security issues when giving our fingerprints to the local government to get our identity card. What if that data were <i>breached</i>?<p>On the other hand, we share a large amount of personal info on social media. <a href=\"https:&#x2F;&#x2F;breach.blue\" rel=\"nofollow\">https:&#x2F;&#x2F;breach.blue</a> is a project that plays with all of this. It is a social media platform, based on raw data, with the humpback whales as the leading characters.<p>In the backend, actual whale sightings, sea depths, and temperatures are collected. Then, dive stats are modeled to create realistic-looking activities. On the frontend, every self-respecting product needs premium features behind a paywall, that&#x27;s Risa Deep. The only remark here: there is nothing there, I only use it to promote stats that are unavailable to me. You can try to register, but you need to have a positive fluke scan...<p>Each whale has a bio, an LLM writes the profiles and the activity description based on the provided data. They can follow each other if they were photographed in the same bay in the same week, and that happened twice, in different weeks.<p>The project is split into a dozen independently running services, with Postgres being the only point of contact between them. It has its own AT Proto server for the Bluesky posts and it renders maps from its own PMTiles basemap.<p>Of course I made heavy use of an AI assistant, from discussing the architecture through project management to frontend integration tests. The project is so big that I could not have done it without it: another side project would have taken over before this one was finished. I worked on it over 6 months, with different intensities, from writing out the first idea to posting the first Bluesky post.<p>Special shout-out to <a href=\"https:&#x2F;&#x2F;happywhale.com\" rel=\"nofollow\">https:&#x2F;&#x2F;happywhale.com</a> for giving me the green light for this, <a href=\"https:&#x2F;&#x2F;www.gbif.org\" rel=\"nofollow\">https:&#x2F;&#x2F;www.gbif.org</a> and all the contributing photographers who made this possible. I had to find a balance many times between using data, giving credits, and not breaching data myself. The photographers&#x27; names, for instance, are never shown.<p>You can read more over here <a href=\"https:&#x2F;&#x2F;donebysimon.be&#x2F;2026&#x2F;12&#x2F;09&#x2F;breach\" rel=\"nofollow\">https:&#x2F;&#x2F;donebysimon.be&#x2F;2026&#x2F;12&#x2F;09&#x2F;breach</a> if you want to have some more background info about the project.",
-      "title": "Show HN: Breach – a social media platform for humpback whales",
-      "url": "https://breach.blue"
+      "summary": "",
+      "title": "Show HN: Z5 CODE – UI components and templates for front-end developers",
+      "url": "https://www.z5code.com"
     }
   ],
-  "generated_at": "2026-12-25T09:51:40.527807+00:00",
+  "generated_at": "2026-12-25T18:16:49.083447+00:00",
   "schema_version": 1,
   "sources": {
     "css_frameworks": {

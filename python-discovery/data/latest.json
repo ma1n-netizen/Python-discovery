@@ -10,16 +10,16 @@
     {
       "analysis": {
         "category": "javascript_framework",
-        "recommendation": "наблюдать",
+        "recommendation": "пропустить",
         "relevance_score": 0,
         "status": "ok",
         "summary": "Anyone Remember How YC Started and Aaron Swartz?",
         "tags": [
-          "javascript",
-          "framework",
-          "code_mode"
+          "javascript_framework",
+          "javascript_library",
+          "css_tool"
         ],
-        "why_it_matters": "The article discusses the history of YC (Y Combinator) and Aaron Swartz, a key figure in the tech, Y"
+        "why_it_matters": "The article discusses the history of the Y Combinator, a startup accelerator founded by Y Combinator"
       },
       "id": "hackernews:51031691",
       "metadata": {
@@ -82,16 +82,15 @@
     {
       "analysis": {
         "category": "javascript_framework",
-        "recommendation": "наблюдать",
+        "recommendation": "пропустить",
         "relevance_score": 0,
         "status": "ok",
         "summary": "Show HN: ES3D – Making 3D files up to 700 times smaller",
         "tags": [
-          "javascript",
-          "framework",
-          "code_mode"
+          "javascript_framework",
+          "css_tool"
         ],
-        "why_it_matters": "The article explains how ES3D compresses 3D files, making them 700 times smaller than the smallest G"
+        "why_it_matters": "The article explains how ES3D compresses 3D files by sending them as a description of shapes rather,"
       },
       "id": "hackernews:51061491",
       "metadata": {
@@ -153,17 +152,16 @@
     },
     {
       "analysis": {
-        "category": "javascript_framework",
-        "recommendation": "наблюдать",
+        "category": "css_tool",
+        "recommendation": "пропустить",
         "relevance_score": 0,
         "status": "ok",
         "summary": "Show HN: Freehands – Minimal harness unleashes frontier models via code modes",
         "tags": [
-          "javascript",
-          "framework",
-          "code_mode"
+          "css_tool",
+          "css_framework"
         ],
-        "why_it_matters": "The article describes the Freehands code mode, which is a minimal harness that can be used to create"
+        "why_it_matters": "The article describes how Freehands is a minimal harness that can be used to unleash frontier models"
       },
       "id": "hackernews:51017780",
       "metadata": {
@@ -239,17 +237,16 @@
     },
     {
       "analysis": {
-        "category": "javascript_framework",
-        "recommendation": "наблюдать",
+        "category": "web_technology",
+        "recommendation": "пропустить",
         "relevance_score": 0,
         "status": "ok",
         "summary": "Show HN: Universal Code Maker, QR and barcode generators with labels and guides",
         "tags": [
-          "javascript",
-          "framework",
-          "code_mode"
+          "web_technology",
+          "css_tool"
         ],
-        "why_it_matters": "The article provides a free set of code makers, QR and barcode generators, which can be used to"
+        "why_it_matters": "The article describes how Universal Code Maker is a tool that generates QR and barcode codes"
       },
       "id": "hackernews:50906378",
       "metadata": {
@@ -315,17 +312,16 @@
     },
     {
       "analysis": {
-        "category": "javascript_framework",
-        "recommendation": "наблюдать",
+        "category": "web_technology",
+        "recommendation": "пропустить",
         "relevance_score": 0,
         "status": "ok",
         "summary": "Show HN: Trying to replicate how engineers work with Decispher",
         "tags": [
-          "javascript",
-          "framework",
-          "code_mode"
+          "web_technology",
+          "css_tool"
         ],
-        "why_it_matters": "The article discusses how engineers work, and how Decispher can be used to simulate this"
+        "why_it_matters": "The article describes how Decispher is a tool that mimics how human engineers work"
       },
       "id": "hackernews:51060203",
       "metadata": {
@@ -393,7 +389,7 @@
           "vue",
           "angular"
         ],
-        "why_it_matters": "JavaScript frameworks like React, Vue, and Angular are popular due to their ease of use and the fact"
+        "why_it_matters": "The article discusses the advantages and disadvantages of using React, Vue, and Angular frameworks, "
       },
       "id": "hackernews:50898411",
       "metadata": {
@@ -464,14 +460,14 @@
           "web",
           "javascript"
         ],
-        "why_it_matters": "Atlas is a tool that allows you to store and access on-device Wikipedia articles and on-device AI."
+        "why_it_matters": "The article describes the benefits and limitations of using on-device Wikipedia and AI on-device AI,"
       },
       "id": "hackernews:51054102",
       "metadata": {
         "author": "tosh",
         "comments": 1,
         "hn_url": "https://news.ycombinator.com/item?id=51054102",
-        "points": 8,
+        "points": 9,
         "topics": [
           "javascript_libraries"
         ]
@@ -516,17 +512,19 @@
         "author": "tosh",
         "children": [
           51054918,
+          51066734,
+          51065726,
           51057668
         ],
         "created_at": "2026-12-25T21:23:34Z",
         "created_at_i": 1798233814,
         "num_comments": 1,
         "objectID": "51054102",
-        "points": 8,
+        "points": 9,
         "story_id": 51054102,
         "story_text": "TL;DR:<p><pre><code>  * 1M wikipedia articles stored on-device\n  * Apple Foundation Model or Gemma 4 on-device AI\n  * agent has access to the on-device wikipedia search\n</code></pre>\nWorks fully offline, no account creation, no tracking, no in-app purchases<p>Hey everyone!<p>A few days ago I wondered what the current state of local models for the iPhone is.<p>While we had many big model releases in the last weeks and months it unfortunately is a bit quiet on the small model front.<p>There are a few iOS apps that allow you to download small models and quants of larger models but most feel a bit like tech demos.<p>You can chat with a model or configure tool calls (e.g. Google&#x27;s Edge Library is quite impressive) but I was missing a somewhat polished app that combines the models with something useful.<p>That&#x27;s why I built Atlas.<p>It&#x27;s a curated Wikipedia snapshot, 1M most popular articles over the last 3 months (to take the edge off of popularity spikes), more popular articles have more images, less popular articles have 1 or no images.<p>Text is compressed w&#x2F; brotli, images are smaller re-encoded avif based on higher resolution Wikipedia images.<p>The Wikipedia articles are in SQLite with BM25 and the agent has a way to search, fetch a specific article or to fetch specific segments of an article.<p>The agent also has ability to evaluate JavaScript (e.g. for doing simple math).<p>All that said:<p>If you are used to agents powered by larger (and especially newer, larger) models: this is not like that.<p>Apple Foundation Model 3 Core + Advanced as well as Gemma 4 e2b + e4b can use tools and they are ok at fetching data, summarizing and doing a bit of JavaScript but they are reaching their limits fast.<p>That said: it is very magical to have all of that working in your pocket, completely off-line.<p>Also even without access to something like Wikipedia Gemma 4 e2b and especially e4b are quite knowledgeable when you consider that the weights are below 5gb of storage.<p>In any case: I can&#x27;t wait for an update to the Apple Foundation Models or for Gemma 5.<p>I also hope to see more activity in this space from other labs.<p>This is not yet GPT-5 in your pocket.<p>But in many ways Gemma 4 e4b with access to Wikipedia and Javascript is already better than ChatGPT back when it did not yet have web access or an environment to execute code.<p>Looking forward to any feedback or thoughts you have!",
         "title": "Show HN: Atlas: on-device Wikipedia and on-device AI",
-        "updated_at": "2026-12-26T05:14:32Z",
+        "updated_at": "2026-12-26T21:12:54Z",
         "url": "https://apps.apple.com/at/app/atlas-library/id6849308820"
       },
       "source": "hackernews",
@@ -546,7 +544,7 @@
           "web",
           "javascript"
         ],
-        "why_it_matters": "Bento is an IDE that allows developers to work on their projects in one window."
+        "why_it_matters": "The article describes the features and benefits of Bento, an IDE for back-end developers in the agni"
       },
       "id": "hackernews:51007067",
       "metadata": {
@@ -631,7 +629,7 @@
           "web",
           "javascript"
         ],
-        "why_it_matters": "Surveil.watch is a tool that allows you to view the Meta Viewer of Magic: The Gathering."
+        "why_it_matters": "The article describes the features and benefits of Surveil.watch, a Magic: The Gathering Meta Viewer"
       },
       "id": "hackernews:50867547",
       "metadata": {
@@ -706,7 +704,7 @@
           "web",
           "javascript"
         ],
-        "why_it_matters": "The article discusses the process of writing code and the lessons learned from the process."
+        "why_it_matters": "The article describes the benefits and drawbacks of using agents to write code, and how it can be a "
       },
       "id": "hackernews:51058456",
       "metadata": {
@@ -764,16 +762,16 @@
     {
       "analysis": {
         "category": "javascript_framework",
-        "recommendation": "пропустить",
+        "recommendation": "наблюдать",
         "relevance_score": 0,
         "status": "ok",
         "summary": "Show HN: Graphvein – Trace calls to handlers and tables across repos, no LLM",
         "tags": [
           "javascript",
           "framework",
-          "developer-tools"
+          "trace calls to table"
         ],
-        "why_it_matters": "This is a JavaScript framework that allows developers to track calls to handlers and tables across a"
+        "why_it_matters": "This is a JavaScript framework that uses a new method to trace calls to handlers and tables across a"
       },
       "id": "hackernews:50656925",
       "metadata": {
@@ -844,16 +842,16 @@
     {
       "analysis": {
         "category": "javascript_framework",
-        "recommendation": "пропустить",
+        "recommendation": "наблюдать",
         "relevance_score": 0,
         "status": "ok",
         "summary": "Show HN: SQLite's canonical JavaScript/WASM now builds without Emscripten",
         "tags": [
           "javascript",
           "framework",
-          "database"
+          "canonical JS/WASM"
         ],
-        "why_it_matters": "This is a JavaScript framework that allows developers to build applications using SQLite, and it"
+        "why_it_matters": "This is a JavaScript framework that uses a new method to build a canonical JS/WASM"
       },
       "id": "hackernews:50947108",
       "metadata": {
@@ -924,17 +922,17 @@
     },
     {
       "analysis": {
-        "category": "css_tool",
-        "recommendation": "пропустить",
+        "category": "css_framework",
+        "recommendation": "наблюдать",
         "relevance_score": 0,
         "status": "ok",
-        "summary": "Show HN: Fold.page – Turn HTML/CSS/JS into 3D web pages",
+        "summary": "Fold.page – A 3D rendering system for standard web pages",
         "tags": [
-          "javascript",
-          "library",
-          "web-design"
+          "css",
+          "framework",
+          "3D rendering"
         ],
-        "why_it_matters": "This is a JavaScript library that allows developers to convert HTML, CSS, and JavaScript into 3D web"
+        "why_it_matters": "This is a CSS framework that uses a new method to render web pages"
       },
       "id": "hackernews:50937787",
       "metadata": {
@@ -1008,16 +1006,16 @@
     {
       "analysis": {
         "category": "css_framework",
-        "recommendation": "пропустить",
+        "recommendation": "наблюдать",
         "relevance_score": 0,
         "status": "ok",
         "summary": "Show HN: Kerf – a CSS framework that fails the build on accessibility errors",
         "tags": [
-          "css",
-          "framework",
-          "build errors"
+          "css_framework",
+          "build",
+          "accessibility_errors"
         ],
-        "why_it_matters": "The framework is a CSS framework that fails to build on accessibility errors, which is a significant"
+        "why_it_matters": "This is a news article about a CSS framework called Kerf, which is known for failing to build on the"
       },
       "id": "hackernews:50795839",
       "metadata": {
@@ -1081,16 +1079,16 @@
     {
       "analysis": {
         "category": "web_technology",
-        "recommendation": "пропустить",
+        "recommendation": "наблюдать",
         "relevance_score": 0,
         "status": "ok",
-        "summary": "Show HN: RetroHub – an open-source libretro front end for macOS and Windows",
+        "summary": "RetroHub – an open-source libretro front end for macOS and Windows",
         "tags": [
           "javascript",
-          "library",
-          "game-development"
+          "framework",
+          "libretro"
         ],
-        "why_it_matters": "This is a JavaScript library that allows developers to create retro-style games and applications"
+        "why_it_matters": "This is a JavaScript framework that uses a new method to build a front end for libretro"
       },
       "id": "hackernews:51057367",
       "metadata": {
@@ -1149,7 +1147,7 @@
     {
       "analysis": {
         "category": "javascript_framework",
-        "recommendation": "наблюдать",
+        "recommendation": "пропустить",
         "relevance_score": 0,
         "status": "ok",
         "summary": "Show HN: mib – A 300KiB Vim-Style Markdown Scratchpad for Linux / Wayland",
@@ -1158,7 +1156,7 @@
           "markdown",
           "scratchpad"
         ],
-        "why_it_matters": "This is a 300KiB Vim-Style Markdown Scratchpad for Linux / Wayland, which is a 300KiB Vim-Style HTML"
+        "why_it_matters": "This is a 300KiB Vim-Style Markdown Scratchpad for Linux / Wayland, which is a great tool for making"
       },
       "id": "hackernews:50456803",
       "metadata": {
@@ -1224,16 +1222,16 @@
     {
       "analysis": {
         "category": "javascript_framework",
-        "recommendation": "наблюдать",
+        "recommendation": "пропустить",
         "relevance_score": 0,
         "status": "ok",
         "summary": "Show HN: Python, NumPy, C++/WASM, SIMD, GPU in one editable browser benchmark",
         "tags": [
+          "benchmark",
           "python",
-          "numpy",
-          "c++"
+          "numpy"
         ],
-        "why_it_matters": "This is a Python, NumPy, C++/WASM, SIMD, GPU in one editable browser benchmark, which is a benchmark"
+        "why_it_matters": "This is a benchmark for Python, NumPy, C++/WASM, SIMD, GPU in one editable browser, which is a great"
       },
       "id": "hackernews:50907484",
       "metadata": {
@@ -1301,17 +1299,17 @@
     },
     {
       "analysis": {
-        "category": "css_tool",
-        "recommendation": "наблюдать",
+        "category": "javascript_framework",
+        "recommendation": "пропустить",
         "relevance_score": 0,
         "status": "ok",
         "summary": "Show HN: TasteLab, iterative UI design with agents",
         "tags": [
-          "taste",
           "ui",
-          "design"
+          "design",
+          "agents"
         ],
-        "why_it_matters": "This is a TasteLab, iterative UI design with agents, which is a UI design tool"
+        "why_it_matters": "This is a tool for designing UIs, which is a great tool for"
       },
       "id": "hackernews:50922646",
       "metadata": {
@@ -1381,16 +1379,16 @@
     {
       "analysis": {
         "category": "css_framework",
-        "recommendation": "наблюдать",
+        "recommendation": "пропустить",
         "relevance_score": 0,
         "status": "ok",
         "summary": "Olive CSS: Utility class vanilla CSS framework, Lisp powered, Tailwind syntax",
         "tags": [
           "css",
-          "utility",
+          "framework",
           "vanilla"
         ],
-        "why_it_matters": "Olive CSS: Utility class vanilla CSS framework, Lisp powered, Tailwind syntax, which is a utility"
+        "why_it_matters": "This is a utility class vanilla CSS framework, which is a great tool for"
       },
       "id": "hackernews:50757717",
       "metadata": {
@@ -1456,7 +1454,7 @@
     {
       "analysis": {
         "category": "web_technology",
-        "recommendation": "наблюдать",
+        "recommendation": "пропустить",
         "relevance_score": 0,
         "status": "ok",
         "summary": "Lightkeeper – a server monitoring and management tool, with MCP support",
@@ -1465,7 +1463,7 @@
           "monitoring",
           "management"
         ],
-        "why_it_matters": "Lightkeeper – a server monitoring and management tool, with MCP support, which is a monitoring tool"
+        "why_it_matters": "This is a tool for monitoring and managing servers, which is a great tool for"
       },
       "id": "hackernews:51048980",
       "metadata": {
@@ -1512,6 +1510,7 @@
         ],
         "author": "kalaksi",
         "children": [
+          51065148,
           51056217,
           51049148
         ],
@@ -1523,7 +1522,7 @@
         "story_id": 51048980,
         "story_text": "I&#x27;ve been working on Lightkeeper for quite some time now, and I finally feel like it has most of the features that I was personally looking for in this kind of tool. The work is probably never done, though, as needs evolve and there&#x27;s still improvements and maintenance to do.<p>Like the title says, Lightkeeper is a customizable server monitoring and management tool. It&#x27;s written in Rust and the GUI is done with Qt QML (using qmetaobject-rs).<p>The UI is information dense on purpose. I wanted to have most of the useful information visible without having to click through menus.\nLightkeeper has a file browser, log viewer, certificate monitoring tool, integrated terminal, charts and alert notifications. \nFor a more complete feature list, see <a href=\"https:&#x2F;&#x2F;github.com&#x2F;kalaksi&#x2F;lightkeeper&#x2F;#features\" rel=\"nofollow\">https:&#x2F;&#x2F;github.com&#x2F;kalaksi&#x2F;lightkeeper&#x2F;#features</a><p>The recently added MCP support allows automating maintenance tasks with AI agents in a controlled way.\nAgents can not run arbitrary shell commands, but instead go through Lightkeeper Core which controls what kind of operations are allowed (known as monitoring or command modules in Lightkeeper). User can configure which hosts are visible over MCP, set global or per-host read&#x2F;read-write access and toggle availability of individual operations.<p>The mentioned Lightkeeper Core is an optional backend component that can be run on a separate always-on host. A container image is also available. When using Lighkeeper Core, the GUI can instead act as just a frontend client to it. Multiple parallel GUI and MCP client sessions to a single Core are supported.<p>Under the hood, Lightkeeper works over SSH, acting kind of like a drop-in replacement for shell commands, so it requires no additional software on the monitored hosts. The command results are also automatically used for chart data and alerts.<p>For installation, I recommend using the sandboxed Flatpak, but Fedora and Debian 14 packages are available on GitHub.\nThe MCP binary is multi-platform, but otherwise Lightkeeper currently supports just Linux. I&#x27;m considering other OSes, but don&#x27;t atm have MacOS or Windows available for development&#x2F;testing.<p>GitHub: <a href=\"https:&#x2F;&#x2F;github.com&#x2F;kalaksi&#x2F;lightkeeper&#x2F;\" rel=\"nofollow\">https:&#x2F;&#x2F;github.com&#x2F;kalaksi&#x2F;lightkeeper&#x2F;</a>\nFlathub: <a href=\"https:&#x2F;&#x2F;flathub.org&#x2F;en&#x2F;apps&#x2F;io.github.kalaksi.Lightkeeper\" rel=\"nofollow\">https:&#x2F;&#x2F;flathub.org&#x2F;en&#x2F;apps&#x2F;io.github.kalaksi.Lightkeeper</a>",
         "title": "Show HN: Lightkeeper – a server monitoring and management tool, with MCP support",
-        "updated_at": "2026-12-26T16:58:23Z",
+        "updated_at": "2026-12-26T19:04:06Z",
         "url": "https://github.com/kalaksi/lightkeeper/"
       },
       "source": "hackernews",
@@ -1532,7 +1531,7 @@
       "url": "https://github.com/kalaksi/lightkeeper/"
     }
   ],
-  "generated_at": "2026-12-26T17:18:03.184912+00:00",
+  "generated_at": "2026-12-26T21:21:42.881352+00:00",
   "schema_version": 1,
   "sources": {
     "css_frameworks": {

@@ -13,13 +13,13 @@
         "recommendation": "наблюдать",
         "relevance_score": 0,
         "status": "ok",
-        "summary": "The dark side of everything, nothing is good without the bad and the thing about lightning in a bott",
+        "summary": "Anyone Remember How YC Started and Aaron Swartz?",
         "tags": [
           "javascript",
-          "javascript-library",
-          "css-tool"
+          "framework",
+          "code_mode"
         ],
-        "why_it_matters": "The dark side of everything, nothing is good without the bad and the thing about lightning in a bott"
+        "why_it_matters": "The article discusses the history of YC (Y Combinator) and Aaron Swartz, a key figure in the tech, Y"
       },
       "id": "hackernews:51031691",
       "metadata": {
@@ -85,13 +85,386 @@
         "recommendation": "наблюдать",
         "relevance_score": 0,
         "status": "ok",
+        "summary": "Show HN: ES3D – Making 3D files up to 700 times smaller",
+        "tags": [
+          "javascript",
+          "framework",
+          "code_mode"
+        ],
+        "why_it_matters": "The article explains how ES3D compresses 3D files, making them 700 times smaller than the smallest G"
+      },
+      "id": "hackernews:51061491",
+      "metadata": {
+        "author": "bitilia",
+        "comments": 0,
+        "hn_url": "https://news.ycombinator.com/item?id=51061491",
+        "points": 3,
+        "topics": [
+          "javascript_libraries"
+        ]
+      },
+      "published_at": "2026-12-26T14:36:22Z",
+      "raw": {
+        "_highlightResult": {
+          "author": {
+            "matchLevel": "none",
+            "matchedWords": [],
+            "value": "bitilia"
+          },
+          "story_text": {
+            "fullyHighlighted": false,
+            "matchLevel": "full",
+            "matchedWords": [
+              "javascript",
+              "library"
+            ],
+            "value": "ES3D compresses 3D files by sending them as a description of shapes rather than tessellated triangles. Procedural scenes come out 30–696 times smaller than the smallest glTF variant, Draco included, when working on models that can be built from shapes and repetition. It is a <em>JavaScript</em> <em>library</em> on npm.<p>Open-source under Apache-2.0 at <a href=\"https://github.com/bitilia/es3d\" rel=\"nofollow\">https://github.com/bitilia/es3d</a> with documentation at <a href=\"https://es3d.org/\" rel=\"nofollow\">https://es3d.org/</a><p>Feedback wanted: What scenes can I add to the demos? What integrations do I need to work on to make this easier to integrate for you personally? How could I test the usability of the format for modelling done by LLMs?"
+          },
+          "title": {
+            "matchLevel": "none",
+            "matchedWords": [],
+            "value": "Show HN: ES3D – Making 3D files up to 700 times smaller"
+          }
+        },
+        "_tags": [
+          "story",
+          "author_bitilia",
+          "story_51061491",
+          "show_hn"
+        ],
+        "author": "bitilia",
+        "children": [
+          51062127
+        ],
+        "created_at": "2026-12-26T14:36:22Z",
+        "created_at_i": 1798295782,
+        "num_comments": 0,
+        "objectID": "51061491",
+        "points": 3,
+        "story_id": 51061491,
+        "story_text": "ES3D compresses 3D files by sending them as a description of shapes rather than tessellated triangles. Procedural scenes come out 30–696 times smaller than the smallest glTF variant, Draco included, when working on models that can be built from shapes and repetition. It is a JavaScript library on npm.<p>Open-source under Apache-2.0 at <a href=\"https:&#x2F;&#x2F;github.com&#x2F;bitilia&#x2F;es3d\" rel=\"nofollow\">https:&#x2F;&#x2F;github.com&#x2F;bitilia&#x2F;es3d</a> with documentation at <a href=\"https:&#x2F;&#x2F;es3d.org&#x2F;\" rel=\"nofollow\">https:&#x2F;&#x2F;es3d.org&#x2F;</a><p>Feedback wanted: What scenes can I add to the demos? What integrations do I need to work on to make this easier to integrate for you personally? How could I test the usability of the format for modelling done by LLMs?",
+        "title": "Show HN: ES3D – Making 3D files up to 700 times smaller",
+        "updated_at": "2026-12-26T15:30:36Z"
+      },
+      "source": "hackernews",
+      "summary": "ES3D compresses 3D files by sending them as a description of shapes rather than tessellated triangles. Procedural scenes come out 30–696 times smaller than the smallest glTF variant, Draco included, when working on models that can be built from shapes and repetition. It is a JavaScript library on npm.<p>Open-source under Apache-2.0 at <a href=\"https:&#x2F;&#x2F;github.com&#x2F;bitilia&#x2F;es3d\" rel=\"nofollow\">https:&#x2F;&#x2F;github.com&#x2F;bitilia&#x2F;es3d</a> with documentation at <a href=\"https:&#x2F;&#x2F;es3d.org&#x2F;\" rel=\"nofollow\">https:&#x2F;&#x2F;es3d.org&#x2F;</a><p>Feedback wanted: What scenes can I add to the demos? What integrations do I need to work on to make this easier to integrate for you personally? How could I test the usability of the format for modelling done by LLMs?",
+      "title": "Show HN: ES3D – Making 3D files up to 700 times smaller",
+      "url": "https://news.ycombinator.com/item?id=51061491"
+    },
+    {
+      "analysis": {
+        "category": "javascript_framework",
+        "recommendation": "наблюдать",
+        "relevance_score": 0,
+        "status": "ok",
+        "summary": "Show HN: Freehands – Minimal harness unleashes frontier models via code modes",
+        "tags": [
+          "javascript",
+          "framework",
+          "code_mode"
+        ],
+        "why_it_matters": "The article describes the Freehands code mode, which is a minimal harness that can be used to create"
+      },
+      "id": "hackernews:51017780",
+      "metadata": {
+        "author": "zachgray",
+        "comments": 13,
+        "hn_url": "https://news.ycombinator.com/item?id=51017780",
+        "points": 19,
+        "topics": [
+          "css_tools"
+        ]
+      },
+      "published_at": "2026-12-23T03:00:31Z",
+      "raw": {
+        "_highlightResult": {
+          "author": {
+            "matchLevel": "none",
+            "matchedWords": [],
+            "value": "zachgray"
+          },
+          "story_text": {
+            "fullyHighlighted": false,
+            "matchLevel": "full",
+            "matchedWords": [
+              "css",
+              "tool"
+            ],
+            "value": "If you're interested in the lore:<p>I was inspired by Microsoft's findings in the Freehand paper: all current harnesses are proven to degrade performance of frontier models and should just get out of the way. Disappointed that the reference impl is Python + web ui and as a gamedev working sometimes on Windows, the lack of support was a dealbreaker. Being a long time rust enjoyer, I figured I'd take a crack at doing it natively and fully cross-platform and taking full advantage of my hardware (GPU go Brrrr).<p>Apart from the freehand baseline, it struck me that further (token and cost) efficiency could be gained by allowing the models to use other languages to interact with the system (code mode) as bash isn't necessarily ideal, so I first replaced it with a single &quot;code mode&quot; <em>tool</em> via OCaml and Shexp (shout out to the homie Gleb for the inspiration, and Jane Street for the awesome tools), and was blown away by the improvements on evals and fascinated to see comprehensible intelligible programs in the chat rather than the typical hellish wall of bash. One thing led to another, and I ended up with the first set of novel contributions:<p>1: a code mode protocol allowing other languages to easily be added to the harness without rebuilding/relinking<p>2: stateful code notebooks that allow the model to define and reuse helper functions and values across tasks and turns tailored specifically to its specific approach to a given assignment (and a collaborative UI where the user can view and interact directly with these notebooks)<p>3: auto code mode: the model picks among a set of languages for the task at hand<p>Interpreted languages are the obvious choice here but surprisingly, I found that the powerful models are actually sometimes more token efficient and faster using C++ across the common SWE-bench and similar tasks. And with enough sweat and tears, the performance delta of a few ms of JIT is negligible compared to long API calls.<p>Using the protocol it was simple to add SQL support via DuckDB, and this radically improves performance at numerical and analytic tasks such as DABstep; the model can directly emit SQL right against the data files and get the values back, so this was like a 70% improvement over typical harnesses in tokens and 50% improvement in overall completion time.<p>The final thing I found here that I think is promising is that frontier models can actually collaborate quite well in the same local workspace without git worktrees if given the tools to do so. Worktrees are IMO not a solution if you work in large monorepos or in gamedev; its not feasible to have multiple 500gib+ output dirs and the build overhead, even with sccache, bazel remote cache, etc, it is not solved. And even with worktrees, you've just deferred the merge conflict for later.<p>So the last contribution is a &quot;peering&quot; protocol that allows any instance of the agent to automatically connect to its peers sharing a project dir over a shared memory message bus and exchange information such as:\n- file write locks for overlapping updates\n- notifications about other writes a model should know about and react to before writing its batch\n- future goals on the horizon, such as &quot;I am going to delete package A&quot; which other sessions can plan around<p>I benchmarked this with concurrent agents working in the same workdir on cooperbench problems as well as a few clustered commits from <em>OSS</em> projects, and found that peered instances reliably complete the task faster and with less input/output tokens than unpeered, or than another flagship harness given the same set of overlapping tasks.<p>More details can be found in the docs and code, including benchmark results and the evals and runner for all of this stuff.<p>Disclaimer: I used this <em>tool</em> to implement the entire project after bootstrapping with a throwaway python prototype. There may be some rough edges, especially in documents.<p>Happy holidays!"
+          },
+          "title": {
+            "matchLevel": "none",
+            "matchedWords": [],
+            "value": "Show HN: Freehands – Minimal harness unleashes frontier models via code modes"
+          },
+          "url": {
+            "matchLevel": "none",
+            "matchedWords": [],
+            "value": "https://github.com/zachgrayio/freehands"
+          }
+        },
+        "_tags": [
+          "story",
+          "author_zachgray",
+          "story_51017780",
+          "show_hn"
+        ],
+        "author": "zachgray",
+        "children": [
+          51018819,
+          51059285,
+          51018532,
+          51026723,
+          51023135,
+          51020811,
+          51017992,
+          51055513,
+          51017872
+        ],
+        "created_at": "2026-12-23T03:00:31Z",
+        "created_at_i": 1797994831,
+        "num_comments": 13,
+        "objectID": "51017780",
+        "points": 19,
+        "story_id": 51017780,
+        "story_text": "If you&#x27;re interested in the lore:<p>I was inspired by Microsoft&#x27;s findings in the Freehand paper: all current harnesses are proven to degrade performance of frontier models and should just get out of the way. Disappointed that the reference impl is Python + web ui and as a gamedev working sometimes on Windows, the lack of support was a dealbreaker. Being a long time rust enjoyer, I figured I&#x27;d take a crack at doing it natively and fully cross-platform and taking full advantage of my hardware (GPU go Brrrr).<p>Apart from the freehand baseline, it struck me that further (token and cost) efficiency could be gained by allowing the models to use other languages to interact with the system (code mode) as bash isn&#x27;t necessarily ideal, so I first replaced it with a single &quot;code mode&quot; tool via OCaml and Shexp (shout out to the homie Gleb for the inspiration, and Jane Street for the awesome tools), and was blown away by the improvements on evals and fascinated to see comprehensible intelligible programs in the chat rather than the typical hellish wall of bash. One thing led to another, and I ended up with the first set of novel contributions:<p>1: a code mode protocol allowing other languages to easily be added to the harness without rebuilding&#x2F;relinking<p>2: stateful code notebooks that allow the model to define and reuse helper functions and values across tasks and turns tailored specifically to its specific approach to a given assignment (and a collaborative UI where the user can view and interact directly with these notebooks)<p>3: auto code mode: the model picks among a set of languages for the task at hand<p>Interpreted languages are the obvious choice here but surprisingly, I found that the powerful models are actually sometimes more token efficient and faster using C++ across the common SWE-bench and similar tasks. And with enough sweat and tears, the performance delta of a few ms of JIT is negligible compared to long API calls.<p>Using the protocol it was simple to add SQL support via DuckDB, and this radically improves performance at numerical and analytic tasks such as DABstep; the model can directly emit SQL right against the data files and get the values back, so this was like a 70% improvement over typical harnesses in tokens and 50% improvement in overall completion time.<p>The final thing I found here that I think is promising is that frontier models can actually collaborate quite well in the same local workspace without git worktrees if given the tools to do so. Worktrees are IMO not a solution if you work in large monorepos or in gamedev; its not feasible to have multiple 500gib+ output dirs and the build overhead, even with sccache, bazel remote cache, etc, it is not solved. And even with worktrees, you&#x27;ve just deferred the merge conflict for later.<p>So the last contribution is a &quot;peering&quot; protocol that allows any instance of the agent to automatically connect to its peers sharing a project dir over a shared memory message bus and exchange information such as:\n- file write locks for overlapping updates\n- notifications about other writes a model should know about and react to before writing its batch\n- future goals on the horizon, such as &quot;I am going to delete package A&quot; which other sessions can plan around<p>I benchmarked this with concurrent agents working in the same workdir on cooperbench problems as well as a few clustered commits from OSS projects, and found that peered instances reliably complete the task faster and with less input&#x2F;output tokens than unpeered, or than another flagship harness given the same set of overlapping tasks.<p>More details can be found in the docs and code, including benchmark results and the evals and runner for all of this stuff.<p>Disclaimer: I used this tool to implement the entire project after bootstrapping with a throwaway python prototype. There may be some rough edges, especially in documents.<p>Happy holidays!",
+        "title": "Show HN: Freehands – Minimal harness unleashes frontier models via code modes",
+        "updated_at": "2026-12-26T17:15:21Z",
+        "url": "https://github.com/zachgrayio/freehands"
+      },
+      "source": "hackernews",
+      "summary": "If you&#x27;re interested in the lore:<p>I was inspired by Microsoft&#x27;s findings in the Freehand paper: all current harnesses are proven to degrade performance of frontier models and should just get out of the way. Disappointed that the reference impl is Python + web ui and as a gamedev working sometimes on Windows, the lack of support was a dealbreaker. Being a long time rust enjoyer, I figured I&#x27;d take a crack at doing it natively and fully cross-platform and taking full advantage of my hardware (GPU go Brrrr).<p>Apart from the freehand baseline, it struck me that further (token and cost) efficiency could be gained by allowing the models to use other languages to interact with the system (code mode) as bash isn&#x27;t necessarily ideal, so I first replaced it with a single &quot;code mode&quot; tool via OCaml and Shexp (shout out to the homie Gleb for the inspiration, and Jane Street for the awesome tools), and was blown away by the improvements on evals and fascinated to see comprehensible intelligible programs in the chat rather than the typical hellish wall of bash. One thing led to another, and I ended up with the first set of novel contributions:<p>1: a code mode protocol allowing other languages to easily be added to the harness without rebuilding&#x2F;relinking<p>2: stateful code notebooks that allow the model to define and reuse helper functions and values across tasks and turns tailored specifically to its specific approach to a given assignment (and a collaborative UI where the user can view and interact directly with these notebooks)<p>3: auto code mode: the model picks among a set of languages for the task at hand<p>Interpreted languages are the obvious choice here but surprisingly, I found that the powerful models are actually sometimes more token efficient and faster using C++ across the common SWE-bench and similar tasks. And with enough sweat and tears, the performance delta of a few ms of JIT is negligible compared to long API calls.<p>Using the protocol it was simple to add SQL support via DuckDB, and this radically improves performance at numerical and analytic tasks such as DABstep; the model can directly emit SQL right against the data files and get the values back, so this was like a 70% improvement over typical harnesses in tokens and 50% improvement in overall completion time.<p>The final thing I found here that I think is promising is that frontier models can actually collaborate quite well in the same local workspace without git worktrees if given the tools to do so. Worktrees are IMO not a solution if you work in large monorepos or in gamedev; its not feasible to have multiple 500gib+ output dirs and the build overhead, even with sccache, bazel remote cache, etc, it is not solved. And even with worktrees, you&#x27;ve just deferred the merge conflict for later.<p>So the last contribution is a &quot;peering&quot; protocol that allows any instance of the agent to automatically connect to its peers sharing a project dir over a shared memory message bus and exchange information such as:\n- file write locks for overlapping updates\n- notifications about other writes a model should know about and react to before writing its batch\n- future goals on the horizon, such as &quot;I am going to delete package A&quot; which other sessions can plan around<p>I benchmarked this with concurrent agents working in the same workdir on cooperbench problems as well as a few clustered commits from OSS projects, and found that peered instances reliably complete the task faster and with less input&#x2F;output tokens than unpeered, or than another flagship harness given the same set of overlapping tasks.<p>More details can be found in the docs and code, including benchmark results and the evals and runner for all of this stuff.<p>Disclaimer: I used this tool to implement the entire project after bootstrapping with a throwaway python prototype. There may be some rough edges, especially in documents.<p>Happy holidays!",
+      "title": "Show HN: Freehands – Minimal harness unleashes frontier models via code modes",
+      "url": "https://github.com/zachgrayio/freehands"
+    },
+    {
+      "analysis": {
+        "category": "javascript_framework",
+        "recommendation": "наблюдать",
+        "relevance_score": 0,
+        "status": "ok",
+        "summary": "Show HN: Universal Code Maker, QR and barcode generators with labels and guides",
+        "tags": [
+          "javascript",
+          "framework",
+          "code_mode"
+        ],
+        "why_it_matters": "The article provides a free set of code makers, QR and barcode generators, which can be used to"
+      },
+      "id": "hackernews:50906378",
+      "metadata": {
+        "author": "chandramani1451",
+        "comments": 0,
+        "hn_url": "https://news.ycombinator.com/item?id=50906378",
+        "points": 1,
+        "topics": [
+          "css_tools",
+          "css_frameworks"
+        ]
+      },
+      "published_at": "2026-12-15T15:48:03Z",
+      "raw": {
+        "_highlightResult": {
+          "author": {
+            "matchLevel": "none",
+            "matchedWords": [],
+            "value": "chandramani1451"
+          },
+          "story_text": {
+            "fullyHighlighted": false,
+            "matchLevel": "full",
+            "matchedWords": [
+              "css",
+              "tool"
+            ],
+            "value": "Hi, \nThis project offers a free set of QR and barcode generators.\nThe <em>tool</em> is completely free to use, as it's browser based application we are not uploading any of your codes or camera frames, it all stays locally in your browser.\nThis project is intended as a suite that offers generation to customization of codes and labels complete with guides.\nCurrently this project supports 10 barcode and 13 QR code types. \nUnder the hood, it's plain HTML, <em>CSS</em> and JS with no frameworks or backend. All of the generation of codes and scanning is done in your browser locally using unmodified open-source libraries.\nThings to know before use:\n    Every code is static only (we are not doing dynamic codes for now)\n    The <em>tool</em> can generate retail barcodes but you have to get the number from legitimate source (Check for your country specific requirements), we also offer guides on how to get those.\n    Always check the generated codes with a scanner before mass printing.\n    We use Google Analytics, AdSense, Cloudflare Web Analytics, normal server logs, and disclosed Amazon affiliate links on barcode pages.<p>I would appreciate some feedback on how our <em>tool</em> is helping you out, or if you need more features or some modifications. We are open to suggestions."
+          },
+          "title": {
+            "matchLevel": "none",
+            "matchedWords": [],
+            "value": "Show HN: Universal Code Maker, QR and barcode generators with labels and guides"
+          },
+          "url": {
+            "matchLevel": "none",
+            "matchedWords": [],
+            "value": "https://universalcodemaker.com/"
+          }
+        },
+        "_tags": [
+          "story",
+          "author_chandramani1451",
+          "story_50906378",
+          "show_hn"
+        ],
+        "author": "chandramani1451",
+        "created_at": "2026-12-15T15:48:03Z",
+        "created_at_i": 1797349683,
+        "num_comments": 0,
+        "objectID": "50906378",
+        "points": 1,
+        "story_id": 50906378,
+        "story_text": "Hi, \nThis project offers a free set of QR and barcode generators.\nThe tool is completely free to use, as it&#x27;s browser based application we are not uploading any of your codes or camera frames, it all stays locally in your browser.\nThis project is intended as a suite that offers generation to customization of codes and labels complete with guides.\nCurrently this project supports 10 barcode and 13 QR code types. \nUnder the hood, it&#x27;s plain HTML, CSS and JS with no frameworks or backend. All of the generation of codes and scanning is done in your browser locally using unmodified open-source libraries.\nThings to know before use:\n    Every code is static only (we are not doing dynamic codes for now)\n    The tool can generate retail barcodes but you have to get the number from legitimate source (Check for your country specific requirements), we also offer guides on how to get those.\n    Always check the generated codes with a scanner before mass printing.\n    We use Google Analytics, AdSense, Cloudflare Web Analytics, normal server logs, and disclosed Amazon affiliate links on barcode pages.<p>I would appreciate some feedback on how our tool is helping you out, or if you need more features or some modifications. We are open to suggestions.",
+        "title": "Show HN: Universal Code Maker, QR and barcode generators with labels and guides",
+        "updated_at": "2026-12-15T15:54:38Z",
+        "url": "https://universalcodemaker.com/"
+      },
+      "source": "hackernews",
+      "summary": "Hi, \nThis project offers a free set of QR and barcode generators.\nThe tool is completely free to use, as it&#x27;s browser based application we are not uploading any of your codes or camera frames, it all stays locally in your browser.\nThis project is intended as a suite that offers generation to customization of codes and labels complete with guides.\nCurrently this project supports 10 barcode and 13 QR code types. \nUnder the hood, it&#x27;s plain HTML, CSS and JS with no frameworks or backend. All of the generation of codes and scanning is done in your browser locally using unmodified open-source libraries.\nThings to know before use:\n    Every code is static only (we are not doing dynamic codes for now)\n    The tool can generate retail barcodes but you have to get the number from legitimate source (Check for your country specific requirements), we also offer guides on how to get those.\n    Always check the generated codes with a scanner before mass printing.\n    We use Google Analytics, AdSense, Cloudflare Web Analytics, normal server logs, and disclosed Amazon affiliate links on barcode pages.<p>I would appreciate some feedback on how our tool is helping you out, or if you need more features or some modifications. We are open to suggestions.",
+      "title": "Show HN: Universal Code Maker, QR and barcode generators with labels and guides",
+      "url": "https://universalcodemaker.com/"
+    },
+    {
+      "analysis": {
+        "category": "javascript_framework",
+        "recommendation": "наблюдать",
+        "relevance_score": 0,
+        "status": "ok",
+        "summary": "Show HN: Trying to replicate how engineers work with Decispher",
+        "tags": [
+          "javascript",
+          "framework",
+          "code_mode"
+        ],
+        "why_it_matters": "The article discusses how engineers work, and how Decispher can be used to simulate this"
+      },
+      "id": "hackernews:51060203",
+      "metadata": {
+        "author": "iamalizaidi",
+        "comments": 0,
+        "hn_url": "https://news.ycombinator.com/item?id=51060203",
+        "points": 2,
+        "topics": [
+          "web_technologies"
+        ]
+      },
+      "published_at": "2026-12-26T12:07:42Z",
+      "raw": {
+        "_highlightResult": {
+          "author": {
+            "matchLevel": "none",
+            "matchedWords": [],
+            "value": "iamalizaidi"
+          },
+          "story_text": {
+            "fullyHighlighted": false,
+            "matchLevel": "full",
+            "matchedWords": [
+              "frontend"
+            ],
+            "value": "Hi HN,<p>I am Ali, and I am building Decispher. AI basically mimics how the human mind thinks. With Decispher, I am trying to mimic how human engineers work.<p>What qualities does an impactful human developer have?<p>1) Context of the project and its anomalies\n2) Coding knowledge\n3) A unique way of accomplishing things<p>The 2nd point is covered by today's LLMs and AI agents. What they lack, and what's equally beneficial, is points 1 and 3. That's why we see some devs work brilliantly with AI while others struggle. It's not because their agent is dumb, it's mainly because it doesn't have context around the problem.<p>To tackle this, I have built the Decispher Context Engine. It silently captures fragments of context across engineering workflows like Slack, Jira, PRs, and coding sessions, and fuses all of them into a single queryable context. This context is later passed on smartly to a dev or agent working on a similar problem, so even a lame prompt or a new piece of work turns out great.<p>For point 3, we have Decispher Memory. It stores what an agent needs to remember while working, like coding preferences, working style and so on. You can also group similar memories into sets, like a <em>frontend</em>-set, to inject common memories in one go.<p>Hope you like it!<p>Try it here at <a href=\"https://decispher.com\" rel=\"nofollow\">https://decispher.com</a>"
+          },
+          "title": {
+            "matchLevel": "none",
+            "matchedWords": [],
+            "value": "Show HN: Trying to replicate how engineers work with Decispher"
+          }
+        },
+        "_tags": [
+          "story",
+          "author_iamalizaidi",
+          "story_51060203",
+          "show_hn"
+        ],
+        "author": "iamalizaidi",
+        "created_at": "2026-12-26T12:07:42Z",
+        "created_at_i": 1798286862,
+        "num_comments": 0,
+        "objectID": "51060203",
+        "points": 2,
+        "story_id": 51060203,
+        "story_text": "Hi HN,<p>I am Ali, and I am building Decispher. AI basically mimics how the human mind thinks. With Decispher, I am trying to mimic how human engineers work.<p>What qualities does an impactful human developer have?<p>1) Context of the project and its anomalies\n2) Coding knowledge\n3) A unique way of accomplishing things<p>The 2nd point is covered by today&#x27;s LLMs and AI agents. What they lack, and what&#x27;s equally beneficial, is points 1 and 3. That&#x27;s why we see some devs work brilliantly with AI while others struggle. It&#x27;s not because their agent is dumb, it&#x27;s mainly because it doesn&#x27;t have context around the problem.<p>To tackle this, I have built the Decispher Context Engine. It silently captures fragments of context across engineering workflows like Slack, Jira, PRs, and coding sessions, and fuses all of them into a single queryable context. This context is later passed on smartly to a dev or agent working on a similar problem, so even a lame prompt or a new piece of work turns out great.<p>For point 3, we have Decispher Memory. It stores what an agent needs to remember while working, like coding preferences, working style and so on. You can also group similar memories into sets, like a frontend-set, to inject common memories in one go.<p>Hope you like it!<p>Try it here at <a href=\"https:&#x2F;&#x2F;decispher.com\" rel=\"nofollow\">https:&#x2F;&#x2F;decispher.com</a>",
+        "title": "Show HN: Trying to replicate how engineers work with Decispher",
+        "updated_at": "2026-12-26T12:11:20Z"
+      },
+      "source": "hackernews",
+      "summary": "Hi HN,<p>I am Ali, and I am building Decispher. AI basically mimics how the human mind thinks. With Decispher, I am trying to mimic how human engineers work.<p>What qualities does an impactful human developer have?<p>1) Context of the project and its anomalies\n2) Coding knowledge\n3) A unique way of accomplishing things<p>The 2nd point is covered by today&#x27;s LLMs and AI agents. What they lack, and what&#x27;s equally beneficial, is points 1 and 3. That&#x27;s why we see some devs work brilliantly with AI while others struggle. It&#x27;s not because their agent is dumb, it&#x27;s mainly because it doesn&#x27;t have context around the problem.<p>To tackle this, I have built the Decispher Context Engine. It silently captures fragments of context across engineering workflows like Slack, Jira, PRs, and coding sessions, and fuses all of them into a single queryable context. This context is later passed on smartly to a dev or agent working on a similar problem, so even a lame prompt or a new piece of work turns out great.<p>For point 3, we have Decispher Memory. It stores what an agent needs to remember while working, like coding preferences, working style and so on. You can also group similar memories into sets, like a frontend-set, to inject common memories in one go.<p>Hope you like it!<p>Try it here at <a href=\"https:&#x2F;&#x2F;decispher.com\" rel=\"nofollow\">https:&#x2F;&#x2F;decispher.com</a>",
+      "title": "Show HN: Trying to replicate how engineers work with Decispher",
+      "url": "https://news.ycombinator.com/item?id=51060203"
+    },
+    {
+      "analysis": {
+        "category": "javascript_framework",
+        "recommendation": "пропустить",
+        "relevance_score": 0,
+        "status": "ok",
+        "summary": "Why build another JavaScript framework when we have React, Vue, and Angular?",
+        "tags": [
+          "react",
+          "vue",
+          "angular"
+        ],
+        "why_it_matters": "JavaScript frameworks like React, Vue, and Angular are popular due to their ease of use and the fact"
+      },
+      "id": "hackernews:50898411",
+      "metadata": {
+        "author": "akhi-ninja",
+        "comments": 0,
+        "hn_url": "https://news.ycombinator.com/item?id=50898411",
+        "points": 2,
+        "topics": [
+          "javascript_frameworks"
+        ]
+      },
+      "published_at": "2026-12-14T22:51:44Z",
+      "raw": {
+        "_highlightResult": {
+          "author": {
+            "matchLevel": "none",
+            "matchedWords": [],
+            "value": "akhi-ninja"
+          },
+          "title": {
+            "fullyHighlighted": false,
+            "matchLevel": "full",
+            "matchedWords": [
+              "javascript",
+              "framework"
+            ],
+            "value": "Why build another <em>JavaScript</em> <em>framework</em> when we have React, Vue, and Angular?"
+          },
+          "url": {
+            "matchLevel": "none",
+            "matchedWords": [],
+            "value": "https://rivunex.vercel.app/"
+          }
+        },
+        "_tags": [
+          "story",
+          "author_akhi-ninja",
+          "story_50898411"
+        ],
+        "author": "akhi-ninja",
+        "children": [
+          50898412
+        ],
+        "created_at": "2026-12-14T22:51:44Z",
+        "created_at_i": 1797288704,
+        "num_comments": 0,
+        "objectID": "50898411",
+        "points": 2,
+        "story_id": 50898411,
+        "title": "Why build another JavaScript framework when we have React, Vue, and Angular?",
+        "updated_at": "2026-12-15T04:29:37Z",
+        "url": "https://rivunex.vercel.app/"
+      },
+      "source": "hackernews",
+      "summary": "",
+      "title": "Why build another JavaScript framework when we have React, Vue, and Angular?",
+      "url": "https://rivunex.vercel.app/"
+    },
+    {
+      "analysis": {
+        "category": "javascript_framework",
+        "recommendation": "пропустить",
+        "relevance_score": 0,
+        "status": "ok",
         "summary": "Atlas: on-device Wikipedia and on-device AI",
         "tags": [
           "javascript",
-          "javascript-library",
-          "css-tool"
+          "web",
+          "javascript"
         ],
-        "why_it_matters": "Atlas: on-device Wikipedia and on-device AI"
+        "why_it_matters": "Atlas is a tool that allows you to store and access on-device Wikipedia articles and on-device AI."
       },
       "id": "hackernews:51054102",
       "metadata": {
@@ -164,113 +537,34 @@
     {
       "analysis": {
         "category": "javascript_framework",
-        "recommendation": "наблюдать",
+        "recommendation": "пропустить",
         "relevance_score": 0,
         "status": "ok",
-        "summary": "Universal Code Maker, QR and barcode generators with labels and guides",
+        "summary": "Bento, an IDE for back-end devs in agentic coding era, built in Go",
         "tags": [
           "javascript",
-          "javascript-library",
-          "css-tool"
+          "web",
+          "javascript"
         ],
-        "why_it_matters": "Universal Code Maker, QR and barcode generators with labels and guides"
+        "why_it_matters": "Bento is an IDE that allows developers to work on their projects in one window."
       },
-      "id": "hackernews:51048064",
+      "id": "hackernews:51007067",
       "metadata": {
-        "author": "stranger-ss",
-        "comments": 0,
-        "hn_url": "https://news.ycombinator.com/item?id=51048064",
-        "points": 2,
+        "author": "roblaszczak",
+        "comments": 3,
+        "hn_url": "https://news.ycombinator.com/item?id=51007067",
+        "points": 6,
         "topics": [
           "css_tools"
         ]
       },
-      "published_at": "2026-12-25T10:29:57Z",
-      "raw": {
-        "_highlightResult": {
-          "author": {
-            "fullyHighlighted": false,
-            "matchLevel": "partial",
-            "matchedWords": [
-              "css"
-            ],
-            "value": "stranger-<em>ss</em>"
-          },
-          "title": {
-            "fullyHighlighted": false,
-            "matchLevel": "partial",
-            "matchedWords": [
-              "tool"
-            ],
-            "value": "What should an MCP <em>tool</em> do when its answer is too big?"
-          },
-          "url": {
-            "fullyHighlighted": false,
-            "matchLevel": "partial",
-            "matchedWords": [
-              "tool"
-            ],
-            "value": "https://serhiisoldatov.dev/blog/mcp-<em>tool</em>-response-too-large/"
-          }
-        },
-        "_tags": [
-          "story",
-          "author_stranger-ss",
-          "story_51048064"
-        ],
-        "author": "stranger-ss",
-        "children": [
-          51049979,
-          51048106,
-          51048065
-        ],
-        "created_at": "2026-12-25T10:29:57Z",
-        "created_at_i": 1798194597,
-        "num_comments": 0,
-        "objectID": "51048064",
-        "points": 2,
-        "story_id": 51048064,
-        "title": "What should an MCP tool do when its answer is too big?",
-        "updated_at": "2026-12-25T17:37:03Z",
-        "url": "https://serhiisoldatov.dev/blog/mcp-tool-response-too-large/"
-      },
-      "source": "hackernews",
-      "summary": "",
-      "title": "What should an MCP tool do when its answer is too big?",
-      "url": "https://serhiisoldatov.dev/blog/mcp-tool-response-too-large/"
-    },
-    {
-      "analysis": {
-        "category": "javascript_framework",
-        "recommendation": "пропустить",
-        "relevance_score": 0,
-        "status": "ok",
-        "summary": "Free QR and barcode generators with labels and guides",
-        "tags": [
-          "javascript",
-          "code",
-          "generator"
-        ],
-        "why_it_matters": "This project offers a free set of QR and barcode generators, making it accessible for users without署"
-      },
-      "id": "hackernews:50906378",
-      "metadata": {
-        "author": "chandramani1451",
-        "comments": 0,
-        "hn_url": "https://news.ycombinator.com/item?id=50906378",
-        "points": 1,
-        "topics": [
-          "css_tools",
-          "css_frameworks"
-        ]
-      },
-      "published_at": "2026-12-15T15:48:03Z",
+      "published_at": "2026-12-22T14:18:34Z",
       "raw": {
         "_highlightResult": {
           "author": {
             "matchLevel": "none",
             "matchedWords": [],
-            "value": "chandramani1451"
+            "value": "roblaszczak"
           },
           "story_text": {
             "fullyHighlighted": false,
@@ -279,349 +573,65 @@
               "css",
               "tool"
             ],
-            "value": "Hi, \nThis project offers a free set of QR and barcode generators.\nThe <em>tool</em> is completely free to use, as it's browser based application we are not uploading any of your codes or camera frames, it all stays locally in your browser.\nThis project is intended as a suite that offers generation to customization of codes and labels complete with guides.\nCurrently this project supports 10 barcode and 13 QR code types. \nUnder the hood, it's plain HTML, <em>CSS</em> and JS with no frameworks or backend. All of the generation of codes and scanning is done in your browser locally using unmodified open-source libraries.\nThings to know before use:\n    Every code is static only (we are not doing dynamic codes for now)\n    The <em>tool</em> can generate retail barcodes but you have to get the number from legitimate source (Check for your country specific requirements), we also offer guides on how to get those.\n    Always check the generated codes with a scanner before mass printing.\n    We use Google Analytics, AdSense, Cloudflare Web Analytics, normal server logs, and disclosed Amazon affiliate links on barcode pages.<p>I would appreciate some feedback on how our <em>tool</em> is helping you out, or if you need more features or some modifications. We are open to suggestions."
+            "value": "tl;dr: current <em>tool</em>ing used by professional developers is either legacy IDEs with subpar agent integration or new <em>tool</em>ing built for vibe coders, so we built Bento, a new IDE that allows you to do all your work in one window.<p>Hey, it’s Robert here.<p>If we look back at what changed in professional software development in the last year, I’d go as far as saying it’s more than in the 20 years I’ve been writing code.<p>But there is one thing that didn’t change enough in the last year: the <em>tool</em>ing that we are using. I don’t mean <em>tool</em>s used for vibe coding, but <em>tool</em>s that professional devs need on a daily basis.<p>From what I observed among professional engineers, there are two groups of people:<p>1. still using their old <em>tool</em>s and just running agents in their terminals\n2. using some new <em>tool</em>s like Herdr, T3 Code or Rex together with their old <em>tool</em>ing<p>I had a problem with both approaches.<p>Legacy IDEs were not built for agentic coding. I no longer use 80% of their functionality, and any plugins or updates are just barely integrated add-ons.<p>All the new <em>tool</em>ing, on the other hand, fits vibe coders better. The reality is that most professional devs working with critical software can’t work without reading the code built by agents.<p>Even if reading code in many fast-moving products is no longer needed, I don’t think it will go away anytime soon in critical, complex products where our time is much cheaper than a potential outage. This creates a gap in current <em>tool</em>ing, which is clearly detached from the reality of engineers working with complex products.<p>It’s a gap that I feel myself, and so do many engineers that I know.\nSo I decided to build an IDE that fits my current needs, fully in Go.<p>Today, I invite you to try Bento. It’s free and open source.<p>It’s natively integrated with Claude Code, Codex and OpenCode (more coming soon). You can easily create and work with multiple worktrees and run agents in a sandbox or a VM.<p>Unlike typical vibe-coding <em>tool</em>s, Bento has a fully working code editor, with syntax highlighting, code navigation and fast search.<p>We also make it simpler to review changes made by agents before pushing.<p>This way, you can do all your work in one window.<p>I could now write a couple of pages on why I believe Bento may make your life easier as a professional developer. But it would be easiest if you just checked Bento’s page with a detailed list of features.<p>Check it out: <a href=\"https://bento.threedots.tech/\" rel=\"nofollow\">https://bento.threedots.tech/</a><p>We also chose a unique way to implement Bento. It’s implemented in Go with the Gio library.\nThere are a few advantages to this approach:<p>- I know Go, so I can understand the critical code. I believe that still matters\n- Compile times are fast: Bento compiles in 30s on my laptop, and I can restart it without stopping the agents that work in the background\n- Surprisingly, layouts are stable, and we have far fewer visual glitches than we used to have with HTML and <em>CSS</em>\n- It’s extremely fast (0.39s from launch to a ready window, 120fps on a 120Hz screen, etc.)<p>While Rust is now a popular choice for apps, Go gives us better <em>tool</em>ing and much faster compile times than Rust (and that matters at the pace of development we have). We are paving the way for other GPU-rendered GUI applications made in Go.<p>Bento is still in beta, so the UX may be rough in some places. But we’ve already been using it for a couple of months now for our own projects, and it has replaced our usual <em>tool</em>s.<p>It would be great to hear your feedback if you feel the same gap as I did. Let me know if Bento is missing something."
           },
           "title": {
             "matchLevel": "none",
             "matchedWords": [],
-            "value": "Show HN: Universal Code Maker, QR and barcode generators with labels and guides"
+            "value": "Show HN: Bento, an IDE for back end devs in agentic coding era, built in Go"
           },
           "url": {
             "matchLevel": "none",
             "matchedWords": [],
-            "value": "https://universalcodemaker.com/"
+            "value": "https://bento.threedots.tech/"
           }
         },
         "_tags": [
           "story",
-          "author_chandramani1451",
-          "story_50906378",
+          "author_roblaszczak",
+          "story_51007067",
           "show_hn"
         ],
-        "author": "chandramani1451",
-        "created_at": "2026-12-15T15:48:03Z",
-        "created_at_i": 1797349683,
-        "num_comments": 0,
-        "objectID": "50906378",
-        "points": 1,
-        "story_id": 50906378,
-        "story_text": "Hi, \nThis project offers a free set of QR and barcode generators.\nThe tool is completely free to use, as it&#x27;s browser based application we are not uploading any of your codes or camera frames, it all stays locally in your browser.\nThis project is intended as a suite that offers generation to customization of codes and labels complete with guides.\nCurrently this project supports 10 barcode and 13 QR code types. \nUnder the hood, it&#x27;s plain HTML, CSS and JS with no frameworks or backend. All of the generation of codes and scanning is done in your browser locally using unmodified open-source libraries.\nThings to know before use:\n    Every code is static only (we are not doing dynamic codes for now)\n    The tool can generate retail barcodes but you have to get the number from legitimate source (Check for your country specific requirements), we also offer guides on how to get those.\n    Always check the generated codes with a scanner before mass printing.\n    We use Google Analytics, AdSense, Cloudflare Web Analytics, normal server logs, and disclosed Amazon affiliate links on barcode pages.<p>I would appreciate some feedback on how our tool is helping you out, or if you need more features or some modifications. We are open to suggestions.",
-        "title": "Show HN: Universal Code Maker, QR and barcode generators with labels and guides",
-        "updated_at": "2026-12-15T15:54:38Z",
-        "url": "https://universalcodemaker.com/"
+        "author": "roblaszczak",
+        "children": [
+          51007983,
+          51007414,
+          51030982,
+          51024365,
+          51022069,
+          51007143,
+          51009652,
+          51013358
+        ],
+        "created_at": "2026-12-22T14:18:34Z",
+        "created_at_i": 1797949114,
+        "num_comments": 3,
+        "objectID": "51007067",
+        "points": 6,
+        "story_id": 51007067,
+        "story_text": "tl;dr: current tooling used by professional developers is either legacy IDEs with subpar agent integration or new tooling built for vibe coders, so we built Bento, a new IDE that allows you to do all your work in one window.<p>Hey, it’s Robert here.<p>If we look back at what changed in professional software development in the last year, I’d go as far as saying it’s more than in the 20 years I’ve been writing code.<p>But there is one thing that didn’t change enough in the last year: the tooling that we are using. I don’t mean tools used for vibe coding, but tools that professional devs need on a daily basis.<p>From what I observed among professional engineers, there are two groups of people:<p>1. still using their old tools and just running agents in their terminals\n2. using some new tools like Herdr, T3 Code or Rex together with their old tooling<p>I had a problem with both approaches.<p>Legacy IDEs were not built for agentic coding. I no longer use 80% of their functionality, and any plugins or updates are just barely integrated add-ons.<p>All the new tooling, on the other hand, fits vibe coders better. The reality is that most professional devs working with critical software can’t work without reading the code built by agents.<p>Even if reading code in many fast-moving products is no longer needed, I don’t think it will go away anytime soon in critical, complex products where our time is much cheaper than a potential outage. This creates a gap in current tooling, which is clearly detached from the reality of engineers working with complex products.<p>It’s a gap that I feel myself, and so do many engineers that I know.\nSo I decided to build an IDE that fits my current needs, fully in Go.<p>Today, I invite you to try Bento. It’s free and open source.<p>It’s natively integrated with Claude Code, Codex and OpenCode (more coming soon). You can easily create and work with multiple worktrees and run agents in a sandbox or a VM.<p>Unlike typical vibe-coding tools, Bento has a fully working code editor, with syntax highlighting, code navigation and fast search.<p>We also make it simpler to review changes made by agents before pushing.<p>This way, you can do all your work in one window.<p>I could now write a couple of pages on why I believe Bento may make your life easier as a professional developer. But it would be easiest if you just checked Bento’s page with a detailed list of features.<p>Check it out: <a href=\"https:&#x2F;&#x2F;bento.threedots.tech&#x2F;\" rel=\"nofollow\">https:&#x2F;&#x2F;bento.threedots.tech&#x2F;</a><p>We also chose a unique way to implement Bento. It’s implemented in Go with the Gio library.\nThere are a few advantages to this approach:<p>- I know Go, so I can understand the critical code. I believe that still matters\n- Compile times are fast: Bento compiles in 30s on my laptop, and I can restart it without stopping the agents that work in the background\n- Surprisingly, layouts are stable, and we have far fewer visual glitches than we used to have with HTML and CSS\n- It’s extremely fast (0.39s from launch to a ready window, 120fps on a 120Hz screen, etc.)<p>While Rust is now a popular choice for apps, Go gives us better tooling and much faster compile times than Rust (and that matters at the pace of development we have). We are paving the way for other GPU-rendered GUI applications made in Go.<p>Bento is still in beta, so the UX may be rough in some places. But we’ve already been using it for a couple of months now for our own projects, and it has replaced our usual tools.<p>It would be great to hear your feedback if you feel the same gap as I did. Let me know if Bento is missing something.",
+        "title": "Show HN: Bento, an IDE for back end devs in agentic coding era, built in Go",
+        "updated_at": "2026-12-24T09:18:13Z",
+        "url": "https://bento.threedots.tech/"
       },
       "source": "hackernews",
-      "summary": "Hi, \nThis project offers a free set of QR and barcode generators.\nThe tool is completely free to use, as it&#x27;s browser based application we are not uploading any of your codes or camera frames, it all stays locally in your browser.\nThis project is intended as a suite that offers generation to customization of codes and labels complete with guides.\nCurrently this project supports 10 barcode and 13 QR code types. \nUnder the hood, it&#x27;s plain HTML, CSS and JS with no frameworks or backend. All of the generation of codes and scanning is done in your browser locally using unmodified open-source libraries.\nThings to know before use:\n    Every code is static only (we are not doing dynamic codes for now)\n    The tool can generate retail barcodes but you have to get the number from legitimate source (Check for your country specific requirements), we also offer guides on how to get those.\n    Always check the generated codes with a scanner before mass printing.\n    We use Google Analytics, AdSense, Cloudflare Web Analytics, normal server logs, and disclosed Amazon affiliate links on barcode pages.<p>I would appreciate some feedback on how our tool is helping you out, or if you need more features or some modifications. We are open to suggestions.",
-      "title": "Show HN: Universal Code Maker, QR and barcode generators with labels and guides",
-      "url": "https://universalcodemaker.com/"
+      "summary": "tl;dr: current tooling used by professional developers is either legacy IDEs with subpar agent integration or new tooling built for vibe coders, so we built Bento, a new IDE that allows you to do all your work in one window.<p>Hey, it’s Robert here.<p>If we look back at what changed in professional software development in the last year, I’d go as far as saying it’s more than in the 20 years I’ve been writing code.<p>But there is one thing that didn’t change enough in the last year: the tooling that we are using. I don’t mean tools used for vibe coding, but tools that professional devs need on a daily basis.<p>From what I observed among professional engineers, there are two groups of people:<p>1. still using their old tools and just running agents in their terminals\n2. using some new tools like Herdr, T3 Code or Rex together with their old tooling<p>I had a problem with both approaches.<p>Legacy IDEs were not built for agentic coding. I no longer use 80% of their functionality, and any plugins or updates are just barely integrated add-ons.<p>All the new tooling, on the other hand, fits vibe coders better. The reality is that most professional devs working with critical software can’t work without reading the code built by agents.<p>Even if reading code in many fast-moving products is no longer needed, I don’t think it will go away anytime soon in critical, complex products where our time is much cheaper than a potential outage. This creates a gap in current tooling, which is clearly detached from the reality of engineers working with complex products.<p>It’s a gap that I feel myself, and so do many engineers that I know.\nSo I decided to build an IDE that fits my current needs, fully in Go.<p>Today, I invite you to try Bento. It’s free and open source.<p>It’s natively integrated with Claude Code, Codex and OpenCode (more coming soon). You can easily create and work with multiple worktrees and run agents in a sandbox or a VM.<p>Unlike typical vibe-coding tools, Bento has a fully working code editor, with syntax highlighting, code navigation and fast search.<p>We also make it simpler to review changes made by agents before pushing.<p>This way, you can do all your work in one window.<p>I could now write a couple of pages on why I believe Bento may make your life easier as a professional developer. But it would be easiest if you just checked Bento’s page with a detailed list of features.<p>Check it out: <a href=\"https:&#x2F;&#x2F;bento.threedots.tech&#x2F;\" rel=\"nofollow\">https:&#x2F;&#x2F;bento.threedots.tech&#x2F;</a><p>We also chose a unique way to implement Bento. It’s implemented in Go with the Gio library.\nThere are a few advantages to this approach:<p>- I know Go, so I can understand the critical code. I believe that still matters\n- Compile times are fast: Bento compiles in 30s on my laptop, and I can restart it without stopping the agents that work in the background\n- Surprisingly, layouts are stable, and we have far fewer visual glitches than we used to have with HTML and CSS\n- It’s extremely fast (0.39s from launch to a ready window, 120fps on a 120Hz screen, etc.)<p>While Rust is now a popular choice for apps, Go gives us better tooling and much faster compile times than Rust (and that matters at the pace of development we have). We are paving the way for other GPU-rendered GUI applications made in Go.<p>Bento is still in beta, so the UX may be rough in some places. But we’ve already been using it for a couple of months now for our own projects, and it has replaced our usual tools.<p>It would be great to hear your feedback if you feel the same gap as I did. Let me know if Bento is missing something.",
+      "title": "Show HN: Bento, an IDE for back end devs in agentic coding era, built in Go",
+      "url": "https://bento.threedots.tech/"
     },
     {
       "analysis": {
         "category": "javascript_framework",
-        "recommendation": "наблюдать",
-        "relevance_score": 0,
-        "status": "ok",
-        "summary": "When agents write the code: Lessons from rebuilding Microsoft Photos",
-        "tags": [
-          "javascript",
-          "javascript-library",
-          "css-tool"
-        ],
-        "why_it_matters": "When agents write the code: Lessons from rebuilding Microsoft Photos"
-      },
-      "id": "hackernews:51058456",
-      "metadata": {
-        "author": "ksec",
-        "comments": 0,
-        "hn_url": "https://news.ycombinator.com/item?id=51058456",
-        "points": 2,
-        "topics": [
-          "web_technologies"
-        ]
-      },
-      "published_at": "2026-12-26T07:32:05Z",
-      "raw": {
-        "_highlightResult": {
-          "author": {
-            "matchLevel": "none",
-            "matchedWords": [],
-            "value": "ksec"
-          },
-          "title": {
-            "matchLevel": "none",
-            "matchedWords": [],
-            "value": "When agents write the code: Lessons from rebuilding Microsoft Photos"
-          },
-          "url": {
-            "fullyHighlighted": false,
-            "matchLevel": "full",
-            "matchedWords": [
-              "frontend"
-            ],
-            "value": "https://commandline.microsoft.com/photos-app-<em>front-end</em>-rebuilt-with-ai-agents/"
-          }
-        },
-        "_tags": [
-          "story",
-          "author_ksec",
-          "story_51058456"
-        ],
-        "author": "ksec",
-        "created_at": "2026-12-26T07:32:05Z",
-        "created_at_i": 1798270325,
-        "num_comments": 0,
-        "objectID": "51058456",
-        "points": 2,
-        "story_id": 51058456,
-        "title": "When agents write the code: Lessons from rebuilding Microsoft Photos",
-        "updated_at": "2026-12-26T08:31:48Z",
-        "url": "https://commandline.microsoft.com/photos-app-front-end-rebuilt-with-ai-agents/"
-      },
-      "source": "hackernews",
-      "summary": "",
-      "title": "When agents write the code: Lessons from rebuilding Microsoft Photos",
-      "url": "https://commandline.microsoft.com/photos-app-front-end-rebuilt-with-ai-agents/"
-    },
-    {
-      "analysis": {
-        "category": "javascript_framework",
-        "recommendation": "пропустить",
-        "relevance_score": 0,
-        "status": "ok",
-        "summary": "Why build another JavaScript framework when we have React, Vue, and Angular?",
-        "tags": [
-          "react",
-          "vue",
-          "angular"
-        ],
-        "why_it_matters": "JavaScript frameworks like React, Vue, and Angular are popular due to their versatility and ease of "
-      },
-      "id": "hackernews:50898411",
-      "metadata": {
-        "author": "akhi-ninja",
-        "comments": 0,
-        "hn_url": "https://news.ycombinator.com/item?id=50898411",
-        "points": 2,
-        "topics": [
-          "javascript_frameworks"
-        ]
-      },
-      "published_at": "2026-12-14T22:51:44Z",
-      "raw": {
-        "_highlightResult": {
-          "author": {
-            "matchLevel": "none",
-            "matchedWords": [],
-            "value": "akhi-ninja"
-          },
-          "title": {
-            "fullyHighlighted": false,
-            "matchLevel": "full",
-            "matchedWords": [
-              "javascript",
-              "framework"
-            ],
-            "value": "Why build another <em>JavaScript</em> <em>framework</em> when we have React, Vue, and Angular?"
-          },
-          "url": {
-            "matchLevel": "none",
-            "matchedWords": [],
-            "value": "https://rivunex.vercel.app/"
-          }
-        },
-        "_tags": [
-          "story",
-          "author_akhi-ninja",
-          "story_50898411"
-        ],
-        "author": "akhi-ninja",
-        "children": [
-          50898412
-        ],
-        "created_at": "2026-12-14T22:51:44Z",
-        "created_at_i": 1797288704,
-        "num_comments": 0,
-        "objectID": "50898411",
-        "points": 2,
-        "story_id": 50898411,
-        "title": "Why build another JavaScript framework when we have React, Vue, and Angular?",
-        "updated_at": "2026-12-15T04:29:37Z",
-        "url": "https://rivunex.vercel.app/"
-      },
-      "source": "hackernews",
-      "summary": "",
-      "title": "Why build another JavaScript framework when we have React, Vue, and Angular?",
-      "url": "https://rivunex.vercel.app/"
-    },
-    {
-      "analysis": {
-        "category": "javascript_library",
-        "recommendation": "пропустить",
-        "relevance_score": 0,
-        "status": "ok",
-        "summary": "Show HN: SQLite's canonical JavaScript/WASM now builds without Emscripten",
-        "tags": [
-          "sqlite",
-          "javascript",
-          "wasm"
-        ],
-        "why_it_matters": "SQLite is a great choice for storing data in JavaScript, and its canonical JavaScript/WASM build now"
-      },
-      "id": "hackernews:50947108",
-      "metadata": {
-        "author": "sgbeal",
-        "comments": 0,
-        "hn_url": "https://news.ycombinator.com/item?id=50947108",
-        "points": 5,
-        "topics": [
-          "javascript_libraries"
-        ]
-      },
-      "published_at": "2026-12-18T04:48:50Z",
-      "raw": {
-        "_highlightResult": {
-          "author": {
-            "matchLevel": "none",
-            "matchedWords": [],
-            "value": "sgbeal"
-          },
-          "story_text": {
-            "fullyHighlighted": false,
-            "matchLevel": "partial",
-            "matchedWords": [
-              "library"
-            ],
-            "value": "As the maintainer of sqlite.org/wasm and its related code, it brings me great pleasure to have reached a 4.5-year-old milestone in the project:<p>The project's canonical JS/WASM build no longer requires Emscripten. It can build with any clang capable of generating WASM (including the WASI-SDK). This removes a third-party tool from our build chain, speeds up the build _drastically_[^build-speed], and cuts the sizes of both the WASM and JS files significantly (wasm -46kb, js -155kb(!) at the point of the feature merge)<p>The one outlier is the fiddle app, which hasn't yet been worth the trouble of applying this to it because it makes active use of Emscripten capabilities (whereas the <em>library</em> never has). It will, however, eventually be ported because doing so will cut my average build time from 6s to sub-1s. (That adds up quickly when one compiles this thing 50+ times a day.)<p>Much sweat, blood, and tears have been expended the past 4.5 years bending the JS and build process in uncomfortable, unsightly, and sometimes difficult-to-justify ways to get it to a point where it had only a single connection to Emscripten: the part where it hands us the WASM imports. That long-time brick wall but has finally be eliminated.<p>The tree can still be built with Emscripten, but it requires explicitly running &quot;make toolchain=emcc&quot; from the ext/wasm subdirectory. By default it uses whatever clang Emscripten bundles (just without all of the Emscripten tooling). That is considered a stopgap fallback measure and will not be supported long-term because a primary motivation for this change was to _not_ have to adapt on-the-fly to intermittent Emscripten regressions.<p>[^build-speed]: Emscripten necessarily builds JS/WASM files in conjoined pairs, so every update to any JS file causes a rebuild of six variants (vanilla, esm, and node, each in 32- and 64-bit varieties). Now we only need to rebuild the JS for 99% of changes (edits to the C files are rare in day-to-day maintenance) and only need to build 2 wasm files for the <em>library</em>: vanilla/esm/node all share the same WASM file and build in both 32-/64-bit forms (we neither test nor support the node build but the downstream npm folks take that part on)."
-          },
-          "title": {
-            "fullyHighlighted": false,
-            "matchLevel": "partial",
-            "matchedWords": [
-              "javascript"
-            ],
-            "value": "Show HN: SQLite's canonical <em>JavaScript</em>/WASM now builds without Emscripten"
-          },
-          "url": {
-            "matchLevel": "none",
-            "matchedWords": [],
-            "value": "https://sqlite.org/forum/forumpost/3609795cdc8d"
-          }
-        },
-        "_tags": [
-          "story",
-          "author_sgbeal",
-          "story_50947108",
-          "show_hn"
-        ],
-        "author": "sgbeal",
-        "children": [
-          50947414,
-          50957924
-        ],
-        "created_at": "2026-12-18T04:48:50Z",
-        "created_at_i": 1797569330,
-        "num_comments": 0,
-        "objectID": "50947108",
-        "points": 5,
-        "story_id": 50947108,
-        "story_text": "As the maintainer of sqlite.org&#x2F;wasm and its related code, it brings me great pleasure to have reached a 4.5-year-old milestone in the project:<p>The project&#x27;s canonical JS&#x2F;WASM build no longer requires Emscripten. It can build with any clang capable of generating WASM (including the WASI-SDK). This removes a third-party tool from our build chain, speeds up the build _drastically_[^build-speed], and cuts the sizes of both the WASM and JS files significantly (wasm -46kb, js -155kb(!) at the point of the feature merge)<p>The one outlier is the fiddle app, which hasn&#x27;t yet been worth the trouble of applying this to it because it makes active use of Emscripten capabilities (whereas the library never has). It will, however, eventually be ported because doing so will cut my average build time from 6s to sub-1s. (That adds up quickly when one compiles this thing 50+ times a day.)<p>Much sweat, blood, and tears have been expended the past 4.5 years bending the JS and build process in uncomfortable, unsightly, and sometimes difficult-to-justify ways to get it to a point where it had only a single connection to Emscripten: the part where it hands us the WASM imports. That long-time brick wall but has finally be eliminated.<p>The tree can still be built with Emscripten, but it requires explicitly running &quot;make toolchain=emcc&quot; from the ext&#x2F;wasm subdirectory. By default it uses whatever clang Emscripten bundles (just without all of the Emscripten tooling). That is considered a stopgap fallback measure and will not be supported long-term because a primary motivation for this change was to _not_ have to adapt on-the-fly to intermittent Emscripten regressions.<p>[^build-speed]: Emscripten necessarily builds JS&#x2F;WASM files in conjoined pairs, so every update to any JS file causes a rebuild of six variants (vanilla, esm, and node, each in 32- and 64-bit varieties). Now we only need to rebuild the JS for 99% of changes (edits to the C files are rare in day-to-day maintenance) and only need to build 2 wasm files for the library: vanilla&#x2F;esm&#x2F;node all share the same WASM file and build in both 32-&#x2F;64-bit forms (we neither test nor support the node build but the downstream npm folks take that part on).",
-        "title": "Show HN: SQLite's canonical JavaScript/WASM now builds without Emscripten",
-        "updated_at": "2026-12-21T04:14:28Z",
-        "url": "https://sqlite.org/forum/forumpost/3609795cdc8d"
-      },
-      "source": "hackernews",
-      "summary": "As the maintainer of sqlite.org&#x2F;wasm and its related code, it brings me great pleasure to have reached a 4.5-year-old milestone in the project:<p>The project&#x27;s canonical JS&#x2F;WASM build no longer requires Emscripten. It can build with any clang capable of generating WASM (including the WASI-SDK). This removes a third-party tool from our build chain, speeds up the build _drastically_[^build-speed], and cuts the sizes of both the WASM and JS files significantly (wasm -46kb, js -155kb(!) at the point of the feature merge)<p>The one outlier is the fiddle app, which hasn&#x27;t yet been worth the trouble of applying this to it because it makes active use of Emscripten capabilities (whereas the library never has). It will, however, eventually be ported because doing so will cut my average build time from 6s to sub-1s. (That adds up quickly when one compiles this thing 50+ times a day.)<p>Much sweat, blood, and tears have been expended the past 4.5 years bending the JS and build process in uncomfortable, unsightly, and sometimes difficult-to-justify ways to get it to a point where it had only a single connection to Emscripten: the part where it hands us the WASM imports. That long-time brick wall but has finally be eliminated.<p>The tree can still be built with Emscripten, but it requires explicitly running &quot;make toolchain=emcc&quot; from the ext&#x2F;wasm subdirectory. By default it uses whatever clang Emscripten bundles (just without all of the Emscripten tooling). That is considered a stopgap fallback measure and will not be supported long-term because a primary motivation for this change was to _not_ have to adapt on-the-fly to intermittent Emscripten regressions.<p>[^build-speed]: Emscripten necessarily builds JS&#x2F;WASM files in conjoined pairs, so every update to any JS file causes a rebuild of six variants (vanilla, esm, and node, each in 32- and 64-bit varieties). Now we only need to rebuild the JS for 99% of changes (edits to the C files are rare in day-to-day maintenance) and only need to build 2 wasm files for the library: vanilla&#x2F;esm&#x2F;node all share the same WASM file and build in both 32-&#x2F;64-bit forms (we neither test nor support the node build but the downstream npm folks take that part on).",
-      "title": "Show HN: SQLite's canonical JavaScript/WASM now builds without Emscripten",
-      "url": "https://sqlite.org/forum/forumpost/3609795cdc8d"
-    },
-    {
-      "analysis": {
-        "category": "web_technology",
-        "recommendation": "пропустить",
-        "relevance_score": 0,
-        "status": "ok",
-        "summary": "Astronauts on Christmas Eve spacewalk begin ISS cooling system fix but are thwar",
-        "tags": [
-          "astronauts",
-          "spacewalk",
-          "ISS"
-        ],
-        "why_it_matters": "The spacewalk is a significant event in the history of NASA, and the fix is a great example of how a"
-      },
-      "id": "hackernews:51045604",
-      "metadata": {
-        "author": "bookmtn",
-        "comments": 1,
-        "hn_url": "https://news.ycombinator.com/item?id=51045604",
-        "points": 1,
-        "topics": [
-          "css_tools"
-        ]
-      },
-      "published_at": "2026-12-25T02:57:38Z",
-      "raw": {
-        "_highlightResult": {
-          "author": {
-            "matchLevel": "none",
-            "matchedWords": [],
-            "value": "bookmtn"
-          },
-          "title": {
-            "fullyHighlighted": false,
-            "matchLevel": "full",
-            "matchedWords": [
-              "css",
-              "tool"
-            ],
-            "value": "Astronauts on Christmas Eve spacewalk begin <em>ISS</em> <em>cool</em>ing system fix but are thwar"
-          },
-          "url": {
-            "fullyHighlighted": false,
-            "matchLevel": "full",
-            "matchedWords": [
-              "css",
-              "tool"
-            ],
-            "value": "https://www.space.com/space-exploration/international-space-station/astronauts-on-christmas-eve-spacewalk-begin-<em>iss</em>-<em>cool</em>ing-system-fix-but-are-thwarted-by-stuck-fluid-line"
-          }
-        },
-        "_tags": [
-          "story",
-          "author_bookmtn",
-          "story_51045604"
-        ],
-        "author": "bookmtn",
-        "children": [
-          51045605
-        ],
-        "created_at": "2026-12-25T02:57:38Z",
-        "created_at_i": 1798167458,
-        "num_comments": 1,
-        "objectID": "51045604",
-        "points": 1,
-        "story_id": 51045604,
-        "title": "Astronauts on Christmas Eve spacewalk begin ISS cooling system fix but are thwar",
-        "updated_at": "2026-12-25T03:17:59Z",
-        "url": "https://www.space.com/space-exploration/international-space-station/astronauts-on-christmas-eve-spacewalk-begin-iss-cooling-system-fix-but-are-thwarted-by-stuck-fluid-line"
-      },
-      "source": "hackernews",
-      "summary": "",
-      "title": "Astronauts on Christmas Eve spacewalk begin ISS cooling system fix but are thwar",
-      "url": "https://www.space.com/space-exploration/international-space-station/astronauts-on-christmas-eve-spacewalk-begin-iss-cooling-system-fix-but-are-thwarted-by-stuck-fluid-line"
-    },
-    {
-      "analysis": {
-        "category": "web_technology",
         "recommendation": "пропустить",
         "relevance_score": 0,
         "status": "ok",
         "summary": "Surveil.watch – Magic: The Gathering Meta Viewer (Node.js, SQLite)",
         "tags": [
-          "magic",
-          "the_gathering",
-          "meta_viewer"
+          "javascript",
+          "web",
+          "javascript"
         ],
-        "why_it_matters": "Surveil.watch is a great tool for developers who want to view the Magic: The Gathering Meta Viewer"
+        "why_it_matters": "Surveil.watch is a tool that allows you to view the Meta Viewer of Magic: The Gathering."
       },
       "id": "hackernews:50867547",
       "metadata": {
@@ -686,71 +696,70 @@
     },
     {
       "analysis": {
-        "category": "web_technology",
+        "category": "javascript_framework",
         "recommendation": "пропустить",
         "relevance_score": 0,
         "status": "ok",
-        "summary": "RetroHub – an open-source libretro front end for macOS and Windows",
+        "summary": "When agents write the code: Lessons from rebuilding Microsoft Photos",
         "tags": [
-          "retro",
-          "libretro",
-          "front_end"
+          "javascript",
+          "web",
+          "javascript"
         ],
-        "why_it_matters": "RetroHub is a great tool for developers who want to create retro games and games"
+        "why_it_matters": "The article discusses the process of writing code and the lessons learned from the process."
       },
-      "id": "hackernews:51057367",
+      "id": "hackernews:51058456",
       "metadata": {
-        "author": "dipendra18",
+        "author": "ksec",
         "comments": 0,
-        "hn_url": "https://news.ycombinator.com/item?id=51057367",
+        "hn_url": "https://news.ycombinator.com/item?id=51058456",
         "points": 2,
         "topics": [
           "web_technologies"
         ]
       },
-      "published_at": "2026-12-26T04:24:18Z",
+      "published_at": "2026-12-26T07:32:05Z",
       "raw": {
         "_highlightResult": {
           "author": {
             "matchLevel": "none",
             "matchedWords": [],
-            "value": "dipendra18"
+            "value": "ksec"
           },
           "title": {
+            "matchLevel": "none",
+            "matchedWords": [],
+            "value": "When agents write the code: Lessons from rebuilding Microsoft Photos"
+          },
+          "url": {
             "fullyHighlighted": false,
             "matchLevel": "full",
             "matchedWords": [
               "frontend"
             ],
-            "value": "Show HN: RetroHub – an open-source libretro <em>front end</em> for macOS and Windows"
-          },
-          "url": {
-            "matchLevel": "none",
-            "matchedWords": [],
-            "value": "https://github.com/Dipendra-creator/retrohub"
+            "value": "https://commandline.microsoft.com/photos-app-<em>front-end</em>-rebuilt-with-ai-agents/"
           }
         },
         "_tags": [
           "story",
-          "author_dipendra18",
-          "story_51057367",
-          "show_hn"
+          "author_ksec",
+          "story_51058456"
         ],
-        "author": "dipendra18",
-        "created_at": "2026-12-26T04:24:18Z",
-        "created_at_i": 1798259058,
+        "author": "ksec",
+        "created_at": "2026-12-26T07:32:05Z",
+        "created_at_i": 1798270325,
         "num_comments": 0,
-        "objectID": "51057367",
+        "objectID": "51058456",
         "points": 2,
-        "story_id": 51057367,
-        "title": "Show HN: RetroHub – an open-source libretro front end for macOS and Windows",
-        "updated_at": "2026-12-26T04:31:47Z",
-        "url": "https://github.com/Dipendra-creator/retrohub"
+        "story_id": 51058456,
+        "title": "When agents write the code: Lessons from rebuilding Microsoft Photos",
+        "updated_at": "2026-12-26T08:31:48Z",
+        "url": "https://commandline.microsoft.com/photos-app-front-end-rebuilt-with-ai-agents/"
       },
       "source": "hackernews",
       "summary": "",
-      "title": "Show HN: RetroHub – an open-source libretro front end for macOS and Windows",
-      "url": "https://github.com/Dipendra-creator/retrohub"
+      "title": "When agents write the code: Lessons from rebuilding Microsoft Photos",
+      "url": "https://commandline.microsoft.com/photos-app-front-end-rebuilt-with-ai-agents/"
     },
     {
       "analysis": {
@@ -761,10 +770,10 @@
         "summary": "Show HN: Graphvein – Trace calls to handlers and tables across repos, no LLM",
         "tags": [
           "javascript",
-          "graphvein",
-          "trace calls to table"
+          "framework",
+          "developer-tools"
         ],
-        "why_it_matters": "show_hn_graphvein - это библиотека для анализа и отладки кода, которая позволяет отладировать и отсл"
+        "why_it_matters": "This is a JavaScript framework that allows developers to track calls to handlers and tables across a"
       },
       "id": "hackernews:50656925",
       "metadata": {
@@ -838,109 +847,112 @@
         "recommendation": "пропустить",
         "relevance_score": 0,
         "status": "ok",
-        "summary": "Show HN: Python, NumPy, C++/WASM, SIMD, GPU in one editable browser benchmark",
+        "summary": "Show HN: SQLite's canonical JavaScript/WASM now builds without Emscripten",
         "tags": [
           "javascript",
-          "python",
-          "numpy"
+          "framework",
+          "database"
         ],
-        "why_it_matters": "show_hn_python_numpy_cswasm_simd_gpu - это библиотека для анализа и отладки кода, которая позволяет "
+        "why_it_matters": "This is a JavaScript framework that allows developers to build applications using SQLite, and it"
       },
-      "id": "hackernews:50907484",
+      "id": "hackernews:50947108",
       "metadata": {
-        "author": "pstomi",
+        "author": "sgbeal",
         "comments": 0,
-        "hn_url": "https://news.ycombinator.com/item?id=50907484",
-        "points": 4,
+        "hn_url": "https://news.ycombinator.com/item?id=50947108",
+        "points": 5,
         "topics": [
           "javascript_libraries"
         ]
       },
-      "published_at": "2026-12-15T17:05:56Z",
+      "published_at": "2026-12-18T04:48:50Z",
       "raw": {
         "_highlightResult": {
           "author": {
             "matchLevel": "none",
             "matchedWords": [],
-            "value": "pstomi"
+            "value": "sgbeal"
           },
           "story_text": {
             "fullyHighlighted": false,
-            "matchLevel": "full",
+            "matchLevel": "partial",
             "matchedWords": [
-              "javascript",
               "library"
             ],
-            "value": "Hi HN, I'm Pascal, the author.<p>Mandelbench computes one Mandelbrot picture seven ways, all from Python in your browser: plain Python, NumPy, <em>JavaScript</em>, C++ compiled to WebAssembly (on one core, on all cores, and tuned with SIMD), and a GPU shader.<p>It runs on Pyodide and Dear ImGui Bundle, a <em>library</em> I wrote and maintain. An AI wrote most of the code, under my direction.<p>If you feel like it, open the &quot;Your turn&quot; tab and try to make it faster with your own code. The page checks that every pixel still matches.<p>For those interested, I wrote a short article about what I discovered along the way:<p><a href=\"https://codeballads.studio/how-fast-can-python-and-your-computer-be/\" rel=\"nofollow\">https://codeballads.studio/how-fast-can-python-and-your-comp...</a><p>And if you have a minute or two, I'd love to see your results, especially from machines I don't have (AMD GPUs, Android phones): the Compare tab lets you share your run. Nothing is sent until you click."
+            "value": "As the maintainer of sqlite.org/wasm and its related code, it brings me great pleasure to have reached a 4.5-year-old milestone in the project:<p>The project's canonical JS/WASM build no longer requires Emscripten. It can build with any clang capable of generating WASM (including the WASI-SDK). This removes a third-party tool from our build chain, speeds up the build _drastically_[^build-speed], and cuts the sizes of both the WASM and JS files significantly (wasm -46kb, js -155kb(!) at the point of the feature merge)<p>The one outlier is the fiddle app, which hasn't yet been worth the trouble of applying this to it because it makes active use of Emscripten capabilities (whereas the <em>library</em> never has). It will, however, eventually be ported because doing so will cut my average build time from 6s to sub-1s. (That adds up quickly when one compiles this thing 50+ times a day.)<p>Much sweat, blood, and tears have been expended the past 4.5 years bending the JS and build process in uncomfortable, unsightly, and sometimes difficult-to-justify ways to get it to a point where it had only a single connection to Emscripten: the part where it hands us the WASM imports. That long-time brick wall but has finally be eliminated.<p>The tree can still be built with Emscripten, but it requires explicitly running &quot;make toolchain=emcc&quot; from the ext/wasm subdirectory. By default it uses whatever clang Emscripten bundles (just without all of the Emscripten tooling). That is considered a stopgap fallback measure and will not be supported long-term because a primary motivation for this change was to _not_ have to adapt on-the-fly to intermittent Emscripten regressions.<p>[^build-speed]: Emscripten necessarily builds JS/WASM files in conjoined pairs, so every update to any JS file causes a rebuild of six variants (vanilla, esm, and node, each in 32- and 64-bit varieties). Now we only need to rebuild the JS for 99% of changes (edits to the C files are rare in day-to-day maintenance) and only need to build 2 wasm files for the <em>library</em>: vanilla/esm/node all share the same WASM file and build in both 32-/64-bit forms (we neither test nor support the node build but the downstream npm folks take that part on)."
           },
           "title": {
-            "matchLevel": "none",
-            "matchedWords": [],
-            "value": "Show HN: Python, NumPy, C++/WASM, SIMD, GPU in one editable browser benchmark"
+            "fullyHighlighted": false,
+            "matchLevel": "partial",
+            "matchedWords": [
+              "javascript"
+            ],
+            "value": "Show HN: SQLite's canonical <em>JavaScript</em>/WASM now builds without Emscripten"
           },
           "url": {
             "matchLevel": "none",
             "matchedWords": [],
-            "value": "https://codeballads.studio/mandelbench/"
+            "value": "https://sqlite.org/forum/forumpost/3609795cdc8d"
           }
         },
         "_tags": [
           "story",
-          "author_pstomi",
-          "story_50907484",
+          "author_sgbeal",
+          "story_50947108",
           "show_hn"
         ],
-        "author": "pstomi",
+        "author": "sgbeal",
         "children": [
-          50917042
+          50947414,
+          50957924
         ],
-        "created_at": "2026-12-15T17:05:56Z",
-        "created_at_i": 1797354356,
+        "created_at": "2026-12-18T04:48:50Z",
+        "created_at_i": 1797569330,
         "num_comments": 0,
-        "objectID": "50907484",
-        "points": 4,
-        "story_id": 50907484,
-        "story_text": "Hi HN, I&#x27;m Pascal, the author.<p>Mandelbench computes one Mandelbrot picture seven ways, all from Python in your browser: plain Python, NumPy, JavaScript, C++ compiled to WebAssembly (on one core, on all cores, and tuned with SIMD), and a GPU shader.<p>It runs on Pyodide and Dear ImGui Bundle, a library I wrote and maintain. An AI wrote most of the code, under my direction.<p>If you feel like it, open the &quot;Your turn&quot; tab and try to make it faster with your own code. The page checks that every pixel still matches.<p>For those interested, I wrote a short article about what I discovered along the way:<p><a href=\"https:&#x2F;&#x2F;codeballads.studio&#x2F;how-fast-can-python-and-your-computer-be&#x2F;\" rel=\"nofollow\">https:&#x2F;&#x2F;codeballads.studio&#x2F;how-fast-can-python-and-your-comp...</a><p>And if you have a minute or two, I&#x27;d love to see your results, especially from machines I don&#x27;t have (AMD GPUs, Android phones): the Compare tab lets you share your run. Nothing is sent until you click.",
-        "title": "Show HN: Python, NumPy, C++/WASM, SIMD, GPU in one editable browser benchmark",
-        "updated_at": "2026-12-16T16:45:27Z",
-        "url": "https://codeballads.studio/mandelbench/"
+        "objectID": "50947108",
+        "points": 5,
+        "story_id": 50947108,
+        "story_text": "As the maintainer of sqlite.org&#x2F;wasm and its related code, it brings me great pleasure to have reached a 4.5-year-old milestone in the project:<p>The project&#x27;s canonical JS&#x2F;WASM build no longer requires Emscripten. It can build with any clang capable of generating WASM (including the WASI-SDK). This removes a third-party tool from our build chain, speeds up the build _drastically_[^build-speed], and cuts the sizes of both the WASM and JS files significantly (wasm -46kb, js -155kb(!) at the point of the feature merge)<p>The one outlier is the fiddle app, which hasn&#x27;t yet been worth the trouble of applying this to it because it makes active use of Emscripten capabilities (whereas the library never has). It will, however, eventually be ported because doing so will cut my average build time from 6s to sub-1s. (That adds up quickly when one compiles this thing 50+ times a day.)<p>Much sweat, blood, and tears have been expended the past 4.5 years bending the JS and build process in uncomfortable, unsightly, and sometimes difficult-to-justify ways to get it to a point where it had only a single connection to Emscripten: the part where it hands us the WASM imports. That long-time brick wall but has finally be eliminated.<p>The tree can still be built with Emscripten, but it requires explicitly running &quot;make toolchain=emcc&quot; from the ext&#x2F;wasm subdirectory. By default it uses whatever clang Emscripten bundles (just without all of the Emscripten tooling). That is considered a stopgap fallback measure and will not be supported long-term because a primary motivation for this change was to _not_ have to adapt on-the-fly to intermittent Emscripten regressions.<p>[^build-speed]: Emscripten necessarily builds JS&#x2F;WASM files in conjoined pairs, so every update to any JS file causes a rebuild of six variants (vanilla, esm, and node, each in 32- and 64-bit varieties). Now we only need to rebuild the JS for 99% of changes (edits to the C files are rare in day-to-day maintenance) and only need to build 2 wasm files for the library: vanilla&#x2F;esm&#x2F;node all share the same WASM file and build in both 32-&#x2F;64-bit forms (we neither test nor support the node build but the downstream npm folks take that part on).",
+        "title": "Show HN: SQLite's canonical JavaScript/WASM now builds without Emscripten",
+        "updated_at": "2026-12-21T04:14:28Z",
+        "url": "https://sqlite.org/forum/forumpost/3609795cdc8d"
       },
       "source": "hackernews",
-      "summary": "Hi HN, I&#x27;m Pascal, the author.<p>Mandelbench computes one Mandelbrot picture seven ways, all from Python in your browser: plain Python, NumPy, JavaScript, C++ compiled to WebAssembly (on one core, on all cores, and tuned with SIMD), and a GPU shader.<p>It runs on Pyodide and Dear ImGui Bundle, a library I wrote and maintain. An AI wrote most of the code, under my direction.<p>If you feel like it, open the &quot;Your turn&quot; tab and try to make it faster with your own code. The page checks that every pixel still matches.<p>For those interested, I wrote a short article about what I discovered along the way:<p><a href=\"https:&#x2F;&#x2F;codeballads.studio&#x2F;how-fast-can-python-and-your-computer-be&#x2F;\" rel=\"nofollow\">https:&#x2F;&#x2F;codeballads.studio&#x2F;how-fast-can-python-and-your-comp...</a><p>And if you have a minute or two, I&#x27;d love to see your results, especially from machines I don&#x27;t have (AMD GPUs, Android phones): the Compare tab lets you share your run. Nothing is sent until you click.",
-      "title": "Show HN: Python, NumPy, C++/WASM, SIMD, GPU in one editable browser benchmark",
-      "url": "https://codeballads.studio/mandelbench/"
+      "summary": "As the maintainer of sqlite.org&#x2F;wasm and its related code, it brings me great pleasure to have reached a 4.5-year-old milestone in the project:<p>The project&#x27;s canonical JS&#x2F;WASM build no longer requires Emscripten. It can build with any clang capable of generating WASM (including the WASI-SDK). This removes a third-party tool from our build chain, speeds up the build _drastically_[^build-speed], and cuts the sizes of both the WASM and JS files significantly (wasm -46kb, js -155kb(!) at the point of the feature merge)<p>The one outlier is the fiddle app, which hasn&#x27;t yet been worth the trouble of applying this to it because it makes active use of Emscripten capabilities (whereas the library never has). It will, however, eventually be ported because doing so will cut my average build time from 6s to sub-1s. (That adds up quickly when one compiles this thing 50+ times a day.)<p>Much sweat, blood, and tears have been expended the past 4.5 years bending the JS and build process in uncomfortable, unsightly, and sometimes difficult-to-justify ways to get it to a point where it had only a single connection to Emscripten: the part where it hands us the WASM imports. That long-time brick wall but has finally be eliminated.<p>The tree can still be built with Emscripten, but it requires explicitly running &quot;make toolchain=emcc&quot; from the ext&#x2F;wasm subdirectory. By default it uses whatever clang Emscripten bundles (just without all of the Emscripten tooling). That is considered a stopgap fallback measure and will not be supported long-term because a primary motivation for this change was to _not_ have to adapt on-the-fly to intermittent Emscripten regressions.<p>[^build-speed]: Emscripten necessarily builds JS&#x2F;WASM files in conjoined pairs, so every update to any JS file causes a rebuild of six variants (vanilla, esm, and node, each in 32- and 64-bit varieties). Now we only need to rebuild the JS for 99% of changes (edits to the C files are rare in day-to-day maintenance) and only need to build 2 wasm files for the library: vanilla&#x2F;esm&#x2F;node all share the same WASM file and build in both 32-&#x2F;64-bit forms (we neither test nor support the node build but the downstream npm folks take that part on).",
+      "title": "Show HN: SQLite's canonical JavaScript/WASM now builds without Emscripten",
+      "url": "https://sqlite.org/forum/forumpost/3609795cdc8d"
     },
     {
       "analysis": {
-        "category": "javascript_framework",
+        "category": "css_tool",
         "recommendation": "пропустить",
         "relevance_score": 0,
         "status": "ok",
-        "summary": "Anyone Remember How YC Started and Aaron Swartz? Part 3",
+        "summary": "Show HN: Fold.page – Turn HTML/CSS/JS into 3D web pages",
         "tags": [
           "javascript",
-          "anyone_remember_yc",
-          "analyze_and_debug"
+          "library",
+          "web-design"
         ],
-        "why_it_matters": "anyone_remember_yc - это библиотека для анализа и отладки кода, которая позволяет отладировать и от"
+        "why_it_matters": "This is a JavaScript library that allows developers to convert HTML, CSS, and JavaScript into 3D web"
       },
-      "id": "hackernews:51031704",
+      "id": "hackernews:50937787",
       "metadata": {
-        "author": "sfraise",
-        "comments": 0,
-        "hn_url": "https://news.ycombinator.com/item?id=51031704",
-        "points": 5,
+        "author": "folder",
+        "comments": 4,
+        "hn_url": "https://news.ycombinator.com/item?id=50937787",
+        "points": 3,
         "topics": [
           "css_tools"
         ]
       },
-      "published_at": "2026-12-24T01:26:40Z",
+      "published_at": "2026-12-17T15:56:55Z",
       "raw": {
         "_highlightResult": {
           "author": {
             "matchLevel": "none",
             "matchedWords": [],
-            "value": "sfraise"
+            "value": "folder"
           },
           "story_text": {
             "fullyHighlighted": false,
@@ -949,35 +961,49 @@
               "css",
               "tool"
             ],
-            "value": "That brings me down to if anyone remembers Aaron Swartz?<p>Have you ever heard of <em>RSS</em> or web.py?<p>If Python is really your main stack, web.py might be familiar.<p>Even though it wasn't his initial project going into that first YC batch, Aaron jumped into a little thing called Reddit that you might have heard of.  Even that was contentious for him and again, if you know you know.<p>If you read this far then I leave the rest of Aaron's history up for you to research and learn.  It's really something you should discover on your own but I'll warn you, it may change how you think a little bit.<p>So why do I even bring him or the start of YC up now?  The world has moved on, we've evolved right?  Ghosts are ghost and should be left in the past no?<p>Think about why this platform here is called &quot;hacker news&quot; and what a &quot;hacker&quot; actually is.<p>Just like I watched the evolution of this entire industry since the 80's, I watched the evolution of YC since batch one.<p>I watched it change hands to Sam and then I watched it change hands to Michael.  I watched lightning in a bottle quickly get replaced with politics and &quot;culture&quot; over building something people want and how to build a company around that.<p>I don't want to talk out of school here but I remember a time Ron Conway was stumping for a mayor candidate to startup founders and that never sat right with me, regardless of if he was right or wrong.  I'll even say that I'm dealing with my own H1B issue with a developer right now, still doesn't sit right with me!  Focusing on company culture before you've even gotten to a point where you have a real solvent company with real users and revenue is wrong, that's just not what any of this was about.  THEN dangle funding in front of hungry founders just trying to get off the ground with the &quot;insinuation&quot; that you should believe what I believe and agree with what I think as a carrot.  Nobody ever said &quot;you can't get funded if you don't agree&quot;, they didn't have to, it was just implied.  That's bullshit and not what any of this was supposed to be about!<p>It just gets worse from there, internal politics along with external politics.  Right against left, me against you, him against her, us against them.  Wrong think (again if you know you know) and just who cares?  What does any of it have to do with building something <em>cool</em> that people want to use and trying to build a company around it?  It's stupid.<p>What does any of it have to do with Aaron Swartz?  Why even open up old wounds like that?<p>Because what would Arron Swartz think today?  What was the point of any of it?  That's why.<p>For most of you this will make no sense and go straight over your heads and that's fine.  I highly recommend learning some history though because you're standing on the shoulders of giants and martyrs.  And I mean in the literal sense.  What a loss with Aaron, what could have been?<p>If this lands on one person though that knows, what are we doing here?  What have we done?  How do we fix it?"
+            "value": "Today I'm proud to be showing Fold.page - A 3D rendering system for standard web pages. This JS UI library reads html/<em>css</em> and faithfully generates an interactive scene that looks and works like a web page. We're so confident in Fold.page we used it on our own web page. Check it out at: <a href=\"https://fold.page\" rel=\"nofollow\">https://fold.page</a><p>This project started with the goal of being able to make 3D web pages quickly without all the complexities that are usually required. The vision is a <em>tool</em>, nay a medium, that can run on any web page and progressively enhance a 3D and XR experience while keeping the DOM in place to leverage native browser features and keep the page highly accessible. We like to think what we've made is more than a &quot;novelty&quot; and something that has the potential to transform the web as we know it.<p>Think of Fold.page as a polyfill for the immersive web we deserve. Web standards are lagging behind spatial design needs, but the browser already has everything needed to make immersive web pages. We think our API is the right approach to extend 2D browser interfaces spatially using HTML and <em>CSS</em> as an API; we hope some of our concepts may even become standards in the future.<p>If you're making or own a web page - I challenge you to try Fold.page on it. With a few easy install steps and some 3D fine-tuning, you can have an immersive experience that enhances web pages. 3D capable phones are in our pockets and headsets/glasses are maturing - web pages need become responsive to another dimension.<p>Give Fold.page a try, we're confident we hit the mark on our <em>CSS</em> api and our current 1.0 release is bug free enough for large production sites. Explore the Demos and Docs to get familiar with some of the concepts.<p>Fold.page was started over two years ago, the old fashion way - as a sweat and tears web development project. It remains a hand curated project however AI has been used to move it from a limited use-case <em>tool</em> to a mature library that works on most web pages. Our small team could not of covered a majority of the html/<em>css</em> spec features in 3D without the use of AI."
           },
           "title": {
+            "fullyHighlighted": false,
+            "matchLevel": "partial",
+            "matchedWords": [
+              "css"
+            ],
+            "value": "Show HN: Fold.page – Turn HTML/<em>CSS</em>/JS into 3D web pages"
+          },
+          "url": {
             "matchLevel": "none",
             "matchedWords": [],
-            "value": "Anyone Remember How YC Started and Aaron Swartz? Part 3"
+            "value": "https://fold.page/"
           }
         },
         "_tags": [
           "story",
-          "author_sfraise",
-          "story_51031704",
-          "ask_hn"
+          "author_folder",
+          "story_50937787",
+          "show_hn"
         ],
-        "author": "sfraise",
-        "created_at": "2026-12-24T01:26:40Z",
-        "created_at_i": 1798075600,
-        "num_comments": 0,
-        "objectID": "51031704",
-        "points": 5,
-        "story_id": 51031704,
-        "story_text": "That brings me down to if anyone remembers Aaron Swartz?<p>Have you ever heard of RSS or web.py?<p>If Python is really your main stack, web.py might be familiar.<p>Even though it wasn&#x27;t his initial project going into that first YC batch, Aaron jumped into a little thing called Reddit that you might have heard of.  Even that was contentious for him and again, if you know you know.<p>If you read this far then I leave the rest of Aaron&#x27;s history up for you to research and learn.  It&#x27;s really something you should discover on your own but I&#x27;ll warn you, it may change how you think a little bit.<p>So why do I even bring him or the start of YC up now?  The world has moved on, we&#x27;ve evolved right?  Ghosts are ghost and should be left in the past no?<p>Think about why this platform here is called &quot;hacker news&quot; and what a &quot;hacker&quot; actually is.<p>Just like I watched the evolution of this entire industry since the 80&#x27;s, I watched the evolution of YC since batch one.<p>I watched it change hands to Sam and then I watched it change hands to Michael.  I watched lightning in a bottle quickly get replaced with politics and &quot;culture&quot; over building something people want and how to build a company around that.<p>I don&#x27;t want to talk out of school here but I remember a time Ron Conway was stumping for a mayor candidate to startup founders and that never sat right with me, regardless of if he was right or wrong.  I&#x27;ll even say that I&#x27;m dealing with my own H1B issue with a developer right now, still doesn&#x27;t sit right with me!  Focusing on company culture before you&#x27;ve even gotten to a point where you have a real solvent company with real users and revenue is wrong, that&#x27;s just not what any of this was about.  THEN dangle funding in front of hungry founders just trying to get off the ground with the &quot;insinuation&quot; that you should believe what I believe and agree with what I think as a carrot.  Nobody ever said &quot;you can&#x27;t get funded if you don&#x27;t agree&quot;, they didn&#x27;t have to, it was just implied.  That&#x27;s bullshit and not what any of this was supposed to be about!<p>It just gets worse from there, internal politics along with external politics.  Right against left, me against you, him against her, us against them.  Wrong think (again if you know you know) and just who cares?  What does any of it have to do with building something cool that people want to use and trying to build a company around it?  It&#x27;s stupid.<p>What does any of it have to do with Aaron Swartz?  Why even open up old wounds like that?<p>Because what would Arron Swartz think today?  What was the point of any of it?  That&#x27;s why.<p>For most of you this will make no sense and go straight over your heads and that&#x27;s fine.  I highly recommend learning some history though because you&#x27;re standing on the shoulders of giants and martyrs.  And I mean in the literal sense.  What a loss with Aaron, what could have been?<p>If this lands on one person though that knows, what are we doing here?  What have we done?  How do we fix it?",
-        "title": "Anyone Remember How YC Started and Aaron Swartz? Part 3",
-        "updated_at": "2026-12-24T14:22:29Z"
+        "author": "folder",
+        "children": [
+          50938584,
+          50937836,
+          50938074
+        ],
+        "created_at": "2026-12-17T15:56:55Z",
+        "created_at_i": 1797523015,
+        "num_comments": 4,
+        "objectID": "50937787",
+        "points": 3,
+        "story_id": 50937787,
+        "story_text": "Today I&#x27;m proud to be showing Fold.page - A 3D rendering system for standard web pages. This JS UI library reads html&#x2F;css and faithfully generates an interactive scene that looks and works like a web page. We&#x27;re so confident in Fold.page we used it on our own web page. Check it out at: <a href=\"https:&#x2F;&#x2F;fold.page\" rel=\"nofollow\">https:&#x2F;&#x2F;fold.page</a><p>This project started with the goal of being able to make 3D web pages quickly without all the complexities that are usually required. The vision is a tool, nay a medium, that can run on any web page and progressively enhance a 3D and XR experience while keeping the DOM in place to leverage native browser features and keep the page highly accessible. We like to think what we&#x27;ve made is more than a &quot;novelty&quot; and something that has the potential to transform the web as we know it.<p>Think of Fold.page as a polyfill for the immersive web we deserve. Web standards are lagging behind spatial design needs, but the browser already has everything needed to make immersive web pages. We think our API is the right approach to extend 2D browser interfaces spatially using HTML and CSS as an API; we hope some of our concepts may even become standards in the future.<p>If you&#x27;re making or own a web page - I challenge you to try Fold.page on it. With a few easy install steps and some 3D fine-tuning, you can have an immersive experience that enhances web pages. 3D capable phones are in our pockets and headsets&#x2F;glasses are maturing - web pages need become responsive to another dimension.<p>Give Fold.page a try, we&#x27;re confident we hit the mark on our CSS api and our current 1.0 release is bug free enough for large production sites. Explore the Demos and Docs to get familiar with some of the concepts.<p>Fold.page was started over two years ago, the old fashion way - as a sweat and tears web development project. It remains a hand curated project however AI has been used to move it from a limited use-case tool to a mature library that works on most web pages. Our small team could not of covered a majority of the html&#x2F;css spec features in 3D without the use of AI.",
+        "title": "Show HN: Fold.page – Turn HTML/CSS/JS into 3D web pages",
+        "updated_at": "2026-12-18T14:36:04Z",
+        "url": "https://fold.page/"
       },
       "source": "hackernews",
-      "summary": "That brings me down to if anyone remembers Aaron Swartz?<p>Have you ever heard of RSS or web.py?<p>If Python is really your main stack, web.py might be familiar.<p>Even though it wasn&#x27;t his initial project going into that first YC batch, Aaron jumped into a little thing called Reddit that you might have heard of.  Even that was contentious for him and again, if you know you know.<p>If you read this far then I leave the rest of Aaron&#x27;s history up for you to research and learn.  It&#x27;s really something you should discover on your own but I&#x27;ll warn you, it may change how you think a little bit.<p>So why do I even bring him or the start of YC up now?  The world has moved on, we&#x27;ve evolved right?  Ghosts are ghost and should be left in the past no?<p>Think about why this platform here is called &quot;hacker news&quot; and what a &quot;hacker&quot; actually is.<p>Just like I watched the evolution of this entire industry since the 80&#x27;s, I watched the evolution of YC since batch one.<p>I watched it change hands to Sam and then I watched it change hands to Michael.  I watched lightning in a bottle quickly get replaced with politics and &quot;culture&quot; over building something people want and how to build a company around that.<p>I don&#x27;t want to talk out of school here but I remember a time Ron Conway was stumping for a mayor candidate to startup founders and that never sat right with me, regardless of if he was right or wrong.  I&#x27;ll even say that I&#x27;m dealing with my own H1B issue with a developer right now, still doesn&#x27;t sit right with me!  Focusing on company culture before you&#x27;ve even gotten to a point where you have a real solvent company with real users and revenue is wrong, that&#x27;s just not what any of this was about.  THEN dangle funding in front of hungry founders just trying to get off the ground with the &quot;insinuation&quot; that you should believe what I believe and agree with what I think as a carrot.  Nobody ever said &quot;you can&#x27;t get funded if you don&#x27;t agree&quot;, they didn&#x27;t have to, it was just implied.  That&#x27;s bullshit and not what any of this was supposed to be about!<p>It just gets worse from there, internal politics along with external politics.  Right against left, me against you, him against her, us against them.  Wrong think (again if you know you know) and just who cares?  What does any of it have to do with building something cool that people want to use and trying to build a company around it?  It&#x27;s stupid.<p>What does any of it have to do with Aaron Swartz?  Why even open up old wounds like that?<p>Because what would Arron Swartz think today?  What was the point of any of it?  That&#x27;s why.<p>For most of you this will make no sense and go straight over your heads and that&#x27;s fine.  I highly recommend learning some history though because you&#x27;re standing on the shoulders of giants and martyrs.  And I mean in the literal sense.  What a loss with Aaron, what could have been?<p>If this lands on one person though that knows, what are we doing here?  What have we done?  How do we fix it?",
-      "title": "Anyone Remember How YC Started and Aaron Swartz? Part 3",
-      "url": "https://news.ycombinator.com/item?id=51031704"
+      "summary": "Today I&#x27;m proud to be showing Fold.page - A 3D rendering system for standard web pages. This JS UI library reads html&#x2F;css and faithfully generates an interactive scene that looks and works like a web page. We&#x27;re so confident in Fold.page we used it on our own web page. Check it out at: <a href=\"https:&#x2F;&#x2F;fold.page\" rel=\"nofollow\">https:&#x2F;&#x2F;fold.page</a><p>This project started with the goal of being able to make 3D web pages quickly without all the complexities that are usually required. The vision is a tool, nay a medium, that can run on any web page and progressively enhance a 3D and XR experience while keeping the DOM in place to leverage native browser features and keep the page highly accessible. We like to think what we&#x27;ve made is more than a &quot;novelty&quot; and something that has the potential to transform the web as we know it.<p>Think of Fold.page as a polyfill for the immersive web we deserve. Web standards are lagging behind spatial design needs, but the browser already has everything needed to make immersive web pages. We think our API is the right approach to extend 2D browser interfaces spatially using HTML and CSS as an API; we hope some of our concepts may even become standards in the future.<p>If you&#x27;re making or own a web page - I challenge you to try Fold.page on it. With a few easy install steps and some 3D fine-tuning, you can have an immersive experience that enhances web pages. 3D capable phones are in our pockets and headsets&#x2F;glasses are maturing - web pages need become responsive to another dimension.<p>Give Fold.page a try, we&#x27;re confident we hit the mark on our CSS api and our current 1.0 release is bug free enough for large production sites. Explore the Demos and Docs to get familiar with some of the concepts.<p>Fold.page was started over two years ago, the old fashion way - as a sweat and tears web development project. It remains a hand curated project however AI has been used to move it from a limited use-case tool to a mature library that works on most web pages. Our small team could not of covered a majority of the html&#x2F;css spec features in 3D without the use of AI.",
+      "title": "Show HN: Fold.page – Turn HTML/CSS/JS into 3D web pages",
+      "url": "https://fold.page/"
     },
     {
       "analysis": {
@@ -988,10 +1014,10 @@
         "summary": "Show HN: Kerf – a CSS framework that fails the build on accessibility errors",
         "tags": [
           "css",
-          "kerf",
-          "css framework"
+          "framework",
+          "build errors"
         ],
-        "why_it_matters": "show_hn_kerf - это библиотека для анализа и отладки кода, которая позволяет отладировать и от"
+        "why_it_matters": "The framework is a CSS framework that fails to build on accessibility errors, which is a significant"
       },
       "id": "hackernews:50795839",
       "metadata": {
@@ -1058,77 +1084,67 @@
         "recommendation": "пропустить",
         "relevance_score": 0,
         "status": "ok",
-        "summary": "Show HN: Lightkeeper – a server monitoring and management tool, with MCP support",
+        "summary": "Show HN: RetroHub – an open-source libretro front end for macOS and Windows",
         "tags": [
-          "web",
-          "lightkeeper",
-          "server_monitoring"
+          "javascript",
+          "library",
+          "game-development"
         ],
-        "why_it_matters": "show_hn_lightkeeper - это библиотека для анализа и отладки кода, которая позволяет отладировать и от"
+        "why_it_matters": "This is a JavaScript library that allows developers to create retro-style games and applications"
       },
-      "id": "hackernews:51048980",
+      "id": "hackernews:51057367",
       "metadata": {
-        "author": "kalaksi",
-        "comments": 4,
-        "hn_url": "https://news.ycombinator.com/item?id=51048980",
-        "points": 6,
+        "author": "dipendra18",
+        "comments": 0,
+        "hn_url": "https://news.ycombinator.com/item?id=51057367",
+        "points": 2,
         "topics": [
           "web_technologies"
         ]
       },
-      "published_at": "2026-12-25T12:50:20Z",
+      "published_at": "2026-12-26T04:24:18Z",
       "raw": {
         "_highlightResult": {
           "author": {
             "matchLevel": "none",
             "matchedWords": [],
-            "value": "kalaksi"
+            "value": "dipendra18"
           },
-          "story_text": {
+          "title": {
             "fullyHighlighted": false,
             "matchLevel": "full",
             "matchedWords": [
               "frontend"
             ],
-            "value": "I've been working on Lightkeeper for quite some time now, and I finally feel like it has most of the features that I was personally looking for in this kind of tool. The work is probably never done, though, as needs evolve and there's still improvements and maintenance to do.<p>Like the title says, Lightkeeper is a customizable server monitoring and management tool. It's written in Rust and the GUI is done with Qt QML (using qmetaobject-rs).<p>The UI is information dense on purpose. I wanted to have most of the useful information visible without having to click through menus.\nLightkeeper has a file browser, log viewer, certificate monitoring tool, integrated terminal, charts and alert notifications. \nFor a more complete feature list, see <a href=\"https://github.com/kalaksi/lightkeeper/#features\" rel=\"nofollow\">https://github.com/kalaksi/lightkeeper/#features</a><p>The recently added MCP support allows automating maintenance tasks with AI agents in a controlled way.\nAgents can not run arbitrary shell commands, but instead go through Lightkeeper Core which controls what kind of operations are allowed (known as monitoring or command modules in Lightkeeper). User can configure which hosts are visible over MCP, set global or per-host read/read-write access and toggle availability of individual operations.<p>The mentioned Lightkeeper Core is an optional backend component that can be run on a separate always-on host. A container image is also available. When using Lighkeeper Core, the GUI can instead act as just a <em>frontend</em> client to it. Multiple parallel GUI and MCP client sessions to a single Core are supported.<p>Under the hood, Lightkeeper works over SSH, acting kind of like a drop-in replacement for shell commands, so it requires no additional software on the monitored hosts. The command results are also automatically used for chart data and alerts.<p>For installation, I recommend using the sandboxed Flatpak, but Fedora and Debian 14 packages are available on GitHub.\nThe MCP binary is multi-platform, but otherwise Lightkeeper currently supports just Linux. I'm considering other OSes, but don't atm have MacOS or Windows available for development/testing.<p>GitHub: <a href=\"https://github.com/kalaksi/lightkeeper/\" rel=\"nofollow\">https://github.com/kalaksi/lightkeeper/</a>\nFlathub: <a href=\"https://flathub.org/en/apps/io.github.kalaksi.Lightkeeper\" rel=\"nofollow\">https://flathub.org/en/apps/io.github.kalaksi.Lightkeeper</a>"
-          },
-          "title": {
-            "matchLevel": "none",
-            "matchedWords": [],
-            "value": "Show HN: Lightkeeper – a server monitoring and management tool, with MCP support"
+            "value": "Show HN: RetroHub – an open-source libretro <em>front end</em> for macOS and Windows"
           },
           "url": {
             "matchLevel": "none",
             "matchedWords": [],
-            "value": "https://github.com/kalaksi/lightkeeper/"
+            "value": "https://github.com/Dipendra-creator/retrohub"
           }
         },
         "_tags": [
           "story",
-          "author_kalaksi",
-          "story_51048980",
+          "author_dipendra18",
+          "story_51057367",
           "show_hn"
         ],
-        "author": "kalaksi",
-        "children": [
-          51056217,
-          51049148
-        ],
-        "created_at": "2026-12-25T12:50:20Z",
-        "created_at_i": 1798203020,
-        "num_comments": 4,
-        "objectID": "51048980",
-        "points": 6,
-        "story_id": 51048980,
-        "story_text": "I&#x27;ve been working on Lightkeeper for quite some time now, and I finally feel like it has most of the features that I was personally looking for in this kind of tool. The work is probably never done, though, as needs evolve and there&#x27;s still improvements and maintenance to do.<p>Like the title says, Lightkeeper is a customizable server monitoring and management tool. It&#x27;s written in Rust and the GUI is done with Qt QML (using qmetaobject-rs).<p>The UI is information dense on purpose. I wanted to have most of the useful information visible without having to click through menus.\nLightkeeper has a file browser, log viewer, certificate monitoring tool, integrated terminal, charts and alert notifications. \nFor a more complete feature list, see <a href=\"https:&#x2F;&#x2F;github.com&#x2F;kalaksi&#x2F;lightkeeper&#x2F;#features\" rel=\"nofollow\">https:&#x2F;&#x2F;github.com&#x2F;kalaksi&#x2F;lightkeeper&#x2F;#features</a><p>The recently added MCP support allows automating maintenance tasks with AI agents in a controlled way.\nAgents can not run arbitrary shell commands, but instead go through Lightkeeper Core which controls what kind of operations are allowed (known as monitoring or command modules in Lightkeeper). User can configure which hosts are visible over MCP, set global or per-host read&#x2F;read-write access and toggle availability of individual operations.<p>The mentioned Lightkeeper Core is an optional backend component that can be run on a separate always-on host. A container image is also available. When using Lighkeeper Core, the GUI can instead act as just a frontend client to it. Multiple parallel GUI and MCP client sessions to a single Core are supported.<p>Under the hood, Lightkeeper works over SSH, acting kind of like a drop-in replacement for shell commands, so it requires no additional software on the monitored hosts. The command results are also automatically used for chart data and alerts.<p>For installation, I recommend using the sandboxed Flatpak, but Fedora and Debian 14 packages are available on GitHub.\nThe MCP binary is multi-platform, but otherwise Lightkeeper currently supports just Linux. I&#x27;m considering other OSes, but don&#x27;t atm have MacOS or Windows available for development&#x2F;testing.<p>GitHub: <a href=\"https:&#x2F;&#x2F;github.com&#x2F;kalaksi&#x2F;lightkeeper&#x2F;\" rel=\"nofollow\">https:&#x2F;&#x2F;github.com&#x2F;kalaksi&#x2F;lightkeeper&#x2F;</a>\nFlathub: <a href=\"https:&#x2F;&#x2F;flathub.org&#x2F;en&#x2F;apps&#x2F;io.github.kalaksi.Lightkeeper\" rel=\"nofollow\">https:&#x2F;&#x2F;flathub.org&#x2F;en&#x2F;apps&#x2F;io.github.kalaksi.Lightkeeper</a>",
-        "title": "Show HN: Lightkeeper – a server monitoring and management tool, with MCP support",
-        "updated_at": "2026-12-26T09:18:49Z",
-        "url": "https://github.com/kalaksi/lightkeeper/"
+        "author": "dipendra18",
+        "created_at": "2026-12-26T04:24:18Z",
+        "created_at_i": 1798259058,
+        "num_comments": 0,
+        "objectID": "51057367",
+        "points": 2,
+        "story_id": 51057367,
+        "title": "Show HN: RetroHub – an open-source libretro front end for macOS and Windows",
+        "updated_at": "2026-12-26T04:31:47Z",
+        "url": "https://github.com/Dipendra-creator/retrohub"
       },
       "source": "hackernews",
-      "summary": "I&#x27;ve been working on Lightkeeper for quite some time now, and I finally feel like it has most of the features that I was personally looking for in this kind of tool. The work is probably never done, though, as needs evolve and there&#x27;s still improvements and maintenance to do.<p>Like the title says, Lightkeeper is a customizable server monitoring and management tool. It&#x27;s written in Rust and the GUI is done with Qt QML (using qmetaobject-rs).<p>The UI is information dense on purpose. I wanted to have most of the useful information visible without having to click through menus.\nLightkeeper has a file browser, log viewer, certificate monitoring tool, integrated terminal, charts and alert notifications. \nFor a more complete feature list, see <a href=\"https:&#x2F;&#x2F;github.com&#x2F;kalaksi&#x2F;lightkeeper&#x2F;#features\" rel=\"nofollow\">https:&#x2F;&#x2F;github.com&#x2F;kalaksi&#x2F;lightkeeper&#x2F;#features</a><p>The recently added MCP support allows automating maintenance tasks with AI agents in a controlled way.\nAgents can not run arbitrary shell commands, but instead go through Lightkeeper Core which controls what kind of operations are allowed (known as monitoring or command modules in Lightkeeper). User can configure which hosts are visible over MCP, set global or per-host read&#x2F;read-write access and toggle availability of individual operations.<p>The mentioned Lightkeeper Core is an optional backend component that can be run on a separate always-on host. A container image is also available. When using Lighkeeper Core, the GUI can instead act as just a frontend client to it. Multiple parallel GUI and MCP client sessions to a single Core are supported.<p>Under the hood, Lightkeeper works over SSH, acting kind of like a drop-in replacement for shell commands, so it requires no additional software on the monitored hosts. The command results are also automatically used for chart data and alerts.<p>For installation, I recommend using the sandboxed Flatpak, but Fedora and Debian 14 packages are available on GitHub.\nThe MCP binary is multi-platform, but otherwise Lightkeeper currently supports just Linux. I&#x27;m considering other OSes, but don&#x27;t atm have MacOS or Windows available for development&#x2F;testing.<p>GitHub: <a href=\"https:&#x2F;&#x2F;github.com&#x2F;kalaksi&#x2F;lightkeeper&#x2F;\" rel=\"nofollow\">https:&#x2F;&#x2F;github.com&#x2F;kalaksi&#x2F;lightkeeper&#x2F;</a>\nFlathub: <a href=\"https:&#x2F;&#x2F;flathub.org&#x2F;en&#x2F;apps&#x2F;io.github.kalaksi.Lightkeeper\" rel=\"nofollow\">https:&#x2F;&#x2F;flathub.org&#x2F;en&#x2F;apps&#x2F;io.github.kalaksi.Lightkeeper</a>",
-      "title": "Show HN: Lightkeeper – a server monitoring and management tool, with MCP support",
-      "url": "https://github.com/kalaksi/lightkeeper/"
+      "summary": "",
+      "title": "Show HN: RetroHub – an open-source libretro front end for macOS and Windows",
+      "url": "https://github.com/Dipendra-creator/retrohub"
     },
     {
       "analysis": {
@@ -1142,7 +1158,7 @@
           "markdown",
           "scratchpad"
         ],
-        "why_it_matters": "This is a 300KiB Vim-Style Markdown Scratchpad for Linux / Wayland, which is a popular 3D modeling, "
+        "why_it_matters": "This is a 300KiB Vim-Style Markdown Scratchpad for Linux / Wayland, which is a 300KiB Vim-Style HTML"
       },
       "id": "hackernews:50456803",
       "metadata": {
@@ -1211,32 +1227,31 @@
         "recommendation": "наблюдать",
         "relevance_score": 0,
         "status": "ok",
-        "summary": "Show HN: Quark – native apps with react. no webview or Chromium",
+        "summary": "Show HN: Python, NumPy, C++/WASM, SIMD, GPU in one editable browser benchmark",
         "tags": [
-          "react",
-          "native_app",
-          "quark"
+          "python",
+          "numpy",
+          "c++"
         ],
-        "why_it_matters": "This is a native apps with react. no webview or Chromium, which is a popular native app development"
+        "why_it_matters": "This is a Python, NumPy, C++/WASM, SIMD, GPU in one editable browser benchmark, which is a benchmark"
       },
-      "id": "hackernews:50678367",
+      "id": "hackernews:50907484",
       "metadata": {
-        "author": "sinisterMage",
-        "comments": 1,
-        "hn_url": "https://news.ycombinator.com/item?id=50678367",
-        "points": 2,
+        "author": "pstomi",
+        "comments": 0,
+        "hn_url": "https://news.ycombinator.com/item?id=50907484",
+        "points": 4,
         "topics": [
-          "javascript_libraries",
-          "css_tools"
+          "javascript_libraries"
         ]
       },
-      "published_at": "2026-11-28T15:02:05Z",
+      "published_at": "2026-12-15T17:05:56Z",
       "raw": {
         "_highlightResult": {
           "author": {
             "matchLevel": "none",
             "matchedWords": [],
-            "value": "sinisterMage"
+            "value": "pstomi"
           },
           "story_text": {
             "fullyHighlighted": false,
@@ -1245,78 +1260,76 @@
               "javascript",
               "library"
             ],
-            "value": "Hi HN! i got Excalidraw running on the desktop without a webview or source changes to upstream using strange quark, (note that collaboration was off for my testing)\ni built it because it should be easy to build native desktop apps that are cross platform without learning a whole new stack, or 3 for that matter if you are using the native toolchains for each platform<p>for each platform Strange Quark keeps the parts of a browser that React apps depend on and replaces the rest with native code:\n1. Your app and react-dom run unmodified in V8.\n2. react-dom talks to squark-dom, a DOM written in <em>JavaScript</em>. React and\n   <em>libraries</em> see ordinary DOM nodes, events and CSSOM objects.\n3. Every DOM change becomes a 16-byte record in a journal. The journal\n   streams into a Rust copy of the document.\n4. Stylo(the CSS engine Servo and\n   Firefox share) styles that document.\n   Taffy and\n   Parley lay it out.\n5. A GPU renderer draws it through wgpu and\n   Vello, on its own thread.\ni would love to hear technical feedback and criticism!"
+            "value": "Hi HN, I'm Pascal, the author.<p>Mandelbench computes one Mandelbrot picture seven ways, all from Python in your browser: plain Python, NumPy, <em>JavaScript</em>, C++ compiled to WebAssembly (on one core, on all cores, and tuned with SIMD), and a GPU shader.<p>It runs on Pyodide and Dear ImGui Bundle, a <em>library</em> I wrote and maintain. An AI wrote most of the code, under my direction.<p>If you feel like it, open the &quot;Your turn&quot; tab and try to make it faster with your own code. The page checks that every pixel still matches.<p>For those interested, I wrote a short article about what I discovered along the way:<p><a href=\"https://codeballads.studio/how-fast-can-python-and-your-computer-be/\" rel=\"nofollow\">https://codeballads.studio/how-fast-can-python-and-your-comp...</a><p>And if you have a minute or two, I'd love to see your results, especially from machines I don't have (AMD GPUs, Android phones): the Compare tab lets you share your run. Nothing is sent until you click."
           },
           "title": {
             "matchLevel": "none",
             "matchedWords": [],
-            "value": "Show HN: Quark – native apps with react. no webview or Chromium"
+            "value": "Show HN: Python, NumPy, C++/WASM, SIMD, GPU in one editable browser benchmark"
           },
           "url": {
             "matchLevel": "none",
             "matchedWords": [],
-            "value": "https://github.com/project-strange-quark/strange-quark"
+            "value": "https://codeballads.studio/mandelbench/"
           }
         },
         "_tags": [
           "story",
-          "author_sinisterMage",
-          "story_50678367",
+          "author_pstomi",
+          "story_50907484",
           "show_hn"
         ],
-        "author": "sinisterMage",
+        "author": "pstomi",
         "children": [
-          50678500,
-          50728448,
-          50698734
+          50917042
         ],
-        "created_at": "2026-11-28T15:02:05Z",
-        "created_at_i": 1795878125,
-        "num_comments": 1,
-        "objectID": "50678367",
-        "points": 2,
-        "story_id": 50678367,
-        "story_text": "Hi HN! i got Excalidraw running on the desktop without a webview or source changes to upstream using strange quark, (note that collaboration was off for my testing)\ni built it because it should be easy to build native desktop apps that are cross platform without learning a whole new stack, or 3 for that matter if you are using the native toolchains for each platform<p>for each platform Strange Quark keeps the parts of a browser that React apps depend on and replaces the rest with native code:\n1. Your app and react-dom run unmodified in V8.\n2. react-dom talks to squark-dom, a DOM written in JavaScript. React and\n   libraries see ordinary DOM nodes, events and CSSOM objects.\n3. Every DOM change becomes a 16-byte record in a journal. The journal\n   streams into a Rust copy of the document.\n4. Stylo(the CSS engine Servo and\n   Firefox share) styles that document.\n   Taffy and\n   Parley lay it out.\n5. A GPU renderer draws it through wgpu and\n   Vello, on its own thread.\ni would love to hear technical feedback and criticism!",
-        "title": "Show HN: Quark – native apps with react. no webview or Chromium",
-        "updated_at": "2026-12-02T13:33:48Z",
-        "url": "https://github.com/project-strange-quark/strange-quark"
+        "created_at": "2026-12-15T17:05:56Z",
+        "created_at_i": 1797354356,
+        "num_comments": 0,
+        "objectID": "50907484",
+        "points": 4,
+        "story_id": 50907484,
+        "story_text": "Hi HN, I&#x27;m Pascal, the author.<p>Mandelbench computes one Mandelbrot picture seven ways, all from Python in your browser: plain Python, NumPy, JavaScript, C++ compiled to WebAssembly (on one core, on all cores, and tuned with SIMD), and a GPU shader.<p>It runs on Pyodide and Dear ImGui Bundle, a library I wrote and maintain. An AI wrote most of the code, under my direction.<p>If you feel like it, open the &quot;Your turn&quot; tab and try to make it faster with your own code. The page checks that every pixel still matches.<p>For those interested, I wrote a short article about what I discovered along the way:<p><a href=\"https:&#x2F;&#x2F;codeballads.studio&#x2F;how-fast-can-python-and-your-computer-be&#x2F;\" rel=\"nofollow\">https:&#x2F;&#x2F;codeballads.studio&#x2F;how-fast-can-python-and-your-comp...</a><p>And if you have a minute or two, I&#x27;d love to see your results, especially from machines I don&#x27;t have (AMD GPUs, Android phones): the Compare tab lets you share your run. Nothing is sent until you click.",
+        "title": "Show HN: Python, NumPy, C++/WASM, SIMD, GPU in one editable browser benchmark",
+        "updated_at": "2026-12-16T16:45:27Z",
+        "url": "https://codeballads.studio/mandelbench/"
       },
       "source": "hackernews",
-      "summary": "Hi HN! i got Excalidraw running on the desktop without a webview or source changes to upstream using strange quark, (note that collaboration was off for my testing)\ni built it because it should be easy to build native desktop apps that are cross platform without learning a whole new stack, or 3 for that matter if you are using the native toolchains for each platform<p>for each platform Strange Quark keeps the parts of a browser that React apps depend on and replaces the rest with native code:\n1. Your app and react-dom run unmodified in V8.\n2. react-dom talks to squark-dom, a DOM written in JavaScript. React and\n   libraries see ordinary DOM nodes, events and CSSOM objects.\n3. Every DOM change becomes a 16-byte record in a journal. The journal\n   streams into a Rust copy of the document.\n4. Stylo(the CSS engine Servo and\n   Firefox share) styles that document.\n   Taffy and\n   Parley lay it out.\n5. A GPU renderer draws it through wgpu and\n   Vello, on its own thread.\ni would love to hear technical feedback and criticism!",
-      "title": "Show HN: Quark – native apps with react. no webview or Chromium",
-      "url": "https://github.com/project-strange-quark/strange-quark"
+      "summary": "Hi HN, I&#x27;m Pascal, the author.<p>Mandelbench computes one Mandelbrot picture seven ways, all from Python in your browser: plain Python, NumPy, JavaScript, C++ compiled to WebAssembly (on one core, on all cores, and tuned with SIMD), and a GPU shader.<p>It runs on Pyodide and Dear ImGui Bundle, a library I wrote and maintain. An AI wrote most of the code, under my direction.<p>If you feel like it, open the &quot;Your turn&quot; tab and try to make it faster with your own code. The page checks that every pixel still matches.<p>For those interested, I wrote a short article about what I discovered along the way:<p><a href=\"https:&#x2F;&#x2F;codeballads.studio&#x2F;how-fast-can-python-and-your-computer-be&#x2F;\" rel=\"nofollow\">https:&#x2F;&#x2F;codeballads.studio&#x2F;how-fast-can-python-and-your-comp...</a><p>And if you have a minute or two, I&#x27;d love to see your results, especially from machines I don&#x27;t have (AMD GPUs, Android phones): the Compare tab lets you share your run. Nothing is sent until you click.",
+      "title": "Show HN: Python, NumPy, C++/WASM, SIMD, GPU in one editable browser benchmark",
+      "url": "https://codeballads.studio/mandelbench/"
     },
     {
       "analysis": {
-        "category": "javascript_framework",
+        "category": "css_tool",
         "recommendation": "наблюдать",
         "relevance_score": 0,
         "status": "ok",
-        "summary": "Anyone Remember How YC Started and Aaron Swartz? Part 1",
+        "summary": "Show HN: TasteLab, iterative UI design with agents",
         "tags": [
-          "yc",
-          "startup",
-          "incubator"
+          "taste",
+          "ui",
+          "design"
         ],
-        "why_it_matters": "This is a part 1 of a series about how YC (Y Combinator) started, which is a popular startup incubat"
+        "why_it_matters": "This is a TasteLab, iterative UI design with agents, which is a UI design tool"
       },
-      "id": "hackernews:51031674",
+      "id": "hackernews:50922646",
       "metadata": {
-        "author": "sfraise",
-        "comments": 1,
-        "hn_url": "https://news.ycombinator.com/item?id=51031674",
-        "points": 3,
+        "author": "cerol",
+        "comments": 0,
+        "hn_url": "https://news.ycombinator.com/item?id=50922646",
+        "points": 4,
         "topics": [
           "css_tools"
         ]
       },
-      "published_at": "2026-12-24T01:23:05Z",
+      "published_at": "2026-12-16T17:21:26Z",
       "raw": {
         "_highlightResult": {
           "author": {
             "matchLevel": "none",
             "matchedWords": [],
-            "value": "sfraise"
+            "value": "cerol"
           },
           "story_text": {
             "fullyHighlighted": false,
@@ -1325,209 +1338,201 @@
               "css",
               "tool"
             ],
-            "value": "Yes I am old.<p>Wrote my first code on a Timex Sinclair in the 80's on a black and white tv for a monitor with the software ran off of a cassette tape with RCA cables on a boom box.<p>Wrote my first &quot;hello world&quot; program in college in 1998 or maybe 1999, I don't really remember now but I know it was in Visual Basic and Netscape was my browser of choice (shoutout to Marc Andreessen lol).<p>Times change, things evolve, we get old and I'm aware that at my age we look back at &quot;the good old days&quot; while the younger generations are working on the next evolution.  In theory my time has come and gone except if not for me than who?<p>All of that said...<p>I just came back from re:Invent in Vegas a couple of weeks ago and I left there kind of sad.  Not nostalgic, just sad.<p>I grew up when ALL of our phones were connected to a wall and the day the cordless phone showed up in my house was like MAGIC.  Cell phone concepts were like sci-fi voodoo.<p>I played Oregon Trail on an Apple II in middle school and thought that was the <em>cool</em>est thing ever.  I can still remember the boot sequence because that was important and the first thing we had to learn before we could sit down and use an Apple II.  If you know, you know lol.<p>I watched Yahoo become a massive company overnight that became almost an unbeatable monopoly on search, social networking, advertising and everything in-between.  Until they pissed it all away.  I mean you really had to try to piss it all away as fast as that company did.  This is a company that I got a cease and desist letter from and then a few years later I went through 3 rounds of interviews with just to hammer home how fast and far that company had fallen.<p>I watched Google replace Yahoo, I watch Facebook replace MySpace.  I wouldn't have bet $1 on either to do it until they did.<p>I watched the first batch of YC...<p>Who the hell is Y Combinator and what does the name even mean?  I admit I had no clue and what the hell is an accelerator anyway?  If you're going to raise money, go raise money.  Talk to David Hornik or Fred Wilson, what the hell is an angel investor anyway?  You don't know what you don't know out of the gate right?  You damn sure can't come out of the gate swinging throwing weight like your $100k/yr revenue is impressive, impressive for you, not so much for them lmao.<p>But boy did YC get lightning in a bottle that first batch and all props go to Paul Graham because without him you'd have none of this and you'd probably have a very different landscape in this industry right now.  Before Paul, founders were just left to the wolves to try and figure it all out on the fly on their own.  If you're not in the valley and plugged in then I guess good luck.  Go make an <em>ass</em> out of yourself which is basically what we did.  I damn sure did."
+            "value": "I've been doing a lot of UI work at PostHog, and I've built this little <em>tool</em> to help me quickly explore and develop creative ideas for designing UIs.<p>Instead of asking agents for edits, you can create &quot;taste rounds&quot;. Let's say you're designing a data table. It will give you a couple of high level designs for it, and you can choose the one you like the most. It will then do another round based on that. If you explain why you didn't like something, it will take into consideration for the next round. If you decide you've gone too far and you want to start from scratch, you can just &quot;zoom out&quot;.<p>It generates each round on demand, and it only stops when you tell it to build it. It renders things with pure HTML/<em>CSS</em>/JS, so don't expect it to follow your brand pixel-perfect. It's pretty good to just iterate on ideas quickly."
           },
           "title": {
             "matchLevel": "none",
             "matchedWords": [],
-            "value": "Anyone Remember How YC Started and Aaron Swartz? Part 1"
+            "value": "Show HN: TasteLab, iterative UI design with agents"
+          },
+          "url": {
+            "matchLevel": "none",
+            "matchedWords": [],
+            "value": "https://github.com/posthog/tastelab"
           }
         },
         "_tags": [
           "story",
-          "author_sfraise",
-          "story_51031674",
-          "ask_hn"
+          "author_cerol",
+          "story_50922646",
+          "show_hn"
         ],
-        "author": "sfraise",
+        "author": "cerol",
         "children": [
-          51041436
+          50922820,
+          50928565
         ],
-        "created_at": "2026-12-24T01:23:05Z",
-        "created_at_i": 1798075385,
-        "num_comments": 1,
-        "objectID": "51031674",
-        "points": 3,
-        "story_id": 51031674,
-        "story_text": "Yes I am old.<p>Wrote my first code on a Timex Sinclair in the 80&#x27;s on a black and white tv for a monitor with the software ran off of a cassette tape with RCA cables on a boom box.<p>Wrote my first &quot;hello world&quot; program in college in 1998 or maybe 1999, I don&#x27;t really remember now but I know it was in Visual Basic and Netscape was my browser of choice (shoutout to Marc Andreessen lol).<p>Times change, things evolve, we get old and I&#x27;m aware that at my age we look back at &quot;the good old days&quot; while the younger generations are working on the next evolution.  In theory my time has come and gone except if not for me than who?<p>All of that said...<p>I just came back from re:Invent in Vegas a couple of weeks ago and I left there kind of sad.  Not nostalgic, just sad.<p>I grew up when ALL of our phones were connected to a wall and the day the cordless phone showed up in my house was like MAGIC.  Cell phone concepts were like sci-fi voodoo.<p>I played Oregon Trail on an Apple II in middle school and thought that was the coolest thing ever.  I can still remember the boot sequence because that was important and the first thing we had to learn before we could sit down and use an Apple II.  If you know, you know lol.<p>I watched Yahoo become a massive company overnight that became almost an unbeatable monopoly on search, social networking, advertising and everything in-between.  Until they pissed it all away.  I mean you really had to try to piss it all away as fast as that company did.  This is a company that I got a cease and desist letter from and then a few years later I went through 3 rounds of interviews with just to hammer home how fast and far that company had fallen.<p>I watched Google replace Yahoo, I watch Facebook replace MySpace.  I wouldn&#x27;t have bet $1 on either to do it until they did.<p>I watched the first batch of YC...<p>Who the hell is Y Combinator and what does the name even mean?  I admit I had no clue and what the hell is an accelerator anyway?  If you&#x27;re going to raise money, go raise money.  Talk to David Hornik or Fred Wilson, what the hell is an angel investor anyway?  You don&#x27;t know what you don&#x27;t know out of the gate right?  You damn sure can&#x27;t come out of the gate swinging throwing weight like your $100k&#x2F;yr revenue is impressive, impressive for you, not so much for them lmao.<p>But boy did YC get lightning in a bottle that first batch and all props go to Paul Graham because without him you&#x27;d have none of this and you&#x27;d probably have a very different landscape in this industry right now.  Before Paul, founders were just left to the wolves to try and figure it all out on the fly on their own.  If you&#x27;re not in the valley and plugged in then I guess good luck.  Go make an ass out of yourself which is basically what we did.  I damn sure did.",
-        "title": "Anyone Remember How YC Started and Aaron Swartz? Part 1",
-        "updated_at": "2026-12-24T19:13:30Z"
+        "created_at": "2026-12-16T17:21:26Z",
+        "created_at_i": 1797441686,
+        "num_comments": 0,
+        "objectID": "50922646",
+        "points": 4,
+        "story_id": 50922646,
+        "story_text": "I&#x27;ve been doing a lot of UI work at PostHog, and I&#x27;ve built this little tool to help me quickly explore and develop creative ideas for designing UIs.<p>Instead of asking agents for edits, you can create &quot;taste rounds&quot;. Let&#x27;s say you&#x27;re designing a data table. It will give you a couple of high level designs for it, and you can choose the one you like the most. It will then do another round based on that. If you explain why you didn&#x27;t like something, it will take into consideration for the next round. If you decide you&#x27;ve gone too far and you want to start from scratch, you can just &quot;zoom out&quot;.<p>It generates each round on demand, and it only stops when you tell it to build it. It renders things with pure HTML&#x2F;CSS&#x2F;JS, so don&#x27;t expect it to follow your brand pixel-perfect. It&#x27;s pretty good to just iterate on ideas quickly.",
+        "title": "Show HN: TasteLab, iterative UI design with agents",
+        "updated_at": "2026-12-18T12:24:47Z",
+        "url": "https://github.com/posthog/tastelab"
       },
       "source": "hackernews",
-      "summary": "Yes I am old.<p>Wrote my first code on a Timex Sinclair in the 80&#x27;s on a black and white tv for a monitor with the software ran off of a cassette tape with RCA cables on a boom box.<p>Wrote my first &quot;hello world&quot; program in college in 1998 or maybe 1999, I don&#x27;t really remember now but I know it was in Visual Basic and Netscape was my browser of choice (shoutout to Marc Andreessen lol).<p>Times change, things evolve, we get old and I&#x27;m aware that at my age we look back at &quot;the good old days&quot; while the younger generations are working on the next evolution.  In theory my time has come and gone except if not for me than who?<p>All of that said...<p>I just came back from re:Invent in Vegas a couple of weeks ago and I left there kind of sad.  Not nostalgic, just sad.<p>I grew up when ALL of our phones were connected to a wall and the day the cordless phone showed up in my house was like MAGIC.  Cell phone concepts were like sci-fi voodoo.<p>I played Oregon Trail on an Apple II in middle school and thought that was the coolest thing ever.  I can still remember the boot sequence because that was important and the first thing we had to learn before we could sit down and use an Apple II.  If you know, you know lol.<p>I watched Yahoo become a massive company overnight that became almost an unbeatable monopoly on search, social networking, advertising and everything in-between.  Until they pissed it all away.  I mean you really had to try to piss it all away as fast as that company did.  This is a company that I got a cease and desist letter from and then a few years later I went through 3 rounds of interviews with just to hammer home how fast and far that company had fallen.<p>I watched Google replace Yahoo, I watch Facebook replace MySpace.  I wouldn&#x27;t have bet $1 on either to do it until they did.<p>I watched the first batch of YC...<p>Who the hell is Y Combinator and what does the name even mean?  I admit I had no clue and what the hell is an accelerator anyway?  If you&#x27;re going to raise money, go raise money.  Talk to David Hornik or Fred Wilson, what the hell is an angel investor anyway?  You don&#x27;t know what you don&#x27;t know out of the gate right?  You damn sure can&#x27;t come out of the gate swinging throwing weight like your $100k&#x2F;yr revenue is impressive, impressive for you, not so much for them lmao.<p>But boy did YC get lightning in a bottle that first batch and all props go to Paul Graham because without him you&#x27;d have none of this and you&#x27;d probably have a very different landscape in this industry right now.  Before Paul, founders were just left to the wolves to try and figure it all out on the fly on their own.  If you&#x27;re not in the valley and plugged in then I guess good luck.  Go make an ass out of yourself which is basically what we did.  I damn sure did.",
-      "title": "Anyone Remember How YC Started and Aaron Swartz? Part 1",
-      "url": "https://news.ycombinator.com/item?id=51031674"
+      "summary": "I&#x27;ve been doing a lot of UI work at PostHog, and I&#x27;ve built this little tool to help me quickly explore and develop creative ideas for designing UIs.<p>Instead of asking agents for edits, you can create &quot;taste rounds&quot;. Let&#x27;s say you&#x27;re designing a data table. It will give you a couple of high level designs for it, and you can choose the one you like the most. It will then do another round based on that. If you explain why you didn&#x27;t like something, it will take into consideration for the next round. If you decide you&#x27;ve gone too far and you want to start from scratch, you can just &quot;zoom out&quot;.<p>It generates each round on demand, and it only stops when you tell it to build it. It renders things with pure HTML&#x2F;CSS&#x2F;JS, so don&#x27;t expect it to follow your brand pixel-perfect. It&#x27;s pretty good to just iterate on ideas quickly.",
+      "title": "Show HN: TasteLab, iterative UI design with agents",
+      "url": "https://github.com/posthog/tastelab"
     },
     {
       "analysis": {
-        "category": "javascript_framework",
+        "category": "css_framework",
         "recommendation": "наблюдать",
         "relevance_score": 0,
         "status": "ok",
-        "summary": "Show HN: Dex by SuperDurable – Lightweight Durable Execution Zero Dependencies",
+        "summary": "Olive CSS: Utility class vanilla CSS framework, Lisp powered, Tailwind syntax",
         "tags": [
-          "durable",
-          "execution",
-          "zero_dependencies"
+          "css",
+          "utility",
+          "vanilla"
         ],
-        "why_it_matters": "This is a lightweight Durable Execution Zero Dependencies, which is a popular 3D modeling, "
+        "why_it_matters": "Olive CSS: Utility class vanilla CSS framework, Lisp powered, Tailwind syntax, which is a utility"
       },
-      "id": "hackernews:50767278",
+      "id": "hackernews:50757717",
       "metadata": {
-        "author": "qlong-seattle",
-        "comments": 12,
-        "hn_url": "https://news.ycombinator.com/item?id=50767278",
-        "points": 16,
+        "author": "jjba23",
+        "comments": 2,
+        "hn_url": "https://news.ycombinator.com/item?id=50757717",
+        "points": 4,
         "topics": [
           "css_frameworks"
         ]
       },
-      "published_at": "2026-12-04T21:39:40Z",
+      "published_at": "2026-12-04T07:52:06Z",
       "raw": {
         "_highlightResult": {
           "author": {
             "matchLevel": "none",
             "matchedWords": [],
-            "value": "qlong-seattle"
+            "value": "jjba23"
           },
-          "story_text": {
+          "title": {
             "fullyHighlighted": false,
             "matchLevel": "full",
             "matchedWords": [
               "css",
               "framework"
             ],
-            "value": "Hi HN - I am Long here with my co-founder Zane Zheng. \nToday we want to share our durable execution engine. We launched it  last month, then a few companies using it production now and gave us really good feedback.<p><a href=\"https://github.com/superdurable/dex\" rel=\"nofollow\">https://github.com/superdurable/dex</a><p>It's zero dependencies. You can use Object Storage like S3 or just local disk only. The sever is built in Rust, with only 22MB in size, and only requires tens of MB memory to run (so you can run in a device).<p>It's easy to operate - single binary with S3 dependency. Efficient &amp; performt (67K read actions or 10K write actions per second on a 16 core ec2 instance).<p>It's a different programming <em>framework</em> that I worked on for 6 years since iWF( <a href=\"https://news.ycombinator.com/item?id=34686216\">https://news.ycombinator.com/item?id=34686216</a> which I shared here 4 years ago) -- A comment there was &quot;needing to spin up an unfamiliar database (elastic) is pretty much a show stopper for me.&quot;\nNow you don't need it. \nYou don't even need Temporal (iWF was built on Temporal first which I got lots of questions why)<p>Dex doesn't replay your code(No Replay). It's unlike other &quot;Durable Execution&quot; frameworks that let you author the workflow as a single function. I did this intentionally because after building &amp; supporting Cadence &amp; Temporal for a decade, I believe that's not the future.<p>Without replay, code won't run into non deterministic error, won't have history size &amp; length performance issue, data can cache more efficiently in disk, etc etc. \nSee more: <a href=\"https://docs.superdurable.io/evaluate-dex/dex-vs-temporal/\" rel=\"nofollow\">https://docs.superdurable.io/evaluate-dex/dex-vs-temporal/</a><p>And today in AI era, it should matter less for the code looks like a fluent/monolithic function or not. Dex provides the same durable execution that Temporal can, and even more and better:\n1. The workflow can be visualized directly in a graph. Funny that this is today the most loved features from our current users -- simply they don't review code line by line anymore, reviewing the digram is a lot easier\n2. Can store more data, requires less workaround and glues with other storage systems.\n3. Much more efficient.\n4. Time travel is more friendly to use (not coupling with workflowTask) and more options. \n5. ofc, no need to versioning, or worker versions, continueAsNew, history size &amp; lenght &amp; event payload limits. etc.<p>It's Sustainable Use license like N8N/ElasticSearch. You are free to use for any business as long as you don't sell it to compete with us(like AWS would do).<p>It's hard to know the future for <em>OSS</em> projects today in this AI era. Although we got great feedback from early users, we make zero $$ for now. But still, this is my only passion in the last 6 years. There is still a long way to go -- e.g. move syncing attributes to standby node, support multiple active nodes for diffenret partitions, etc). If you have any suggestions, feel free to leave your comments.<p>I hope you can give it a try!"
-          },
-          "title": {
-            "matchLevel": "none",
-            "matchedWords": [],
-            "value": "Show HN: Dex by SuperDurable – Lightweight Durable Execution Zero Dependencies"
+            "value": "Olive <em>CSS</em>: Utility class vanilla <em>CSS</em> <em>framework</em>, Lisp powered, Tailwind syntax"
           },
           "url": {
-            "matchLevel": "none",
-            "matchedWords": [],
-            "value": "https://superdurable.io/"
+            "fullyHighlighted": false,
+            "matchLevel": "partial",
+            "matchedWords": [
+              "css"
+            ],
+            "value": "https://jointhefreeworld.org/blog/articles/development/olive-<em>css</em>-tailwinds-class-names-lisp-engine/"
           }
         },
         "_tags": [
           "story",
-          "author_qlong-seattle",
-          "story_50767278",
-          "show_hn"
+          "author_jjba23",
+          "story_50757717"
         ],
-        "author": "qlong-seattle",
+        "author": "jjba23",
         "children": [
-          50770891,
-          50767399,
-          50768259,
-          50768609,
-          50775695,
-          50776108,
-          50767703,
-          50767490,
-          50768401,
-          50872013,
-          50851473,
-          50771551,
-          50767662,
-          50771107,
-          50770163,
-          50771494,
-          50782355,
-          50771296,
-          50768543,
-          50770138
+          50757859,
+          50764606
         ],
-        "created_at": "2026-12-04T21:39:40Z",
-        "created_at_i": 1796420380,
-        "num_comments": 12,
-        "objectID": "50767278",
-        "points": 16,
-        "story_id": 50767278,
-        "story_text": "Hi HN - I am Long here with my co-founder Zane Zheng. \nToday we want to share our durable execution engine. We launched it  last month, then a few companies using it production now and gave us really good feedback.<p><a href=\"https:&#x2F;&#x2F;github.com&#x2F;superdurable&#x2F;dex\" rel=\"nofollow\">https:&#x2F;&#x2F;github.com&#x2F;superdurable&#x2F;dex</a><p>It&#x27;s zero dependencies. You can use Object Storage like S3 or just local disk only. The sever is built in Rust, with only 22MB in size, and only requires tens of MB memory to run (so you can run in a device).<p>It&#x27;s easy to operate - single binary with S3 dependency. Efficient &amp; performt (67K read actions or 10K write actions per second on a 16 core ec2 instance).<p>It&#x27;s a different programming framework that I worked on for 6 years since iWF( <a href=\"https:&#x2F;&#x2F;news.ycombinator.com&#x2F;item?id=34686216\">https:&#x2F;&#x2F;news.ycombinator.com&#x2F;item?id=34686216</a> which I shared here 4 years ago) -- A comment there was &quot;needing to spin up an unfamiliar database (elastic) is pretty much a show stopper for me.&quot;\nNow you don&#x27;t need it. \nYou don&#x27;t even need Temporal (iWF was built on Temporal first which I got lots of questions why)<p>Dex doesn&#x27;t replay your code(No Replay). It&#x27;s unlike other &quot;Durable Execution&quot; frameworks that let you author the workflow as a single function. I did this intentionally because after building &amp; supporting Cadence &amp; Temporal for a decade, I believe that&#x27;s not the future.<p>Without replay, code won&#x27;t run into non deterministic error, won&#x27;t have history size &amp; length performance issue, data can cache more efficiently in disk, etc etc. \nSee more: <a href=\"https:&#x2F;&#x2F;docs.superdurable.io&#x2F;evaluate-dex&#x2F;dex-vs-temporal&#x2F;\" rel=\"nofollow\">https:&#x2F;&#x2F;docs.superdurable.io&#x2F;evaluate-dex&#x2F;dex-vs-temporal&#x2F;</a><p>And today in AI era, it should matter less for the code looks like a fluent&#x2F;monolithic function or not. Dex provides the same durable execution that Temporal can, and even more and better:\n1. The workflow can be visualized directly in a graph. Funny that this is today the most loved features from our current users -- simply they don&#x27;t review code line by line anymore, reviewing the digram is a lot easier\n2. Can store more data, requires less workaround and glues with other storage systems.\n3. Much more efficient.\n4. Time travel is more friendly to use (not coupling with workflowTask) and more options. \n5. ofc, no need to versioning, or worker versions, continueAsNew, history size &amp; lenght &amp; event payload limits. etc.<p>It&#x27;s Sustainable Use license like N8N&#x2F;ElasticSearch. You are free to use for any business as long as you don&#x27;t sell it to compete with us(like AWS would do).<p>It&#x27;s hard to know the future for OSS projects today in this AI era. Although we got great feedback from early users, we make zero $$ for now. But still, this is my only passion in the last 6 years. There is still a long way to go -- e.g. move syncing attributes to standby node, support multiple active nodes for diffenret partitions, etc). If you have any suggestions, feel free to leave your comments.<p>I hope you can give it a try!",
-        "title": "Show HN: Dex by SuperDurable – Lightweight Durable Execution Zero Dependencies",
-        "updated_at": "2026-12-25T16:51:46Z",
-        "url": "https://superdurable.io/"
+        "created_at": "2026-12-04T07:52:06Z",
+        "created_at_i": 1796370726,
+        "num_comments": 2,
+        "objectID": "50757717",
+        "points": 4,
+        "story_id": 50757717,
+        "title": "Olive CSS: Utility class vanilla CSS framework, Lisp powered, Tailwind syntax",
+        "updated_at": "2026-12-09T05:46:18Z",
+        "url": "https://jointhefreeworld.org/blog/articles/development/olive-css-tailwinds-class-names-lisp-engine/"
       },
       "source": "hackernews",
-      "summary": "Hi HN - I am Long here with my co-founder Zane Zheng. \nToday we want to share our durable execution engine. We launched it  last month, then a few companies using it production now and gave us really good feedback.<p><a href=\"https:&#x2F;&#x2F;github.com&#x2F;superdurable&#x2F;dex\" rel=\"nofollow\">https:&#x2F;&#x2F;github.com&#x2F;superdurable&#x2F;dex</a><p>It&#x27;s zero dependencies. You can use Object Storage like S3 or just local disk only. The sever is built in Rust, with only 22MB in size, and only requires tens of MB memory to run (so you can run in a device).<p>It&#x27;s easy to operate - single binary with S3 dependency. Efficient &amp; performt (67K read actions or 10K write actions per second on a 16 core ec2 instance).<p>It&#x27;s a different programming framework that I worked on for 6 years since iWF( <a href=\"https:&#x2F;&#x2F;news.ycombinator.com&#x2F;item?id=34686216\">https:&#x2F;&#x2F;news.ycombinator.com&#x2F;item?id=34686216</a> which I shared here 4 years ago) -- A comment there was &quot;needing to spin up an unfamiliar database (elastic) is pretty much a show stopper for me.&quot;\nNow you don&#x27;t need it. \nYou don&#x27;t even need Temporal (iWF was built on Temporal first which I got lots of questions why)<p>Dex doesn&#x27;t replay your code(No Replay). It&#x27;s unlike other &quot;Durable Execution&quot; frameworks that let you author the workflow as a single function. I did this intentionally because after building &amp; supporting Cadence &amp; Temporal for a decade, I believe that&#x27;s not the future.<p>Without replay, code won&#x27;t run into non deterministic error, won&#x27;t have history size &amp; length performance issue, data can cache more efficiently in disk, etc etc. \nSee more: <a href=\"https:&#x2F;&#x2F;docs.superdurable.io&#x2F;evaluate-dex&#x2F;dex-vs-temporal&#x2F;\" rel=\"nofollow\">https:&#x2F;&#x2F;docs.superdurable.io&#x2F;evaluate-dex&#x2F;dex-vs-temporal&#x2F;</a><p>And today in AI era, it should matter less for the code looks like a fluent&#x2F;monolithic function or not. Dex provides the same durable execution that Temporal can, and even more and better:\n1. The workflow can be visualized directly in a graph. Funny that this is today the most loved features from our current users -- simply they don&#x27;t review code line by line anymore, reviewing the digram is a lot easier\n2. Can store more data, requires less workaround and glues with other storage systems.\n3. Much more efficient.\n4. Time travel is more friendly to use (not coupling with workflowTask) and more options. \n5. ofc, no need to versioning, or worker versions, continueAsNew, history size &amp; lenght &amp; event payload limits. etc.<p>It&#x27;s Sustainable Use license like N8N&#x2F;ElasticSearch. You are free to use for any business as long as you don&#x27;t sell it to compete with us(like AWS would do).<p>It&#x27;s hard to know the future for OSS projects today in this AI era. Although we got great feedback from early users, we make zero $$ for now. But still, this is my only passion in the last 6 years. There is still a long way to go -- e.g. move syncing attributes to standby node, support multiple active nodes for diffenret partitions, etc). If you have any suggestions, feel free to leave your comments.<p>I hope you can give it a try!",
-      "title": "Show HN: Dex by SuperDurable – Lightweight Durable Execution Zero Dependencies",
-      "url": "https://superdurable.io/"
+      "summary": "",
+      "title": "Olive CSS: Utility class vanilla CSS framework, Lisp powered, Tailwind syntax",
+      "url": "https://jointhefreeworld.org/blog/articles/development/olive-css-tailwinds-class-names-lisp-engine/"
     },
     {
       "analysis": {
-        "category": "javascript_framework",
+        "category": "web_technology",
         "recommendation": "наблюдать",
         "relevance_score": 0,
         "status": "ok",
-        "summary": "Show HN: A voice agent that has to prove what it booked",
+        "summary": "Lightkeeper – a server monitoring and management tool, with MCP support",
         "tags": [
-          "voice",
-          "agent",
-          "proof"
+          "server",
+          "monitoring",
+          "management"
         ],
-        "why_it_matters": "This is a voice agent that has to prove what it booked, which is a popular 3D modeling, "
+        "why_it_matters": "Lightkeeper – a server monitoring and management tool, with MCP support, which is a monitoring tool"
       },
-      "id": "hackernews:50994638",
+      "id": "hackernews:51048980",
       "metadata": {
-        "author": "rishi-20",
-        "comments": 0,
-        "hn_url": "https://news.ycombinator.com/item?id=50994638",
-        "points": 1,
+        "author": "kalaksi",
+        "comments": 4,
+        "hn_url": "https://news.ycombinator.com/item?id=51048980",
+        "points": 7,
         "topics": [
           "web_technologies"
         ]
       },
-      "published_at": "2026-12-21T18:34:54Z",
+      "published_at": "2026-12-25T12:50:20Z",
       "raw": {
         "_highlightResult": {
           "author": {
             "matchLevel": "none",
             "matchedWords": [],
-            "value": "rishi-20"
+            "value": "kalaksi"
           },
-          "title": {
-            "matchLevel": "none",
-            "matchedWords": [],
-            "value": "Show HN: A voice agent that has to prove what it booked"
-          },
-          "url": {
+          "story_text": {
             "fullyHighlighted": false,
             "matchLevel": "full",
             "matchedWords": [
               "frontend"
             ],
-            "value": "https://github.com/rishi-sangare/<em>frontd</em>esk-ledger"
+            "value": "I've been working on Lightkeeper for quite some time now, and I finally feel like it has most of the features that I was personally looking for in this kind of tool. The work is probably never done, though, as needs evolve and there's still improvements and maintenance to do.<p>Like the title says, Lightkeeper is a customizable server monitoring and management tool. It's written in Rust and the GUI is done with Qt QML (using qmetaobject-rs).<p>The UI is information dense on purpose. I wanted to have most of the useful information visible without having to click through menus.\nLightkeeper has a file browser, log viewer, certificate monitoring tool, integrated terminal, charts and alert notifications. \nFor a more complete feature list, see <a href=\"https://github.com/kalaksi/lightkeeper/#features\" rel=\"nofollow\">https://github.com/kalaksi/lightkeeper/#features</a><p>The recently added MCP support allows automating maintenance tasks with AI agents in a controlled way.\nAgents can not run arbitrary shell commands, but instead go through Lightkeeper Core which controls what kind of operations are allowed (known as monitoring or command modules in Lightkeeper). User can configure which hosts are visible over MCP, set global or per-host read/read-write access and toggle availability of individual operations.<p>The mentioned Lightkeeper Core is an optional backend component that can be run on a separate always-on host. A container image is also available. When using Lighkeeper Core, the GUI can instead act as just a <em>frontend</em> client to it. Multiple parallel GUI and MCP client sessions to a single Core are supported.<p>Under the hood, Lightkeeper works over SSH, acting kind of like a drop-in replacement for shell commands, so it requires no additional software on the monitored hosts. The command results are also automatically used for chart data and alerts.<p>For installation, I recommend using the sandboxed Flatpak, but Fedora and Debian 14 packages are available on GitHub.\nThe MCP binary is multi-platform, but otherwise Lightkeeper currently supports just Linux. I'm considering other OSes, but don't atm have MacOS or Windows available for development/testing.<p>GitHub: <a href=\"https://github.com/kalaksi/lightkeeper/\" rel=\"nofollow\">https://github.com/kalaksi/lightkeeper/</a>\nFlathub: <a href=\"https://flathub.org/en/apps/io.github.kalaksi.Lightkeeper\" rel=\"nofollow\">https://flathub.org/en/apps/io.github.kalaksi.Lightkeeper</a>"
+          },
+          "title": {
+            "matchLevel": "none",
+            "matchedWords": [],
+            "value": "Show HN: Lightkeeper – a server monitoring and management tool, with MCP support"
+          },
+          "url": {
+            "matchLevel": "none",
+            "matchedWords": [],
+            "value": "https://github.com/kalaksi/lightkeeper/"
           }
         },
         "_tags": [
           "story",
-          "author_rishi-20",
-          "story_50994638",
+          "author_kalaksi",
+          "story_51048980",
           "show_hn"
         ],
-        "author": "rishi-20",
+        "author": "kalaksi",
         "children": [
-          50994647
+          51056217,
+          51049148
         ],
-        "created_at": "2026-12-21T18:34:54Z",
-        "created_at_i": 1797878094,
-        "num_comments": 0,
-        "objectID": "50994638",
-        "points": 1,
-        "story_id": 50994638,
-        "title": "Show HN: A voice agent that has to prove what it booked",
-        "updated_at": "2026-12-21T18:39:30Z",
-        "url": "https://github.com/rishi-sangare/frontdesk-ledger"
+        "created_at": "2026-12-25T12:50:20Z",
+        "created_at_i": 1798203020,
+        "num_comments": 4,
+        "objectID": "51048980",
+        "points": 7,
+        "story_id": 51048980,
+        "story_text": "I&#x27;ve been working on Lightkeeper for quite some time now, and I finally feel like it has most of the features that I was personally looking for in this kind of tool. The work is probably never done, though, as needs evolve and there&#x27;s still improvements and maintenance to do.<p>Like the title says, Lightkeeper is a customizable server monitoring and management tool. It&#x27;s written in Rust and the GUI is done with Qt QML (using qmetaobject-rs).<p>The UI is information dense on purpose. I wanted to have most of the useful information visible without having to click through menus.\nLightkeeper has a file browser, log viewer, certificate monitoring tool, integrated terminal, charts and alert notifications. \nFor a more complete feature list, see <a href=\"https:&#x2F;&#x2F;github.com&#x2F;kalaksi&#x2F;lightkeeper&#x2F;#features\" rel=\"nofollow\">https:&#x2F;&#x2F;github.com&#x2F;kalaksi&#x2F;lightkeeper&#x2F;#features</a><p>The recently added MCP support allows automating maintenance tasks with AI agents in a controlled way.\nAgents can not run arbitrary shell commands, but instead go through Lightkeeper Core which controls what kind of operations are allowed (known as monitoring or command modules in Lightkeeper). User can configure which hosts are visible over MCP, set global or per-host read&#x2F;read-write access and toggle availability of individual operations.<p>The mentioned Lightkeeper Core is an optional backend component that can be run on a separate always-on host. A container image is also available. When using Lighkeeper Core, the GUI can instead act as just a frontend client to it. Multiple parallel GUI and MCP client sessions to a single Core are supported.<p>Under the hood, Lightkeeper works over SSH, acting kind of like a drop-in replacement for shell commands, so it requires no additional software on the monitored hosts. The command results are also automatically used for chart data and alerts.<p>For installation, I recommend using the sandboxed Flatpak, but Fedora and Debian 14 packages are available on GitHub.\nThe MCP binary is multi-platform, but otherwise Lightkeeper currently supports just Linux. I&#x27;m considering other OSes, but don&#x27;t atm have MacOS or Windows available for development&#x2F;testing.<p>GitHub: <a href=\"https:&#x2F;&#x2F;github.com&#x2F;kalaksi&#x2F;lightkeeper&#x2F;\" rel=\"nofollow\">https:&#x2F;&#x2F;github.com&#x2F;kalaksi&#x2F;lightkeeper&#x2F;</a>\nFlathub: <a href=\"https:&#x2F;&#x2F;flathub.org&#x2F;en&#x2F;apps&#x2F;io.github.kalaksi.Lightkeeper\" rel=\"nofollow\">https:&#x2F;&#x2F;flathub.org&#x2F;en&#x2F;apps&#x2F;io.github.kalaksi.Lightkeeper</a>",
+        "title": "Show HN: Lightkeeper – a server monitoring and management tool, with MCP support",
+        "updated_at": "2026-12-26T16:58:23Z",
+        "url": "https://github.com/kalaksi/lightkeeper/"
       },
       "source": "hackernews",
-      "summary": "",
-      "title": "Show HN: A voice agent that has to prove what it booked",
-      "url": "https://github.com/rishi-sangare/frontdesk-ledger"
+      "summary": "I&#x27;ve been working on Lightkeeper for quite some time now, and I finally feel like it has most of the features that I was personally looking for in this kind of tool. The work is probably never done, though, as needs evolve and there&#x27;s still improvements and maintenance to do.<p>Like the title says, Lightkeeper is a customizable server monitoring and management tool. It&#x27;s written in Rust and the GUI is done with Qt QML (using qmetaobject-rs).<p>The UI is information dense on purpose. I wanted to have most of the useful information visible without having to click through menus.\nLightkeeper has a file browser, log viewer, certificate monitoring tool, integrated terminal, charts and alert notifications. \nFor a more complete feature list, see <a href=\"https:&#x2F;&#x2F;github.com&#x2F;kalaksi&#x2F;lightkeeper&#x2F;#features\" rel=\"nofollow\">https:&#x2F;&#x2F;github.com&#x2F;kalaksi&#x2F;lightkeeper&#x2F;#features</a><p>The recently added MCP support allows automating maintenance tasks with AI agents in a controlled way.\nAgents can not run arbitrary shell commands, but instead go through Lightkeeper Core which controls what kind of operations are allowed (known as monitoring or command modules in Lightkeeper). User can configure which hosts are visible over MCP, set global or per-host read&#x2F;read-write access and toggle availability of individual operations.<p>The mentioned Lightkeeper Core is an optional backend component that can be run on a separate always-on host. A container image is also available. When using Lighkeeper Core, the GUI can instead act as just a frontend client to it. Multiple parallel GUI and MCP client sessions to a single Core are supported.<p>Under the hood, Lightkeeper works over SSH, acting kind of like a drop-in replacement for shell commands, so it requires no additional software on the monitored hosts. The command results are also automatically used for chart data and alerts.<p>For installation, I recommend using the sandboxed Flatpak, but Fedora and Debian 14 packages are available on GitHub.\nThe MCP binary is multi-platform, but otherwise Lightkeeper currently supports just Linux. I&#x27;m considering other OSes, but don&#x27;t atm have MacOS or Windows available for development&#x2F;testing.<p>GitHub: <a href=\"https:&#x2F;&#x2F;github.com&#x2F;kalaksi&#x2F;lightkeeper&#x2F;\" rel=\"nofollow\">https:&#x2F;&#x2F;github.com&#x2F;kalaksi&#x2F;lightkeeper&#x2F;</a>\nFlathub: <a href=\"https:&#x2F;&#x2F;flathub.org&#x2F;en&#x2F;apps&#x2F;io.github.kalaksi.Lightkeeper\" rel=\"nofollow\">https:&#x2F;&#x2F;flathub.org&#x2F;en&#x2F;apps&#x2F;io.github.kalaksi.Lightkeeper</a>",
+      "title": "Show HN: Lightkeeper – a server monitoring and management tool, with MCP support",
+      "url": "https://github.com/kalaksi/lightkeeper/"
     }
   ],
-  "generated_at": "2026-12-26T09:23:55.611405+00:00",
+  "generated_at": "2026-12-26T17:18:03.184912+00:00",
   "schema_version": 1,
   "sources": {
     "css_frameworks": {

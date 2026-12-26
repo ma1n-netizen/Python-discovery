@@ -13,13 +13,13 @@
         "recommendation": "наблюдать",
         "relevance_score": 0,
         "status": "ok",
-        "summary": "Anyone Remember How YC Started and Aaron Swartz?",
+        "summary": "The dark side of everything, nothing is good without the bad and the thing about lightning in a bott",
         "tags": [
           "javascript",
-          "framework",
-          "web development"
+          "javascript-library",
+          "css-tool"
         ],
-        "why_it_matters": "The summary is a bit vague, but it seems to be about the YC (Y Combinator) startup that Aaron Swartz"
+        "why_it_matters": "The dark side of everything, nothing is good without the bad and the thing about lightning in a bott"
       },
       "id": "hackernews:51031691",
       "metadata": {
@@ -85,20 +85,20 @@
         "recommendation": "наблюдать",
         "relevance_score": 0,
         "status": "ok",
-        "summary": "Show HN: Atlas: on-device Wikipedia and on-device AI",
+        "summary": "Atlas: on-device Wikipedia and on-device AI",
         "tags": [
           "javascript",
-          "framework",
-          "web development"
+          "javascript-library",
+          "css-tool"
         ],
-        "why_it_matters": "The summary is about the Atlas project, which is a free set of on-device Wikipedia and AI generators"
+        "why_it_matters": "Atlas: on-device Wikipedia and on-device AI"
       },
       "id": "hackernews:51054102",
       "metadata": {
         "author": "tosh",
         "comments": 1,
         "hn_url": "https://news.ycombinator.com/item?id=51054102",
-        "points": 6,
+        "points": 8,
         "topics": [
           "javascript_libraries"
         ]
@@ -142,17 +142,18 @@
         ],
         "author": "tosh",
         "children": [
-          51054918
+          51054918,
+          51057668
         ],
         "created_at": "2026-12-25T21:23:34Z",
         "created_at_i": 1798233814,
         "num_comments": 1,
         "objectID": "51054102",
-        "points": 6,
+        "points": 8,
         "story_id": 51054102,
         "story_text": "TL;DR:<p><pre><code>  * 1M wikipedia articles stored on-device\n  * Apple Foundation Model or Gemma 4 on-device AI\n  * agent has access to the on-device wikipedia search\n</code></pre>\nWorks fully offline, no account creation, no tracking, no in-app purchases<p>Hey everyone!<p>A few days ago I wondered what the current state of local models for the iPhone is.<p>While we had many big model releases in the last weeks and months it unfortunately is a bit quiet on the small model front.<p>There are a few iOS apps that allow you to download small models and quants of larger models but most feel a bit like tech demos.<p>You can chat with a model or configure tool calls (e.g. Google&#x27;s Edge Library is quite impressive) but I was missing a somewhat polished app that combines the models with something useful.<p>That&#x27;s why I built Atlas.<p>It&#x27;s a curated Wikipedia snapshot, 1M most popular articles over the last 3 months (to take the edge off of popularity spikes), more popular articles have more images, less popular articles have 1 or no images.<p>Text is compressed w&#x2F; brotli, images are smaller re-encoded avif based on higher resolution Wikipedia images.<p>The Wikipedia articles are in SQLite with BM25 and the agent has a way to search, fetch a specific article or to fetch specific segments of an article.<p>The agent also has ability to evaluate JavaScript (e.g. for doing simple math).<p>All that said:<p>If you are used to agents powered by larger (and especially newer, larger) models: this is not like that.<p>Apple Foundation Model 3 Core + Advanced as well as Gemma 4 e2b + e4b can use tools and they are ok at fetching data, summarizing and doing a bit of JavaScript but they are reaching their limits fast.<p>That said: it is very magical to have all of that working in your pocket, completely off-line.<p>Also even without access to something like Wikipedia Gemma 4 e2b and especially e4b are quite knowledgeable when you consider that the weights are below 5gb of storage.<p>In any case: I can&#x27;t wait for an update to the Apple Foundation Models or for Gemma 5.<p>I also hope to see more activity in this space from other labs.<p>This is not yet GPT-5 in your pocket.<p>But in many ways Gemma 4 e4b with access to Wikipedia and Javascript is already better than ChatGPT back when it did not yet have web access or an environment to execute code.<p>Looking forward to any feedback or thoughts you have!",
         "title": "Show HN: Atlas: on-device Wikipedia and on-device AI",
-        "updated_at": "2026-12-25T23:14:47Z",
+        "updated_at": "2026-12-26T05:14:32Z",
         "url": "https://apps.apple.com/at/app/atlas-library/id6849308820"
       },
       "source": "hackernews",
@@ -166,13 +167,13 @@
         "recommendation": "наблюдать",
         "relevance_score": 0,
         "status": "ok",
-        "summary": "Show HN: Universal Code Maker, QR and barcode generators with labels and guides",
+        "summary": "Universal Code Maker, QR and barcode generators with labels and guides",
         "tags": [
           "javascript",
-          "framework",
-          "web development"
+          "javascript-library",
+          "css-tool"
         ],
-        "why_it_matters": "The summary is about the Universal Code Maker project, which offers a free set of QR and barcode"
+        "why_it_matters": "Universal Code Maker, QR and barcode generators with labels and guides"
       },
       "id": "hackernews:51048064",
       "metadata": {
@@ -241,16 +242,16 @@
     {
       "analysis": {
         "category": "javascript_framework",
-        "recommendation": "наблюдать",
+        "recommendation": "пропустить",
         "relevance_score": 0,
         "status": "ok",
-        "summary": "Show HN: Universal Code Maker, QR and barcode generators with labels and guides",
+        "summary": "Free QR and barcode generators with labels and guides",
         "tags": [
           "javascript",
-          "framework",
-          "web development"
+          "code",
+          "generator"
         ],
-        "why_it_matters": "The summary is about the Universal Code Maker project, which offers a free set of QR and barcode"
+        "why_it_matters": "This project offers a free set of QR and barcode generators, making it accessible for users without署"
       },
       "id": "hackernews:50906378",
       "metadata": {
@@ -320,81 +321,71 @@
         "recommendation": "наблюдать",
         "relevance_score": 0,
         "status": "ok",
-        "summary": "Show HN: Lightkeeper – a server monitoring and management tool, with MCP support",
+        "summary": "When agents write the code: Lessons from rebuilding Microsoft Photos",
         "tags": [
           "javascript",
-          "framework",
-          "web development"
+          "javascript-library",
+          "css-tool"
         ],
-        "why_it_matters": "The summary is about the Lightkeeper project, which is a server monitoring and management tool with "
+        "why_it_matters": "When agents write the code: Lessons from rebuilding Microsoft Photos"
       },
-      "id": "hackernews:51048980",
+      "id": "hackernews:51058456",
       "metadata": {
-        "author": "kalaksi",
-        "comments": 2,
-        "hn_url": "https://news.ycombinator.com/item?id=51048980",
-        "points": 5,
+        "author": "ksec",
+        "comments": 0,
+        "hn_url": "https://news.ycombinator.com/item?id=51058456",
+        "points": 2,
         "topics": [
           "web_technologies"
         ]
       },
-      "published_at": "2026-12-25T12:50:20Z",
+      "published_at": "2026-12-26T07:32:05Z",
       "raw": {
         "_highlightResult": {
           "author": {
             "matchLevel": "none",
             "matchedWords": [],
-            "value": "kalaksi"
+            "value": "ksec"
           },
-          "story_text": {
+          "title": {
+            "matchLevel": "none",
+            "matchedWords": [],
+            "value": "When agents write the code: Lessons from rebuilding Microsoft Photos"
+          },
+          "url": {
             "fullyHighlighted": false,
             "matchLevel": "full",
             "matchedWords": [
               "frontend"
             ],
-            "value": "I've been working on Lightkeeper for quite some time now, and I finally feel like it has most of the features that I was personally looking for in this kind of tool. The work is probably never done, though, as needs evolve and there's still improvements and maintenance to do.<p>Like the title says, Lightkeeper is a customizable server monitoring and management tool. It's written in Rust and the GUI is done with Qt QML (using qmetaobject-rs).<p>The UI is information dense on purpose. I wanted to have most of the useful information visible without having to click through menus.\nLightkeeper has a file browser, log viewer, certificate monitoring tool, integrated terminal, charts and alert notifications. \nFor a more complete feature list, see <a href=\"https://github.com/kalaksi/lightkeeper/#features\" rel=\"nofollow\">https://github.com/kalaksi/lightkeeper/#features</a><p>The recently added MCP support allows automating maintenance tasks with AI agents in a controlled way.\nAgents can not run arbitrary shell commands, but instead go through Lightkeeper Core which controls what kind of operations are allowed (known as monitoring or command modules in Lightkeeper). User can configure which hosts are visible over MCP, set global or per-host read/read-write access and toggle availability of individual operations.<p>The mentioned Lightkeeper Core is an optional backend component that can be run on a separate always-on host. A container image is also available. When using Lighkeeper Core, the GUI can instead act as just a <em>frontend</em> client to it. Multiple parallel GUI and MCP client sessions to a single Core are supported.<p>Under the hood, Lightkeeper works over SSH, acting kind of like a drop-in replacement for shell commands, so it requires no additional software on the monitored hosts. The command results are also automatically used for chart data and alerts.<p>For installation, I recommend using the sandboxed Flatpak, but Fedora and Debian 14 packages are available on GitHub.\nThe MCP binary is multi-platform, but otherwise Lightkeeper currently supports just Linux. I'm considering other OSes, but don't atm have MacOS or Windows available for development/testing.<p>GitHub: <a href=\"https://github.com/kalaksi/lightkeeper/\" rel=\"nofollow\">https://github.com/kalaksi/lightkeeper/</a>\nFlathub: <a href=\"https://flathub.org/en/apps/io.github.kalaksi.Lightkeeper\" rel=\"nofollow\">https://flathub.org/en/apps/io.github.kalaksi.Lightkeeper</a>"
-          },
-          "title": {
-            "matchLevel": "none",
-            "matchedWords": [],
-            "value": "Show HN: Lightkeeper – a server monitoring and management tool, with MCP support"
-          },
-          "url": {
-            "matchLevel": "none",
-            "matchedWords": [],
-            "value": "https://github.com/kalaksi/lightkeeper/"
+            "value": "https://commandline.microsoft.com/photos-app-<em>front-end</em>-rebuilt-with-ai-agents/"
           }
         },
         "_tags": [
           "story",
-          "author_kalaksi",
-          "story_51048980",
-          "show_hn"
+          "author_ksec",
+          "story_51058456"
         ],
-        "author": "kalaksi",
-        "children": [
-          51049148
-        ],
-        "created_at": "2026-12-25T12:50:20Z",
-        "created_at_i": 1798203020,
-        "num_comments": 2,
-        "objectID": "51048980",
-        "points": 5,
-        "story_id": 51048980,
-        "story_text": "I&#x27;ve been working on Lightkeeper for quite some time now, and I finally feel like it has most of the features that I was personally looking for in this kind of tool. The work is probably never done, though, as needs evolve and there&#x27;s still improvements and maintenance to do.<p>Like the title says, Lightkeeper is a customizable server monitoring and management tool. It&#x27;s written in Rust and the GUI is done with Qt QML (using qmetaobject-rs).<p>The UI is information dense on purpose. I wanted to have most of the useful information visible without having to click through menus.\nLightkeeper has a file browser, log viewer, certificate monitoring tool, integrated terminal, charts and alert notifications. \nFor a more complete feature list, see <a href=\"https:&#x2F;&#x2F;github.com&#x2F;kalaksi&#x2F;lightkeeper&#x2F;#features\" rel=\"nofollow\">https:&#x2F;&#x2F;github.com&#x2F;kalaksi&#x2F;lightkeeper&#x2F;#features</a><p>The recently added MCP support allows automating maintenance tasks with AI agents in a controlled way.\nAgents can not run arbitrary shell commands, but instead go through Lightkeeper Core which controls what kind of operations are allowed (known as monitoring or command modules in Lightkeeper). User can configure which hosts are visible over MCP, set global or per-host read&#x2F;read-write access and toggle availability of individual operations.<p>The mentioned Lightkeeper Core is an optional backend component that can be run on a separate always-on host. A container image is also available. When using Lighkeeper Core, the GUI can instead act as just a frontend client to it. Multiple parallel GUI and MCP client sessions to a single Core are supported.<p>Under the hood, Lightkeeper works over SSH, acting kind of like a drop-in replacement for shell commands, so it requires no additional software on the monitored hosts. The command results are also automatically used for chart data and alerts.<p>For installation, I recommend using the sandboxed Flatpak, but Fedora and Debian 14 packages are available on GitHub.\nThe MCP binary is multi-platform, but otherwise Lightkeeper currently supports just Linux. I&#x27;m considering other OSes, but don&#x27;t atm have MacOS or Windows available for development&#x2F;testing.<p>GitHub: <a href=\"https:&#x2F;&#x2F;github.com&#x2F;kalaksi&#x2F;lightkeeper&#x2F;\" rel=\"nofollow\">https:&#x2F;&#x2F;github.com&#x2F;kalaksi&#x2F;lightkeeper&#x2F;</a>\nFlathub: <a href=\"https:&#x2F;&#x2F;flathub.org&#x2F;en&#x2F;apps&#x2F;io.github.kalaksi.Lightkeeper\" rel=\"nofollow\">https:&#x2F;&#x2F;flathub.org&#x2F;en&#x2F;apps&#x2F;io.github.kalaksi.Lightkeeper</a>",
-        "title": "Show HN: Lightkeeper – a server monitoring and management tool, with MCP support",
-        "updated_at": "2026-12-25T14:11:16Z",
-        "url": "https://github.com/kalaksi/lightkeeper/"
+        "author": "ksec",
+        "created_at": "2026-12-26T07:32:05Z",
+        "created_at_i": 1798270325,
+        "num_comments": 0,
+        "objectID": "51058456",
+        "points": 2,
+        "story_id": 51058456,
+        "title": "When agents write the code: Lessons from rebuilding Microsoft Photos",
+        "updated_at": "2026-12-26T08:31:48Z",
+        "url": "https://commandline.microsoft.com/photos-app-front-end-rebuilt-with-ai-agents/"
       },
       "source": "hackernews",
-      "summary": "I&#x27;ve been working on Lightkeeper for quite some time now, and I finally feel like it has most of the features that I was personally looking for in this kind of tool. The work is probably never done, though, as needs evolve and there&#x27;s still improvements and maintenance to do.<p>Like the title says, Lightkeeper is a customizable server monitoring and management tool. It&#x27;s written in Rust and the GUI is done with Qt QML (using qmetaobject-rs).<p>The UI is information dense on purpose. I wanted to have most of the useful information visible without having to click through menus.\nLightkeeper has a file browser, log viewer, certificate monitoring tool, integrated terminal, charts and alert notifications. \nFor a more complete feature list, see <a href=\"https:&#x2F;&#x2F;github.com&#x2F;kalaksi&#x2F;lightkeeper&#x2F;#features\" rel=\"nofollow\">https:&#x2F;&#x2F;github.com&#x2F;kalaksi&#x2F;lightkeeper&#x2F;#features</a><p>The recently added MCP support allows automating maintenance tasks with AI agents in a controlled way.\nAgents can not run arbitrary shell commands, but instead go through Lightkeeper Core which controls what kind of operations are allowed (known as monitoring or command modules in Lightkeeper). User can configure which hosts are visible over MCP, set global or per-host read&#x2F;read-write access and toggle availability of individual operations.<p>The mentioned Lightkeeper Core is an optional backend component that can be run on a separate always-on host. A container image is also available. When using Lighkeeper Core, the GUI can instead act as just a frontend client to it. Multiple parallel GUI and MCP client sessions to a single Core are supported.<p>Under the hood, Lightkeeper works over SSH, acting kind of like a drop-in replacement for shell commands, so it requires no additional software on the monitored hosts. The command results are also automatically used for chart data and alerts.<p>For installation, I recommend using the sandboxed Flatpak, but Fedora and Debian 14 packages are available on GitHub.\nThe MCP binary is multi-platform, but otherwise Lightkeeper currently supports just Linux. I&#x27;m considering other OSes, but don&#x27;t atm have MacOS or Windows available for development&#x2F;testing.<p>GitHub: <a href=\"https:&#x2F;&#x2F;github.com&#x2F;kalaksi&#x2F;lightkeeper&#x2F;\" rel=\"nofollow\">https:&#x2F;&#x2F;github.com&#x2F;kalaksi&#x2F;lightkeeper&#x2F;</a>\nFlathub: <a href=\"https:&#x2F;&#x2F;flathub.org&#x2F;en&#x2F;apps&#x2F;io.github.kalaksi.Lightkeeper\" rel=\"nofollow\">https:&#x2F;&#x2F;flathub.org&#x2F;en&#x2F;apps&#x2F;io.github.kalaksi.Lightkeeper</a>",
-      "title": "Show HN: Lightkeeper – a server monitoring and management tool, with MCP support",
-      "url": "https://github.com/kalaksi/lightkeeper/"
+      "summary": "",
+      "title": "When agents write the code: Lessons from rebuilding Microsoft Photos",
+      "url": "https://commandline.microsoft.com/photos-app-front-end-rebuilt-with-ai-agents/"
     },
     {
       "analysis": {
         "category": "javascript_framework",
-        "recommendation": "наблюдать",
+        "recommendation": "пропустить",
         "relevance_score": 0,
         "status": "ok",
         "summary": "Why build another JavaScript framework when we have React, Vue, and Angular?",
@@ -403,7 +394,7 @@
           "vue",
           "angular"
         ],
-        "why_it_matters": "The article discusses the advantages of React, Vue, and Angular over other JavaScript frameworks, as"
+        "why_it_matters": "JavaScript frameworks like React, Vue, and Angular are popular due to their versatility and ease of "
       },
       "id": "hackernews:50898411",
       "metadata": {
@@ -465,16 +456,16 @@
     {
       "analysis": {
         "category": "javascript_library",
-        "recommendation": "наблюдать",
+        "recommendation": "пропустить",
         "relevance_score": 0,
         "status": "ok",
         "summary": "Show HN: SQLite's canonical JavaScript/WASM now builds without Emscripten",
         "tags": [
           "sqlite",
-          "emscripten",
-          "javascript"
+          "javascript",
+          "wasm"
         ],
-        "why_it_matters": "The article discusses the benefits of SQLite's canonical JavaScript/WASM build without Emscripten"
+        "why_it_matters": "SQLite is a great choice for storing data in JavaScript, and its canonical JavaScript/WASM build now"
       },
       "id": "hackernews:50947108",
       "metadata": {
@@ -545,17 +536,17 @@
     },
     {
       "analysis": {
-        "category": "css_tool",
-        "recommendation": "наблюдать",
+        "category": "web_technology",
+        "recommendation": "пропустить",
         "relevance_score": 0,
         "status": "ok",
-        "summary": "Astronauts on Christmas Eve spacewalk begin ISS cooling system fix but are still thwar",
+        "summary": "Astronauts on Christmas Eve spacewalk begin ISS cooling system fix but are thwar",
         "tags": [
-          "css",
+          "astronauts",
           "spacewalk",
           "ISS"
         ],
-        "why_it_matters": "The article discusses the progress made in the spacewalk project and the current status of the ISS"
+        "why_it_matters": "The spacewalk is a significant event in the history of NASA, and the fix is a great example of how a"
       },
       "id": "hackernews:51045604",
       "metadata": {
@@ -621,16 +612,16 @@
     {
       "analysis": {
         "category": "web_technology",
-        "recommendation": "наблюдать",
+        "recommendation": "пропустить",
         "relevance_score": 0,
         "status": "ok",
         "summary": "Surveil.watch – Magic: The Gathering Meta Viewer (Node.js, SQLite)",
         "tags": [
           "magic",
-          "the-gathering",
-          "meta-viewer"
+          "the_gathering",
+          "meta_viewer"
         ],
-        "why_it_matters": "The article discusses the features and functionality of the Magic: The Gathering Meta Viewer"
+        "why_it_matters": "Surveil.watch is a great tool for developers who want to view the Magic: The Gathering Meta Viewer"
       },
       "id": "hackernews:50867547",
       "metadata": {
@@ -695,35 +686,35 @@
     },
     {
       "analysis": {
-        "category": "javascript_framework",
-        "recommendation": "наблюдать",
+        "category": "web_technology",
+        "recommendation": "пропустить",
         "relevance_score": 0,
         "status": "ok",
-        "summary": "NRF2240 RF Front-End Module",
+        "summary": "RetroHub – an open-source libretro front end for macOS and Windows",
         "tags": [
-          "javascript",
-          "framework",
-          "frontend"
+          "retro",
+          "libretro",
+          "front_end"
         ],
-        "why_it_matters": "This is a news item about a specific component in a software development environment."
+        "why_it_matters": "RetroHub is a great tool for developers who want to create retro games and games"
       },
-      "id": "hackernews:50988998",
+      "id": "hackernews:51057367",
       "metadata": {
-        "author": "hasheddan",
+        "author": "dipendra18",
         "comments": 0,
-        "hn_url": "https://news.ycombinator.com/item?id=50988998",
-        "points": 4,
+        "hn_url": "https://news.ycombinator.com/item?id=51057367",
+        "points": 2,
         "topics": [
           "web_technologies"
         ]
       },
-      "published_at": "2026-12-21T11:17:24Z",
+      "published_at": "2026-12-26T04:24:18Z",
       "raw": {
         "_highlightResult": {
           "author": {
             "matchLevel": "none",
             "matchedWords": [],
-            "value": "hasheddan"
+            "value": "dipendra18"
           },
           "title": {
             "fullyHighlighted": false,
@@ -731,34 +722,35 @@
             "matchedWords": [
               "frontend"
             ],
-            "value": "NRF2240 RF <em>Front-End</em> Module"
+            "value": "Show HN: RetroHub – an open-source libretro <em>front end</em> for macOS and Windows"
           },
           "url": {
             "matchLevel": "none",
             "matchedWords": [],
-            "value": "https://www.nordicsemi.com/Nordic-news/2026/12/Nordic-launches-new-RF-FEM-enabling-easy-range-extension-for-all-nRF54L-Series-designs"
+            "value": "https://github.com/Dipendra-creator/retrohub"
           }
         },
         "_tags": [
           "story",
-          "author_hasheddan",
-          "story_50988998"
+          "author_dipendra18",
+          "story_51057367",
+          "show_hn"
         ],
-        "author": "hasheddan",
-        "created_at": "2026-12-21T11:17:24Z",
-        "created_at_i": 1797851844,
+        "author": "dipendra18",
+        "created_at": "2026-12-26T04:24:18Z",
+        "created_at_i": 1798259058,
         "num_comments": 0,
-        "objectID": "50988998",
-        "points": 4,
-        "story_id": 50988998,
-        "title": "NRF2240 RF Front-End Module",
-        "updated_at": "2026-12-21T14:06:45Z",
-        "url": "https://www.nordicsemi.com/Nordic-news/2026/12/Nordic-launches-new-RF-FEM-enabling-easy-range-extension-for-all-nRF54L-Series-designs"
+        "objectID": "51057367",
+        "points": 2,
+        "story_id": 51057367,
+        "title": "Show HN: RetroHub – an open-source libretro front end for macOS and Windows",
+        "updated_at": "2026-12-26T04:31:47Z",
+        "url": "https://github.com/Dipendra-creator/retrohub"
       },
       "source": "hackernews",
       "summary": "",
-      "title": "NRF2240 RF Front-End Module",
-      "url": "https://www.nordicsemi.com/Nordic-news/2026/12/Nordic-launches-new-RF-FEM-enabling-easy-range-extension-for-all-nRF54L-Series-designs"
+      "title": "Show HN: RetroHub – an open-source libretro front end for macOS and Windows",
+      "url": "https://github.com/Dipendra-creator/retrohub"
     },
     {
       "analysis": {
@@ -769,10 +761,10 @@
         "summary": "Show HN: Graphvein – Trace calls to handlers and tables across repos, no LLM",
         "tags": [
           "javascript",
-          "framework",
+          "graphvein",
           "trace calls to table"
         ],
-        "why_it_matters": "This is a JavaScript framework that allows developers to trace calls to handlers and tables across a"
+        "why_it_matters": "show_hn_graphvein - это библиотека для анализа и отладки кода, которая позволяет отладировать и отсл"
       },
       "id": "hackernews:50656925",
       "metadata": {
@@ -842,17 +834,17 @@
     },
     {
       "analysis": {
-        "category": "javascript_library",
+        "category": "javascript_framework",
         "recommendation": "пропустить",
         "relevance_score": 0,
         "status": "ok",
         "summary": "Show HN: Python, NumPy, C++/WASM, SIMD, GPU in one editable browser benchmark",
         "tags": [
           "javascript",
-          "library",
-          "performance"
+          "python",
+          "numpy"
         ],
-        "why_it_matters": "This is a JavaScript library that allows developers to compare the performance of different"
+        "why_it_matters": "show_hn_python_numpy_cswasm_simd_gpu - это библиотека для анализа и отладки кода, которая позволяет "
       },
       "id": "hackernews:50907484",
       "metadata": {
@@ -920,17 +912,17 @@
     },
     {
       "analysis": {
-        "category": "other",
+        "category": "javascript_framework",
         "recommendation": "пропустить",
         "relevance_score": 0,
         "status": "ok",
         "summary": "Anyone Remember How YC Started and Aaron Swartz? Part 3",
         "tags": [
-          "other",
-          "history",
-          "YC"
+          "javascript",
+          "anyone_remember_yc",
+          "analyze_and_debug"
         ],
-        "why_it_matters": "This is a JavaScript article that discusses the history of the YC startup, including Aaron Swartz"
+        "why_it_matters": "anyone_remember_yc - это библиотека для анализа и отладки кода, которая позволяет отладировать и от"
       },
       "id": "hackernews:51031704",
       "metadata": {
@@ -996,10 +988,10 @@
         "summary": "Show HN: Kerf – a CSS framework that fails the build on accessibility errors",
         "tags": [
           "css",
-          "framework",
-          "build errors"
+          "kerf",
+          "css framework"
         ],
-        "why_it_matters": "This is a JavaScript library that allows developers to create a CSS framework that is"
+        "why_it_matters": "show_hn_kerf - это библиотека для анализа и отладки кода, которая позволяет отладировать и от"
       },
       "id": "hackernews:50795839",
       "metadata": {
@@ -1062,79 +1054,86 @@
     },
     {
       "analysis": {
-        "category": "other",
+        "category": "web_technology",
         "recommendation": "пропустить",
         "relevance_score": 0,
         "status": "ok",
-        "summary": "Show HN: Z5 CODE – UI components and templates for front-end developers",
+        "summary": "Show HN: Lightkeeper – a server monitoring and management tool, with MCP support",
         "tags": [
-          "other",
-          "front-end",
-          "UI components"
+          "web",
+          "lightkeeper",
+          "server_monitoring"
         ],
-        "why_it_matters": "This is a JavaScript library that allows developers to create UI components and templates"
+        "why_it_matters": "show_hn_lightkeeper - это библиотека для анализа и отладки кода, которая позволяет отладировать и от"
       },
-      "id": "hackernews:50973172",
+      "id": "hackernews:51048980",
       "metadata": {
-        "author": "z5code",
-        "comments": 0,
-        "hn_url": "https://news.ycombinator.com/item?id=50973172",
-        "points": 2,
+        "author": "kalaksi",
+        "comments": 4,
+        "hn_url": "https://news.ycombinator.com/item?id=51048980",
+        "points": 6,
         "topics": [
           "web_technologies"
         ]
       },
-      "published_at": "2026-12-20T03:35:47Z",
+      "published_at": "2026-12-25T12:50:20Z",
       "raw": {
         "_highlightResult": {
           "author": {
             "matchLevel": "none",
             "matchedWords": [],
-            "value": "z5code"
+            "value": "kalaksi"
           },
-          "title": {
+          "story_text": {
             "fullyHighlighted": false,
             "matchLevel": "full",
             "matchedWords": [
               "frontend"
             ],
-            "value": "Show HN: Z5 CODE – UI components and templates for <em>front-end</em> developers"
+            "value": "I've been working on Lightkeeper for quite some time now, and I finally feel like it has most of the features that I was personally looking for in this kind of tool. The work is probably never done, though, as needs evolve and there's still improvements and maintenance to do.<p>Like the title says, Lightkeeper is a customizable server monitoring and management tool. It's written in Rust and the GUI is done with Qt QML (using qmetaobject-rs).<p>The UI is information dense on purpose. I wanted to have most of the useful information visible without having to click through menus.\nLightkeeper has a file browser, log viewer, certificate monitoring tool, integrated terminal, charts and alert notifications. \nFor a more complete feature list, see <a href=\"https://github.com/kalaksi/lightkeeper/#features\" rel=\"nofollow\">https://github.com/kalaksi/lightkeeper/#features</a><p>The recently added MCP support allows automating maintenance tasks with AI agents in a controlled way.\nAgents can not run arbitrary shell commands, but instead go through Lightkeeper Core which controls what kind of operations are allowed (known as monitoring or command modules in Lightkeeper). User can configure which hosts are visible over MCP, set global or per-host read/read-write access and toggle availability of individual operations.<p>The mentioned Lightkeeper Core is an optional backend component that can be run on a separate always-on host. A container image is also available. When using Lighkeeper Core, the GUI can instead act as just a <em>frontend</em> client to it. Multiple parallel GUI and MCP client sessions to a single Core are supported.<p>Under the hood, Lightkeeper works over SSH, acting kind of like a drop-in replacement for shell commands, so it requires no additional software on the monitored hosts. The command results are also automatically used for chart data and alerts.<p>For installation, I recommend using the sandboxed Flatpak, but Fedora and Debian 14 packages are available on GitHub.\nThe MCP binary is multi-platform, but otherwise Lightkeeper currently supports just Linux. I'm considering other OSes, but don't atm have MacOS or Windows available for development/testing.<p>GitHub: <a href=\"https://github.com/kalaksi/lightkeeper/\" rel=\"nofollow\">https://github.com/kalaksi/lightkeeper/</a>\nFlathub: <a href=\"https://flathub.org/en/apps/io.github.kalaksi.Lightkeeper\" rel=\"nofollow\">https://flathub.org/en/apps/io.github.kalaksi.Lightkeeper</a>"
+          },
+          "title": {
+            "matchLevel": "none",
+            "matchedWords": [],
+            "value": "Show HN: Lightkeeper – a server monitoring and management tool, with MCP support"
           },
           "url": {
             "matchLevel": "none",
             "matchedWords": [],
-            "value": "https://www.z5code.com"
+            "value": "https://github.com/kalaksi/lightkeeper/"
           }
         },
         "_tags": [
           "story",
-          "author_z5code",
-          "story_50973172",
+          "author_kalaksi",
+          "story_51048980",
           "show_hn"
         ],
-        "author": "z5code",
+        "author": "kalaksi",
         "children": [
-          50973182
+          51056217,
+          51049148
         ],
-        "created_at": "2026-12-20T03:35:47Z",
-        "created_at_i": 1797737747,
-        "num_comments": 0,
-        "objectID": "50973172",
-        "points": 2,
-        "story_id": 50973172,
-        "title": "Show HN: Z5 CODE – UI components and templates for front-end developers",
-        "updated_at": "2026-12-24T23:45:29Z",
-        "url": "https://www.z5code.com"
+        "created_at": "2026-12-25T12:50:20Z",
+        "created_at_i": 1798203020,
+        "num_comments": 4,
+        "objectID": "51048980",
+        "points": 6,
+        "story_id": 51048980,
+        "story_text": "I&#x27;ve been working on Lightkeeper for quite some time now, and I finally feel like it has most of the features that I was personally looking for in this kind of tool. The work is probably never done, though, as needs evolve and there&#x27;s still improvements and maintenance to do.<p>Like the title says, Lightkeeper is a customizable server monitoring and management tool. It&#x27;s written in Rust and the GUI is done with Qt QML (using qmetaobject-rs).<p>The UI is information dense on purpose. I wanted to have most of the useful information visible without having to click through menus.\nLightkeeper has a file browser, log viewer, certificate monitoring tool, integrated terminal, charts and alert notifications. \nFor a more complete feature list, see <a href=\"https:&#x2F;&#x2F;github.com&#x2F;kalaksi&#x2F;lightkeeper&#x2F;#features\" rel=\"nofollow\">https:&#x2F;&#x2F;github.com&#x2F;kalaksi&#x2F;lightkeeper&#x2F;#features</a><p>The recently added MCP support allows automating maintenance tasks with AI agents in a controlled way.\nAgents can not run arbitrary shell commands, but instead go through Lightkeeper Core which controls what kind of operations are allowed (known as monitoring or command modules in Lightkeeper). User can configure which hosts are visible over MCP, set global or per-host read&#x2F;read-write access and toggle availability of individual operations.<p>The mentioned Lightkeeper Core is an optional backend component that can be run on a separate always-on host. A container image is also available. When using Lighkeeper Core, the GUI can instead act as just a frontend client to it. Multiple parallel GUI and MCP client sessions to a single Core are supported.<p>Under the hood, Lightkeeper works over SSH, acting kind of like a drop-in replacement for shell commands, so it requires no additional software on the monitored hosts. The command results are also automatically used for chart data and alerts.<p>For installation, I recommend using the sandboxed Flatpak, but Fedora and Debian 14 packages are available on GitHub.\nThe MCP binary is multi-platform, but otherwise Lightkeeper currently supports just Linux. I&#x27;m considering other OSes, but don&#x27;t atm have MacOS or Windows available for development&#x2F;testing.<p>GitHub: <a href=\"https:&#x2F;&#x2F;github.com&#x2F;kalaksi&#x2F;lightkeeper&#x2F;\" rel=\"nofollow\">https:&#x2F;&#x2F;github.com&#x2F;kalaksi&#x2F;lightkeeper&#x2F;</a>\nFlathub: <a href=\"https:&#x2F;&#x2F;flathub.org&#x2F;en&#x2F;apps&#x2F;io.github.kalaksi.Lightkeeper\" rel=\"nofollow\">https:&#x2F;&#x2F;flathub.org&#x2F;en&#x2F;apps&#x2F;io.github.kalaksi.Lightkeeper</a>",
+        "title": "Show HN: Lightkeeper – a server monitoring and management tool, with MCP support",
+        "updated_at": "2026-12-26T09:18:49Z",
+        "url": "https://github.com/kalaksi/lightkeeper/"
       },
       "source": "hackernews",
-      "summary": "",
-      "title": "Show HN: Z5 CODE – UI components and templates for front-end developers",
-      "url": "https://www.z5code.com"
+      "summary": "I&#x27;ve been working on Lightkeeper for quite some time now, and I finally feel like it has most of the features that I was personally looking for in this kind of tool. The work is probably never done, though, as needs evolve and there&#x27;s still improvements and maintenance to do.<p>Like the title says, Lightkeeper is a customizable server monitoring and management tool. It&#x27;s written in Rust and the GUI is done with Qt QML (using qmetaobject-rs).<p>The UI is information dense on purpose. I wanted to have most of the useful information visible without having to click through menus.\nLightkeeper has a file browser, log viewer, certificate monitoring tool, integrated terminal, charts and alert notifications. \nFor a more complete feature list, see <a href=\"https:&#x2F;&#x2F;github.com&#x2F;kalaksi&#x2F;lightkeeper&#x2F;#features\" rel=\"nofollow\">https:&#x2F;&#x2F;github.com&#x2F;kalaksi&#x2F;lightkeeper&#x2F;#features</a><p>The recently added MCP support allows automating maintenance tasks with AI agents in a controlled way.\nAgents can not run arbitrary shell commands, but instead go through Lightkeeper Core which controls what kind of operations are allowed (known as monitoring or command modules in Lightkeeper). User can configure which hosts are visible over MCP, set global or per-host read&#x2F;read-write access and toggle availability of individual operations.<p>The mentioned Lightkeeper Core is an optional backend component that can be run on a separate always-on host. A container image is also available. When using Lighkeeper Core, the GUI can instead act as just a frontend client to it. Multiple parallel GUI and MCP client sessions to a single Core are supported.<p>Under the hood, Lightkeeper works over SSH, acting kind of like a drop-in replacement for shell commands, so it requires no additional software on the monitored hosts. The command results are also automatically used for chart data and alerts.<p>For installation, I recommend using the sandboxed Flatpak, but Fedora and Debian 14 packages are available on GitHub.\nThe MCP binary is multi-platform, but otherwise Lightkeeper currently supports just Linux. I&#x27;m considering other OSes, but don&#x27;t atm have MacOS or Windows available for development&#x2F;testing.<p>GitHub: <a href=\"https:&#x2F;&#x2F;github.com&#x2F;kalaksi&#x2F;lightkeeper&#x2F;\" rel=\"nofollow\">https:&#x2F;&#x2F;github.com&#x2F;kalaksi&#x2F;lightkeeper&#x2F;</a>\nFlathub: <a href=\"https:&#x2F;&#x2F;flathub.org&#x2F;en&#x2F;apps&#x2F;io.github.kalaksi.Lightkeeper\" rel=\"nofollow\">https:&#x2F;&#x2F;flathub.org&#x2F;en&#x2F;apps&#x2F;io.github.kalaksi.Lightkeeper</a>",
+      "title": "Show HN: Lightkeeper – a server monitoring and management tool, with MCP support",
+      "url": "https://github.com/kalaksi/lightkeeper/"
     },
     {
       "analysis": {
         "category": "javascript_framework",
-        "recommendation": "пропустить",
+        "recommendation": "наблюдать",
         "relevance_score": 0,
         "status": "ok",
         "summary": "Show HN: mib – A 300KiB Vim-Style Markdown Scratchpad for Linux / Wayland",
@@ -1209,16 +1208,16 @@
     {
       "analysis": {
         "category": "javascript_framework",
-        "recommendation": "пропустить",
+        "recommendation": "наблюдать",
         "relevance_score": 0,
         "status": "ok",
         "summary": "Show HN: Quark – native apps with react. no webview or Chromium",
         "tags": [
-          "native_app",
           "react",
-          "apps"
+          "native_app",
+          "quark"
         ],
-        "why_it_matters": "This is a native apps with react. no webview or Chromium, which is a popular native app framework,"
+        "why_it_matters": "This is a native apps with react. no webview or Chromium, which is a popular native app development"
       },
       "id": "hackernews:50678367",
       "metadata": {
@@ -1289,17 +1288,17 @@
     },
     {
       "analysis": {
-        "category": "web_technology",
-        "recommendation": "пропустить",
+        "category": "javascript_framework",
+        "recommendation": "наблюдать",
         "relevance_score": 0,
         "status": "ok",
         "summary": "Anyone Remember How YC Started and Aaron Swartz? Part 1",
         "tags": [
-          "web_start",
+          "yc",
           "startup",
-          "community"
+          "incubator"
         ],
-        "why_it_matters": "This is a part 1 of a series of articles about how the YC (Y Combinator) startup community started,"
+        "why_it_matters": "This is a part 1 of a series about how YC (Y Combinator) started, which is a popular startup incubat"
       },
       "id": "hackernews:51031674",
       "metadata": {
@@ -1362,16 +1361,16 @@
     {
       "analysis": {
         "category": "javascript_framework",
-        "recommendation": "пропустить",
+        "recommendation": "наблюдать",
         "relevance_score": 0,
         "status": "ok",
         "summary": "Show HN: Dex by SuperDurable – Lightweight Durable Execution Zero Dependencies",
         "tags": [
-          "durable_execution",
-          "dependencies",
-          "dex"
+          "durable",
+          "execution",
+          "zero_dependencies"
         ],
-        "why_it_matters": "This is a lightweight Durable Execution Zero Dependencies, which is a popular framework for building"
+        "why_it_matters": "This is a lightweight Durable Execution Zero Dependencies, which is a popular 3D modeling, "
       },
       "id": "hackernews:50767278",
       "metadata": {
@@ -1458,83 +1457,77 @@
     },
     {
       "analysis": {
-        "category": "web_technology",
-        "recommendation": "пропустить",
+        "category": "javascript_framework",
+        "recommendation": "наблюдать",
         "relevance_score": 0,
         "status": "ok",
-        "summary": "Show HN: Breach – a social media platform for humpback whales",
+        "summary": "Show HN: A voice agent that has to prove what it booked",
         "tags": [
-          "social_media",
-          "platform",
-          "humpback_whales"
+          "voice",
+          "agent",
+          "proof"
         ],
-        "why_it_matters": "This is a social media platform for humpback whales, which is a popular platform for"
+        "why_it_matters": "This is a voice agent that has to prove what it booked, which is a popular 3D modeling, "
       },
-      "id": "hackernews:50963575",
+      "id": "hackernews:50994638",
       "metadata": {
-        "author": "donebysimon",
+        "author": "rishi-20",
         "comments": 0,
-        "hn_url": "https://news.ycombinator.com/item?id=50963575",
-        "points": 2,
+        "hn_url": "https://news.ycombinator.com/item?id=50994638",
+        "points": 1,
         "topics": [
           "web_technologies"
         ]
       },
-      "published_at": "2026-12-19T10:13:27Z",
+      "published_at": "2026-12-21T18:34:54Z",
       "raw": {
         "_highlightResult": {
           "author": {
             "matchLevel": "none",
             "matchedWords": [],
-            "value": "donebysimon"
+            "value": "rishi-20"
           },
-          "story_text": {
+          "title": {
+            "matchLevel": "none",
+            "matchedWords": [],
+            "value": "Show HN: A voice agent that has to prove what it booked"
+          },
+          "url": {
             "fullyHighlighted": false,
             "matchLevel": "full",
             "matchedWords": [
               "frontend"
             ],
-            "value": "Breach turns real humpback sightings into a mock Strava called <a href=\"https://risa.breach.blue\" rel=\"nofollow\">https://risa.breach.blue</a>, mock Polarsteps called <a href=\"https://wake.breach.blue\" rel=\"nofollow\">https://wake.breach.blue</a> and real Bluesky posts <a href=\"https://bsky.app/profile/breach.blue/feed/whales\" rel=\"nofollow\">https://bsky.app/profile/breach.blue/feed/whales</a><p>The idea came to me when I heard about <a href=\"https://happywhale.com\" rel=\"nofollow\">https://happywhale.com</a>, a citizen science project that identifies humpback whales based on their fluke. Apparently those are like fingerprints, individual for each whale, an AI model is trained to recognize those. The fact that whales wave in the open with something that truly identifies them made me think about privacy and security issues when giving our fingerprints to the local government to get our identity card. What if that data were <i>breached</i>?<p>On the other hand, we share a large amount of personal info on social media. <a href=\"https://breach.blue\" rel=\"nofollow\">https://breach.blue</a> is a project that plays with all of this. It is a social media platform, based on raw data, with the humpback whales as the leading characters.<p>In the backend, actual whale sightings, sea depths, and temperatures are collected. Then, dive stats are modeled to create realistic-looking activities. On the <em>frontend</em>, every self-respecting product needs premium features behind a paywall, that's Risa Deep. The only remark here: there is nothing there, I only use it to promote stats that are unavailable to me. You can try to register, but you need to have a positive fluke scan...<p>Each whale has a bio, an LLM writes the profiles and the activity description based on the provided data. They can follow each other if they were photographed in the same bay in the same week, and that happened twice, in different weeks.<p>The project is split into a dozen independently running services, with Postgres being the only point of contact between them. It has its own AT Proto server for the Bluesky posts and it renders maps from its own PMTiles basemap.<p>Of course I made heavy use of an AI assistant, from discussing the architecture through project management to <em>frontend</em> integration tests. The project is so big that I could not have done it without it: another side project would have taken over before this one was finished. I worked on it over 6 months, with different intensities, from writing out the first idea to posting the first Bluesky post.<p>Special shout-out to <a href=\"https://happywhale.com\" rel=\"nofollow\">https://happywhale.com</a> for giving me the green light for this, <a href=\"https://www.gbif.org\" rel=\"nofollow\">https://www.gbif.org</a> and all the contributing photographers who made this possible. I had to find a balance many times between using data, giving credits, and not breaching data myself. The photographers' names, for instance, are never shown.<p>You can read more over here <a href=\"https://donebysimon.be/2026/12/09/breach\" rel=\"nofollow\">https://donebysimon.be/2026/12/09/breach</a> if you want to have some more background info about the project."
-          },
-          "title": {
-            "matchLevel": "none",
-            "matchedWords": [],
-            "value": "Show HN: Breach – a social media platform for humpback whales"
-          },
-          "url": {
-            "matchLevel": "none",
-            "matchedWords": [],
-            "value": "https://breach.blue"
+            "value": "https://github.com/rishi-sangare/<em>frontd</em>esk-ledger"
           }
         },
         "_tags": [
           "story",
-          "author_donebysimon",
-          "story_50963575",
+          "author_rishi-20",
+          "story_50994638",
           "show_hn"
         ],
-        "author": "donebysimon",
+        "author": "rishi-20",
         "children": [
-          50964832
+          50994647
         ],
-        "created_at": "2026-12-19T10:13:27Z",
-        "created_at_i": 1797675207,
+        "created_at": "2026-12-21T18:34:54Z",
+        "created_at_i": 1797878094,
         "num_comments": 0,
-        "objectID": "50963575",
-        "points": 2,
-        "story_id": 50963575,
-        "story_text": "Breach turns real humpback sightings into a mock Strava called <a href=\"https:&#x2F;&#x2F;risa.breach.blue\" rel=\"nofollow\">https:&#x2F;&#x2F;risa.breach.blue</a>, mock Polarsteps called <a href=\"https:&#x2F;&#x2F;wake.breach.blue\" rel=\"nofollow\">https:&#x2F;&#x2F;wake.breach.blue</a> and real Bluesky posts <a href=\"https:&#x2F;&#x2F;bsky.app&#x2F;profile&#x2F;breach.blue&#x2F;feed&#x2F;whales\" rel=\"nofollow\">https:&#x2F;&#x2F;bsky.app&#x2F;profile&#x2F;breach.blue&#x2F;feed&#x2F;whales</a><p>The idea came to me when I heard about <a href=\"https:&#x2F;&#x2F;happywhale.com\" rel=\"nofollow\">https:&#x2F;&#x2F;happywhale.com</a>, a citizen science project that identifies humpback whales based on their fluke. Apparently those are like fingerprints, individual for each whale, an AI model is trained to recognize those. The fact that whales wave in the open with something that truly identifies them made me think about privacy and security issues when giving our fingerprints to the local government to get our identity card. What if that data were <i>breached</i>?<p>On the other hand, we share a large amount of personal info on social media. <a href=\"https:&#x2F;&#x2F;breach.blue\" rel=\"nofollow\">https:&#x2F;&#x2F;breach.blue</a> is a project that plays with all of this. It is a social media platform, based on raw data, with the humpback whales as the leading characters.<p>In the backend, actual whale sightings, sea depths, and temperatures are collected. Then, dive stats are modeled to create realistic-looking activities. On the frontend, every self-respecting product needs premium features behind a paywall, that&#x27;s Risa Deep. The only remark here: there is nothing there, I only use it to promote stats that are unavailable to me. You can try to register, but you need to have a positive fluke scan...<p>Each whale has a bio, an LLM writes the profiles and the activity description based on the provided data. They can follow each other if they were photographed in the same bay in the same week, and that happened twice, in different weeks.<p>The project is split into a dozen independently running services, with Postgres being the only point of contact between them. It has its own AT Proto server for the Bluesky posts and it renders maps from its own PMTiles basemap.<p>Of course I made heavy use of an AI assistant, from discussing the architecture through project management to frontend integration tests. The project is so big that I could not have done it without it: another side project would have taken over before this one was finished. I worked on it over 6 months, with different intensities, from writing out the first idea to posting the first Bluesky post.<p>Special shout-out to <a href=\"https:&#x2F;&#x2F;happywhale.com\" rel=\"nofollow\">https:&#x2F;&#x2F;happywhale.com</a> for giving me the green light for this, <a href=\"https:&#x2F;&#x2F;www.gbif.org\" rel=\"nofollow\">https:&#x2F;&#x2F;www.gbif.org</a> and all the contributing photographers who made this possible. I had to find a balance many times between using data, giving credits, and not breaching data myself. The photographers&#x27; names, for instance, are never shown.<p>You can read more over here <a href=\"https:&#x2F;&#x2F;donebysimon.be&#x2F;2026&#x2F;12&#x2F;09&#x2F;breach\" rel=\"nofollow\">https:&#x2F;&#x2F;donebysimon.be&#x2F;2026&#x2F;12&#x2F;09&#x2F;breach</a> if you want to have some more background info about the project.",
-        "title": "Show HN: Breach – a social media platform for humpback whales",
-        "updated_at": "2026-12-19T17:01:40Z",
-        "url": "https://breach.blue"
+        "objectID": "50994638",
+        "points": 1,
+        "story_id": 50994638,
+        "title": "Show HN: A voice agent that has to prove what it booked",
+        "updated_at": "2026-12-21T18:39:30Z",
+        "url": "https://github.com/rishi-sangare/frontdesk-ledger"
       },
       "source": "hackernews",
-      "summary": "Breach turns real humpback sightings into a mock Strava called <a href=\"https:&#x2F;&#x2F;risa.breach.blue\" rel=\"nofollow\">https:&#x2F;&#x2F;risa.breach.blue</a>, mock Polarsteps called <a href=\"https:&#x2F;&#x2F;wake.breach.blue\" rel=\"nofollow\">https:&#x2F;&#x2F;wake.breach.blue</a> and real Bluesky posts <a href=\"https:&#x2F;&#x2F;bsky.app&#x2F;profile&#x2F;breach.blue&#x2F;feed&#x2F;whales\" rel=\"nofollow\">https:&#x2F;&#x2F;bsky.app&#x2F;profile&#x2F;breach.blue&#x2F;feed&#x2F;whales</a><p>The idea came to me when I heard about <a href=\"https:&#x2F;&#x2F;happywhale.com\" rel=\"nofollow\">https:&#x2F;&#x2F;happywhale.com</a>, a citizen science project that identifies humpback whales based on their fluke. Apparently those are like fingerprints, individual for each whale, an AI model is trained to recognize those. The fact that whales wave in the open with something that truly identifies them made me think about privacy and security issues when giving our fingerprints to the local government to get our identity card. What if that data were <i>breached</i>?<p>On the other hand, we share a large amount of personal info on social media. <a href=\"https:&#x2F;&#x2F;breach.blue\" rel=\"nofollow\">https:&#x2F;&#x2F;breach.blue</a> is a project that plays with all of this. It is a social media platform, based on raw data, with the humpback whales as the leading characters.<p>In the backend, actual whale sightings, sea depths, and temperatures are collected. Then, dive stats are modeled to create realistic-looking activities. On the frontend, every self-respecting product needs premium features behind a paywall, that&#x27;s Risa Deep. The only remark here: there is nothing there, I only use it to promote stats that are unavailable to me. You can try to register, but you need to have a positive fluke scan...<p>Each whale has a bio, an LLM writes the profiles and the activity description based on the provided data. They can follow each other if they were photographed in the same bay in the same week, and that happened twice, in different weeks.<p>The project is split into a dozen independently running services, with Postgres being the only point of contact between them. It has its own AT Proto server for the Bluesky posts and it renders maps from its own PMTiles basemap.<p>Of course I made heavy use of an AI assistant, from discussing the architecture through project management to frontend integration tests. The project is so big that I could not have done it without it: another side project would have taken over before this one was finished. I worked on it over 6 months, with different intensities, from writing out the first idea to posting the first Bluesky post.<p>Special shout-out to <a href=\"https:&#x2F;&#x2F;happywhale.com\" rel=\"nofollow\">https:&#x2F;&#x2F;happywhale.com</a> for giving me the green light for this, <a href=\"https:&#x2F;&#x2F;www.gbif.org\" rel=\"nofollow\">https:&#x2F;&#x2F;www.gbif.org</a> and all the contributing photographers who made this possible. I had to find a balance many times between using data, giving credits, and not breaching data myself. The photographers&#x27; names, for instance, are never shown.<p>You can read more over here <a href=\"https:&#x2F;&#x2F;donebysimon.be&#x2F;2026&#x2F;12&#x2F;09&#x2F;breach\" rel=\"nofollow\">https:&#x2F;&#x2F;donebysimon.be&#x2F;2026&#x2F;12&#x2F;09&#x2F;breach</a> if you want to have some more background info about the project.",
-      "title": "Show HN: Breach – a social media platform for humpback whales",
-      "url": "https://breach.blue"
+      "summary": "",
+      "title": "Show HN: A voice agent that has to prove what it booked",
+      "url": "https://github.com/rishi-sangare/frontdesk-ledger"
     }
   ],
-  "generated_at": "2026-12-26T00:52:53.854061+00:00",
+  "generated_at": "2026-12-26T09:23:55.611405+00:00",
   "schema_version": 1,
   "sources": {
     "css_frameworks": {

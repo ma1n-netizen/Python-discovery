@@ -10,16 +10,16 @@
     {
       "analysis": {
         "category": "javascript_framework",
-        "recommendation": "наблюдать",
+        "recommendation": "пропустить",
         "relevance_score": 0,
         "status": "ok",
-        "summary": "Anyone Remember How YC Started and Aaron Swartz?",
+        "summary": "JavaScript-фреймворки и библиотеки: ES3D, MySpace, Myriad",
         "tags": [
           "javascript",
-          "framework",
-          "ycombinator"
+          "es3d",
+          "myspace"
         ],
-        "why_it_matters": "The article discusses the history of the Y Combinator, a startup accelerator, and the life of Aaron "
+        "why_it_matters": "JavaScript-фреймворки и библиотеки: ES3D, MySpace, Myriad - это JavaScript-фреймворки и библиотеки, "
       },
       "id": "hackernews:51031691",
       "metadata": {
@@ -82,23 +82,23 @@
     {
       "analysis": {
         "category": "javascript_framework",
-        "recommendation": "наблюдать",
+        "recommendation": "пропустить",
         "relevance_score": 0,
         "status": "ok",
-        "summary": "Show HN: ES3D – Making 3D files up to 700 times smaller",
+        "summary": "JavaScript-фреймворки и библиотеки: ES3D, MySpace, Myriad",
         "tags": [
           "javascript",
-          "framework",
-          "es3d"
+          "es3d",
+          "myspace"
         ],
-        "why_it_matters": "The article explains how ES3D compresses 3D files, making them 700 times smaller than the smallest G"
+        "why_it_matters": "JavaScript-фреймворки и библиотеки: ES3D, MySpace, Myriad - это JavaScript-фреймворки и библиотеки, "
       },
       "id": "hackernews:51061491",
       "metadata": {
         "author": "bitilia",
         "comments": 1,
         "hn_url": "https://news.ycombinator.com/item?id=51061491",
-        "points": 4,
+        "points": 5,
         "topics": [
           "javascript_libraries"
         ]
@@ -135,6 +135,7 @@
         "author": "bitilia",
         "children": [
           51067840,
+          51074357,
           51073083,
           51062127
         ],
@@ -142,11 +143,11 @@
         "created_at_i": 1798295782,
         "num_comments": 1,
         "objectID": "51061491",
-        "points": 4,
+        "points": 5,
         "story_id": 51061491,
         "story_text": "ES3D compresses 3D files by sending them as a description of shapes rather than tessellated triangles. Procedural scenes come out 30–696 times smaller than the smallest glTF variant, Draco included, when working on models that can be built from shapes and repetition. It is a JavaScript library on npm.<p>Open-source under Apache-2.0 at <a href=\"https:&#x2F;&#x2F;github.com&#x2F;bitilia&#x2F;es3d\" rel=\"nofollow\">https:&#x2F;&#x2F;github.com&#x2F;bitilia&#x2F;es3d</a> with documentation at <a href=\"https:&#x2F;&#x2F;es3d.org&#x2F;\" rel=\"nofollow\">https:&#x2F;&#x2F;es3d.org&#x2F;</a><p>Feedback wanted: What scenes can I add to the demos? What integrations do I need to work on to make this easier to integrate for you personally? How could I test the usability of the format for modelling done by LLMs?",
         "title": "Show HN: ES3D – Making 3D files up to 700 times smaller",
-        "updated_at": "2026-12-27T12:25:53Z"
+        "updated_at": "2026-12-27T14:49:08Z"
       },
       "source": "hackernews",
       "summary": "ES3D compresses 3D files by sending them as a description of shapes rather than tessellated triangles. Procedural scenes come out 30–696 times smaller than the smallest glTF variant, Draco included, when working on models that can be built from shapes and repetition. It is a JavaScript library on npm.<p>Open-source under Apache-2.0 at <a href=\"https:&#x2F;&#x2F;github.com&#x2F;bitilia&#x2F;es3d\" rel=\"nofollow\">https:&#x2F;&#x2F;github.com&#x2F;bitilia&#x2F;es3d</a> with documentation at <a href=\"https:&#x2F;&#x2F;es3d.org&#x2F;\" rel=\"nofollow\">https:&#x2F;&#x2F;es3d.org&#x2F;</a><p>Feedback wanted: What scenes can I add to the demos? What integrations do I need to work on to make this easier to integrate for you personally? How could I test the usability of the format for modelling done by LLMs?",
@@ -156,34 +157,34 @@
     {
       "analysis": {
         "category": "javascript_framework",
-        "recommendation": "наблюдать",
+        "recommendation": "пропустить",
         "relevance_score": 0,
         "status": "ok",
-        "summary": "Show HN: Freehands – Minimal harness unleashes frontier models via code modes",
+        "summary": "JavaScript-фреймворки и библиотеки: ES3D, MySpace, Myriad",
         "tags": [
           "javascript",
-          "framework",
-          "freehands"
+          "es3d",
+          "myspace"
         ],
-        "why_it_matters": "The article discusses the Freehands library, which is a JavaScript library for creating minimal code"
+        "why_it_matters": "JavaScript-фреймворки и библиотеки: ES3D, MySpace, Myriad - это JavaScript-фреймворки и библиотеки, "
       },
-      "id": "hackernews:51017780",
+      "id": "hackernews:51075217",
       "metadata": {
-        "author": "zachgray",
-        "comments": 13,
-        "hn_url": "https://news.ycombinator.com/item?id=51017780",
-        "points": 20,
+        "author": "groznyj",
+        "comments": 0,
+        "hn_url": "https://news.ycombinator.com/item?id=51075217",
+        "points": 3,
         "topics": [
           "css_tools"
         ]
       },
-      "published_at": "2026-12-23T03:00:31Z",
+      "published_at": "2026-12-27T16:05:18Z",
       "raw": {
         "_highlightResult": {
           "author": {
             "matchLevel": "none",
             "matchedWords": [],
-            "value": "zachgray"
+            "value": "groznyj"
           },
           "story_text": {
             "fullyHighlighted": false,
@@ -192,66 +193,55 @@
               "css",
               "tool"
             ],
-            "value": "If you're interested in the lore:<p>I was inspired by Microsoft's findings in the Freehand paper: all current harnesses are proven to degrade performance of frontier models and should just get out of the way. Disappointed that the reference impl is Python + web ui and as a gamedev working sometimes on Windows, the lack of support was a dealbreaker. Being a long time rust enjoyer, I figured I'd take a crack at doing it natively and fully cross-platform and taking full advantage of my hardware (GPU go Brrrr).<p>Apart from the freehand baseline, it struck me that further (token and cost) efficiency could be gained by allowing the models to use other languages to interact with the system (code mode) as bash isn't necessarily ideal, so I first replaced it with a single &quot;code mode&quot; <em>tool</em> via OCaml and Shexp (shout out to the homie Gleb for the inspiration, and Jane Street for the awesome tools), and was blown away by the improvements on evals and fascinated to see comprehensible intelligible programs in the chat rather than the typical hellish wall of bash. One thing led to another, and I ended up with the first set of novel contributions:<p>1: a code mode protocol allowing other languages to easily be added to the harness without rebuilding/relinking<p>2: stateful code notebooks that allow the model to define and reuse helper functions and values across tasks and turns tailored specifically to its specific approach to a given assignment (and a collaborative UI where the user can view and interact directly with these notebooks)<p>3: auto code mode: the model picks among a set of languages for the task at hand<p>Interpreted languages are the obvious choice here but surprisingly, I found that the powerful models are actually sometimes more token efficient and faster using C++ across the common SWE-bench and similar tasks. And with enough sweat and tears, the performance delta of a few ms of JIT is negligible compared to long API calls.<p>Using the protocol it was simple to add SQL support via DuckDB, and this radically improves performance at numerical and analytic tasks such as DABstep; the model can directly emit SQL right against the data files and get the values back, so this was like a 70% improvement over typical harnesses in tokens and 50% improvement in overall completion time.<p>The final thing I found here that I think is promising is that frontier models can actually collaborate quite well in the same local workspace without git worktrees if given the tools to do so. Worktrees are IMO not a solution if you work in large monorepos or in gamedev; its not feasible to have multiple 500gib+ output dirs and the build overhead, even with sccache, bazel remote cache, etc, it is not solved. And even with worktrees, you've just deferred the merge conflict for later.<p>So the last contribution is a &quot;peering&quot; protocol that allows any instance of the agent to automatically connect to its peers sharing a project dir over a shared memory message bus and exchange information such as:\n- file write locks for overlapping updates\n- notifications about other writes a model should know about and react to before writing its batch\n- future goals on the horizon, such as &quot;I am going to delete package A&quot; which other sessions can plan around<p>I benchmarked this with concurrent agents working in the same workdir on cooperbench problems as well as a few clustered commits from <em>OSS</em> projects, and found that peered instances reliably complete the task faster and with less input/output tokens than unpeered, or than another flagship harness given the same set of overlapping tasks.<p>More details can be found in the docs and code, including benchmark results and the evals and runner for all of this stuff.<p>Disclaimer: I used this <em>tool</em> to implement the entire project after bootstrapping with a throwaway python prototype. There may be some rough edges, especially in documents.<p>Happy holidays!"
+            "value": "Happy Holidays HN! I made a 3D explorer for a technique called molecular beam epitaxy (MBE) which is used to create atomically precise materials. These are the building blocks of complex devices like chips, lasers, batteries, etc.<p>Why I made it: I joined a materials science startup a few years ago, but my background is in life sci/<em>CS</em>, so initially I didn't have much context for what we did. Over time, I've come to appreciate that materials science is &quot;the water we're swimming in&quot;. The <em>tools</em> used in growth and characterization and how everything comes together in an overall process is incredible and worth more legibility IMO.<p>How it works: The shapes are defined in CAD and converted into meshes which go into Blender for soft lighting. At runtime, mesh + lighting is handed off to ThreeJS in the browser for reassembly and shading.<p>Inspiration: I'm a fan of Oxide and came across <a href=\"https://explorer.oxide.computer/\" rel=\"nofollow\">https://explorer.oxide.computer/</a> a while ago. I thought this was really well done and wanted to do an educational twist on it. Another reference was <a href=\"https://ciechanow.ski/\" rel=\"nofollow\">https://ciechanow.ski/</a> whom I've always enjoyed reading.<p>--<p>This kind of thing would've been a non-starter for me in the past. With better models, I'm hoping more engaging educational mediums will become easier to create and expose a lot more of humanity's ingenuity. (This still took 100+ prompts over a few days to dial in the details and taste.)"
           },
           "title": {
             "matchLevel": "none",
             "matchedWords": [],
-            "value": "Show HN: Freehands – Minimal harness unleashes frontier models via code modes"
+            "value": "Show HN: How are materials made with atomic precision? A 3D MBE explorer"
           },
           "url": {
             "matchLevel": "none",
             "matchedWords": [],
-            "value": "https://github.com/zachgrayio/freehands"
+            "value": "https://playground.thrice.me/mbe/"
           }
         },
         "_tags": [
           "story",
-          "author_zachgray",
-          "story_51017780",
+          "author_groznyj",
+          "story_51075217",
           "show_hn"
         ],
-        "author": "zachgray",
-        "children": [
-          51018819,
-          51018532,
-          51059285,
-          51026723,
-          51023135,
-          51020811,
-          51017992,
-          51055513,
-          51017872
-        ],
-        "created_at": "2026-12-23T03:00:31Z",
-        "created_at_i": 1797994831,
-        "num_comments": 13,
-        "objectID": "51017780",
-        "points": 20,
-        "story_id": 51017780,
-        "story_text": "If you&#x27;re interested in the lore:<p>I was inspired by Microsoft&#x27;s findings in the Freehand paper: all current harnesses are proven to degrade performance of frontier models and should just get out of the way. Disappointed that the reference impl is Python + web ui and as a gamedev working sometimes on Windows, the lack of support was a dealbreaker. Being a long time rust enjoyer, I figured I&#x27;d take a crack at doing it natively and fully cross-platform and taking full advantage of my hardware (GPU go Brrrr).<p>Apart from the freehand baseline, it struck me that further (token and cost) efficiency could be gained by allowing the models to use other languages to interact with the system (code mode) as bash isn&#x27;t necessarily ideal, so I first replaced it with a single &quot;code mode&quot; tool via OCaml and Shexp (shout out to the homie Gleb for the inspiration, and Jane Street for the awesome tools), and was blown away by the improvements on evals and fascinated to see comprehensible intelligible programs in the chat rather than the typical hellish wall of bash. One thing led to another, and I ended up with the first set of novel contributions:<p>1: a code mode protocol allowing other languages to easily be added to the harness without rebuilding&#x2F;relinking<p>2: stateful code notebooks that allow the model to define and reuse helper functions and values across tasks and turns tailored specifically to its specific approach to a given assignment (and a collaborative UI where the user can view and interact directly with these notebooks)<p>3: auto code mode: the model picks among a set of languages for the task at hand<p>Interpreted languages are the obvious choice here but surprisingly, I found that the powerful models are actually sometimes more token efficient and faster using C++ across the common SWE-bench and similar tasks. And with enough sweat and tears, the performance delta of a few ms of JIT is negligible compared to long API calls.<p>Using the protocol it was simple to add SQL support via DuckDB, and this radically improves performance at numerical and analytic tasks such as DABstep; the model can directly emit SQL right against the data files and get the values back, so this was like a 70% improvement over typical harnesses in tokens and 50% improvement in overall completion time.<p>The final thing I found here that I think is promising is that frontier models can actually collaborate quite well in the same local workspace without git worktrees if given the tools to do so. Worktrees are IMO not a solution if you work in large monorepos or in gamedev; its not feasible to have multiple 500gib+ output dirs and the build overhead, even with sccache, bazel remote cache, etc, it is not solved. And even with worktrees, you&#x27;ve just deferred the merge conflict for later.<p>So the last contribution is a &quot;peering&quot; protocol that allows any instance of the agent to automatically connect to its peers sharing a project dir over a shared memory message bus and exchange information such as:\n- file write locks for overlapping updates\n- notifications about other writes a model should know about and react to before writing its batch\n- future goals on the horizon, such as &quot;I am going to delete package A&quot; which other sessions can plan around<p>I benchmarked this with concurrent agents working in the same workdir on cooperbench problems as well as a few clustered commits from OSS projects, and found that peered instances reliably complete the task faster and with less input&#x2F;output tokens than unpeered, or than another flagship harness given the same set of overlapping tasks.<p>More details can be found in the docs and code, including benchmark results and the evals and runner for all of this stuff.<p>Disclaimer: I used this tool to implement the entire project after bootstrapping with a throwaway python prototype. There may be some rough edges, especially in documents.<p>Happy holidays!",
-        "title": "Show HN: Freehands – Minimal harness unleashes frontier models via code modes",
-        "updated_at": "2026-12-27T03:06:35Z",
-        "url": "https://github.com/zachgrayio/freehands"
+        "author": "groznyj",
+        "created_at": "2026-12-27T16:05:18Z",
+        "created_at_i": 1798387518,
+        "num_comments": 0,
+        "objectID": "51075217",
+        "points": 3,
+        "story_id": 51075217,
+        "story_text": "Happy Holidays HN! I made a 3D explorer for a technique called molecular beam epitaxy (MBE) which is used to create atomically precise materials. These are the building blocks of complex devices like chips, lasers, batteries, etc.<p>Why I made it: I joined a materials science startup a few years ago, but my background is in life sci&#x2F;CS, so initially I didn&#x27;t have much context for what we did. Over time, I&#x27;ve come to appreciate that materials science is &quot;the water we&#x27;re swimming in&quot;. The tools used in growth and characterization and how everything comes together in an overall process is incredible and worth more legibility IMO.<p>How it works: The shapes are defined in CAD and converted into meshes which go into Blender for soft lighting. At runtime, mesh + lighting is handed off to ThreeJS in the browser for reassembly and shading.<p>Inspiration: I&#x27;m a fan of Oxide and came across <a href=\"https:&#x2F;&#x2F;explorer.oxide.computer&#x2F;\" rel=\"nofollow\">https:&#x2F;&#x2F;explorer.oxide.computer&#x2F;</a> a while ago. I thought this was really well done and wanted to do an educational twist on it. Another reference was <a href=\"https:&#x2F;&#x2F;ciechanow.ski&#x2F;\" rel=\"nofollow\">https:&#x2F;&#x2F;ciechanow.ski&#x2F;</a> whom I&#x27;ve always enjoyed reading.<p>--<p>This kind of thing would&#x27;ve been a non-starter for me in the past. With better models, I&#x27;m hoping more engaging educational mediums will become easier to create and expose a lot more of humanity&#x27;s ingenuity. (This still took 100+ prompts over a few days to dial in the details and taste.)",
+        "title": "Show HN: How are materials made with atomic precision? A 3D MBE explorer",
+        "updated_at": "2026-12-27T16:35:56Z",
+        "url": "https://playground.thrice.me/mbe/"
       },
       "source": "hackernews",
-      "summary": "If you&#x27;re interested in the lore:<p>I was inspired by Microsoft&#x27;s findings in the Freehand paper: all current harnesses are proven to degrade performance of frontier models and should just get out of the way. Disappointed that the reference impl is Python + web ui and as a gamedev working sometimes on Windows, the lack of support was a dealbreaker. Being a long time rust enjoyer, I figured I&#x27;d take a crack at doing it natively and fully cross-platform and taking full advantage of my hardware (GPU go Brrrr).<p>Apart from the freehand baseline, it struck me that further (token and cost) efficiency could be gained by allowing the models to use other languages to interact with the system (code mode) as bash isn&#x27;t necessarily ideal, so I first replaced it with a single &quot;code mode&quot; tool via OCaml and Shexp (shout out to the homie Gleb for the inspiration, and Jane Street for the awesome tools), and was blown away by the improvements on evals and fascinated to see comprehensible intelligible programs in the chat rather than the typical hellish wall of bash. One thing led to another, and I ended up with the first set of novel contributions:<p>1: a code mode protocol allowing other languages to easily be added to the harness without rebuilding&#x2F;relinking<p>2: stateful code notebooks that allow the model to define and reuse helper functions and values across tasks and turns tailored specifically to its specific approach to a given assignment (and a collaborative UI where the user can view and interact directly with these notebooks)<p>3: auto code mode: the model picks among a set of languages for the task at hand<p>Interpreted languages are the obvious choice here but surprisingly, I found that the powerful models are actually sometimes more token efficient and faster using C++ across the common SWE-bench and similar tasks. And with enough sweat and tears, the performance delta of a few ms of JIT is negligible compared to long API calls.<p>Using the protocol it was simple to add SQL support via DuckDB, and this radically improves performance at numerical and analytic tasks such as DABstep; the model can directly emit SQL right against the data files and get the values back, so this was like a 70% improvement over typical harnesses in tokens and 50% improvement in overall completion time.<p>The final thing I found here that I think is promising is that frontier models can actually collaborate quite well in the same local workspace without git worktrees if given the tools to do so. Worktrees are IMO not a solution if you work in large monorepos or in gamedev; its not feasible to have multiple 500gib+ output dirs and the build overhead, even with sccache, bazel remote cache, etc, it is not solved. And even with worktrees, you&#x27;ve just deferred the merge conflict for later.<p>So the last contribution is a &quot;peering&quot; protocol that allows any instance of the agent to automatically connect to its peers sharing a project dir over a shared memory message bus and exchange information such as:\n- file write locks for overlapping updates\n- notifications about other writes a model should know about and react to before writing its batch\n- future goals on the horizon, such as &quot;I am going to delete package A&quot; which other sessions can plan around<p>I benchmarked this with concurrent agents working in the same workdir on cooperbench problems as well as a few clustered commits from OSS projects, and found that peered instances reliably complete the task faster and with less input&#x2F;output tokens than unpeered, or than another flagship harness given the same set of overlapping tasks.<p>More details can be found in the docs and code, including benchmark results and the evals and runner for all of this stuff.<p>Disclaimer: I used this tool to implement the entire project after bootstrapping with a throwaway python prototype. There may be some rough edges, especially in documents.<p>Happy holidays!",
-      "title": "Show HN: Freehands – Minimal harness unleashes frontier models via code modes",
-      "url": "https://github.com/zachgrayio/freehands"
+      "summary": "Happy Holidays HN! I made a 3D explorer for a technique called molecular beam epitaxy (MBE) which is used to create atomically precise materials. These are the building blocks of complex devices like chips, lasers, batteries, etc.<p>Why I made it: I joined a materials science startup a few years ago, but my background is in life sci&#x2F;CS, so initially I didn&#x27;t have much context for what we did. Over time, I&#x27;ve come to appreciate that materials science is &quot;the water we&#x27;re swimming in&quot;. The tools used in growth and characterization and how everything comes together in an overall process is incredible and worth more legibility IMO.<p>How it works: The shapes are defined in CAD and converted into meshes which go into Blender for soft lighting. At runtime, mesh + lighting is handed off to ThreeJS in the browser for reassembly and shading.<p>Inspiration: I&#x27;m a fan of Oxide and came across <a href=\"https:&#x2F;&#x2F;explorer.oxide.computer&#x2F;\" rel=\"nofollow\">https:&#x2F;&#x2F;explorer.oxide.computer&#x2F;</a> a while ago. I thought this was really well done and wanted to do an educational twist on it. Another reference was <a href=\"https:&#x2F;&#x2F;ciechanow.ski&#x2F;\" rel=\"nofollow\">https:&#x2F;&#x2F;ciechanow.ski&#x2F;</a> whom I&#x27;ve always enjoyed reading.<p>--<p>This kind of thing would&#x27;ve been a non-starter for me in the past. With better models, I&#x27;m hoping more engaging educational mediums will become easier to create and expose a lot more of humanity&#x27;s ingenuity. (This still took 100+ prompts over a few days to dial in the details and taste.)",
+      "title": "Show HN: How are materials made with atomic precision? A 3D MBE explorer",
+      "url": "https://playground.thrice.me/mbe/"
     },
     {
       "analysis": {
-        "category": "css_framework",
-        "recommendation": "наблюдать",
+        "category": "javascript_framework",
+        "recommendation": "пропустить",
         "relevance_score": 0,
         "status": "ok",
-        "summary": "CLF: A Dependent Logical Framework for Concurrent Computations (2004) [pdf]",
+        "summary": "JavaScript-фреймворки и библиотеки: ES3D, MySpace, Myriad",
         "tags": [
-          "css",
-          "framework",
-          "clf"
+          "javascript",
+          "es3d",
+          "myspace"
         ],
-        "why_it_matters": "The article provides a description of CLF, a dependent logical framework for concurrent computations"
+        "why_it_matters": "JavaScript-фреймворки и библиотеки: ES3D, MySpace, Myriad - это JavaScript-фреймворки и библиотеки, "
       },
       "id": "hackernews:51067351",
       "metadata": {
@@ -311,17 +301,17 @@
     },
     {
       "analysis": {
-        "category": "css_framework",
-        "recommendation": "наблюдать",
+        "category": "javascript_framework",
+        "recommendation": "пропустить",
         "relevance_score": 0,
         "status": "ok",
-        "summary": "Show HN: Trying to replicate how engineers work with Decispher",
+        "summary": "JavaScript-фреймворки и библиотеки: ES3D, MySpace, Myriad",
         "tags": [
-          "css",
-          "framework",
-          "decispher"
+          "javascript",
+          "es3d",
+          "myspace"
         ],
-        "why_it_matters": "The article discusses how engineers work and the Decispher library"
+        "why_it_matters": "JavaScript-фреймворки и библиотеки: ES3D, MySpace, Myriad - это JavaScript-фреймворки и библиотеки, "
       },
       "id": "hackernews:51060203",
       "metadata": {
@@ -385,11 +375,11 @@
         "status": "ok",
         "summary": "Why build another JavaScript framework when we have React, Vue, and Angular?",
         "tags": [
-          "javascript_framework",
           "react",
-          "vue"
+          "vue",
+          "angular"
         ],
-        "why_it_matters": "The article discusses the advantages and disadvantages of using React, Vue, and Angular frameworks, "
+        "why_it_matters": "The article discusses the reasons why developers might choose to build a new JavaScript framework, a"
       },
       "id": "hackernews:50898411",
       "metadata": {
@@ -450,17 +440,16 @@
     },
     {
       "analysis": {
-        "category": "javascript_framework",
+        "category": "javascript_library",
         "recommendation": "наблюдать",
         "relevance_score": 0,
         "status": "ok",
-        "summary": "Atlas: on-device Wikipedia and AI",
+        "summary": "Atlas: on-device Wikipedia and on-device AI",
         "tags": [
-          "javascript_framework",
-          "react",
-          "vue"
+          "wikipedia",
+          "ai"
         ],
-        "why_it_matters": "The article describes the features and benefits of the Atlas on-device Wikipedia and AI tool, "
+        "why_it_matters": "The article describes the features of Atlas, a device that stores on-device Wikipedia and AI on the"
       },
       "id": "hackernews:51054102",
       "metadata": {
@@ -534,35 +523,35 @@
     },
     {
       "analysis": {
-        "category": "javascript_framework",
+        "category": "javascript_library",
         "recommendation": "наблюдать",
         "relevance_score": 0,
         "status": "ok",
-        "summary": "Bento, an IDE for back-end developers in the agentic coding era",
+        "summary": "Jatayu – a private, self-hosted suite of apps with an assistant",
         "tags": [
-          "javascript_framework",
-          "react",
-          "vue"
+          "assistant",
+          "private",
+          "self-hosted"
         ],
-        "why_it_matters": "The article describes the features and benefits of the Bento IDE for back-end developers in the ag玄码"
+        "why_it_matters": "The article describes the features of Jatayu, a private, self-hosted suite of apps with an assistant"
       },
-      "id": "hackernews:51007067",
+      "id": "hackernews:51074862",
       "metadata": {
-        "author": "roblaszczak",
-        "comments": 3,
-        "hn_url": "https://news.ycombinator.com/item?id=51007067",
-        "points": 6,
+        "author": "harigov",
+        "comments": 0,
+        "hn_url": "https://news.ycombinator.com/item?id=51074862",
+        "points": 3,
         "topics": [
           "css_tools"
         ]
       },
-      "published_at": "2026-12-22T14:18:34Z",
+      "published_at": "2026-12-27T15:33:31Z",
       "raw": {
         "_highlightResult": {
           "author": {
             "matchLevel": "none",
             "matchedWords": [],
-            "value": "roblaszczak"
+            "value": "harigov"
           },
           "story_text": {
             "fullyHighlighted": false,
@@ -571,65 +560,55 @@
               "css",
               "tool"
             ],
-            "value": "tl;dr: current <em>tool</em>ing used by professional developers is either legacy IDEs with subpar agent integration or new <em>tool</em>ing built for vibe coders, so we built Bento, a new IDE that allows you to do all your work in one window.<p>Hey, it’s Robert here.<p>If we look back at what changed in professional software development in the last year, I’d go as far as saying it’s more than in the 20 years I’ve been writing code.<p>But there is one thing that didn’t change enough in the last year: the <em>tool</em>ing that we are using. I don’t mean <em>tool</em>s used for vibe coding, but <em>tool</em>s that professional devs need on a daily basis.<p>From what I observed among professional engineers, there are two groups of people:<p>1. still using their old <em>tool</em>s and just running agents in their terminals\n2. using some new <em>tool</em>s like Herdr, T3 Code or Rex together with their old <em>tool</em>ing<p>I had a problem with both approaches.<p>Legacy IDEs were not built for agentic coding. I no longer use 80% of their functionality, and any plugins or updates are just barely integrated add-ons.<p>All the new <em>tool</em>ing, on the other hand, fits vibe coders better. The reality is that most professional devs working with critical software can’t work without reading the code built by agents.<p>Even if reading code in many fast-moving products is no longer needed, I don’t think it will go away anytime soon in critical, complex products where our time is much cheaper than a potential outage. This creates a gap in current <em>tool</em>ing, which is clearly detached from the reality of engineers working with complex products.<p>It’s a gap that I feel myself, and so do many engineers that I know.\nSo I decided to build an IDE that fits my current needs, fully in Go.<p>Today, I invite you to try Bento. It’s free and open source.<p>It’s natively integrated with Claude Code, Codex and OpenCode (more coming soon). You can easily create and work with multiple worktrees and run agents in a sandbox or a VM.<p>Unlike typical vibe-coding <em>tool</em>s, Bento has a fully working code editor, with syntax highlighting, code navigation and fast search.<p>We also make it simpler to review changes made by agents before pushing.<p>This way, you can do all your work in one window.<p>I could now write a couple of pages on why I believe Bento may make your life easier as a professional developer. But it would be easiest if you just checked Bento’s page with a detailed list of features.<p>Check it out: <a href=\"https://bento.threedots.tech/\" rel=\"nofollow\">https://bento.threedots.tech/</a><p>We also chose a unique way to implement Bento. It’s implemented in Go with the Gio library.\nThere are a few advantages to this approach:<p>- I know Go, so I can understand the critical code. I believe that still matters\n- Compile times are fast: Bento compiles in 30s on my laptop, and I can restart it without stopping the agents that work in the background\n- Surprisingly, layouts are stable, and we have far fewer visual glitches than we used to have with HTML and <em>CSS</em>\n- It’s extremely fast (0.39s from launch to a ready window, 120fps on a 120Hz screen, etc.)<p>While Rust is now a popular choice for apps, Go gives us better <em>tool</em>ing and much faster compile times than Rust (and that matters at the pace of development we have). We are paving the way for other GPU-rendered GUI applications made in Go.<p>Bento is still in beta, so the UX may be rough in some places. But we’ve already been using it for a couple of months now for our own projects, and it has replaced our usual <em>tool</em>s.<p>It would be great to hear your feedback if you feel the same gap as I did. Let me know if Bento is missing something."
+            "value": "I wanted an assistant that knew enough about my life to be useful, so I built one I can host myself. To fully know my current life, it needs to know my mail, meetings, calendar, plans, health and what I have promised people. I didn't want to hand all that to a company, so I built Jatayu for myself, and it's what helping me stay organized.<p>What it does over a day:<p>- *Morning:* a one-page brief of what needs me, drawn from my mail, calendar, tasks and goals.<p>- *Mail:* it shows the replies I owe and the people who never answered me, and drafts replies the way I write to that person. Quick Cleanup and Scanner finally helped me manage spam that <em>took</em> over my inbox.<p>- *Meetings:* beforehand, it reminds me of the agenda and what I might want to discuss. Afterwards you get notes and action items, and the audio is deleted.<p>- *Goals:* &quot;piano, two hours a week&quot; becomes sessions in your tasks, and you can see whether they happened and which parts of my life got my time.<p>- *Reading:* newsletters, <em>RSS</em> and podcasts share one list. Listen to an article, or read a podcast. I can control my own ranking so it surfaces what I most care about.<p>- *Health:* sleep, workouts, meals, medications and labs sit together, so you can better manage your health.<p>These are full apps you can use without the AI, but sharing one encrypted vault is what makes the assistant good.<p>You can run it on your computer, or on a server with Docker Compose, with a private vault for each person. With local models, your questions and data stay on your hardware. With a hosted one, whatever it looks up to answer you goes to that provider. There's no telemetry, and it's MIT licensed.<p>It's in beta, but I have been using this app full-time for the past few weeks now on Ubuntu/Mac/iPhone and it works well for my needs. Windows is alpha, phone apps aren't out yet, mostly because the stores need vetting. Money, Practice, and Browser Extensions are in alpha.<p>3-minute film: &lt;<a href=\"https://getjatayu.app\" rel=\"nofollow\">https://getjatayu.app</a>&gt;  \nCode: &lt;<a href=\"https://github.com/harigov/jatayu\" rel=\"nofollow\">https://github.com/harigov/jatayu</a>&gt;"
           },
           "title": {
             "matchLevel": "none",
             "matchedWords": [],
-            "value": "Show HN: Bento, an IDE for back end devs in agentic coding era, built in Go"
+            "value": "Show HN: Jatayu – a private, self-hosted suite of apps with an assistant"
           },
           "url": {
             "matchLevel": "none",
             "matchedWords": [],
-            "value": "https://bento.threedots.tech/"
+            "value": "https://getjatayu.app/"
           }
         },
         "_tags": [
           "story",
-          "author_roblaszczak",
-          "story_51007067",
+          "author_harigov",
+          "story_51074862",
           "show_hn"
         ],
-        "author": "roblaszczak",
-        "children": [
-          51007983,
-          51007414,
-          51030982,
-          51024365,
-          51022069,
-          51007143,
-          51009652,
-          51013358
-        ],
-        "created_at": "2026-12-22T14:18:34Z",
-        "created_at_i": 1797949114,
-        "num_comments": 3,
-        "objectID": "51007067",
-        "points": 6,
-        "story_id": 51007067,
-        "story_text": "tl;dr: current tooling used by professional developers is either legacy IDEs with subpar agent integration or new tooling built for vibe coders, so we built Bento, a new IDE that allows you to do all your work in one window.<p>Hey, it’s Robert here.<p>If we look back at what changed in professional software development in the last year, I’d go as far as saying it’s more than in the 20 years I’ve been writing code.<p>But there is one thing that didn’t change enough in the last year: the tooling that we are using. I don’t mean tools used for vibe coding, but tools that professional devs need on a daily basis.<p>From what I observed among professional engineers, there are two groups of people:<p>1. still using their old tools and just running agents in their terminals\n2. using some new tools like Herdr, T3 Code or Rex together with their old tooling<p>I had a problem with both approaches.<p>Legacy IDEs were not built for agentic coding. I no longer use 80% of their functionality, and any plugins or updates are just barely integrated add-ons.<p>All the new tooling, on the other hand, fits vibe coders better. The reality is that most professional devs working with critical software can’t work without reading the code built by agents.<p>Even if reading code in many fast-moving products is no longer needed, I don’t think it will go away anytime soon in critical, complex products where our time is much cheaper than a potential outage. This creates a gap in current tooling, which is clearly detached from the reality of engineers working with complex products.<p>It’s a gap that I feel myself, and so do many engineers that I know.\nSo I decided to build an IDE that fits my current needs, fully in Go.<p>Today, I invite you to try Bento. It’s free and open source.<p>It’s natively integrated with Claude Code, Codex and OpenCode (more coming soon). You can easily create and work with multiple worktrees and run agents in a sandbox or a VM.<p>Unlike typical vibe-coding tools, Bento has a fully working code editor, with syntax highlighting, code navigation and fast search.<p>We also make it simpler to review changes made by agents before pushing.<p>This way, you can do all your work in one window.<p>I could now write a couple of pages on why I believe Bento may make your life easier as a professional developer. But it would be easiest if you just checked Bento’s page with a detailed list of features.<p>Check it out: <a href=\"https:&#x2F;&#x2F;bento.threedots.tech&#x2F;\" rel=\"nofollow\">https:&#x2F;&#x2F;bento.threedots.tech&#x2F;</a><p>We also chose a unique way to implement Bento. It’s implemented in Go with the Gio library.\nThere are a few advantages to this approach:<p>- I know Go, so I can understand the critical code. I believe that still matters\n- Compile times are fast: Bento compiles in 30s on my laptop, and I can restart it without stopping the agents that work in the background\n- Surprisingly, layouts are stable, and we have far fewer visual glitches than we used to have with HTML and CSS\n- It’s extremely fast (0.39s from launch to a ready window, 120fps on a 120Hz screen, etc.)<p>While Rust is now a popular choice for apps, Go gives us better tooling and much faster compile times than Rust (and that matters at the pace of development we have). We are paving the way for other GPU-rendered GUI applications made in Go.<p>Bento is still in beta, so the UX may be rough in some places. But we’ve already been using it for a couple of months now for our own projects, and it has replaced our usual tools.<p>It would be great to hear your feedback if you feel the same gap as I did. Let me know if Bento is missing something.",
-        "title": "Show HN: Bento, an IDE for back end devs in agentic coding era, built in Go",
-        "updated_at": "2026-12-24T09:18:13Z",
-        "url": "https://bento.threedots.tech/"
+        "author": "harigov",
+        "created_at": "2026-12-27T15:33:31Z",
+        "created_at_i": 1798385611,
+        "num_comments": 0,
+        "objectID": "51074862",
+        "points": 3,
+        "story_id": 51074862,
+        "story_text": "I wanted an assistant that knew enough about my life to be useful, so I built one I can host myself. To fully know my current life, it needs to know my mail, meetings, calendar, plans, health and what I have promised people. I didn&#x27;t want to hand all that to a company, so I built Jatayu for myself, and it&#x27;s what helping me stay organized.<p>What it does over a day:<p>- *Morning:* a one-page brief of what needs me, drawn from my mail, calendar, tasks and goals.<p>- *Mail:* it shows the replies I owe and the people who never answered me, and drafts replies the way I write to that person. Quick Cleanup and Scanner finally helped me manage spam that took over my inbox.<p>- *Meetings:* beforehand, it reminds me of the agenda and what I might want to discuss. Afterwards you get notes and action items, and the audio is deleted.<p>- *Goals:* &quot;piano, two hours a week&quot; becomes sessions in your tasks, and you can see whether they happened and which parts of my life got my time.<p>- *Reading:* newsletters, RSS and podcasts share one list. Listen to an article, or read a podcast. I can control my own ranking so it surfaces what I most care about.<p>- *Health:* sleep, workouts, meals, medications and labs sit together, so you can better manage your health.<p>These are full apps you can use without the AI, but sharing one encrypted vault is what makes the assistant good.<p>You can run it on your computer, or on a server with Docker Compose, with a private vault for each person. With local models, your questions and data stay on your hardware. With a hosted one, whatever it looks up to answer you goes to that provider. There&#x27;s no telemetry, and it&#x27;s MIT licensed.<p>It&#x27;s in beta, but I have been using this app full-time for the past few weeks now on Ubuntu&#x2F;Mac&#x2F;iPhone and it works well for my needs. Windows is alpha, phone apps aren&#x27;t out yet, mostly because the stores need vetting. Money, Practice, and Browser Extensions are in alpha.<p>3-minute film: &lt;<a href=\"https:&#x2F;&#x2F;getjatayu.app\" rel=\"nofollow\">https:&#x2F;&#x2F;getjatayu.app</a>&gt;  \nCode: &lt;<a href=\"https:&#x2F;&#x2F;github.com&#x2F;harigov&#x2F;jatayu\" rel=\"nofollow\">https:&#x2F;&#x2F;github.com&#x2F;harigov&#x2F;jatayu</a>&gt;",
+        "title": "Show HN: Jatayu – a private, self-hosted suite of apps with an assistant",
+        "updated_at": "2026-12-27T16:48:53Z",
+        "url": "https://getjatayu.app/"
       },
       "source": "hackernews",
-      "summary": "tl;dr: current tooling used by professional developers is either legacy IDEs with subpar agent integration or new tooling built for vibe coders, so we built Bento, a new IDE that allows you to do all your work in one window.<p>Hey, it’s Robert here.<p>If we look back at what changed in professional software development in the last year, I’d go as far as saying it’s more than in the 20 years I’ve been writing code.<p>But there is one thing that didn’t change enough in the last year: the tooling that we are using. I don’t mean tools used for vibe coding, but tools that professional devs need on a daily basis.<p>From what I observed among professional engineers, there are two groups of people:<p>1. still using their old tools and just running agents in their terminals\n2. using some new tools like Herdr, T3 Code or Rex together with their old tooling<p>I had a problem with both approaches.<p>Legacy IDEs were not built for agentic coding. I no longer use 80% of their functionality, and any plugins or updates are just barely integrated add-ons.<p>All the new tooling, on the other hand, fits vibe coders better. The reality is that most professional devs working with critical software can’t work without reading the code built by agents.<p>Even if reading code in many fast-moving products is no longer needed, I don’t think it will go away anytime soon in critical, complex products where our time is much cheaper than a potential outage. This creates a gap in current tooling, which is clearly detached from the reality of engineers working with complex products.<p>It’s a gap that I feel myself, and so do many engineers that I know.\nSo I decided to build an IDE that fits my current needs, fully in Go.<p>Today, I invite you to try Bento. It’s free and open source.<p>It’s natively integrated with Claude Code, Codex and OpenCode (more coming soon). You can easily create and work with multiple worktrees and run agents in a sandbox or a VM.<p>Unlike typical vibe-coding tools, Bento has a fully working code editor, with syntax highlighting, code navigation and fast search.<p>We also make it simpler to review changes made by agents before pushing.<p>This way, you can do all your work in one window.<p>I could now write a couple of pages on why I believe Bento may make your life easier as a professional developer. But it would be easiest if you just checked Bento’s page with a detailed list of features.<p>Check it out: <a href=\"https:&#x2F;&#x2F;bento.threedots.tech&#x2F;\" rel=\"nofollow\">https:&#x2F;&#x2F;bento.threedots.tech&#x2F;</a><p>We also chose a unique way to implement Bento. It’s implemented in Go with the Gio library.\nThere are a few advantages to this approach:<p>- I know Go, so I can understand the critical code. I believe that still matters\n- Compile times are fast: Bento compiles in 30s on my laptop, and I can restart it without stopping the agents that work in the background\n- Surprisingly, layouts are stable, and we have far fewer visual glitches than we used to have with HTML and CSS\n- It’s extremely fast (0.39s from launch to a ready window, 120fps on a 120Hz screen, etc.)<p>While Rust is now a popular choice for apps, Go gives us better tooling and much faster compile times than Rust (and that matters at the pace of development we have). We are paving the way for other GPU-rendered GUI applications made in Go.<p>Bento is still in beta, so the UX may be rough in some places. But we’ve already been using it for a couple of months now for our own projects, and it has replaced our usual tools.<p>It would be great to hear your feedback if you feel the same gap as I did. Let me know if Bento is missing something.",
-      "title": "Show HN: Bento, an IDE for back end devs in agentic coding era, built in Go",
-      "url": "https://bento.threedots.tech/"
+      "summary": "I wanted an assistant that knew enough about my life to be useful, so I built one I can host myself. To fully know my current life, it needs to know my mail, meetings, calendar, plans, health and what I have promised people. I didn&#x27;t want to hand all that to a company, so I built Jatayu for myself, and it&#x27;s what helping me stay organized.<p>What it does over a day:<p>- *Morning:* a one-page brief of what needs me, drawn from my mail, calendar, tasks and goals.<p>- *Mail:* it shows the replies I owe and the people who never answered me, and drafts replies the way I write to that person. Quick Cleanup and Scanner finally helped me manage spam that took over my inbox.<p>- *Meetings:* beforehand, it reminds me of the agenda and what I might want to discuss. Afterwards you get notes and action items, and the audio is deleted.<p>- *Goals:* &quot;piano, two hours a week&quot; becomes sessions in your tasks, and you can see whether they happened and which parts of my life got my time.<p>- *Reading:* newsletters, RSS and podcasts share one list. Listen to an article, or read a podcast. I can control my own ranking so it surfaces what I most care about.<p>- *Health:* sleep, workouts, meals, medications and labs sit together, so you can better manage your health.<p>These are full apps you can use without the AI, but sharing one encrypted vault is what makes the assistant good.<p>You can run it on your computer, or on a server with Docker Compose, with a private vault for each person. With local models, your questions and data stay on your hardware. With a hosted one, whatever it looks up to answer you goes to that provider. There&#x27;s no telemetry, and it&#x27;s MIT licensed.<p>It&#x27;s in beta, but I have been using this app full-time for the past few weeks now on Ubuntu&#x2F;Mac&#x2F;iPhone and it works well for my needs. Windows is alpha, phone apps aren&#x27;t out yet, mostly because the stores need vetting. Money, Practice, and Browser Extensions are in alpha.<p>3-minute film: &lt;<a href=\"https:&#x2F;&#x2F;getjatayu.app\" rel=\"nofollow\">https:&#x2F;&#x2F;getjatayu.app</a>&gt;  \nCode: &lt;<a href=\"https:&#x2F;&#x2F;github.com&#x2F;harigov&#x2F;jatayu\" rel=\"nofollow\">https:&#x2F;&#x2F;github.com&#x2F;harigov&#x2F;jatayu</a>&gt;",
+      "title": "Show HN: Jatayu – a private, self-hosted suite of apps with an assistant",
+      "url": "https://getjatayu.app/"
     },
     {
       "analysis": {
-        "category": "javascript_framework",
+        "category": "javascript_library",
         "recommendation": "наблюдать",
         "relevance_score": 0,
         "status": "ok",
         "summary": "Universal Code Maker, QR and barcode generators with labels and guides",
         "tags": [
-          "javascript_framework",
-          "react",
-          "vue"
+          "universal_code_maker",
+          "qr",
+          "barcode"
         ],
-        "why_it_matters": "The article describes the features and benefits of the Universal Code Maker, QR and barcode generat"
+        "why_it_matters": "The article describes the features of Universal Code Maker, QR and barcode generators with labels"
       },
       "id": "hackernews:50906378",
       "metadata": {
@@ -695,17 +674,17 @@
     },
     {
       "analysis": {
-        "category": "javascript_framework",
+        "category": "javascript_library",
         "recommendation": "наблюдать",
         "relevance_score": 0,
         "status": "ok",
         "summary": "When agents write the code: Lessons from rebuilding Microsoft Photos",
         "tags": [
-          "javascript_framework",
-          "react",
-          "vue"
+          "rebuilding",
+          "Microsoft Photos",
+          "agent"
         ],
-        "why_it_matters": "The article describes the advantages and disadvantages of using Microsoft Photos for agents, "
+        "why_it_matters": "The article describes the lessons learned from rebuilding Microsoft Photos"
       },
       "id": "hackernews:51058456",
       "metadata": {
@@ -768,11 +747,11 @@
         "status": "ok",
         "summary": "Show HN: Graphvein – Trace calls to handlers and tables across repos, no LLM",
         "tags": [
-          "javascript",
-          "framework",
-          "graphvein"
+          "graph",
+          "vein",
+          "tracing"
         ],
-        "why_it_matters": "The new feature Graphvein allows developers to trace calls to handlers and tables across projects, a"
+        "why_it_matters": "The new feature Graphvein allows developers to track calls to handlers and tables across their repos"
       },
       "id": "hackernews:50656925",
       "metadata": {
@@ -848,11 +827,11 @@
         "status": "ok",
         "summary": "Show HN: SQLite's canonical JavaScript/WASM now builds without Emscripten",
         "tags": [
-          "javascript",
-          "framework",
-          "canon_js_wasm"
+          "sqlite",
+          "canonical",
+          "jswasm"
         ],
-        "why_it_matters": "The new feature SQLite's canonical JavaScript/WASM now builds without Emscripten allows developers"
+        "why_it_matters": "The new feature SQLite's canonical JavaScript/WASM now builds without Emscripten"
       },
       "id": "hackernews:50947108",
       "metadata": {
@@ -927,31 +906,31 @@
         "recommendation": "пропустить",
         "relevance_score": 0,
         "status": "ok",
-        "summary": "Fold.page – Turn HTML/CSS/JS into 3D web pages",
+        "summary": "Show HN: Freehands – Minimal harness unleashes frontier models via code modes",
         "tags": [
-          "css",
-          "tool",
-          "3d"
+          "freehands",
+          "minimal",
+          "harness"
         ],
-        "why_it_matters": "The new feature Fold.page – Turn HTML/CSS/JS into 3D web pages allows developers to create 3D web"
+        "why_it_matters": "The new feature Freehands – Minimal harness unleashes frontier models via code modes"
       },
-      "id": "hackernews:50937787",
+      "id": "hackernews:51017780",
       "metadata": {
-        "author": "folder",
-        "comments": 4,
-        "hn_url": "https://news.ycombinator.com/item?id=50937787",
-        "points": 3,
+        "author": "zachgray",
+        "comments": 13,
+        "hn_url": "https://news.ycombinator.com/item?id=51017780",
+        "points": 20,
         "topics": [
           "css_tools"
         ]
       },
-      "published_at": "2026-12-17T15:56:55Z",
+      "published_at": "2026-12-23T03:00:31Z",
       "raw": {
         "_highlightResult": {
           "author": {
             "matchLevel": "none",
             "matchedWords": [],
-            "value": "folder"
+            "value": "zachgray"
           },
           "story_text": {
             "fullyHighlighted": false,
@@ -960,49 +939,52 @@
               "css",
               "tool"
             ],
-            "value": "Today I'm proud to be showing Fold.page - A 3D rendering system for standard web pages. This JS UI library reads html/<em>css</em> and faithfully generates an interactive scene that looks and works like a web page. We're so confident in Fold.page we used it on our own web page. Check it out at: <a href=\"https://fold.page\" rel=\"nofollow\">https://fold.page</a><p>This project started with the goal of being able to make 3D web pages quickly without all the complexities that are usually required. The vision is a <em>tool</em>, nay a medium, that can run on any web page and progressively enhance a 3D and XR experience while keeping the DOM in place to leverage native browser features and keep the page highly accessible. We like to think what we've made is more than a &quot;novelty&quot; and something that has the potential to transform the web as we know it.<p>Think of Fold.page as a polyfill for the immersive web we deserve. Web standards are lagging behind spatial design needs, but the browser already has everything needed to make immersive web pages. We think our API is the right approach to extend 2D browser interfaces spatially using HTML and <em>CSS</em> as an API; we hope some of our concepts may even become standards in the future.<p>If you're making or own a web page - I challenge you to try Fold.page on it. With a few easy install steps and some 3D fine-tuning, you can have an immersive experience that enhances web pages. 3D capable phones are in our pockets and headsets/glasses are maturing - web pages need become responsive to another dimension.<p>Give Fold.page a try, we're confident we hit the mark on our <em>CSS</em> api and our current 1.0 release is bug free enough for large production sites. Explore the Demos and Docs to get familiar with some of the concepts.<p>Fold.page was started over two years ago, the old fashion way - as a sweat and tears web development project. It remains a hand curated project however AI has been used to move it from a limited use-case <em>tool</em> to a mature library that works on most web pages. Our small team could not of covered a majority of the html/<em>css</em> spec features in 3D without the use of AI."
+            "value": "If you're interested in the lore:<p>I was inspired by Microsoft's findings in the Freehand paper: all current harnesses are proven to degrade performance of frontier models and should just get out of the way. Disappointed that the reference impl is Python + web ui and as a gamedev working sometimes on Windows, the lack of support was a dealbreaker. Being a long time rust enjoyer, I figured I'd take a crack at doing it natively and fully cross-platform and taking full advantage of my hardware (GPU go Brrrr).<p>Apart from the freehand baseline, it struck me that further (token and cost) efficiency could be gained by allowing the models to use other languages to interact with the system (code mode) as bash isn't necessarily ideal, so I first replaced it with a single &quot;code mode&quot; <em>tool</em> via OCaml and Shexp (shout out to the homie Gleb for the inspiration, and Jane Street for the awesome tools), and was blown away by the improvements on evals and fascinated to see comprehensible intelligible programs in the chat rather than the typical hellish wall of bash. One thing led to another, and I ended up with the first set of novel contributions:<p>1: a code mode protocol allowing other languages to easily be added to the harness without rebuilding/relinking<p>2: stateful code notebooks that allow the model to define and reuse helper functions and values across tasks and turns tailored specifically to its specific approach to a given assignment (and a collaborative UI where the user can view and interact directly with these notebooks)<p>3: auto code mode: the model picks among a set of languages for the task at hand<p>Interpreted languages are the obvious choice here but surprisingly, I found that the powerful models are actually sometimes more token efficient and faster using C++ across the common SWE-bench and similar tasks. And with enough sweat and tears, the performance delta of a few ms of JIT is negligible compared to long API calls.<p>Using the protocol it was simple to add SQL support via DuckDB, and this radically improves performance at numerical and analytic tasks such as DABstep; the model can directly emit SQL right against the data files and get the values back, so this was like a 70% improvement over typical harnesses in tokens and 50% improvement in overall completion time.<p>The final thing I found here that I think is promising is that frontier models can actually collaborate quite well in the same local workspace without git worktrees if given the tools to do so. Worktrees are IMO not a solution if you work in large monorepos or in gamedev; its not feasible to have multiple 500gib+ output dirs and the build overhead, even with sccache, bazel remote cache, etc, it is not solved. And even with worktrees, you've just deferred the merge conflict for later.<p>So the last contribution is a &quot;peering&quot; protocol that allows any instance of the agent to automatically connect to its peers sharing a project dir over a shared memory message bus and exchange information such as:\n- file write locks for overlapping updates\n- notifications about other writes a model should know about and react to before writing its batch\n- future goals on the horizon, such as &quot;I am going to delete package A&quot; which other sessions can plan around<p>I benchmarked this with concurrent agents working in the same workdir on cooperbench problems as well as a few clustered commits from <em>OSS</em> projects, and found that peered instances reliably complete the task faster and with less input/output tokens than unpeered, or than another flagship harness given the same set of overlapping tasks.<p>More details can be found in the docs and code, including benchmark results and the evals and runner for all of this stuff.<p>Disclaimer: I used this <em>tool</em> to implement the entire project after bootstrapping with a throwaway python prototype. There may be some rough edges, especially in documents.<p>Happy holidays!"
           },
           "title": {
-            "fullyHighlighted": false,
-            "matchLevel": "partial",
-            "matchedWords": [
-              "css"
-            ],
-            "value": "Show HN: Fold.page – Turn HTML/<em>CSS</em>/JS into 3D web pages"
+            "matchLevel": "none",
+            "matchedWords": [],
+            "value": "Show HN: Freehands – Minimal harness unleashes frontier models via code modes"
           },
           "url": {
             "matchLevel": "none",
             "matchedWords": [],
-            "value": "https://fold.page/"
+            "value": "https://github.com/zachgrayio/freehands"
           }
         },
         "_tags": [
           "story",
-          "author_folder",
-          "story_50937787",
+          "author_zachgray",
+          "story_51017780",
           "show_hn"
         ],
-        "author": "folder",
+        "author": "zachgray",
         "children": [
-          50938584,
-          50937836,
-          50938074
+          51018819,
+          51018532,
+          51059285,
+          51026723,
+          51023135,
+          51020811,
+          51017992,
+          51055513,
+          51017872
         ],
-        "created_at": "2026-12-17T15:56:55Z",
-        "created_at_i": 1797523015,
-        "num_comments": 4,
-        "objectID": "50937787",
-        "points": 3,
-        "story_id": 50937787,
-        "story_text": "Today I&#x27;m proud to be showing Fold.page - A 3D rendering system for standard web pages. This JS UI library reads html&#x2F;css and faithfully generates an interactive scene that looks and works like a web page. We&#x27;re so confident in Fold.page we used it on our own web page. Check it out at: <a href=\"https:&#x2F;&#x2F;fold.page\" rel=\"nofollow\">https:&#x2F;&#x2F;fold.page</a><p>This project started with the goal of being able to make 3D web pages quickly without all the complexities that are usually required. The vision is a tool, nay a medium, that can run on any web page and progressively enhance a 3D and XR experience while keeping the DOM in place to leverage native browser features and keep the page highly accessible. We like to think what we&#x27;ve made is more than a &quot;novelty&quot; and something that has the potential to transform the web as we know it.<p>Think of Fold.page as a polyfill for the immersive web we deserve. Web standards are lagging behind spatial design needs, but the browser already has everything needed to make immersive web pages. We think our API is the right approach to extend 2D browser interfaces spatially using HTML and CSS as an API; we hope some of our concepts may even become standards in the future.<p>If you&#x27;re making or own a web page - I challenge you to try Fold.page on it. With a few easy install steps and some 3D fine-tuning, you can have an immersive experience that enhances web pages. 3D capable phones are in our pockets and headsets&#x2F;glasses are maturing - web pages need become responsive to another dimension.<p>Give Fold.page a try, we&#x27;re confident we hit the mark on our CSS api and our current 1.0 release is bug free enough for large production sites. Explore the Demos and Docs to get familiar with some of the concepts.<p>Fold.page was started over two years ago, the old fashion way - as a sweat and tears web development project. It remains a hand curated project however AI has been used to move it from a limited use-case tool to a mature library that works on most web pages. Our small team could not of covered a majority of the html&#x2F;css spec features in 3D without the use of AI.",
-        "title": "Show HN: Fold.page – Turn HTML/CSS/JS into 3D web pages",
-        "updated_at": "2026-12-18T14:36:04Z",
-        "url": "https://fold.page/"
+        "created_at": "2026-12-23T03:00:31Z",
+        "created_at_i": 1797994831,
+        "num_comments": 13,
+        "objectID": "51017780",
+        "points": 20,
+        "story_id": 51017780,
+        "story_text": "If you&#x27;re interested in the lore:<p>I was inspired by Microsoft&#x27;s findings in the Freehand paper: all current harnesses are proven to degrade performance of frontier models and should just get out of the way. Disappointed that the reference impl is Python + web ui and as a gamedev working sometimes on Windows, the lack of support was a dealbreaker. Being a long time rust enjoyer, I figured I&#x27;d take a crack at doing it natively and fully cross-platform and taking full advantage of my hardware (GPU go Brrrr).<p>Apart from the freehand baseline, it struck me that further (token and cost) efficiency could be gained by allowing the models to use other languages to interact with the system (code mode) as bash isn&#x27;t necessarily ideal, so I first replaced it with a single &quot;code mode&quot; tool via OCaml and Shexp (shout out to the homie Gleb for the inspiration, and Jane Street for the awesome tools), and was blown away by the improvements on evals and fascinated to see comprehensible intelligible programs in the chat rather than the typical hellish wall of bash. One thing led to another, and I ended up with the first set of novel contributions:<p>1: a code mode protocol allowing other languages to easily be added to the harness without rebuilding&#x2F;relinking<p>2: stateful code notebooks that allow the model to define and reuse helper functions and values across tasks and turns tailored specifically to its specific approach to a given assignment (and a collaborative UI where the user can view and interact directly with these notebooks)<p>3: auto code mode: the model picks among a set of languages for the task at hand<p>Interpreted languages are the obvious choice here but surprisingly, I found that the powerful models are actually sometimes more token efficient and faster using C++ across the common SWE-bench and similar tasks. And with enough sweat and tears, the performance delta of a few ms of JIT is negligible compared to long API calls.<p>Using the protocol it was simple to add SQL support via DuckDB, and this radically improves performance at numerical and analytic tasks such as DABstep; the model can directly emit SQL right against the data files and get the values back, so this was like a 70% improvement over typical harnesses in tokens and 50% improvement in overall completion time.<p>The final thing I found here that I think is promising is that frontier models can actually collaborate quite well in the same local workspace without git worktrees if given the tools to do so. Worktrees are IMO not a solution if you work in large monorepos or in gamedev; its not feasible to have multiple 500gib+ output dirs and the build overhead, even with sccache, bazel remote cache, etc, it is not solved. And even with worktrees, you&#x27;ve just deferred the merge conflict for later.<p>So the last contribution is a &quot;peering&quot; protocol that allows any instance of the agent to automatically connect to its peers sharing a project dir over a shared memory message bus and exchange information such as:\n- file write locks for overlapping updates\n- notifications about other writes a model should know about and react to before writing its batch\n- future goals on the horizon, such as &quot;I am going to delete package A&quot; which other sessions can plan around<p>I benchmarked this with concurrent agents working in the same workdir on cooperbench problems as well as a few clustered commits from OSS projects, and found that peered instances reliably complete the task faster and with less input&#x2F;output tokens than unpeered, or than another flagship harness given the same set of overlapping tasks.<p>More details can be found in the docs and code, including benchmark results and the evals and runner for all of this stuff.<p>Disclaimer: I used this tool to implement the entire project after bootstrapping with a throwaway python prototype. There may be some rough edges, especially in documents.<p>Happy holidays!",
+        "title": "Show HN: Freehands – Minimal harness unleashes frontier models via code modes",
+        "updated_at": "2026-12-27T03:06:35Z",
+        "url": "https://github.com/zachgrayio/freehands"
       },
       "source": "hackernews",
-      "summary": "Today I&#x27;m proud to be showing Fold.page - A 3D rendering system for standard web pages. This JS UI library reads html&#x2F;css and faithfully generates an interactive scene that looks and works like a web page. We&#x27;re so confident in Fold.page we used it on our own web page. Check it out at: <a href=\"https:&#x2F;&#x2F;fold.page\" rel=\"nofollow\">https:&#x2F;&#x2F;fold.page</a><p>This project started with the goal of being able to make 3D web pages quickly without all the complexities that are usually required. The vision is a tool, nay a medium, that can run on any web page and progressively enhance a 3D and XR experience while keeping the DOM in place to leverage native browser features and keep the page highly accessible. We like to think what we&#x27;ve made is more than a &quot;novelty&quot; and something that has the potential to transform the web as we know it.<p>Think of Fold.page as a polyfill for the immersive web we deserve. Web standards are lagging behind spatial design needs, but the browser already has everything needed to make immersive web pages. We think our API is the right approach to extend 2D browser interfaces spatially using HTML and CSS as an API; we hope some of our concepts may even become standards in the future.<p>If you&#x27;re making or own a web page - I challenge you to try Fold.page on it. With a few easy install steps and some 3D fine-tuning, you can have an immersive experience that enhances web pages. 3D capable phones are in our pockets and headsets&#x2F;glasses are maturing - web pages need become responsive to another dimension.<p>Give Fold.page a try, we&#x27;re confident we hit the mark on our CSS api and our current 1.0 release is bug free enough for large production sites. Explore the Demos and Docs to get familiar with some of the concepts.<p>Fold.page was started over two years ago, the old fashion way - as a sweat and tears web development project. It remains a hand curated project however AI has been used to move it from a limited use-case tool to a mature library that works on most web pages. Our small team could not of covered a majority of the html&#x2F;css spec features in 3D without the use of AI.",
-      "title": "Show HN: Fold.page – Turn HTML/CSS/JS into 3D web pages",
-      "url": "https://fold.page/"
+      "summary": "If you&#x27;re interested in the lore:<p>I was inspired by Microsoft&#x27;s findings in the Freehand paper: all current harnesses are proven to degrade performance of frontier models and should just get out of the way. Disappointed that the reference impl is Python + web ui and as a gamedev working sometimes on Windows, the lack of support was a dealbreaker. Being a long time rust enjoyer, I figured I&#x27;d take a crack at doing it natively and fully cross-platform and taking full advantage of my hardware (GPU go Brrrr).<p>Apart from the freehand baseline, it struck me that further (token and cost) efficiency could be gained by allowing the models to use other languages to interact with the system (code mode) as bash isn&#x27;t necessarily ideal, so I first replaced it with a single &quot;code mode&quot; tool via OCaml and Shexp (shout out to the homie Gleb for the inspiration, and Jane Street for the awesome tools), and was blown away by the improvements on evals and fascinated to see comprehensible intelligible programs in the chat rather than the typical hellish wall of bash. One thing led to another, and I ended up with the first set of novel contributions:<p>1: a code mode protocol allowing other languages to easily be added to the harness without rebuilding&#x2F;relinking<p>2: stateful code notebooks that allow the model to define and reuse helper functions and values across tasks and turns tailored specifically to its specific approach to a given assignment (and a collaborative UI where the user can view and interact directly with these notebooks)<p>3: auto code mode: the model picks among a set of languages for the task at hand<p>Interpreted languages are the obvious choice here but surprisingly, I found that the powerful models are actually sometimes more token efficient and faster using C++ across the common SWE-bench and similar tasks. And with enough sweat and tears, the performance delta of a few ms of JIT is negligible compared to long API calls.<p>Using the protocol it was simple to add SQL support via DuckDB, and this radically improves performance at numerical and analytic tasks such as DABstep; the model can directly emit SQL right against the data files and get the values back, so this was like a 70% improvement over typical harnesses in tokens and 50% improvement in overall completion time.<p>The final thing I found here that I think is promising is that frontier models can actually collaborate quite well in the same local workspace without git worktrees if given the tools to do so. Worktrees are IMO not a solution if you work in large monorepos or in gamedev; its not feasible to have multiple 500gib+ output dirs and the build overhead, even with sccache, bazel remote cache, etc, it is not solved. And even with worktrees, you&#x27;ve just deferred the merge conflict for later.<p>So the last contribution is a &quot;peering&quot; protocol that allows any instance of the agent to automatically connect to its peers sharing a project dir over a shared memory message bus and exchange information such as:\n- file write locks for overlapping updates\n- notifications about other writes a model should know about and react to before writing its batch\n- future goals on the horizon, such as &quot;I am going to delete package A&quot; which other sessions can plan around<p>I benchmarked this with concurrent agents working in the same workdir on cooperbench problems as well as a few clustered commits from OSS projects, and found that peered instances reliably complete the task faster and with less input&#x2F;output tokens than unpeered, or than another flagship harness given the same set of overlapping tasks.<p>More details can be found in the docs and code, including benchmark results and the evals and runner for all of this stuff.<p>Disclaimer: I used this tool to implement the entire project after bootstrapping with a throwaway python prototype. There may be some rough edges, especially in documents.<p>Happy holidays!",
+      "title": "Show HN: Freehands – Minimal harness unleashes frontier models via code modes",
+      "url": "https://github.com/zachgrayio/freehands"
     },
     {
       "analysis": {
@@ -1010,13 +992,13 @@
         "recommendation": "пропустить",
         "relevance_score": 0,
         "status": "ok",
-        "summary": "Surveil.watch – Magic: The Gathering Meta Viewer (Node.js, SQLite)",
+        "summary": "Show HN: Surveil.watch – Magic: The Gathering Meta Viewer (Node.js, SQLite)",
         "tags": [
-          "css",
-          "tool",
-          "meta_viewer"
+          "surveil",
+          "watch",
+          "meta"
         ],
-        "why_it_matters": "The new feature Surveil.watch – Magic: The Gathering Meta Viewer (Node.js, SQLite) allows developers"
+        "why_it_matters": "The new feature Surveil.watch – Magic: The Gathering Meta Viewer (Node.js, SQLite)"
       },
       "id": "hackernews:50867547",
       "metadata": {
@@ -1085,13 +1067,13 @@
         "recommendation": "пропустить",
         "relevance_score": 0,
         "status": "ok",
-        "summary": "RetroHub – an open-source libretro front end for macOS and Windows",
+        "summary": "Show HN: RetroHub – an open-source libretro front end for macOS and Windows",
         "tags": [
-          "web",
-          "technology",
-          "retrohub"
+          "retrohub",
+          "libretro",
+          "front-end"
         ],
-        "why_it_matters": "The new feature RetroHub – an open-source libretro front end for macOS and Windows allows developers"
+        "why_it_matters": "The new feature RetroHub – an open-source libretro front end for macOS and Windows"
       },
       "id": "hackernews:51057367",
       "metadata": {
@@ -1159,7 +1141,7 @@
           "markdown",
           "scratchpad"
         ],
-        "why_it_matters": "This is a 300KiB Vim-Style Markdown Scratchpad for Linux / Wayland, which is a great tool for making"
+        "why_it_matters": "This is a 300KiB Vim-Style Markdown Scratchpad for Linux / Wayland, which is a 300KiB Vim-Style HTML"
       },
       "id": "hackernews:50456803",
       "metadata": {
@@ -1230,11 +1212,11 @@
         "status": "ok",
         "summary": "Show HN: Python, NumPy, C++/WASM, SIMD, GPU in one editable browser benchmark",
         "tags": [
-          "benchmark",
           "python",
-          "numpy"
+          "numpy",
+          "c++"
         ],
-        "why_it_matters": "This is a benchmark for Python, NumPy, C++/WASM, SIMD, GPU in one editable browser, which is a great"
+        "why_it_matters": "This is a Python, NumPy, C++/WASM, SIMD, GPU in one editable browser benchmark, which is a benchmark"
       },
       "id": "hackernews:50907484",
       "metadata": {
@@ -1306,31 +1288,31 @@
         "recommendation": "наблюдать",
         "relevance_score": 0,
         "status": "ok",
-        "summary": "Show HN: TasteLab, iterative UI design with agents",
+        "summary": "Show HN: Bento, an IDE for back end devs in agentic coding era, built in Go",
         "tags": [
-          "ui",
-          "design",
-          "agents"
+          "vim",
+          "ide",
+          "back-end"
         ],
-        "why_it_matters": "This is a tool for designing UIs, which is a great tool for"
+        "why_it_matters": "This is an IDE for back end devs in agentic coding era, built in Go, which is a 300KiB Vim-Style"
       },
-      "id": "hackernews:50922646",
+      "id": "hackernews:51007067",
       "metadata": {
-        "author": "cerol",
-        "comments": 0,
-        "hn_url": "https://news.ycombinator.com/item?id=50922646",
-        "points": 4,
+        "author": "roblaszczak",
+        "comments": 3,
+        "hn_url": "https://news.ycombinator.com/item?id=51007067",
+        "points": 6,
         "topics": [
           "css_tools"
         ]
       },
-      "published_at": "2026-12-16T17:21:26Z",
+      "published_at": "2026-12-22T14:18:34Z",
       "raw": {
         "_highlightResult": {
           "author": {
             "matchLevel": "none",
             "matchedWords": [],
-            "value": "cerol"
+            "value": "roblaszczak"
           },
           "story_text": {
             "fullyHighlighted": false,
@@ -1339,45 +1321,51 @@
               "css",
               "tool"
             ],
-            "value": "I've been doing a lot of UI work at PostHog, and I've built this little <em>tool</em> to help me quickly explore and develop creative ideas for designing UIs.<p>Instead of asking agents for edits, you can create &quot;taste rounds&quot;. Let's say you're designing a data table. It will give you a couple of high level designs for it, and you can choose the one you like the most. It will then do another round based on that. If you explain why you didn't like something, it will take into consideration for the next round. If you decide you've gone too far and you want to start from scratch, you can just &quot;zoom out&quot;.<p>It generates each round on demand, and it only stops when you tell it to build it. It renders things with pure HTML/<em>CSS</em>/JS, so don't expect it to follow your brand pixel-perfect. It's pretty good to just iterate on ideas quickly."
+            "value": "tl;dr: current <em>tool</em>ing used by professional developers is either legacy IDEs with subpar agent integration or new <em>tool</em>ing built for vibe coders, so we built Bento, a new IDE that allows you to do all your work in one window.<p>Hey, it’s Robert here.<p>If we look back at what changed in professional software development in the last year, I’d go as far as saying it’s more than in the 20 years I’ve been writing code.<p>But there is one thing that didn’t change enough in the last year: the <em>tool</em>ing that we are using. I don’t mean <em>tool</em>s used for vibe coding, but <em>tool</em>s that professional devs need on a daily basis.<p>From what I observed among professional engineers, there are two groups of people:<p>1. still using their old <em>tool</em>s and just running agents in their terminals\n2. using some new <em>tool</em>s like Herdr, T3 Code or Rex together with their old <em>tool</em>ing<p>I had a problem with both approaches.<p>Legacy IDEs were not built for agentic coding. I no longer use 80% of their functionality, and any plugins or updates are just barely integrated add-ons.<p>All the new <em>tool</em>ing, on the other hand, fits vibe coders better. The reality is that most professional devs working with critical software can’t work without reading the code built by agents.<p>Even if reading code in many fast-moving products is no longer needed, I don’t think it will go away anytime soon in critical, complex products where our time is much cheaper than a potential outage. This creates a gap in current <em>tool</em>ing, which is clearly detached from the reality of engineers working with complex products.<p>It’s a gap that I feel myself, and so do many engineers that I know.\nSo I decided to build an IDE that fits my current needs, fully in Go.<p>Today, I invite you to try Bento. It’s free and open source.<p>It’s natively integrated with Claude Code, Codex and OpenCode (more coming soon). You can easily create and work with multiple worktrees and run agents in a sandbox or a VM.<p>Unlike typical vibe-coding <em>tool</em>s, Bento has a fully working code editor, with syntax highlighting, code navigation and fast search.<p>We also make it simpler to review changes made by agents before pushing.<p>This way, you can do all your work in one window.<p>I could now write a couple of pages on why I believe Bento may make your life easier as a professional developer. But it would be easiest if you just checked Bento’s page with a detailed list of features.<p>Check it out: <a href=\"https://bento.threedots.tech/\" rel=\"nofollow\">https://bento.threedots.tech/</a><p>We also chose a unique way to implement Bento. It’s implemented in Go with the Gio library.\nThere are a few advantages to this approach:<p>- I know Go, so I can understand the critical code. I believe that still matters\n- Compile times are fast: Bento compiles in 30s on my laptop, and I can restart it without stopping the agents that work in the background\n- Surprisingly, layouts are stable, and we have far fewer visual glitches than we used to have with HTML and <em>CSS</em>\n- It’s extremely fast (0.39s from launch to a ready window, 120fps on a 120Hz screen, etc.)<p>While Rust is now a popular choice for apps, Go gives us better <em>tool</em>ing and much faster compile times than Rust (and that matters at the pace of development we have). We are paving the way for other GPU-rendered GUI applications made in Go.<p>Bento is still in beta, so the UX may be rough in some places. But we’ve already been using it for a couple of months now for our own projects, and it has replaced our usual <em>tool</em>s.<p>It would be great to hear your feedback if you feel the same gap as I did. Let me know if Bento is missing something."
           },
           "title": {
             "matchLevel": "none",
             "matchedWords": [],
-            "value": "Show HN: TasteLab, iterative UI design with agents"
+            "value": "Show HN: Bento, an IDE for back end devs in agentic coding era, built in Go"
           },
           "url": {
             "matchLevel": "none",
             "matchedWords": [],
-            "value": "https://github.com/posthog/tastelab"
+            "value": "https://bento.threedots.tech/"
           }
         },
         "_tags": [
           "story",
-          "author_cerol",
-          "story_50922646",
+          "author_roblaszczak",
+          "story_51007067",
           "show_hn"
         ],
-        "author": "cerol",
+        "author": "roblaszczak",
         "children": [
-          50922820,
-          50928565
+          51007983,
+          51007414,
+          51030982,
+          51024365,
+          51007143,
+          51022069,
+          51009652,
+          51013358
         ],
-        "created_at": "2026-12-16T17:21:26Z",
-        "created_at_i": 1797441686,
-        "num_comments": 0,
-        "objectID": "50922646",
-        "points": 4,
-        "story_id": 50922646,
-        "story_text": "I&#x27;ve been doing a lot of UI work at PostHog, and I&#x27;ve built this little tool to help me quickly explore and develop creative ideas for designing UIs.<p>Instead of asking agents for edits, you can create &quot;taste rounds&quot;. Let&#x27;s say you&#x27;re designing a data table. It will give you a couple of high level designs for it, and you can choose the one you like the most. It will then do another round based on that. If you explain why you didn&#x27;t like something, it will take into consideration for the next round. If you decide you&#x27;ve gone too far and you want to start from scratch, you can just &quot;zoom out&quot;.<p>It generates each round on demand, and it only stops when you tell it to build it. It renders things with pure HTML&#x2F;CSS&#x2F;JS, so don&#x27;t expect it to follow your brand pixel-perfect. It&#x27;s pretty good to just iterate on ideas quickly.",
-        "title": "Show HN: TasteLab, iterative UI design with agents",
-        "updated_at": "2026-12-18T12:24:47Z",
-        "url": "https://github.com/posthog/tastelab"
+        "created_at": "2026-12-22T14:18:34Z",
+        "created_at_i": 1797949114,
+        "num_comments": 3,
+        "objectID": "51007067",
+        "points": 6,
+        "story_id": 51007067,
+        "story_text": "tl;dr: current tooling used by professional developers is either legacy IDEs with subpar agent integration or new tooling built for vibe coders, so we built Bento, a new IDE that allows you to do all your work in one window.<p>Hey, it’s Robert here.<p>If we look back at what changed in professional software development in the last year, I’d go as far as saying it’s more than in the 20 years I’ve been writing code.<p>But there is one thing that didn’t change enough in the last year: the tooling that we are using. I don’t mean tools used for vibe coding, but tools that professional devs need on a daily basis.<p>From what I observed among professional engineers, there are two groups of people:<p>1. still using their old tools and just running agents in their terminals\n2. using some new tools like Herdr, T3 Code or Rex together with their old tooling<p>I had a problem with both approaches.<p>Legacy IDEs were not built for agentic coding. I no longer use 80% of their functionality, and any plugins or updates are just barely integrated add-ons.<p>All the new tooling, on the other hand, fits vibe coders better. The reality is that most professional devs working with critical software can’t work without reading the code built by agents.<p>Even if reading code in many fast-moving products is no longer needed, I don’t think it will go away anytime soon in critical, complex products where our time is much cheaper than a potential outage. This creates a gap in current tooling, which is clearly detached from the reality of engineers working with complex products.<p>It’s a gap that I feel myself, and so do many engineers that I know.\nSo I decided to build an IDE that fits my current needs, fully in Go.<p>Today, I invite you to try Bento. It’s free and open source.<p>It’s natively integrated with Claude Code, Codex and OpenCode (more coming soon). You can easily create and work with multiple worktrees and run agents in a sandbox or a VM.<p>Unlike typical vibe-coding tools, Bento has a fully working code editor, with syntax highlighting, code navigation and fast search.<p>We also make it simpler to review changes made by agents before pushing.<p>This way, you can do all your work in one window.<p>I could now write a couple of pages on why I believe Bento may make your life easier as a professional developer. But it would be easiest if you just checked Bento’s page with a detailed list of features.<p>Check it out: <a href=\"https:&#x2F;&#x2F;bento.threedots.tech&#x2F;\" rel=\"nofollow\">https:&#x2F;&#x2F;bento.threedots.tech&#x2F;</a><p>We also chose a unique way to implement Bento. It’s implemented in Go with the Gio library.\nThere are a few advantages to this approach:<p>- I know Go, so I can understand the critical code. I believe that still matters\n- Compile times are fast: Bento compiles in 30s on my laptop, and I can restart it without stopping the agents that work in the background\n- Surprisingly, layouts are stable, and we have far fewer visual glitches than we used to have with HTML and CSS\n- It’s extremely fast (0.39s from launch to a ready window, 120fps on a 120Hz screen, etc.)<p>While Rust is now a popular choice for apps, Go gives us better tooling and much faster compile times than Rust (and that matters at the pace of development we have). We are paving the way for other GPU-rendered GUI applications made in Go.<p>Bento is still in beta, so the UX may be rough in some places. But we’ve already been using it for a couple of months now for our own projects, and it has replaced our usual tools.<p>It would be great to hear your feedback if you feel the same gap as I did. Let me know if Bento is missing something.",
+        "title": "Show HN: Bento, an IDE for back end devs in agentic coding era, built in Go",
+        "updated_at": "2026-12-27T16:25:09Z",
+        "url": "https://bento.threedots.tech/"
       },
       "source": "hackernews",
-      "summary": "I&#x27;ve been doing a lot of UI work at PostHog, and I&#x27;ve built this little tool to help me quickly explore and develop creative ideas for designing UIs.<p>Instead of asking agents for edits, you can create &quot;taste rounds&quot;. Let&#x27;s say you&#x27;re designing a data table. It will give you a couple of high level designs for it, and you can choose the one you like the most. It will then do another round based on that. If you explain why you didn&#x27;t like something, it will take into consideration for the next round. If you decide you&#x27;ve gone too far and you want to start from scratch, you can just &quot;zoom out&quot;.<p>It generates each round on demand, and it only stops when you tell it to build it. It renders things with pure HTML&#x2F;CSS&#x2F;JS, so don&#x27;t expect it to follow your brand pixel-perfect. It&#x27;s pretty good to just iterate on ideas quickly.",
-      "title": "Show HN: TasteLab, iterative UI design with agents",
-      "url": "https://github.com/posthog/tastelab"
+      "summary": "tl;dr: current tooling used by professional developers is either legacy IDEs with subpar agent integration or new tooling built for vibe coders, so we built Bento, a new IDE that allows you to do all your work in one window.<p>Hey, it’s Robert here.<p>If we look back at what changed in professional software development in the last year, I’d go as far as saying it’s more than in the 20 years I’ve been writing code.<p>But there is one thing that didn’t change enough in the last year: the tooling that we are using. I don’t mean tools used for vibe coding, but tools that professional devs need on a daily basis.<p>From what I observed among professional engineers, there are two groups of people:<p>1. still using their old tools and just running agents in their terminals\n2. using some new tools like Herdr, T3 Code or Rex together with their old tooling<p>I had a problem with both approaches.<p>Legacy IDEs were not built for agentic coding. I no longer use 80% of their functionality, and any plugins or updates are just barely integrated add-ons.<p>All the new tooling, on the other hand, fits vibe coders better. The reality is that most professional devs working with critical software can’t work without reading the code built by agents.<p>Even if reading code in many fast-moving products is no longer needed, I don’t think it will go away anytime soon in critical, complex products where our time is much cheaper than a potential outage. This creates a gap in current tooling, which is clearly detached from the reality of engineers working with complex products.<p>It’s a gap that I feel myself, and so do many engineers that I know.\nSo I decided to build an IDE that fits my current needs, fully in Go.<p>Today, I invite you to try Bento. It’s free and open source.<p>It’s natively integrated with Claude Code, Codex and OpenCode (more coming soon). You can easily create and work with multiple worktrees and run agents in a sandbox or a VM.<p>Unlike typical vibe-coding tools, Bento has a fully working code editor, with syntax highlighting, code navigation and fast search.<p>We also make it simpler to review changes made by agents before pushing.<p>This way, you can do all your work in one window.<p>I could now write a couple of pages on why I believe Bento may make your life easier as a professional developer. But it would be easiest if you just checked Bento’s page with a detailed list of features.<p>Check it out: <a href=\"https:&#x2F;&#x2F;bento.threedots.tech&#x2F;\" rel=\"nofollow\">https:&#x2F;&#x2F;bento.threedots.tech&#x2F;</a><p>We also chose a unique way to implement Bento. It’s implemented in Go with the Gio library.\nThere are a few advantages to this approach:<p>- I know Go, so I can understand the critical code. I believe that still matters\n- Compile times are fast: Bento compiles in 30s on my laptop, and I can restart it without stopping the agents that work in the background\n- Surprisingly, layouts are stable, and we have far fewer visual glitches than we used to have with HTML and CSS\n- It’s extremely fast (0.39s from launch to a ready window, 120fps on a 120Hz screen, etc.)<p>While Rust is now a popular choice for apps, Go gives us better tooling and much faster compile times than Rust (and that matters at the pace of development we have). We are paving the way for other GPU-rendered GUI applications made in Go.<p>Bento is still in beta, so the UX may be rough in some places. But we’ve already been using it for a couple of months now for our own projects, and it has replaced our usual tools.<p>It would be great to hear your feedback if you feel the same gap as I did. Let me know if Bento is missing something.",
+      "title": "Show HN: Bento, an IDE for back end devs in agentic coding era, built in Go",
+      "url": "https://bento.threedots.tech/"
     },
     {
       "analysis": {
@@ -1391,7 +1379,7 @@
           "framework",
           "build"
         ],
-        "why_it_matters": "This is a CSS framework that fails the build on accessibility errors, which is a great tool for"
+        "why_it_matters": "This is a CSS framework that fails the build on accessibility errors, which is a CSS framework that"
       },
       "id": "hackernews:50795839",
       "metadata": {
@@ -1464,7 +1452,7 @@
           "monitoring",
           "management"
         ],
-        "why_it_matters": "This is a tool for monitoring and managing servers, which is a great tool for"
+        "why_it_matters": "This is a server monitoring and management tool, with MCP support, which is a server monitoring and"
       },
       "id": "hackernews:51048980",
       "metadata": {
@@ -1532,7 +1520,7 @@
       "url": "https://github.com/kalaksi/lightkeeper/"
     }
   ],
-  "generated_at": "2026-12-27T12:36:24.275744+00:00",
+  "generated_at": "2026-12-27T19:26:40.936660+00:00",
   "schema_version": 1,
   "sources": {
     "css_frameworks": {

@@ -13,13 +13,13 @@
         "recommendation": "наблюдать",
         "relevance_score": 0,
         "status": "ok",
-        "summary": "JavaScript-фреймворки и библиотеки, CSS-инструменты и фреймворки, новые веб-технологии",
+        "summary": "Anyone Remember How YC Started and Aaron Swartz?",
         "tags": [
           "javascript",
           "framework",
-          "css_tool"
+          "ycombinator"
         ],
-        "why_it_matters": "JavaScript-фреймворки и библиотеки, CSS-инструменты и фреймворки, новые веб-технологии"
+        "why_it_matters": "The article discusses the history of the Y Combinator, a startup accelerator, and the life of Aaron "
       },
       "id": "hackernews:51031691",
       "metadata": {
@@ -85,20 +85,20 @@
         "recommendation": "наблюдать",
         "relevance_score": 0,
         "status": "ok",
-        "summary": "JavaScript-фреймворки и библиотеки, CSS-инструменты и фреймворки, новые веб-технологии",
+        "summary": "Show HN: ES3D – Making 3D files up to 700 times smaller",
         "tags": [
           "javascript",
           "framework",
-          "css_tool"
+          "es3d"
         ],
-        "why_it_matters": "JavaScript-фреймворки и библиотеки, CSS-инструменты и фреймворки, новые веб-технологии"
+        "why_it_matters": "The article explains how ES3D compresses 3D files, making them 700 times smaller than the smallest G"
       },
       "id": "hackernews:51061491",
       "metadata": {
         "author": "bitilia",
         "comments": 1,
         "hn_url": "https://news.ycombinator.com/item?id=51061491",
-        "points": 3,
+        "points": 4,
         "topics": [
           "javascript_libraries"
         ]
@@ -135,17 +135,18 @@
         "author": "bitilia",
         "children": [
           51067840,
+          51073083,
           51062127
         ],
         "created_at": "2026-12-26T14:36:22Z",
         "created_at_i": 1798295782,
         "num_comments": 1,
         "objectID": "51061491",
-        "points": 3,
+        "points": 4,
         "story_id": 51061491,
         "story_text": "ES3D compresses 3D files by sending them as a description of shapes rather than tessellated triangles. Procedural scenes come out 30–696 times smaller than the smallest glTF variant, Draco included, when working on models that can be built from shapes and repetition. It is a JavaScript library on npm.<p>Open-source under Apache-2.0 at <a href=\"https:&#x2F;&#x2F;github.com&#x2F;bitilia&#x2F;es3d\" rel=\"nofollow\">https:&#x2F;&#x2F;github.com&#x2F;bitilia&#x2F;es3d</a> with documentation at <a href=\"https:&#x2F;&#x2F;es3d.org&#x2F;\" rel=\"nofollow\">https:&#x2F;&#x2F;es3d.org&#x2F;</a><p>Feedback wanted: What scenes can I add to the demos? What integrations do I need to work on to make this easier to integrate for you personally? How could I test the usability of the format for modelling done by LLMs?",
         "title": "Show HN: ES3D – Making 3D files up to 700 times smaller",
-        "updated_at": "2026-12-26T22:58:35Z"
+        "updated_at": "2026-12-27T12:25:53Z"
       },
       "source": "hackernews",
       "summary": "ES3D compresses 3D files by sending them as a description of shapes rather than tessellated triangles. Procedural scenes come out 30–696 times smaller than the smallest glTF variant, Draco included, when working on models that can be built from shapes and repetition. It is a JavaScript library on npm.<p>Open-source under Apache-2.0 at <a href=\"https:&#x2F;&#x2F;github.com&#x2F;bitilia&#x2F;es3d\" rel=\"nofollow\">https:&#x2F;&#x2F;github.com&#x2F;bitilia&#x2F;es3d</a> with documentation at <a href=\"https:&#x2F;&#x2F;es3d.org&#x2F;\" rel=\"nofollow\">https:&#x2F;&#x2F;es3d.org&#x2F;</a><p>Feedback wanted: What scenes can I add to the demos? What integrations do I need to work on to make this easier to integrate for you personally? How could I test the usability of the format for modelling done by LLMs?",
@@ -158,13 +159,13 @@
         "recommendation": "наблюдать",
         "relevance_score": 0,
         "status": "ok",
-        "summary": "JavaScript-фреймворки и библиотеки, CSS-инструменты и фреймворки, новые веб-технологии",
+        "summary": "Show HN: Freehands – Minimal harness unleashes frontier models via code modes",
         "tags": [
           "javascript",
           "framework",
-          "css_tool"
+          "freehands"
         ],
-        "why_it_matters": "JavaScript-фреймворки и библиотеки, CSS-инструменты и фреймворки, новые веб-технологии"
+        "why_it_matters": "The article discusses the Freehands library, which is a JavaScript library for creating minimal code"
       },
       "id": "hackernews:51017780",
       "metadata": {
@@ -240,17 +241,17 @@
     },
     {
       "analysis": {
-        "category": "javascript_framework",
+        "category": "css_framework",
         "recommendation": "наблюдать",
         "relevance_score": 0,
         "status": "ok",
-        "summary": "JavaScript-фреймворки и библиотеки, CSS-инструменты и фреймворки, новые веб-технологии",
+        "summary": "CLF: A Dependent Logical Framework for Concurrent Computations (2004) [pdf]",
         "tags": [
-          "javascript",
+          "css",
           "framework",
-          "css_tool"
+          "clf"
         ],
-        "why_it_matters": "JavaScript-фреймворки и библиотеки, CSS-инструменты и фреймворки, новые веб-технологии"
+        "why_it_matters": "The article provides a description of CLF, a dependent logical framework for concurrent computations"
       },
       "id": "hackernews:51067351",
       "metadata": {
@@ -310,17 +311,17 @@
     },
     {
       "analysis": {
-        "category": "javascript_framework",
+        "category": "css_framework",
         "recommendation": "наблюдать",
         "relevance_score": 0,
         "status": "ok",
-        "summary": "JavaScript-фреймворки и библиотеки, CSS-инструменты и фреймворки, новые веб-технологии",
+        "summary": "Show HN: Trying to replicate how engineers work with Decispher",
         "tags": [
-          "javascript",
+          "css",
           "framework",
-          "css_tool"
+          "decispher"
         ],
-        "why_it_matters": "JavaScript-фреймворки и библиотеки, CSS-инструменты и фреймворки, новые веб-технологии"
+        "why_it_matters": "The article discusses how engineers work and the Decispher library"
       },
       "id": "hackernews:51060203",
       "metadata": {
@@ -379,16 +380,16 @@
     {
       "analysis": {
         "category": "javascript_framework",
-        "recommendation": "пропустить",
+        "recommendation": "наблюдать",
         "relevance_score": 0,
         "status": "ok",
         "summary": "Why build another JavaScript framework when we have React, Vue, and Angular?",
         "tags": [
-          "javascript",
-          "framework",
-          "reactjs"
+          "javascript_framework",
+          "react",
+          "vue"
         ],
-        "why_it_matters": "The question of whether to build a new JavaScript framework or continue using existing ones is a key"
+        "why_it_matters": "The article discusses the advantages and disadvantages of using React, Vue, and Angular frameworks, "
       },
       "id": "hackernews:50898411",
       "metadata": {
@@ -449,17 +450,17 @@
     },
     {
       "analysis": {
-        "category": "javascript_library",
-        "recommendation": "пропустить",
+        "category": "javascript_framework",
+        "recommendation": "наблюдать",
         "relevance_score": 0,
         "status": "ok",
         "summary": "Atlas: on-device Wikipedia and AI",
         "tags": [
-          "javascript",
-          "library",
-          "on-device"
+          "javascript_framework",
+          "react",
+          "vue"
         ],
-        "why_it_matters": "Atlas is a new tool for on-device Wikipedia and AI, which is a significant advancement in the field"
+        "why_it_matters": "The article describes the features and benefits of the Atlas on-device Wikipedia and AI tool, "
       },
       "id": "hackernews:51054102",
       "metadata": {
@@ -534,16 +535,16 @@
     {
       "analysis": {
         "category": "javascript_framework",
-        "recommendation": "пропустить",
+        "recommendation": "наблюдать",
         "relevance_score": 0,
         "status": "ok",
         "summary": "Bento, an IDE for back-end developers in the agentic coding era",
         "tags": [
-          "javascript",
-          "framework",
-          "back-end"
+          "javascript_framework",
+          "react",
+          "vue"
         ],
-        "why_it_matters": "Bento is a new IDE for back-end developers in the agentic coding era, which is a significant advance"
+        "why_it_matters": "The article describes the features and benefits of the Bento IDE for back-end developers in the ag玄码"
       },
       "id": "hackernews:51007067",
       "metadata": {
@@ -618,17 +619,17 @@
     },
     {
       "analysis": {
-        "category": "javascript_library",
-        "recommendation": "пропустить",
+        "category": "javascript_framework",
+        "recommendation": "наблюдать",
         "relevance_score": 0,
         "status": "ok",
         "summary": "Universal Code Maker, QR and barcode generators with labels and guides",
         "tags": [
-          "javascript",
-          "library",
-          "free"
+          "javascript_framework",
+          "react",
+          "vue"
         ],
-        "why_it_matters": "Universal Code Maker is a free set of QR and barcode generators that are completely free to use, as"
+        "why_it_matters": "The article describes the features and benefits of the Universal Code Maker, QR and barcode generat"
       },
       "id": "hackernews:50906378",
       "metadata": {
@@ -695,16 +696,16 @@
     {
       "analysis": {
         "category": "javascript_framework",
-        "recommendation": "пропустить",
+        "recommendation": "наблюдать",
         "relevance_score": 0,
         "status": "ok",
         "summary": "When agents write the code: Lessons from rebuilding Microsoft Photos",
         "tags": [
-          "javascript",
-          "framework",
-          "rebuilding"
+          "javascript_framework",
+          "react",
+          "vue"
         ],
-        "why_it_matters": "The article discusses lessons learned from rebuilding Microsoft Photos, which is a significant"
+        "why_it_matters": "The article describes the advantages and disadvantages of using Microsoft Photos for agents, "
       },
       "id": "hackernews:51058456",
       "metadata": {
@@ -761,17 +762,17 @@
     },
     {
       "analysis": {
-        "category": "javascript_library",
+        "category": "javascript_framework",
         "recommendation": "пропустить",
         "relevance_score": 0,
         "status": "ok",
         "summary": "Show HN: Graphvein – Trace calls to handlers and tables across repos, no LLM",
         "tags": [
           "javascript",
-          "graphvein",
-          "trace calls to table"
+          "framework",
+          "graphvein"
         ],
-        "why_it_matters": "This is a JavaScript library that allows developers to trace calls to handlers and tables across the"
+        "why_it_matters": "The new feature Graphvein allows developers to trace calls to handlers and tables across projects, a"
       },
       "id": "hackernews:50656925",
       "metadata": {
@@ -848,10 +849,10 @@
         "summary": "Show HN: SQLite's canonical JavaScript/WASM now builds without Emscripten",
         "tags": [
           "javascript",
-          "sqlite",
-          "canonical js wasm"
+          "framework",
+          "canon_js_wasm"
         ],
-        "why_it_matters": "This is a JavaScript library that allows developers to build JavaScript applications that can run on"
+        "why_it_matters": "The new feature SQLite's canonical JavaScript/WASM now builds without Emscripten allows developers"
       },
       "id": "hackernews:50947108",
       "metadata": {
@@ -922,17 +923,17 @@
     },
     {
       "analysis": {
-        "category": "css_framework",
+        "category": "css_tool",
         "recommendation": "пропустить",
         "relevance_score": 0,
         "status": "ok",
         "summary": "Fold.page – Turn HTML/CSS/JS into 3D web pages",
         "tags": [
           "css",
-          "3d",
-          "web pages"
+          "tool",
+          "3d"
         ],
-        "why_it_matters": "This is a JavaScript library that allows developers to create interactive 3D web pages"
+        "why_it_matters": "The new feature Fold.page – Turn HTML/CSS/JS into 3D web pages allows developers to create 3D web"
       },
       "id": "hackernews:50937787",
       "metadata": {
@@ -1005,17 +1006,17 @@
     },
     {
       "analysis": {
-        "category": "web_technology",
+        "category": "css_tool",
         "recommendation": "пропустить",
         "relevance_score": 0,
         "status": "ok",
         "summary": "Surveil.watch – Magic: The Gathering Meta Viewer (Node.js, SQLite)",
         "tags": [
-          "javascript",
-          "meta",
-          "viewer"
+          "css",
+          "tool",
+          "meta_viewer"
         ],
-        "why_it_matters": "This is a JavaScript library that allows developers to create a web-based interface for Magic: The"
+        "why_it_matters": "The new feature Surveil.watch – Magic: The Gathering Meta Viewer (Node.js, SQLite) allows developers"
       },
       "id": "hackernews:50867547",
       "metadata": {
@@ -1080,17 +1081,17 @@
     },
     {
       "analysis": {
-        "category": "javascript_framework",
+        "category": "web_technology",
         "recommendation": "пропустить",
         "relevance_score": 0,
         "status": "ok",
         "summary": "RetroHub – an open-source libretro front end for macOS and Windows",
         "tags": [
-          "javascript",
-          "retro",
-          "front end"
+          "web",
+          "technology",
+          "retrohub"
         ],
-        "why_it_matters": "This is a JavaScript library that allows developers to create a retro-style front end for"
+        "why_it_matters": "The new feature RetroHub – an open-source libretro front end for macOS and Windows allows developers"
       },
       "id": "hackernews:51057367",
       "metadata": {
@@ -1149,7 +1150,7 @@
     {
       "analysis": {
         "category": "javascript_framework",
-        "recommendation": "пропустить",
+        "recommendation": "наблюдать",
         "relevance_score": 0,
         "status": "ok",
         "summary": "Show HN: mib – A 300KiB Vim-Style Markdown Scratchpad for Linux / Wayland",
@@ -1224,14 +1225,14 @@
     {
       "analysis": {
         "category": "javascript_framework",
-        "recommendation": "пропустить",
+        "recommendation": "наблюдать",
         "relevance_score": 0,
         "status": "ok",
         "summary": "Show HN: Python, NumPy, C++/WASM, SIMD, GPU in one editable browser benchmark",
         "tags": [
+          "benchmark",
           "python",
-          "numpy",
-          "c++"
+          "numpy"
         ],
         "why_it_matters": "This is a benchmark for Python, NumPy, C++/WASM, SIMD, GPU in one editable browser, which is a great"
       },
@@ -1302,7 +1303,7 @@
     {
       "analysis": {
         "category": "javascript_framework",
-        "recommendation": "пропустить",
+        "recommendation": "наблюдать",
         "relevance_score": 0,
         "status": "ok",
         "summary": "Show HN: TasteLab, iterative UI design with agents",
@@ -1381,7 +1382,7 @@
     {
       "analysis": {
         "category": "css_framework",
-        "recommendation": "пропустить",
+        "recommendation": "наблюдать",
         "relevance_score": 0,
         "status": "ok",
         "summary": "Show HN: Kerf – a CSS framework that fails the build on accessibility errors",
@@ -1454,7 +1455,7 @@
     {
       "analysis": {
         "category": "web_technology",
-        "recommendation": "пропустить",
+        "recommendation": "наблюдать",
         "relevance_score": 0,
         "status": "ok",
         "summary": "Show HN: Lightkeeper – a server monitoring and management tool, with MCP support",
@@ -1531,7 +1532,7 @@
       "url": "https://github.com/kalaksi/lightkeeper/"
     }
   ],
-  "generated_at": "2026-12-27T04:01:51.079126+00:00",
+  "generated_at": "2026-12-27T12:36:24.275744+00:00",
   "schema_version": 1,
   "sources": {
     "css_frameworks": {

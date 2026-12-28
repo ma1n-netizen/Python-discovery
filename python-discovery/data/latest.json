@@ -13,13 +13,13 @@
         "recommendation": "пропустить",
         "relevance_score": 0,
         "status": "ok",
-        "summary": "JavaScript-фреймворки и библиотеки: ES3D, Flare for Thunderbird, Show HN: ES3D – Making 3D files up ",
+        "summary": "JavaScript-фреймворки и библиотеки: ES3D, Flare for Thunderbird, Clangwerk",
         "tags": [
           "es3d",
           "flare",
-          "showhn:es3d"
+          "clangwerk"
         ],
-        "why_it_matters": "JavaScript-фреймворки и библиотеки: ES3D, Flare for Thunderbird, Show HN: ES3D – Making 3D files up "
+        "why_it_matters": "JavaScript-фреймворки и библиотеки: ES3D, Flare for Thunderbird, Clangwerk - это новые веб-технологи"
       },
       "id": "hackernews:51031691",
       "metadata": {
@@ -85,13 +85,13 @@
         "recommendation": "пропустить",
         "relevance_score": 0,
         "status": "ok",
-        "summary": "JavaScript-фреймворки и библиотеки: ES3D, Flare for Thunderbird, Show HN: ES3D – Making 3D files up ",
+        "summary": "JavaScript-фреймворки и библиотеки: ES3D, Flare for Thunderbird, Clangwerk",
         "tags": [
           "es3d",
           "flare",
-          "showhn:es3d"
+          "clangwerk"
         ],
-        "why_it_matters": "JavaScript-фреймворки и библиотеки: ES3D, Flare for Thunderbird, Show HN: ES3D – Making 3D files up "
+        "why_it_matters": "JavaScript-фреймворки и библиотеки: ES3D, Flare for Thunderbird, Clangwerk - это новые веб-технологи"
       },
       "id": "hackernews:51061491",
       "metadata": {
@@ -160,13 +160,13 @@
         "recommendation": "пропустить",
         "relevance_score": 0,
         "status": "ok",
-        "summary": "JavaScript-фреймворки и библиотеки: ES3D, Flare for Thunderbird, Show HN: ES3D – Making 3D files up ",
+        "summary": "JavaScript-фреймворки и библиотеки: ES3D, Flare for Thunderbird, Clangwerk",
         "tags": [
           "es3d",
           "flare",
-          "showhn:es3d"
+          "clangwerk"
         ],
-        "why_it_matters": "JavaScript-фреймворки и библиотеки: ES3D, Flare for Thunderbird, Show HN: ES3D – Making 3D files up "
+        "why_it_matters": "JavaScript-фреймворки и библиотеки: ES3D, Flare for Thunderbird, Clangwerk - это новые веб-технологи"
       },
       "id": "hackernews:51077229",
       "metadata": {
@@ -238,13 +238,13 @@
         "recommendation": "пропустить",
         "relevance_score": 0,
         "status": "ok",
-        "summary": "JavaScript-фреймворки и библиотеки: ES3D, Flare for Thunderbird, Show HN: ES3D – Making 3D files up ",
+        "summary": "JavaScript-фреймворки и библиотеки: ES3D, Flare for Thunderbird, Clangwerk",
         "tags": [
           "es3d",
           "flare",
-          "showhn:es3d"
+          "clangwerk"
         ],
-        "why_it_matters": "JavaScript-фреймворки и библиотеки: ES3D, Flare for Thunderbird, Show HN: ES3D – Making 3D files up "
+        "why_it_matters": "JavaScript-фреймворки и библиотеки: ES3D, Flare for Thunderbird, Clangwerk - это новые веб-технологи"
       },
       "id": "hackernews:51067351",
       "metadata": {
@@ -308,31 +308,31 @@
         "recommendation": "пропустить",
         "relevance_score": 0,
         "status": "ok",
-        "summary": "JavaScript-фреймворки и библиотеки: ES3D, Flare for Thunderbird, Show HN: ES3D – Making 3D files up ",
+        "summary": "JavaScript-фреймворки и библиотеки: ES3D, Flare for Thunderbird, Clangwerk",
         "tags": [
           "es3d",
           "flare",
-          "showhn:es3d"
+          "clangwerk"
         ],
-        "why_it_matters": "JavaScript-фреймворки и библиотеки: ES3D, Flare for Thunderbird, Show HN: ES3D – Making 3D files up "
+        "why_it_matters": "JavaScript-фреймворки и библиотеки: ES3D, Flare for Thunderbird, Clangwerk - это новые веб-технологи"
       },
-      "id": "hackernews:51060203",
+      "id": "hackernews:51083774",
       "metadata": {
-        "author": "iamalizaidi",
+        "author": "temporal_123",
         "comments": 0,
-        "hn_url": "https://news.ycombinator.com/item?id=51060203",
-        "points": 2,
+        "hn_url": "https://news.ycombinator.com/item?id=51083774",
+        "points": 3,
         "topics": [
           "web_technologies"
         ]
       },
-      "published_at": "2026-12-26T12:07:42Z",
+      "published_at": "2026-12-28T08:18:52Z",
       "raw": {
         "_highlightResult": {
           "author": {
             "matchLevel": "none",
             "matchedWords": [],
-            "value": "iamalizaidi"
+            "value": "temporal_123"
           },
           "story_text": {
             "fullyHighlighted": false,
@@ -340,35 +340,41 @@
             "matchedWords": [
               "frontend"
             ],
-            "value": "Hi HN,<p>I am Ali, and I am building Decispher. AI basically mimics how the human mind thinks. With Decispher, I am trying to mimic how human engineers work.<p>What qualities does an impactful human developer have?<p>1) Context of the project and its anomalies\n2) Coding knowledge\n3) A unique way of accomplishing things<p>The 2nd point is covered by today's LLMs and AI agents. What they lack, and what's equally beneficial, is points 1 and 3. That's why we see some devs work brilliantly with AI while others struggle. It's not because their agent is dumb, it's mainly because it doesn't have context around the problem.<p>To tackle this, I have built the Decispher Context Engine. It silently captures fragments of context across engineering workflows like Slack, Jira, PRs, and coding sessions, and fuses all of them into a single queryable context. This context is later passed on smartly to a dev or agent working on a similar problem, so even a lame prompt or a new piece of work turns out great.<p>For point 3, we have Decispher Memory. It stores what an agent needs to remember while working, like coding preferences, working style and so on. You can also group similar memories into sets, like a <em>frontend</em>-set, to inject common memories in one go.<p>Hope you like it!<p>Try it here at <a href=\"https://decispher.com\" rel=\"nofollow\">https://decispher.com</a>"
+            "value": "After the release of FLTC, and seeing the huge number of issues due to standard library reimplementation, I was wondering if reinventing the wheel was necessary, how much of that Clang could do while keeping its <em>front end</em> and libraries.<p>Clangwerk is Clang 23 with several small patches, plus a server that keeps parsed headers in memory. Files start as forks of a process that has already read the headers, and functions are guaranteed to compile once. TPDE generates the code and mold links it.<p>RocksDB (351 files), debug build, Ryzen 9 5950X:<p><pre><code>  Full build:         Clang 31.8 s, Clangwerk 3.07 s\n  Edit one function:  Clang 0.67-3.85 s, Clangwerk 0.14-0.34 s\n</code></pre>\nFTLC is still a bit faster on full builds: 2.05 s.<p>For now, it makes debug builds only, on x86-64 Linux (arm64 is experimental), and it doesn't build libraries yet. Optimized builds are in the works.<p>I hope it speeds up your compile and test loops, like I hope it will for mine.<p>Would you like to have this functionality integrated into mainstream Clang?"
           },
           "title": {
             "matchLevel": "none",
             "matchedWords": [],
-            "value": "Show HN: Trying to replicate how engineers work with Decispher"
+            "value": "Show HN: Clangwerk – Ultrafast compiling patch for Clang"
+          },
+          "url": {
+            "matchLevel": "none",
+            "matchedWords": [],
+            "value": "https://github.com/bonninr/clangwerk"
           }
         },
         "_tags": [
           "story",
-          "author_iamalizaidi",
-          "story_51060203",
+          "author_temporal_123",
+          "story_51083774",
           "show_hn"
         ],
-        "author": "iamalizaidi",
-        "created_at": "2026-12-26T12:07:42Z",
-        "created_at_i": 1798286862,
+        "author": "temporal_123",
+        "created_at": "2026-12-28T08:18:52Z",
+        "created_at_i": 1798445932,
         "num_comments": 0,
-        "objectID": "51060203",
-        "points": 2,
-        "story_id": 51060203,
-        "story_text": "Hi HN,<p>I am Ali, and I am building Decispher. AI basically mimics how the human mind thinks. With Decispher, I am trying to mimic how human engineers work.<p>What qualities does an impactful human developer have?<p>1) Context of the project and its anomalies\n2) Coding knowledge\n3) A unique way of accomplishing things<p>The 2nd point is covered by today&#x27;s LLMs and AI agents. What they lack, and what&#x27;s equally beneficial, is points 1 and 3. That&#x27;s why we see some devs work brilliantly with AI while others struggle. It&#x27;s not because their agent is dumb, it&#x27;s mainly because it doesn&#x27;t have context around the problem.<p>To tackle this, I have built the Decispher Context Engine. It silently captures fragments of context across engineering workflows like Slack, Jira, PRs, and coding sessions, and fuses all of them into a single queryable context. This context is later passed on smartly to a dev or agent working on a similar problem, so even a lame prompt or a new piece of work turns out great.<p>For point 3, we have Decispher Memory. It stores what an agent needs to remember while working, like coding preferences, working style and so on. You can also group similar memories into sets, like a frontend-set, to inject common memories in one go.<p>Hope you like it!<p>Try it here at <a href=\"https:&#x2F;&#x2F;decispher.com\" rel=\"nofollow\">https:&#x2F;&#x2F;decispher.com</a>",
-        "title": "Show HN: Trying to replicate how engineers work with Decispher",
-        "updated_at": "2026-12-26T12:11:20Z"
+        "objectID": "51083774",
+        "points": 3,
+        "story_id": 51083774,
+        "story_text": "After the release of FLTC, and seeing the huge number of issues due to standard library reimplementation, I was wondering if reinventing the wheel was necessary, how much of that Clang could do while keeping its front end and libraries.<p>Clangwerk is Clang 23 with several small patches, plus a server that keeps parsed headers in memory. Files start as forks of a process that has already read the headers, and functions are guaranteed to compile once. TPDE generates the code and mold links it.<p>RocksDB (351 files), debug build, Ryzen 9 5950X:<p><pre><code>  Full build:         Clang 31.8 s, Clangwerk 3.07 s\n  Edit one function:  Clang 0.67-3.85 s, Clangwerk 0.14-0.34 s\n</code></pre>\nFTLC is still a bit faster on full builds: 2.05 s.<p>For now, it makes debug builds only, on x86-64 Linux (arm64 is experimental), and it doesn&#x27;t build libraries yet. Optimized builds are in the works.<p>I hope it speeds up your compile and test loops, like I hope it will for mine.<p>Would you like to have this functionality integrated into mainstream Clang?",
+        "title": "Show HN: Clangwerk – Ultrafast compiling patch for Clang",
+        "updated_at": "2026-12-28T09:50:11Z",
+        "url": "https://github.com/bonninr/clangwerk"
       },
       "source": "hackernews",
-      "summary": "Hi HN,<p>I am Ali, and I am building Decispher. AI basically mimics how the human mind thinks. With Decispher, I am trying to mimic how human engineers work.<p>What qualities does an impactful human developer have?<p>1) Context of the project and its anomalies\n2) Coding knowledge\n3) A unique way of accomplishing things<p>The 2nd point is covered by today&#x27;s LLMs and AI agents. What they lack, and what&#x27;s equally beneficial, is points 1 and 3. That&#x27;s why we see some devs work brilliantly with AI while others struggle. It&#x27;s not because their agent is dumb, it&#x27;s mainly because it doesn&#x27;t have context around the problem.<p>To tackle this, I have built the Decispher Context Engine. It silently captures fragments of context across engineering workflows like Slack, Jira, PRs, and coding sessions, and fuses all of them into a single queryable context. This context is later passed on smartly to a dev or agent working on a similar problem, so even a lame prompt or a new piece of work turns out great.<p>For point 3, we have Decispher Memory. It stores what an agent needs to remember while working, like coding preferences, working style and so on. You can also group similar memories into sets, like a frontend-set, to inject common memories in one go.<p>Hope you like it!<p>Try it here at <a href=\"https:&#x2F;&#x2F;decispher.com\" rel=\"nofollow\">https:&#x2F;&#x2F;decispher.com</a>",
-      "title": "Show HN: Trying to replicate how engineers work with Decispher",
-      "url": "https://news.ycombinator.com/item?id=51060203"
+      "summary": "After the release of FLTC, and seeing the huge number of issues due to standard library reimplementation, I was wondering if reinventing the wheel was necessary, how much of that Clang could do while keeping its front end and libraries.<p>Clangwerk is Clang 23 with several small patches, plus a server that keeps parsed headers in memory. Files start as forks of a process that has already read the headers, and functions are guaranteed to compile once. TPDE generates the code and mold links it.<p>RocksDB (351 files), debug build, Ryzen 9 5950X:<p><pre><code>  Full build:         Clang 31.8 s, Clangwerk 3.07 s\n  Edit one function:  Clang 0.67-3.85 s, Clangwerk 0.14-0.34 s\n</code></pre>\nFTLC is still a bit faster on full builds: 2.05 s.<p>For now, it makes debug builds only, on x86-64 Linux (arm64 is experimental), and it doesn&#x27;t build libraries yet. Optimized builds are in the works.<p>I hope it speeds up your compile and test loops, like I hope it will for mine.<p>Would you like to have this functionality integrated into mainstream Clang?",
+      "title": "Show HN: Clangwerk – Ultrafast compiling patch for Clang",
+      "url": "https://github.com/bonninr/clangwerk"
     },
     {
       "analysis": {
@@ -449,11 +455,11 @@
         "status": "ok",
         "summary": "Atlas: on-device Wikipedia and on-device AI",
         "tags": [
-          "molecular beam epit",
-          "MBE",
-          "3D explorer"
+          "javascript",
+          "web",
+          "javascript"
         ],
-        "why_it_matters": "Atlas is a project that aims to create a 3D explorer for molecular beam epitaxy (MBE) technology, a "
+        "why_it_matters": "Atlas is a project that aims to make on-device Wikipedia and AI available on-device. It"
       },
       "id": "hackernews:51054102",
       "metadata": {
@@ -533,11 +539,11 @@
         "status": "ok",
         "summary": "How are materials made with atomic precision? A 3D MBE explorer",
         "tags": [
-          "molecular beam epit",
-          "MBE",
-          "3D MBE"
+          "javascript",
+          "web",
+          "javascript"
         ],
-        "why_it_matters": "This project offers a free set of 3D MBE generators, which are used to create atomically precise"
+        "why_it_matters": "This project is about a 3D MBE explorer that helps in making materials with atomic precision. It"
       },
       "id": "hackernews:51075217",
       "metadata": {
@@ -608,11 +614,11 @@
         "status": "ok",
         "summary": "Universal Code Maker, QR and barcode generators with labels and guides",
         "tags": [
-          "universal code",
-          "QR",
-          "barcode"
+          "javascript",
+          "web",
+          "javascript"
         ],
-        "why_it_matters": "This project offers a free set of QR and barcode generators, which are used to generate"
+        "why_it_matters": "Universal Code Maker is a project that offers a free set of QR and barcode generators. It"
       },
       "id": "hackernews:50906378",
       "metadata": {
@@ -682,80 +688,81 @@
         "recommendation": "пропустить",
         "relevance_score": 0,
         "status": "ok",
-        "summary": "When agents write the code: Lessons from rebuilding Microsoft Photos",
+        "summary": "Trying to replicate how engineers work with Decispher",
         "tags": [
-          "molecular beam epit",
-          "MBE",
-          "3D MBE"
+          "javascript",
+          "web",
+          "javascript"
         ],
-        "why_it_matters": "This project offers a free set of 3D MBE generators, which are used to create"
+        "why_it_matters": "Decispher is a project that aims to mimic how human engineers work. It"
       },
-      "id": "hackernews:51058456",
+      "id": "hackernews:51060203",
       "metadata": {
-        "author": "ksec",
+        "author": "iamalizaidi",
         "comments": 0,
-        "hn_url": "https://news.ycombinator.com/item?id=51058456",
+        "hn_url": "https://news.ycombinator.com/item?id=51060203",
         "points": 2,
         "topics": [
           "web_technologies"
         ]
       },
-      "published_at": "2026-12-26T07:32:05Z",
+      "published_at": "2026-12-26T12:07:42Z",
       "raw": {
         "_highlightResult": {
           "author": {
             "matchLevel": "none",
             "matchedWords": [],
-            "value": "ksec"
+            "value": "iamalizaidi"
           },
-          "title": {
-            "matchLevel": "none",
-            "matchedWords": [],
-            "value": "When agents write the code: Lessons from rebuilding Microsoft Photos"
-          },
-          "url": {
+          "story_text": {
             "fullyHighlighted": false,
             "matchLevel": "full",
             "matchedWords": [
               "frontend"
             ],
-            "value": "https://commandline.microsoft.com/photos-app-<em>front-end</em>-rebuilt-with-ai-agents/"
+            "value": "Hi HN,<p>I am Ali, and I am building Decispher. AI basically mimics how the human mind thinks. With Decispher, I am trying to mimic how human engineers work.<p>What qualities does an impactful human developer have?<p>1) Context of the project and its anomalies\n2) Coding knowledge\n3) A unique way of accomplishing things<p>The 2nd point is covered by today's LLMs and AI agents. What they lack, and what's equally beneficial, is points 1 and 3. That's why we see some devs work brilliantly with AI while others struggle. It's not because their agent is dumb, it's mainly because it doesn't have context around the problem.<p>To tackle this, I have built the Decispher Context Engine. It silently captures fragments of context across engineering workflows like Slack, Jira, PRs, and coding sessions, and fuses all of them into a single queryable context. This context is later passed on smartly to a dev or agent working on a similar problem, so even a lame prompt or a new piece of work turns out great.<p>For point 3, we have Decispher Memory. It stores what an agent needs to remember while working, like coding preferences, working style and so on. You can also group similar memories into sets, like a <em>frontend</em>-set, to inject common memories in one go.<p>Hope you like it!<p>Try it here at <a href=\"https://decispher.com\" rel=\"nofollow\">https://decispher.com</a>"
+          },
+          "title": {
+            "matchLevel": "none",
+            "matchedWords": [],
+            "value": "Show HN: Trying to replicate how engineers work with Decispher"
           }
         },
         "_tags": [
           "story",
-          "author_ksec",
-          "story_51058456"
+          "author_iamalizaidi",
+          "story_51060203",
+          "show_hn"
         ],
-        "author": "ksec",
-        "created_at": "2026-12-26T07:32:05Z",
-        "created_at_i": 1798270325,
+        "author": "iamalizaidi",
+        "created_at": "2026-12-26T12:07:42Z",
+        "created_at_i": 1798286862,
         "num_comments": 0,
-        "objectID": "51058456",
+        "objectID": "51060203",
         "points": 2,
-        "story_id": 51058456,
-        "title": "When agents write the code: Lessons from rebuilding Microsoft Photos",
-        "updated_at": "2026-12-26T08:31:48Z",
-        "url": "https://commandline.microsoft.com/photos-app-front-end-rebuilt-with-ai-agents/"
+        "story_id": 51060203,
+        "story_text": "Hi HN,<p>I am Ali, and I am building Decispher. AI basically mimics how the human mind thinks. With Decispher, I am trying to mimic how human engineers work.<p>What qualities does an impactful human developer have?<p>1) Context of the project and its anomalies\n2) Coding knowledge\n3) A unique way of accomplishing things<p>The 2nd point is covered by today&#x27;s LLMs and AI agents. What they lack, and what&#x27;s equally beneficial, is points 1 and 3. That&#x27;s why we see some devs work brilliantly with AI while others struggle. It&#x27;s not because their agent is dumb, it&#x27;s mainly because it doesn&#x27;t have context around the problem.<p>To tackle this, I have built the Decispher Context Engine. It silently captures fragments of context across engineering workflows like Slack, Jira, PRs, and coding sessions, and fuses all of them into a single queryable context. This context is later passed on smartly to a dev or agent working on a similar problem, so even a lame prompt or a new piece of work turns out great.<p>For point 3, we have Decispher Memory. It stores what an agent needs to remember while working, like coding preferences, working style and so on. You can also group similar memories into sets, like a frontend-set, to inject common memories in one go.<p>Hope you like it!<p>Try it here at <a href=\"https:&#x2F;&#x2F;decispher.com\" rel=\"nofollow\">https:&#x2F;&#x2F;decispher.com</a>",
+        "title": "Show HN: Trying to replicate how engineers work with Decispher",
+        "updated_at": "2026-12-26T12:11:20Z"
       },
       "source": "hackernews",
-      "summary": "",
-      "title": "When agents write the code: Lessons from rebuilding Microsoft Photos",
-      "url": "https://commandline.microsoft.com/photos-app-front-end-rebuilt-with-ai-agents/"
+      "summary": "Hi HN,<p>I am Ali, and I am building Decispher. AI basically mimics how the human mind thinks. With Decispher, I am trying to mimic how human engineers work.<p>What qualities does an impactful human developer have?<p>1) Context of the project and its anomalies\n2) Coding knowledge\n3) A unique way of accomplishing things<p>The 2nd point is covered by today&#x27;s LLMs and AI agents. What they lack, and what&#x27;s equally beneficial, is points 1 and 3. That&#x27;s why we see some devs work brilliantly with AI while others struggle. It&#x27;s not because their agent is dumb, it&#x27;s mainly because it doesn&#x27;t have context around the problem.<p>To tackle this, I have built the Decispher Context Engine. It silently captures fragments of context across engineering workflows like Slack, Jira, PRs, and coding sessions, and fuses all of them into a single queryable context. This context is later passed on smartly to a dev or agent working on a similar problem, so even a lame prompt or a new piece of work turns out great.<p>For point 3, we have Decispher Memory. It stores what an agent needs to remember while working, like coding preferences, working style and so on. You can also group similar memories into sets, like a frontend-set, to inject common memories in one go.<p>Hope you like it!<p>Try it here at <a href=\"https:&#x2F;&#x2F;decispher.com\" rel=\"nofollow\">https:&#x2F;&#x2F;decispher.com</a>",
+      "title": "Show HN: Trying to replicate how engineers work with Decispher",
+      "url": "https://news.ycombinator.com/item?id=51060203"
     },
     {
       "analysis": {
         "category": "javascript_framework",
-        "recommendation": "пропустить",
+        "recommendation": "наблюдать",
         "relevance_score": 0,
         "status": "ok",
         "summary": "Show HN: Graphvein – Trace calls to handlers and tables across repos, no LLM",
         "tags": [
           "javascript",
-          "graphene",
-          "graphql"
+          "framework",
+          "trace calls to table"
         ],
-        "why_it_matters": "The new feature in Graphvein allows developers to trace calls to handlers and tables across repos, a"
+        "why_it_matters": "This is a JavaScript framework that allows developers to trace calls to handlers and tables across a"
       },
       "id": "hackernews:50656925",
       "metadata": {
@@ -826,16 +833,16 @@
     {
       "analysis": {
         "category": "javascript_library",
-        "recommendation": "пропустить",
+        "recommendation": "наблюдать",
         "relevance_score": 0,
         "status": "ok",
         "summary": "Show HN: SQLite's canonical JavaScript/WASM now builds without Emscripten",
         "tags": [
           "javascript",
-          "sqlite",
-          "wasm"
+          "library",
+          "canonical build"
         ],
-        "why_it_matters": "The new feature in SQLite's canonical JavaScript/WASM now builds without Emscripten, allowing for a"
+        "why_it_matters": "This is a JavaScript library that allows developers to build a canonical JavaScript/WASM build"
       },
       "id": "hackernews:50947108",
       "metadata": {
@@ -906,17 +913,17 @@
     },
     {
       "analysis": {
-        "category": "javascript_framework",
-        "recommendation": "пропустить",
+        "category": "javascript_library",
+        "recommendation": "наблюдать",
         "relevance_score": 0,
         "status": "ok",
-        "summary": "Show HN: Jatayu – a private, self-hosted suite of apps with an assistant",
+        "summary": "Jatayu – a private, self-hosted suite of apps with an assistant",
         "tags": [
           "javascript",
-          "assistant",
-          "private"
+          "library",
+          "private suite"
         ],
-        "why_it_matters": "The new feature in Jatayu – a private, self-hosted suite of apps with an assistant allows for a"
+        "why_it_matters": "This is a JavaScript library that allows developers to build a private, self-hosted suite of apps"
       },
       "id": "hackernews:51074862",
       "metadata": {
@@ -981,17 +988,17 @@
     },
     {
       "analysis": {
-        "category": "javascript_framework",
-        "recommendation": "пропустить",
+        "category": "javascript_library",
+        "recommendation": "наблюдать",
         "relevance_score": 0,
         "status": "ok",
-        "summary": "Show HN: Surveil.watch – Magic: The Gathering Meta Viewer (Node.js, SQLite)",
+        "summary": "Surveil.watch – Magic: The Gathering Meta Viewer (Node.js, SQLite)",
         "tags": [
           "javascript",
-          "meta",
-          "viewer"
+          "library",
+          "Meta Viewer"
         ],
-        "why_it_matters": "The new feature in Surveil.watch – Magic: The Gathering Meta Viewer (Node.js, SQLite) allows for a"
+        "why_it_matters": "This is a JavaScript library that allows developers to build a Meta Viewer"
       },
       "id": "hackernews:50867547",
       "metadata": {
@@ -1056,85 +1063,84 @@
     },
     {
       "analysis": {
-        "category": "javascript_framework",
-        "recommendation": "пропустить",
+        "category": "javascript_library",
+        "recommendation": "наблюдать",
         "relevance_score": 0,
         "status": "ok",
-        "summary": "Show HN: RetroHub – an open-source libretro front end for macOS and Windows",
+        "summary": "When agents write the code: Lessons from rebuilding Microsoft Photos",
         "tags": [
           "javascript",
-          "libretro",
-          "front-end"
+          "library",
+          "Meta Viewer"
         ],
-        "why_it_matters": "The new feature in RetroHub – an open-source libretro front end for macOS and Windows allows for a"
+        "why_it_matters": "This is a JavaScript library that allows developers to build a Meta Viewer"
       },
-      "id": "hackernews:51057367",
+      "id": "hackernews:51058456",
       "metadata": {
-        "author": "dipendra18",
+        "author": "ksec",
         "comments": 0,
-        "hn_url": "https://news.ycombinator.com/item?id=51057367",
+        "hn_url": "https://news.ycombinator.com/item?id=51058456",
         "points": 2,
         "topics": [
           "web_technologies"
         ]
       },
-      "published_at": "2026-12-26T04:24:18Z",
+      "published_at": "2026-12-26T07:32:05Z",
       "raw": {
         "_highlightResult": {
           "author": {
             "matchLevel": "none",
             "matchedWords": [],
-            "value": "dipendra18"
+            "value": "ksec"
           },
           "title": {
+            "matchLevel": "none",
+            "matchedWords": [],
+            "value": "When agents write the code: Lessons from rebuilding Microsoft Photos"
+          },
+          "url": {
             "fullyHighlighted": false,
             "matchLevel": "full",
             "matchedWords": [
               "frontend"
             ],
-            "value": "Show HN: RetroHub – an open-source libretro <em>front end</em> for macOS and Windows"
-          },
-          "url": {
-            "matchLevel": "none",
-            "matchedWords": [],
-            "value": "https://github.com/Dipendra-creator/retrohub"
+            "value": "https://commandline.microsoft.com/photos-app-<em>front-end</em>-rebuilt-with-ai-agents/"
           }
         },
         "_tags": [
           "story",
-          "author_dipendra18",
-          "story_51057367",
-          "show_hn"
+          "author_ksec",
+          "story_51058456"
         ],
-        "author": "dipendra18",
-        "created_at": "2026-12-26T04:24:18Z",
-        "created_at_i": 1798259058,
+        "author": "ksec",
+        "created_at": "2026-12-26T07:32:05Z",
+        "created_at_i": 1798270325,
         "num_comments": 0,
-        "objectID": "51057367",
+        "objectID": "51058456",
         "points": 2,
-        "story_id": 51057367,
-        "title": "Show HN: RetroHub – an open-source libretro front end for macOS and Windows",
-        "updated_at": "2026-12-26T04:31:47Z",
-        "url": "https://github.com/Dipendra-creator/retrohub"
+        "story_id": 51058456,
+        "title": "When agents write the code: Lessons from rebuilding Microsoft Photos",
+        "updated_at": "2026-12-26T08:31:48Z",
+        "url": "https://commandline.microsoft.com/photos-app-front-end-rebuilt-with-ai-agents/"
       },
       "source": "hackernews",
       "summary": "",
-      "title": "Show HN: RetroHub – an open-source libretro front end for macOS and Windows",
-      "url": "https://github.com/Dipendra-creator/retrohub"
+      "title": "When agents write the code: Lessons from rebuilding Microsoft Photos",
+      "url": "https://commandline.microsoft.com/photos-app-front-end-rebuilt-with-ai-agents/"
     },
     {
       "analysis": {
         "category": "javascript_framework",
-        "recommendation": "наблюдать",
+        "recommendation": "пропустить",
         "relevance_score": 0,
         "status": "ok",
         "summary": "Show HN: mib – A 300KiB Vim-Style Markdown Scratchpad for Linux / Wayland",
         "tags": [
-          "vim",
           "markdown",
-          "scratchpad"
+          "vim",
+          "editor"
         ],
-        "why_it_matters": "This is a 300KiB Vim-Style Markdown Scratchpad for Linux / Wayland, which is a 300KiB Vim-Style HTML"
+        "why_it_matters": "This is a markdown editor that can be used for writing notes and ideas in a 300KB file. It is a good"
       },
       "id": "hackernews:50456803",
       "metadata": {
@@ -1200,16 +1206,16 @@
     {
       "analysis": {
         "category": "javascript_framework",
-        "recommendation": "наблюдать",
+        "recommendation": "пропустить",
         "relevance_score": 0,
         "status": "ok",
         "summary": "Show HN: Python, NumPy, C++/WASM, SIMD, GPU in one editable browser benchmark",
         "tags": [
-          "python",
-          "numpy",
-          "c++"
+          "programming",
+          "benchmarking",
+          "programming_language"
         ],
-        "why_it_matters": "This is a Python, NumPy, C++/WASM, SIMD, GPU in one editable browser benchmark, which is a benchmark"
+        "why_it_matters": "This is a benchmark that compares the performance of different programming languages and frameworks."
       },
       "id": "hackernews:50907484",
       "metadata": {
@@ -1278,16 +1284,16 @@
     {
       "analysis": {
         "category": "javascript_framework",
-        "recommendation": "наблюдать",
+        "recommendation": "пропустить",
         "relevance_score": 0,
         "status": "ok",
         "summary": "Show HN: Freehands – Minimal harness unleashes frontier models via code modes",
         "tags": [
-          "minimal",
-          "harness",
-          "code modes"
+          "code_mode",
+          "minimal_mode",
+          "code_mode"
         ],
-        "why_it_matters": "This is a Minimal harness unleashes frontier models via code modes, which is a Minimal harness"
+        "why_it_matters": "This is a code mode that can be used to run code in a minimal way. It is a good"
       },
       "id": "hackernews:51017780",
       "metadata": {
@@ -1337,8 +1343,8 @@
         "children": [
           51018819,
           51018532,
-          51059285,
           51026723,
+          51059285,
           51023135,
           51020811,
           51017992,
@@ -1353,7 +1359,7 @@
         "story_id": 51017780,
         "story_text": "If you&#x27;re interested in the lore:<p>I was inspired by Microsoft&#x27;s findings in the Freehand paper: all current harnesses are proven to degrade performance of frontier models and should just get out of the way. Disappointed that the reference impl is Python + web ui and as a gamedev working sometimes on Windows, the lack of support was a dealbreaker. Being a long time rust enjoyer, I figured I&#x27;d take a crack at doing it natively and fully cross-platform and taking full advantage of my hardware (GPU go Brrrr).<p>Apart from the freehand baseline, it struck me that further (token and cost) efficiency could be gained by allowing the models to use other languages to interact with the system (code mode) as bash isn&#x27;t necessarily ideal, so I first replaced it with a single &quot;code mode&quot; tool via OCaml and Shexp (shout out to the homie Gleb for the inspiration, and Jane Street for the awesome tools), and was blown away by the improvements on evals and fascinated to see comprehensible intelligible programs in the chat rather than the typical hellish wall of bash. One thing led to another, and I ended up with the first set of novel contributions:<p>1: a code mode protocol allowing other languages to easily be added to the harness without rebuilding&#x2F;relinking<p>2: stateful code notebooks that allow the model to define and reuse helper functions and values across tasks and turns tailored specifically to its specific approach to a given assignment (and a collaborative UI where the user can view and interact directly with these notebooks)<p>3: auto code mode: the model picks among a set of languages for the task at hand<p>Interpreted languages are the obvious choice here but surprisingly, I found that the powerful models are actually sometimes more token efficient and faster using C++ across the common SWE-bench and similar tasks. And with enough sweat and tears, the performance delta of a few ms of JIT is negligible compared to long API calls.<p>Using the protocol it was simple to add SQL support via DuckDB, and this radically improves performance at numerical and analytic tasks such as DABstep; the model can directly emit SQL right against the data files and get the values back, so this was like a 70% improvement over typical harnesses in tokens and 50% improvement in overall completion time.<p>The final thing I found here that I think is promising is that frontier models can actually collaborate quite well in the same local workspace without git worktrees if given the tools to do so. Worktrees are IMO not a solution if you work in large monorepos or in gamedev; its not feasible to have multiple 500gib+ output dirs and the build overhead, even with sccache, bazel remote cache, etc, it is not solved. And even with worktrees, you&#x27;ve just deferred the merge conflict for later.<p>So the last contribution is a &quot;peering&quot; protocol that allows any instance of the agent to automatically connect to its peers sharing a project dir over a shared memory message bus and exchange information such as:\n- file write locks for overlapping updates\n- notifications about other writes a model should know about and react to before writing its batch\n- future goals on the horizon, such as &quot;I am going to delete package A&quot; which other sessions can plan around<p>I benchmarked this with concurrent agents working in the same workdir on cooperbench problems as well as a few clustered commits from OSS projects, and found that peered instances reliably complete the task faster and with less input&#x2F;output tokens than unpeered, or than another flagship harness given the same set of overlapping tasks.<p>More details can be found in the docs and code, including benchmark results and the evals and runner for all of this stuff.<p>Disclaimer: I used this tool to implement the entire project after bootstrapping with a throwaway python prototype. There may be some rough edges, especially in documents.<p>Happy holidays!",
         "title": "Show HN: Freehands – Minimal harness unleashes frontier models via code modes",
-        "updated_at": "2026-12-27T03:06:35Z",
+        "updated_at": "2026-12-28T05:25:25Z",
         "url": "https://github.com/zachgrayio/freehands"
       },
       "source": "hackernews",
@@ -1364,15 +1370,16 @@
     {
       "analysis": {
         "category": "css_framework",
-        "recommendation": "наблюдать",
+        "recommendation": "пропустить",
         "relevance_score": 0,
         "status": "ok",
         "summary": "Show HN: Kerf – a CSS framework that fails the build on accessibility errors",
         "tags": [
           "css",
-          "framework"
+          "framework",
+          "css_framework"
         ],
-        "why_it_matters": "This is a CSS framework that fails the build on accessibility errors, which is a CSS framework"
+        "why_it_matters": "This is a CSS framework that is failing the build on accessibility errors. It is a good"
       },
       "id": "hackernews:50795839",
       "metadata": {
@@ -1436,84 +1443,73 @@
     {
       "analysis": {
         "category": "web_technology",
-        "recommendation": "наблюдать",
+        "recommendation": "пропустить",
         "relevance_score": 0,
         "status": "ok",
-        "summary": "Show HN: Lightkeeper – a server monitoring and management tool, with MCP support",
+        "summary": "Show HN: RetroHub – an open-source libretro front end for macOS and Windows",
         "tags": [
-          "lightkeeper",
-          "server",
-          "monitoring"
+          "retro_game",
+          "front_end",
+          "open_source"
         ],
-        "why_it_matters": "This is a Lightkeeper – a server monitoring and management tool, with MCP support, which is a Light"
+        "why_it_matters": "This is a front end for retro games and is open-source. It is a good"
       },
-      "id": "hackernews:51048980",
+      "id": "hackernews:51057367",
       "metadata": {
-        "author": "kalaksi",
-        "comments": 4,
-        "hn_url": "https://news.ycombinator.com/item?id=51048980",
-        "points": 7,
+        "author": "dipendra18",
+        "comments": 0,
+        "hn_url": "https://news.ycombinator.com/item?id=51057367",
+        "points": 2,
         "topics": [
           "web_technologies"
         ]
       },
-      "published_at": "2026-12-25T12:50:20Z",
+      "published_at": "2026-12-26T04:24:18Z",
       "raw": {
         "_highlightResult": {
           "author": {
             "matchLevel": "none",
             "matchedWords": [],
-            "value": "kalaksi"
+            "value": "dipendra18"
           },
-          "story_text": {
+          "title": {
             "fullyHighlighted": false,
             "matchLevel": "full",
             "matchedWords": [
               "frontend"
             ],
-            "value": "I've been working on Lightkeeper for quite some time now, and I finally feel like it has most of the features that I was personally looking for in this kind of tool. The work is probably never done, though, as needs evolve and there's still improvements and maintenance to do.<p>Like the title says, Lightkeeper is a customizable server monitoring and management tool. It's written in Rust and the GUI is done with Qt QML (using qmetaobject-rs).<p>The UI is information dense on purpose. I wanted to have most of the useful information visible without having to click through menus.\nLightkeeper has a file browser, log viewer, certificate monitoring tool, integrated terminal, charts and alert notifications. \nFor a more complete feature list, see <a href=\"https://github.com/kalaksi/lightkeeper/#features\" rel=\"nofollow\">https://github.com/kalaksi/lightkeeper/#features</a><p>The recently added MCP support allows automating maintenance tasks with AI agents in a controlled way.\nAgents can not run arbitrary shell commands, but instead go through Lightkeeper Core which controls what kind of operations are allowed (known as monitoring or command modules in Lightkeeper). User can configure which hosts are visible over MCP, set global or per-host read/read-write access and toggle availability of individual operations.<p>The mentioned Lightkeeper Core is an optional backend component that can be run on a separate always-on host. A container image is also available. When using Lighkeeper Core, the GUI can instead act as just a <em>frontend</em> client to it. Multiple parallel GUI and MCP client sessions to a single Core are supported.<p>Under the hood, Lightkeeper works over SSH, acting kind of like a drop-in replacement for shell commands, so it requires no additional software on the monitored hosts. The command results are also automatically used for chart data and alerts.<p>For installation, I recommend using the sandboxed Flatpak, but Fedora and Debian 14 packages are available on GitHub.\nThe MCP binary is multi-platform, but otherwise Lightkeeper currently supports just Linux. I'm considering other OSes, but don't atm have MacOS or Windows available for development/testing.<p>GitHub: <a href=\"https://github.com/kalaksi/lightkeeper/\" rel=\"nofollow\">https://github.com/kalaksi/lightkeeper/</a>\nFlathub: <a href=\"https://flathub.org/en/apps/io.github.kalaksi.Lightkeeper\" rel=\"nofollow\">https://flathub.org/en/apps/io.github.kalaksi.Lightkeeper</a>"
-          },
-          "title": {
-            "matchLevel": "none",
-            "matchedWords": [],
-            "value": "Show HN: Lightkeeper – a server monitoring and management tool, with MCP support"
+            "value": "Show HN: RetroHub – an open-source libretro <em>front end</em> for macOS and Windows"
           },
           "url": {
             "matchLevel": "none",
             "matchedWords": [],
-            "value": "https://github.com/kalaksi/lightkeeper/"
+            "value": "https://github.com/Dipendra-creator/retrohub"
           }
         },
         "_tags": [
           "story",
-          "author_kalaksi",
-          "story_51048980",
+          "author_dipendra18",
+          "story_51057367",
           "show_hn"
         ],
-        "author": "kalaksi",
-        "children": [
-          51065148,
-          51049148,
-          51056217
-        ],
-        "created_at": "2026-12-25T12:50:20Z",
-        "created_at_i": 1798203020,
-        "num_comments": 4,
-        "objectID": "51048980",
-        "points": 7,
-        "story_id": 51048980,
-        "story_text": "I&#x27;ve been working on Lightkeeper for quite some time now, and I finally feel like it has most of the features that I was personally looking for in this kind of tool. The work is probably never done, though, as needs evolve and there&#x27;s still improvements and maintenance to do.<p>Like the title says, Lightkeeper is a customizable server monitoring and management tool. It&#x27;s written in Rust and the GUI is done with Qt QML (using qmetaobject-rs).<p>The UI is information dense on purpose. I wanted to have most of the useful information visible without having to click through menus.\nLightkeeper has a file browser, log viewer, certificate monitoring tool, integrated terminal, charts and alert notifications. \nFor a more complete feature list, see <a href=\"https:&#x2F;&#x2F;github.com&#x2F;kalaksi&#x2F;lightkeeper&#x2F;#features\" rel=\"nofollow\">https:&#x2F;&#x2F;github.com&#x2F;kalaksi&#x2F;lightkeeper&#x2F;#features</a><p>The recently added MCP support allows automating maintenance tasks with AI agents in a controlled way.\nAgents can not run arbitrary shell commands, but instead go through Lightkeeper Core which controls what kind of operations are allowed (known as monitoring or command modules in Lightkeeper). User can configure which hosts are visible over MCP, set global or per-host read&#x2F;read-write access and toggle availability of individual operations.<p>The mentioned Lightkeeper Core is an optional backend component that can be run on a separate always-on host. A container image is also available. When using Lighkeeper Core, the GUI can instead act as just a frontend client to it. Multiple parallel GUI and MCP client sessions to a single Core are supported.<p>Under the hood, Lightkeeper works over SSH, acting kind of like a drop-in replacement for shell commands, so it requires no additional software on the monitored hosts. The command results are also automatically used for chart data and alerts.<p>For installation, I recommend using the sandboxed Flatpak, but Fedora and Debian 14 packages are available on GitHub.\nThe MCP binary is multi-platform, but otherwise Lightkeeper currently supports just Linux. I&#x27;m considering other OSes, but don&#x27;t atm have MacOS or Windows available for development&#x2F;testing.<p>GitHub: <a href=\"https:&#x2F;&#x2F;github.com&#x2F;kalaksi&#x2F;lightkeeper&#x2F;\" rel=\"nofollow\">https:&#x2F;&#x2F;github.com&#x2F;kalaksi&#x2F;lightkeeper&#x2F;</a>\nFlathub: <a href=\"https:&#x2F;&#x2F;flathub.org&#x2F;en&#x2F;apps&#x2F;io.github.kalaksi.Lightkeeper\" rel=\"nofollow\">https:&#x2F;&#x2F;flathub.org&#x2F;en&#x2F;apps&#x2F;io.github.kalaksi.Lightkeeper</a>",
-        "title": "Show HN: Lightkeeper – a server monitoring and management tool, with MCP support",
-        "updated_at": "2026-12-27T22:32:25Z",
-        "url": "https://github.com/kalaksi/lightkeeper/"
+        "author": "dipendra18",
+        "created_at": "2026-12-26T04:24:18Z",
+        "created_at_i": 1798259058,
+        "num_comments": 0,
+        "objectID": "51057367",
+        "points": 2,
+        "story_id": 51057367,
+        "title": "Show HN: RetroHub – an open-source libretro front end for macOS and Windows",
+        "updated_at": "2026-12-26T04:31:47Z",
+        "url": "https://github.com/Dipendra-creator/retrohub"
       },
       "source": "hackernews",
-      "summary": "I&#x27;ve been working on Lightkeeper for quite some time now, and I finally feel like it has most of the features that I was personally looking for in this kind of tool. The work is probably never done, though, as needs evolve and there&#x27;s still improvements and maintenance to do.<p>Like the title says, Lightkeeper is a customizable server monitoring and management tool. It&#x27;s written in Rust and the GUI is done with Qt QML (using qmetaobject-rs).<p>The UI is information dense on purpose. I wanted to have most of the useful information visible without having to click through menus.\nLightkeeper has a file browser, log viewer, certificate monitoring tool, integrated terminal, charts and alert notifications. \nFor a more complete feature list, see <a href=\"https:&#x2F;&#x2F;github.com&#x2F;kalaksi&#x2F;lightkeeper&#x2F;#features\" rel=\"nofollow\">https:&#x2F;&#x2F;github.com&#x2F;kalaksi&#x2F;lightkeeper&#x2F;#features</a><p>The recently added MCP support allows automating maintenance tasks with AI agents in a controlled way.\nAgents can not run arbitrary shell commands, but instead go through Lightkeeper Core which controls what kind of operations are allowed (known as monitoring or command modules in Lightkeeper). User can configure which hosts are visible over MCP, set global or per-host read&#x2F;read-write access and toggle availability of individual operations.<p>The mentioned Lightkeeper Core is an optional backend component that can be run on a separate always-on host. A container image is also available. When using Lighkeeper Core, the GUI can instead act as just a frontend client to it. Multiple parallel GUI and MCP client sessions to a single Core are supported.<p>Under the hood, Lightkeeper works over SSH, acting kind of like a drop-in replacement for shell commands, so it requires no additional software on the monitored hosts. The command results are also automatically used for chart data and alerts.<p>For installation, I recommend using the sandboxed Flatpak, but Fedora and Debian 14 packages are available on GitHub.\nThe MCP binary is multi-platform, but otherwise Lightkeeper currently supports just Linux. I&#x27;m considering other OSes, but don&#x27;t atm have MacOS or Windows available for development&#x2F;testing.<p>GitHub: <a href=\"https:&#x2F;&#x2F;github.com&#x2F;kalaksi&#x2F;lightkeeper&#x2F;\" rel=\"nofollow\">https:&#x2F;&#x2F;github.com&#x2F;kalaksi&#x2F;lightkeeper&#x2F;</a>\nFlathub: <a href=\"https:&#x2F;&#x2F;flathub.org&#x2F;en&#x2F;apps&#x2F;io.github.kalaksi.Lightkeeper\" rel=\"nofollow\">https:&#x2F;&#x2F;flathub.org&#x2F;en&#x2F;apps&#x2F;io.github.kalaksi.Lightkeeper</a>",
-      "title": "Show HN: Lightkeeper – a server monitoring and management tool, with MCP support",
-      "url": "https://github.com/kalaksi/lightkeeper/"
+      "summary": "",
+      "title": "Show HN: RetroHub – an open-source libretro front end for macOS and Windows",
+      "url": "https://github.com/Dipendra-creator/retrohub"
     }
   ],
-  "generated_at": "2026-12-28T00:33:52.546025+00:00",
+  "generated_at": "2026-12-28T10:48:35.539647+00:00",
   "schema_version": 1,
   "sources": {
     "css_frameworks": {

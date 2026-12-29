@@ -10,16 +10,16 @@
     {
       "analysis": {
         "category": "javascript_framework",
-        "recommendation": "пропустить",
+        "recommendation": "наблюдать",
         "relevance_score": 0,
         "status": "ok",
-        "summary": "JavaScript-фреймворки и библиотеки: ES3D, Jatayu, Universal Code Maker, QR and barcode generators, H",
+        "summary": "JavaScript-фреймворки и библиотеки: ES3D, Show HN: Universal Code Maker, QR and barcode generators",
         "tags": [
+          "javascript",
           "es3d",
-          "jatayu",
           "universal-code-maker"
         ],
-        "why_it_matters": "JavaScript-фреймворки и библиотеки: ES3D, Jatayu, Universal Code Maker, QR and barcode generators, H"
+        "why_it_matters": "JavaScript-фреймворки и библиотеки: ES3D, Show HN: Universal Code Maker, QR and barcode generators -"
       },
       "id": "hackernews:51031691",
       "metadata": {
@@ -81,17 +81,17 @@
     },
     {
       "analysis": {
-        "category": "javascript_library",
-        "recommendation": "пропустить",
+        "category": "javascript_framework",
+        "recommendation": "наблюдать",
         "relevance_score": 0,
         "status": "ok",
-        "summary": "JavaScript-фреймворки и библиотеки: ES3D, Jatayu, Universal Code Maker, QR and barcode generators, H",
+        "summary": "JavaScript-фреймворки и библиотеки: ES3D, Show HN: Universal Code Maker, QR and barcode generators",
         "tags": [
+          "javascript",
           "es3d",
-          "jatayu",
           "universal-code-maker"
         ],
-        "why_it_matters": "JavaScript-фреймворки и библиотеки: ES3D, Jatayu, Universal Code Maker, QR and barcode generators, H"
+        "why_it_matters": "JavaScript-фреймворки и библиотеки: ES3D, Show HN: Universal Code Maker, QR and barcode generators -"
       },
       "id": "hackernews:51061491",
       "metadata": {
@@ -159,95 +159,98 @@
     },
     {
       "analysis": {
-        "category": "css_tool",
-        "recommendation": "пропустить",
+        "category": "javascript_framework",
+        "recommendation": "наблюдать",
         "relevance_score": 0,
         "status": "ok",
-        "summary": "JavaScript-фреймворки и библиотеки: ES3D, Jatayu, Universal Code Maker, QR and barcode generators, H",
+        "summary": "JavaScript-фреймворки и библиотеки: ES3D, Show HN: Universal Code Maker, QR and barcode generators",
         "tags": [
+          "javascript",
           "es3d",
-          "jatayu",
           "universal-code-maker"
         ],
-        "why_it_matters": "JavaScript-фреймворки и библиотеки: ES3D, Jatayu, Universal Code Maker, QR and barcode generators, H"
+        "why_it_matters": "JavaScript-фреймворки и библиотеки: ES3D, Show HN: Universal Code Maker, QR and barcode generators -"
       },
-      "id": "hackernews:51074862",
+      "id": "hackernews:51097276",
       "metadata": {
-        "author": "harigov",
-        "comments": 0,
-        "hn_url": "https://news.ycombinator.com/item?id=51074862",
-        "points": 3,
+        "author": "iainctduncan",
+        "comments": 5,
+        "hn_url": "https://news.ycombinator.com/item?id=51097276",
+        "points": 5,
         "topics": [
           "css_tools"
         ]
       },
-      "published_at": "2026-12-27T15:33:31Z",
+      "published_at": "2026-12-29T00:58:02Z",
       "raw": {
         "_highlightResult": {
           "author": {
             "matchLevel": "none",
             "matchedWords": [],
-            "value": "harigov"
+            "value": "iainctduncan"
           },
           "story_text": {
             "fullyHighlighted": false,
-            "matchLevel": "full",
+            "matchLevel": "partial",
             "matchedWords": [
-              "css",
-              "tool"
+              "css"
             ],
-            "value": "I wanted an assistant that knew enough about my life to be useful, so I built one I can host myself. To fully know my current life, it needs to know my mail, meetings, calendar, plans, health and what I have promised people. I didn't want to hand all that to a company, so I built Jatayu for myself, and it's what helping me stay organized.<p>What it does over a day:<p>- *Morning:* a one-page brief of what needs me, drawn from my mail, calendar, tasks and goals.<p>- *Mail:* it shows the replies I owe and the people who never answered me, and drafts replies the way I write to that person. Quick Cleanup and Scanner finally helped me manage spam that <em>took</em> over my inbox.<p>- *Meetings:* beforehand, it reminds me of the agenda and what I might want to discuss. Afterwards you get notes and action items, and the audio is deleted.<p>- *Goals:* &quot;piano, two hours a week&quot; becomes sessions in your tasks, and you can see whether they happened and which parts of my life got my time.<p>- *Reading:* newsletters, <em>RSS</em> and podcasts share one list. Listen to an article, or read a podcast. I can control my own ranking so it surfaces what I most care about.<p>- *Health:* sleep, workouts, meals, medications and labs sit together, so you can better manage your health.<p>These are full apps you can use without the AI, but sharing one encrypted vault is what makes the assistant good.<p>You can run it on your computer, or on a server with Docker Compose, with a private vault for each person. With local models, your questions and data stay on your hardware. With a hosted one, whatever it looks up to answer you goes to that provider. There's no telemetry, and it's MIT licensed.<p>It's in beta, but I have been using this app full-time for the past few weeks now on Ubuntu/Mac/iPhone and it works well for my needs. Windows is alpha, phone apps aren't out yet, mostly because the stores need vetting. Money, Practice, and Browser Extensions are in alpha.<p>3-minute film: &lt;<a href=\"https://getjatayu.app\" rel=\"nofollow\">https://getjatayu.app</a>&gt;  \nCode: &lt;<a href=\"https://github.com/harigov/jatayu\" rel=\"nofollow\">https://github.com/harigov/jatayu</a>&gt;"
+            "value": "Hi folks, a friend of mine has a not-for-profit wordpress site for a conservation organization which of course has now gone down, presumably in the great site compromise tsunami of 2026, sigh.<p>I'm helping her fix it and suggested that if she doesn't want to have to deal with these sort of things, moving to a static site generator probably makes a lot more sense. I can't imagine WP being anything other than a world of pain from now on. I've used various generators myself, am wondering if people have a suggestion for what would make sense if all we want is a simple way for her team to make blog posts and upload those without having to edit HTML for the posts. The rest I can totally do statically.<p>Basically, having to use text editors and upload over sftp or github or somesuch would be fine, but  I want to spare them having to learn HTML and <em>CSS</em> any more than is necessary.<p>thanks! Your answers could help save some herring. :-)"
           },
           "title": {
-            "matchLevel": "none",
-            "matchedWords": [],
-            "value": "Show HN: Jatayu – a private, self-hosted suite of apps with an assistant"
-          },
-          "url": {
-            "matchLevel": "none",
-            "matchedWords": [],
-            "value": "https://getjatayu.app/"
+            "fullyHighlighted": false,
+            "matchLevel": "partial",
+            "matchedWords": [
+              "tool"
+            ],
+            "value": "Ask HN: User friendly'ish static site <em>tools</em> for blogs?"
           }
         },
         "_tags": [
           "story",
-          "author_harigov",
-          "story_51074862",
-          "show_hn"
+          "author_iainctduncan",
+          "story_51097276",
+          "ask_hn"
         ],
-        "author": "harigov",
+        "author": "iainctduncan",
         "children": [
-          51087792
+          51098882,
+          51097866,
+          51098532,
+          51097707,
+          51098077,
+          51097597,
+          51097562,
+          51097539
         ],
-        "created_at": "2026-12-27T15:33:31Z",
-        "created_at_i": 1798385611,
-        "num_comments": 0,
-        "objectID": "51074862",
-        "points": 3,
-        "story_id": 51074862,
-        "story_text": "I wanted an assistant that knew enough about my life to be useful, so I built one I can host myself. To fully know my current life, it needs to know my mail, meetings, calendar, plans, health and what I have promised people. I didn&#x27;t want to hand all that to a company, so I built Jatayu for myself, and it&#x27;s what helping me stay organized.<p>What it does over a day:<p>- *Morning:* a one-page brief of what needs me, drawn from my mail, calendar, tasks and goals.<p>- *Mail:* it shows the replies I owe and the people who never answered me, and drafts replies the way I write to that person. Quick Cleanup and Scanner finally helped me manage spam that took over my inbox.<p>- *Meetings:* beforehand, it reminds me of the agenda and what I might want to discuss. Afterwards you get notes and action items, and the audio is deleted.<p>- *Goals:* &quot;piano, two hours a week&quot; becomes sessions in your tasks, and you can see whether they happened and which parts of my life got my time.<p>- *Reading:* newsletters, RSS and podcasts share one list. Listen to an article, or read a podcast. I can control my own ranking so it surfaces what I most care about.<p>- *Health:* sleep, workouts, meals, medications and labs sit together, so you can better manage your health.<p>These are full apps you can use without the AI, but sharing one encrypted vault is what makes the assistant good.<p>You can run it on your computer, or on a server with Docker Compose, with a private vault for each person. With local models, your questions and data stay on your hardware. With a hosted one, whatever it looks up to answer you goes to that provider. There&#x27;s no telemetry, and it&#x27;s MIT licensed.<p>It&#x27;s in beta, but I have been using this app full-time for the past few weeks now on Ubuntu&#x2F;Mac&#x2F;iPhone and it works well for my needs. Windows is alpha, phone apps aren&#x27;t out yet, mostly because the stores need vetting. Money, Practice, and Browser Extensions are in alpha.<p>3-minute film: &lt;<a href=\"https:&#x2F;&#x2F;getjatayu.app\" rel=\"nofollow\">https:&#x2F;&#x2F;getjatayu.app</a>&gt;  \nCode: &lt;<a href=\"https:&#x2F;&#x2F;github.com&#x2F;harigov&#x2F;jatayu\" rel=\"nofollow\">https:&#x2F;&#x2F;github.com&#x2F;harigov&#x2F;jatayu</a>&gt;",
-        "title": "Show HN: Jatayu – a private, self-hosted suite of apps with an assistant",
-        "updated_at": "2026-12-28T14:11:42Z",
-        "url": "https://getjatayu.app/"
+        "created_at": "2026-12-29T00:58:02Z",
+        "created_at_i": 1798505882,
+        "num_comments": 5,
+        "objectID": "51097276",
+        "points": 5,
+        "story_id": 51097276,
+        "story_text": "Hi folks, a friend of mine has a not-for-profit wordpress site for a conservation organization which of course has now gone down, presumably in the great site compromise tsunami of 2026, sigh.<p>I&#x27;m helping her fix it and suggested that if she doesn&#x27;t want to have to deal with these sort of things, moving to a static site generator probably makes a lot more sense. I can&#x27;t imagine WP being anything other than a world of pain from now on. I&#x27;ve used various generators myself, am wondering if people have a suggestion for what would make sense if all we want is a simple way for her team to make blog posts and upload those without having to edit HTML for the posts. The rest I can totally do statically.<p>Basically, having to use text editors and upload over sftp or github or somesuch would be fine, but  I want to spare them having to learn HTML and CSS any more than is necessary.<p>thanks! Your answers could help save some herring. :-)",
+        "title": "Ask HN: User friendly'ish static site tools for blogs?",
+        "updated_at": "2026-12-29T05:05:14Z"
       },
       "source": "hackernews",
-      "summary": "I wanted an assistant that knew enough about my life to be useful, so I built one I can host myself. To fully know my current life, it needs to know my mail, meetings, calendar, plans, health and what I have promised people. I didn&#x27;t want to hand all that to a company, so I built Jatayu for myself, and it&#x27;s what helping me stay organized.<p>What it does over a day:<p>- *Morning:* a one-page brief of what needs me, drawn from my mail, calendar, tasks and goals.<p>- *Mail:* it shows the replies I owe and the people who never answered me, and drafts replies the way I write to that person. Quick Cleanup and Scanner finally helped me manage spam that took over my inbox.<p>- *Meetings:* beforehand, it reminds me of the agenda and what I might want to discuss. Afterwards you get notes and action items, and the audio is deleted.<p>- *Goals:* &quot;piano, two hours a week&quot; becomes sessions in your tasks, and you can see whether they happened and which parts of my life got my time.<p>- *Reading:* newsletters, RSS and podcasts share one list. Listen to an article, or read a podcast. I can control my own ranking so it surfaces what I most care about.<p>- *Health:* sleep, workouts, meals, medications and labs sit together, so you can better manage your health.<p>These are full apps you can use without the AI, but sharing one encrypted vault is what makes the assistant good.<p>You can run it on your computer, or on a server with Docker Compose, with a private vault for each person. With local models, your questions and data stay on your hardware. With a hosted one, whatever it looks up to answer you goes to that provider. There&#x27;s no telemetry, and it&#x27;s MIT licensed.<p>It&#x27;s in beta, but I have been using this app full-time for the past few weeks now on Ubuntu&#x2F;Mac&#x2F;iPhone and it works well for my needs. Windows is alpha, phone apps aren&#x27;t out yet, mostly because the stores need vetting. Money, Practice, and Browser Extensions are in alpha.<p>3-minute film: &lt;<a href=\"https:&#x2F;&#x2F;getjatayu.app\" rel=\"nofollow\">https:&#x2F;&#x2F;getjatayu.app</a>&gt;  \nCode: &lt;<a href=\"https:&#x2F;&#x2F;github.com&#x2F;harigov&#x2F;jatayu\" rel=\"nofollow\">https:&#x2F;&#x2F;github.com&#x2F;harigov&#x2F;jatayu</a>&gt;",
-      "title": "Show HN: Jatayu – a private, self-hosted suite of apps with an assistant",
-      "url": "https://getjatayu.app/"
+      "summary": "Hi folks, a friend of mine has a not-for-profit wordpress site for a conservation organization which of course has now gone down, presumably in the great site compromise tsunami of 2026, sigh.<p>I&#x27;m helping her fix it and suggested that if she doesn&#x27;t want to have to deal with these sort of things, moving to a static site generator probably makes a lot more sense. I can&#x27;t imagine WP being anything other than a world of pain from now on. I&#x27;ve used various generators myself, am wondering if people have a suggestion for what would make sense if all we want is a simple way for her team to make blog posts and upload those without having to edit HTML for the posts. The rest I can totally do statically.<p>Basically, having to use text editors and upload over sftp or github or somesuch would be fine, but  I want to spare them having to learn HTML and CSS any more than is necessary.<p>thanks! Your answers could help save some herring. :-)",
+      "title": "Ask HN: User friendly'ish static site tools for blogs?",
+      "url": "https://news.ycombinator.com/item?id=51097276"
     },
     {
       "analysis": {
-        "category": "web_technology",
-        "recommendation": "пропустить",
+        "category": "javascript_framework",
+        "recommendation": "наблюдать",
         "relevance_score": 0,
         "status": "ok",
-        "summary": "JavaScript-фреймворки и библиотеки: ES3D, Jatayu, Universal Code Maker, QR and barcode generators, H",
+        "summary": "JavaScript-фреймворки и библиотеки: ES3D, Show HN: Universal Code Maker, QR and barcode generators",
         "tags": [
+          "javascript",
           "es3d",
-          "jatayu",
           "universal-code-maker"
         ],
-        "why_it_matters": "JavaScript-фреймворки и библиотеки: ES3D, Jatayu, Universal Code Maker, QR and barcode generators, H"
+        "why_it_matters": "JavaScript-фреймворки и библиотеки: ES3D, Show HN: Universal Code Maker, QR and barcode generators -"
       },
       "id": "hackernews:50906378",
       "metadata": {
@@ -313,17 +316,17 @@
     },
     {
       "analysis": {
-        "category": "other",
-        "recommendation": "пропустить",
+        "category": "javascript_framework",
+        "recommendation": "наблюдать",
         "relevance_score": 0,
         "status": "ok",
-        "summary": "JavaScript-фреймворки и библиотеки: ES3D, Jatayu, Universal Code Maker, QR and barcode generators, H",
+        "summary": "JavaScript-фреймворки и библиотеки: ES3D, Show HN: Universal Code Maker, QR and barcode generators",
         "tags": [
+          "javascript",
           "es3d",
-          "jatayu",
           "universal-code-maker"
         ],
-        "why_it_matters": "JavaScript-фреймворки и библиотеки: ES3D, Jatayu, Universal Code Maker, QR and barcode generators, H"
+        "why_it_matters": "JavaScript-фреймворки и библиотеки: ES3D, Show HN: Universal Code Maker, QR and barcode generators -"
       },
       "id": "hackernews:51093337",
       "metadata": {
@@ -397,7 +400,7 @@
           "vue",
           "angular"
         ],
-        "why_it_matters": "The question of whether to build a new JavaScript framework or continue using existing ones is a key"
+        "why_it_matters": "JavaScript frameworks like React, Vue, and Angular are popular due to their ease of use and the fact"
       },
       "id": "hackernews:50898411",
       "metadata": {
@@ -462,12 +465,12 @@
         "recommendation": "пропустить",
         "relevance_score": 0,
         "status": "ok",
-        "summary": "Atlas: on-device Wikipedia and AI",
+        "summary": "Atlas: on-device Wikipedia and on-device AI",
         "tags": [
-          "go",
-          "programming"
+          "wikipedia",
+          "on-device"
         ],
-        "why_it_matters": "Atlas is a new IDE for back-end developers in the agentic coding era, built in Go, which offers a"
+        "why_it_matters": "Atlas is a platform that allows users to access and store on-device Wikipedia articles and on-device"
       },
       "id": "hackernews:51054102",
       "metadata": {
@@ -541,16 +544,774 @@
     },
     {
       "analysis": {
-        "category": "javascript_library",
+        "category": "css_tool",
         "recommendation": "пропустить",
         "relevance_score": 0,
         "status": "ok",
-        "summary": "Bento, an IDE for back-end devs in agentic coding era, built in Go",
+        "summary": "How are materials made with atomic precision? A 3D MBE explorer",
+        "tags": [
+          "3D MBE",
+          "materials science",
+          "atomic precision"
+        ],
+        "why_it_matters": "This article is about a 3D MBE explorer that can be used to explore materials with atomic precision."
+      },
+      "id": "hackernews:51075217",
+      "metadata": {
+        "author": "groznyj",
+        "comments": 0,
+        "hn_url": "https://news.ycombinator.com/item?id=51075217",
+        "points": 5,
+        "topics": [
+          "css_tools"
+        ]
+      },
+      "published_at": "2026-12-27T16:05:18Z",
+      "raw": {
+        "_highlightResult": {
+          "author": {
+            "matchLevel": "none",
+            "matchedWords": [],
+            "value": "groznyj"
+          },
+          "story_text": {
+            "fullyHighlighted": false,
+            "matchLevel": "full",
+            "matchedWords": [
+              "css",
+              "tool"
+            ],
+            "value": "Happy Holidays HN! I made a 3D explorer for a technique called molecular beam epitaxy (MBE) which is used to create atomically precise materials. These are the building blocks of complex devices like chips, lasers, batteries, etc.<p>Why I made it: I joined a materials science startup a few years ago, but my background is in life sci/<em>CS</em>, so initially I didn't have much context for what we did. Over time, I've come to appreciate that materials science is &quot;the water we're swimming in&quot;. The <em>tools</em> used in growth and characterization and how everything comes together in an overall process is incredible and worth more legibility IMO.<p>How it works: The shapes are defined in CAD and converted into meshes which go into Blender for soft lighting. At runtime, mesh + lighting is handed off to ThreeJS in the browser for reassembly and shading.<p>Inspiration: I'm a fan of Oxide and came across <a href=\"https://explorer.oxide.computer/\" rel=\"nofollow\">https://explorer.oxide.computer/</a> a while ago. I thought this was really well done and wanted to do an educational twist on it. Another reference was <a href=\"https://ciechanow.ski/\" rel=\"nofollow\">https://ciechanow.ski/</a> whom I've always enjoyed reading.<p>--<p>This kind of thing would've been a non-starter for me in the past. With better models, I'm hoping more engaging educational mediums will become easier to create and expose a lot more of humanity's ingenuity. (This still took 100+ prompts over a few days to dial in the details and taste.)"
+          },
+          "title": {
+            "matchLevel": "none",
+            "matchedWords": [],
+            "value": "Show HN: How are materials made with atomic precision? A 3D MBE explorer"
+          },
+          "url": {
+            "matchLevel": "none",
+            "matchedWords": [],
+            "value": "https://playground.thrice.me/mbe/"
+          }
+        },
+        "_tags": [
+          "story",
+          "author_groznyj",
+          "story_51075217",
+          "show_hn"
+        ],
+        "author": "groznyj",
+        "created_at": "2026-12-27T16:05:18Z",
+        "created_at_i": 1798387518,
+        "num_comments": 0,
+        "objectID": "51075217",
+        "points": 5,
+        "story_id": 51075217,
+        "story_text": "Happy Holidays HN! I made a 3D explorer for a technique called molecular beam epitaxy (MBE) which is used to create atomically precise materials. These are the building blocks of complex devices like chips, lasers, batteries, etc.<p>Why I made it: I joined a materials science startup a few years ago, but my background is in life sci&#x2F;CS, so initially I didn&#x27;t have much context for what we did. Over time, I&#x27;ve come to appreciate that materials science is &quot;the water we&#x27;re swimming in&quot;. The tools used in growth and characterization and how everything comes together in an overall process is incredible and worth more legibility IMO.<p>How it works: The shapes are defined in CAD and converted into meshes which go into Blender for soft lighting. At runtime, mesh + lighting is handed off to ThreeJS in the browser for reassembly and shading.<p>Inspiration: I&#x27;m a fan of Oxide and came across <a href=\"https:&#x2F;&#x2F;explorer.oxide.computer&#x2F;\" rel=\"nofollow\">https:&#x2F;&#x2F;explorer.oxide.computer&#x2F;</a> a while ago. I thought this was really well done and wanted to do an educational twist on it. Another reference was <a href=\"https:&#x2F;&#x2F;ciechanow.ski&#x2F;\" rel=\"nofollow\">https:&#x2F;&#x2F;ciechanow.ski&#x2F;</a> whom I&#x27;ve always enjoyed reading.<p>--<p>This kind of thing would&#x27;ve been a non-starter for me in the past. With better models, I&#x27;m hoping more engaging educational mediums will become easier to create and expose a lot more of humanity&#x27;s ingenuity. (This still took 100+ prompts over a few days to dial in the details and taste.)",
+        "title": "Show HN: How are materials made with atomic precision? A 3D MBE explorer",
+        "updated_at": "2026-12-29T02:42:58Z",
+        "url": "https://playground.thrice.me/mbe/"
+      },
+      "source": "hackernews",
+      "summary": "Happy Holidays HN! I made a 3D explorer for a technique called molecular beam epitaxy (MBE) which is used to create atomically precise materials. These are the building blocks of complex devices like chips, lasers, batteries, etc.<p>Why I made it: I joined a materials science startup a few years ago, but my background is in life sci&#x2F;CS, so initially I didn&#x27;t have much context for what we did. Over time, I&#x27;ve come to appreciate that materials science is &quot;the water we&#x27;re swimming in&quot;. The tools used in growth and characterization and how everything comes together in an overall process is incredible and worth more legibility IMO.<p>How it works: The shapes are defined in CAD and converted into meshes which go into Blender for soft lighting. At runtime, mesh + lighting is handed off to ThreeJS in the browser for reassembly and shading.<p>Inspiration: I&#x27;m a fan of Oxide and came across <a href=\"https:&#x2F;&#x2F;explorer.oxide.computer&#x2F;\" rel=\"nofollow\">https:&#x2F;&#x2F;explorer.oxide.computer&#x2F;</a> a while ago. I thought this was really well done and wanted to do an educational twist on it. Another reference was <a href=\"https:&#x2F;&#x2F;ciechanow.ski&#x2F;\" rel=\"nofollow\">https:&#x2F;&#x2F;ciechanow.ski&#x2F;</a> whom I&#x27;ve always enjoyed reading.<p>--<p>This kind of thing would&#x27;ve been a non-starter for me in the past. With better models, I&#x27;m hoping more engaging educational mediums will become easier to create and expose a lot more of humanity&#x27;s ingenuity. (This still took 100+ prompts over a few days to dial in the details and taste.)",
+      "title": "Show HN: How are materials made with atomic precision? A 3D MBE explorer",
+      "url": "https://playground.thrice.me/mbe/"
+    },
+    {
+      "analysis": {
+        "category": "web_technology",
+        "recommendation": "пропустить",
+        "relevance_score": 0,
+        "status": "ok",
+        "summary": "Surveil.watch – Magic: The Gathering Meta Viewer (Node.js, SQLite)",
+        "tags": [
+          "Magic: The Gathering",
+          "Meta Viewer",
+          "Node.js"
+        ],
+        "why_it_matters": "Surveil.watch is a web application that allows users to view and interact with the Magic: The Gather"
+      },
+      "id": "hackernews:50867547",
+      "metadata": {
+        "author": "Otman77",
+        "comments": 0,
+        "hn_url": "https://news.ycombinator.com/item?id=50867547",
+        "points": 2,
+        "topics": [
+          "css_frameworks"
+        ]
+      },
+      "published_at": "2026-12-12T17:39:26Z",
+      "raw": {
+        "_highlightResult": {
+          "author": {
+            "matchLevel": "none",
+            "matchedWords": [],
+            "value": "Otman77"
+          },
+          "story_text": {
+            "fullyHighlighted": false,
+            "matchLevel": "full",
+            "matchedWords": [
+              "css",
+              "framework"
+            ],
+            "value": "Hello, I'm Otman.<p>I've made a website about Magic: The Gathering and I wanted to share it to get feedback and such.<p>I've done it because I enjoy MTG and I do programming as a hobbyist. I tried to do a scraper that I published on NPM like two or three years ago (mtg-scraper2), and after abandoning it at some point, I thought of making a website directly.<p>My goal is to have a simple and direct website about the metagame of MTG, and adding more features over time. Also I wanted it to be fast.<p>My tech stack is: Node.js (26+), Zod, Fastify, EtaJS, SQLite (node:sqlite) and as few deps as possible outside of that (mostly fastify plugins).<p>I also use BunnyNet for CDN/DNS and main storage, Ionos for VPS because it is cheap (Tho I hesitate for moving on Hetzner or OVH) with Debian on it, Porkbun for the domain. I also have Google Cloud for &quot;Archive Cloud storage&quot; and I plan to use more stuff there (I want to learn to use data stuff more, and Vertex too).<p>The views are pure HTML/<em>CSS</em> because I don't need a JS <em>framework</em> nor <em>CSS</em> <em>framework</em>, I wrote most of the HTML but I let Gemini deal with the <em>CSS</em> mostly. (It is hard for me to &quot;see things&quot; and I tend to do the bare minimum)<p>For the website in itself I have tried to make the archetypes as correct as possible but I'm not into certain formats so it will be enhanced over time, there are probably a few bugs here and there but I'm happy with the overall result.<p>At the moment the data comes from Magic Online mostly, but I want to expand to IRL events.<p>I made a prototype the past summer about the website and decided to give it a real go late September and first published late October. Gemini helped a lot on which indexes in the DB and explaining concepts to me I was not even aware of (for the FTS-ish thing for the card search, as an example).<p>It is a lot of fun to experiment and do that thing really and I plan to make more stuff.<p>Happy to get feedback about the project if you're interested."
+          },
+          "title": {
+            "matchLevel": "none",
+            "matchedWords": [],
+            "value": "Show HN: Surveil.watch – Magic: The Gathering Meta Viewer (Node.js, SQLite)"
+          },
+          "url": {
+            "matchLevel": "none",
+            "matchedWords": [],
+            "value": "https://surveil.watch/"
+          }
+        },
+        "_tags": [
+          "story",
+          "author_Otman77",
+          "story_50867547",
+          "show_hn"
+        ],
+        "author": "Otman77",
+        "created_at": "2026-12-12T17:39:26Z",
+        "created_at_i": 1797097166,
+        "num_comments": 0,
+        "objectID": "50867547",
+        "points": 2,
+        "story_id": 50867547,
+        "story_text": "Hello, I&#x27;m Otman.<p>I&#x27;ve made a website about Magic: The Gathering and I wanted to share it to get feedback and such.<p>I&#x27;ve done it because I enjoy MTG and I do programming as a hobbyist. I tried to do a scraper that I published on NPM like two or three years ago (mtg-scraper2), and after abandoning it at some point, I thought of making a website directly.<p>My goal is to have a simple and direct website about the metagame of MTG, and adding more features over time. Also I wanted it to be fast.<p>My tech stack is: Node.js (26+), Zod, Fastify, EtaJS, SQLite (node:sqlite) and as few deps as possible outside of that (mostly fastify plugins).<p>I also use BunnyNet for CDN&#x2F;DNS and main storage, Ionos for VPS because it is cheap (Tho I hesitate for moving on Hetzner or OVH) with Debian on it, Porkbun for the domain. I also have Google Cloud for &quot;Archive Cloud storage&quot; and I plan to use more stuff there (I want to learn to use data stuff more, and Vertex too).<p>The views are pure HTML&#x2F;CSS because I don&#x27;t need a JS framework nor CSS framework, I wrote most of the HTML but I let Gemini deal with the CSS mostly. (It is hard for me to &quot;see things&quot; and I tend to do the bare minimum)<p>For the website in itself I have tried to make the archetypes as correct as possible but I&#x27;m not into certain formats so it will be enhanced over time, there are probably a few bugs here and there but I&#x27;m happy with the overall result.<p>At the moment the data comes from Magic Online mostly, but I want to expand to IRL events.<p>I made a prototype the past summer about the website and decided to give it a real go late September and first published late October. Gemini helped a lot on which indexes in the DB and explaining concepts to me I was not even aware of (for the FTS-ish thing for the card search, as an example).<p>It is a lot of fun to experiment and do that thing really and I plan to make more stuff.<p>Happy to get feedback about the project if you&#x27;re interested.",
+        "title": "Show HN: Surveil.watch – Magic: The Gathering Meta Viewer (Node.js, SQLite)",
+        "updated_at": "2026-12-12T21:50:30Z",
+        "url": "https://surveil.watch/"
+      },
+      "source": "hackernews",
+      "summary": "Hello, I&#x27;m Otman.<p>I&#x27;ve made a website about Magic: The Gathering and I wanted to share it to get feedback and such.<p>I&#x27;ve done it because I enjoy MTG and I do programming as a hobbyist. I tried to do a scraper that I published on NPM like two or three years ago (mtg-scraper2), and after abandoning it at some point, I thought of making a website directly.<p>My goal is to have a simple and direct website about the metagame of MTG, and adding more features over time. Also I wanted it to be fast.<p>My tech stack is: Node.js (26+), Zod, Fastify, EtaJS, SQLite (node:sqlite) and as few deps as possible outside of that (mostly fastify plugins).<p>I also use BunnyNet for CDN&#x2F;DNS and main storage, Ionos for VPS because it is cheap (Tho I hesitate for moving on Hetzner or OVH) with Debian on it, Porkbun for the domain. I also have Google Cloud for &quot;Archive Cloud storage&quot; and I plan to use more stuff there (I want to learn to use data stuff more, and Vertex too).<p>The views are pure HTML&#x2F;CSS because I don&#x27;t need a JS framework nor CSS framework, I wrote most of the HTML but I let Gemini deal with the CSS mostly. (It is hard for me to &quot;see things&quot; and I tend to do the bare minimum)<p>For the website in itself I have tried to make the archetypes as correct as possible but I&#x27;m not into certain formats so it will be enhanced over time, there are probably a few bugs here and there but I&#x27;m happy with the overall result.<p>At the moment the data comes from Magic Online mostly, but I want to expand to IRL events.<p>I made a prototype the past summer about the website and decided to give it a real go late September and first published late October. Gemini helped a lot on which indexes in the DB and explaining concepts to me I was not even aware of (for the FTS-ish thing for the card search, as an example).<p>It is a lot of fun to experiment and do that thing really and I plan to make more stuff.<p>Happy to get feedback about the project if you&#x27;re interested.",
+      "title": "Show HN: Surveil.watch – Magic: The Gathering Meta Viewer (Node.js, SQLite)",
+      "url": "https://surveil.watch/"
+    },
+    {
+      "analysis": {
+        "category": "web_technology",
+        "recommendation": "пропустить",
+        "relevance_score": 0,
+        "status": "ok",
+        "summary": "Clangwerk – Ultrafast compiling patch for Clang",
+        "tags": [
+          "Clang",
+          "fast compiling",
+          "Clangwerk"
+        ],
+        "why_it_matters": "Clangwerk is a patch for Clang that allows for faster compiling and faster linking."
+      },
+      "id": "hackernews:51083774",
+      "metadata": {
+        "author": "temporal_123",
+        "comments": 0,
+        "hn_url": "https://news.ycombinator.com/item?id=51083774",
+        "points": 6,
+        "topics": [
+          "web_technologies"
+        ]
+      },
+      "published_at": "2026-12-28T08:18:52Z",
+      "raw": {
+        "_highlightResult": {
+          "author": {
+            "matchLevel": "none",
+            "matchedWords": [],
+            "value": "temporal_123"
+          },
+          "story_text": {
+            "fullyHighlighted": false,
+            "matchLevel": "full",
+            "matchedWords": [
+              "frontend"
+            ],
+            "value": "After the release of FLTC, and seeing the huge number of issues due to standard library reimplementation, I was wondering if reinventing the wheel was necessary, how much of that Clang could do while keeping its <em>front end</em> and libraries.<p>Clangwerk is Clang 23 with several small patches, plus a server that keeps parsed headers in memory. Files start as forks of a process that has already read the headers, and functions are guaranteed to compile once. TPDE generates the code and mold links it.<p>RocksDB (351 files), debug build, Ryzen 9 5950X:<p><pre><code>  Full build:         Clang 31.8 s, Clangwerk 3.07 s\n  Edit one function:  Clang 0.67-3.85 s, Clangwerk 0.14-0.34 s\n</code></pre>\nFTLC is still a bit faster on full builds: 2.05 s.<p>For now, it makes debug builds only, on x86-64 Linux (arm64 is experimental), and it doesn't build libraries yet. Optimized builds are in the works.<p>I hope it speeds up your compile and test loops, like I hope it will for mine.<p>Would you like to have this functionality integrated into mainstream Clang?"
+          },
+          "title": {
+            "matchLevel": "none",
+            "matchedWords": [],
+            "value": "Show HN: Clangwerk – Ultrafast compiling patch for Clang"
+          },
+          "url": {
+            "matchLevel": "none",
+            "matchedWords": [],
+            "value": "https://github.com/bonninr/clangwerk"
+          }
+        },
+        "_tags": [
+          "story",
+          "author_temporal_123",
+          "story_51083774",
+          "show_hn"
+        ],
+        "author": "temporal_123",
+        "created_at": "2026-12-28T08:18:52Z",
+        "created_at_i": 1798445932,
+        "num_comments": 0,
+        "objectID": "51083774",
+        "points": 6,
+        "story_id": 51083774,
+        "story_text": "After the release of FLTC, and seeing the huge number of issues due to standard library reimplementation, I was wondering if reinventing the wheel was necessary, how much of that Clang could do while keeping its front end and libraries.<p>Clangwerk is Clang 23 with several small patches, plus a server that keeps parsed headers in memory. Files start as forks of a process that has already read the headers, and functions are guaranteed to compile once. TPDE generates the code and mold links it.<p>RocksDB (351 files), debug build, Ryzen 9 5950X:<p><pre><code>  Full build:         Clang 31.8 s, Clangwerk 3.07 s\n  Edit one function:  Clang 0.67-3.85 s, Clangwerk 0.14-0.34 s\n</code></pre>\nFTLC is still a bit faster on full builds: 2.05 s.<p>For now, it makes debug builds only, on x86-64 Linux (arm64 is experimental), and it doesn&#x27;t build libraries yet. Optimized builds are in the works.<p>I hope it speeds up your compile and test loops, like I hope it will for mine.<p>Would you like to have this functionality integrated into mainstream Clang?",
+        "title": "Show HN: Clangwerk – Ultrafast compiling patch for Clang",
+        "updated_at": "2026-12-28T18:22:59Z",
+        "url": "https://github.com/bonninr/clangwerk"
+      },
+      "source": "hackernews",
+      "summary": "After the release of FLTC, and seeing the huge number of issues due to standard library reimplementation, I was wondering if reinventing the wheel was necessary, how much of that Clang could do while keeping its front end and libraries.<p>Clangwerk is Clang 23 with several small patches, plus a server that keeps parsed headers in memory. Files start as forks of a process that has already read the headers, and functions are guaranteed to compile once. TPDE generates the code and mold links it.<p>RocksDB (351 files), debug build, Ryzen 9 5950X:<p><pre><code>  Full build:         Clang 31.8 s, Clangwerk 3.07 s\n  Edit one function:  Clang 0.67-3.85 s, Clangwerk 0.14-0.34 s\n</code></pre>\nFTLC is still a bit faster on full builds: 2.05 s.<p>For now, it makes debug builds only, on x86-64 Linux (arm64 is experimental), and it doesn&#x27;t build libraries yet. Optimized builds are in the works.<p>I hope it speeds up your compile and test loops, like I hope it will for mine.<p>Would you like to have this functionality integrated into mainstream Clang?",
+      "title": "Show HN: Clangwerk – Ultrafast compiling patch for Clang",
+      "url": "https://github.com/bonninr/clangwerk"
+    },
+    {
+      "analysis": {
+        "category": "javascript_framework",
+        "recommendation": "пропустить",
+        "relevance_score": 0,
+        "status": "ok",
+        "summary": "Show HN: Graphvein – Trace calls to handlers and tables across repos, no LLM",
+        "tags": [
+          "javascript",
+          "graph",
+          "trace calls to data"
+        ],
+        "why_it_matters": "The new framework Graphvein aims to provide a more efficient way to trace calls to handlers and data"
+      },
+      "id": "hackernews:50656925",
+      "metadata": {
+        "author": "saptashwa",
+        "comments": 1,
+        "hn_url": "https://news.ycombinator.com/item?id=50656925",
+        "points": 3,
+        "topics": [
+          "javascript_frameworks"
+        ]
+      },
+      "published_at": "2026-11-26T16:36:38Z",
+      "raw": {
+        "_highlightResult": {
+          "author": {
+            "matchLevel": "none",
+            "matchedWords": [],
+            "value": "saptashwa"
+          },
+          "story_text": {
+            "fullyHighlighted": false,
+            "matchLevel": "full",
+            "matchedWords": [
+              "javascript",
+              "framework"
+            ],
+            "value": "As I started developing more projects using AI assistance over this year, I started facing the problem that most people have voiced against using AI - the overall architecture/design of the project becomes known only to the agent, and you lose control of the project. I thought what if we could map the architecture, calls, routes, table schemas etc. from the code - that is how this project was born in October.<p>Now I searched a little bit and came upon a few different projects, but none of them did what I wanted to do - at least in full. And quite a few of them used LLMs themselves to do that - which could be plausibly wrong (hallucinated) and non deterministic. Therefore I have built this over the last 2 months to create a base which:<p>1. Extracts routes, table schema, request and response bodies across HTTP requests, Tauri calls etc.<p>2. Gives you an overview of the architecture which you can dive into including how each handler is linked to routes or tables - it works in both directions in a fan out mode from any layer<p>3. Gives you an overview of the table schema extracted from the project and how they link together<p>4. An OpenAPI spec extracted from the project, with a try-it mode like Swagger<p>5. Change impact and what changing a particular piece of code might impact across the stack<p>6. It supports zero or more frontends, and one or more backends together in a project and how they all link together<p>It supports TypeScript / <em>JavaScript</em> (Express, Next.js, Angular, Angular HttpClient, hey-api, fetch, axios, Prisma, Drizzle, Sequelize, TypeORM, Orval and Supabase clients), Python (FastAPI, SQLModel), Go (net/http, chi, gin, GORM), and Rust (Axum, Tauri commands, Diesel). Database support is for SQL (tested with Postgres) and Java, C# and Dart get structure only in this preview release. It also has a read-only MCP server which agents can use to get Graphvein-verified information and not have to grep around files to figure things out.<p>No data leaves your computer (other than the try it environments you configure yourself), and everything is done locally, without any LLM (not even local LLMs). I do plan on adding LLM support in the future, but only building upon this base - for gap-filling, generation of wikis and other features which can use the deterministic core and build upon it. And it will remain opt-in even then.<p>Please feel free to check out the GitHub repo or the website (<a href=\"https://graphvein.com/\" rel=\"nofollow\">https://graphvein.com/</a>) to get more details. Please let me know which language support/<em>framework</em> would make this more appealing to use, or if you have any other feature requests."
+          },
+          "title": {
+            "matchLevel": "none",
+            "matchedWords": [],
+            "value": "Show HN: Graphvein – Trace calls to handlers and tables across repos, no LLM"
+          },
+          "url": {
+            "matchLevel": "none",
+            "matchedWords": [],
+            "value": "https://github.com/graphvein/graphvein/"
+          }
+        },
+        "_tags": [
+          "story",
+          "author_saptashwa",
+          "story_50656925",
+          "show_hn"
+        ],
+        "author": "saptashwa",
+        "children": [
+          50656945,
+          50690016,
+          50660556
+        ],
+        "created_at": "2026-11-26T16:36:38Z",
+        "created_at_i": 1795710998,
+        "num_comments": 1,
+        "objectID": "50656925",
+        "points": 3,
+        "story_id": 50656925,
+        "story_text": "As I started developing more projects using AI assistance over this year, I started facing the problem that most people have voiced against using AI - the overall architecture&#x2F;design of the project becomes known only to the agent, and you lose control of the project. I thought what if we could map the architecture, calls, routes, table schemas etc. from the code - that is how this project was born in October.<p>Now I searched a little bit and came upon a few different projects, but none of them did what I wanted to do - at least in full. And quite a few of them used LLMs themselves to do that - which could be plausibly wrong (hallucinated) and non deterministic. Therefore I have built this over the last 2 months to create a base which:<p>1. Extracts routes, table schema, request and response bodies across HTTP requests, Tauri calls etc.<p>2. Gives you an overview of the architecture which you can dive into including how each handler is linked to routes or tables - it works in both directions in a fan out mode from any layer<p>3. Gives you an overview of the table schema extracted from the project and how they link together<p>4. An OpenAPI spec extracted from the project, with a try-it mode like Swagger<p>5. Change impact and what changing a particular piece of code might impact across the stack<p>6. It supports zero or more frontends, and one or more backends together in a project and how they all link together<p>It supports TypeScript &#x2F; JavaScript (Express, Next.js, Angular, Angular HttpClient, hey-api, fetch, axios, Prisma, Drizzle, Sequelize, TypeORM, Orval and Supabase clients), Python (FastAPI, SQLModel), Go (net&#x2F;http, chi, gin, GORM), and Rust (Axum, Tauri commands, Diesel). Database support is for SQL (tested with Postgres) and Java, C# and Dart get structure only in this preview release. It also has a read-only MCP server which agents can use to get Graphvein-verified information and not have to grep around files to figure things out.<p>No data leaves your computer (other than the try it environments you configure yourself), and everything is done locally, without any LLM (not even local LLMs). I do plan on adding LLM support in the future, but only building upon this base - for gap-filling, generation of wikis and other features which can use the deterministic core and build upon it. And it will remain opt-in even then.<p>Please feel free to check out the GitHub repo or the website (<a href=\"https:&#x2F;&#x2F;graphvein.com&#x2F;\" rel=\"nofollow\">https:&#x2F;&#x2F;graphvein.com&#x2F;</a>) to get more details. Please let me know which language support&#x2F;framework would make this more appealing to use, or if you have any other feature requests.",
+        "title": "Show HN: Graphvein – Trace calls to handlers and tables across repos, no LLM",
+        "updated_at": "2026-11-29T19:49:39Z",
+        "url": "https://github.com/graphvein/graphvein/"
+      },
+      "source": "hackernews",
+      "summary": "As I started developing more projects using AI assistance over this year, I started facing the problem that most people have voiced against using AI - the overall architecture&#x2F;design of the project becomes known only to the agent, and you lose control of the project. I thought what if we could map the architecture, calls, routes, table schemas etc. from the code - that is how this project was born in October.<p>Now I searched a little bit and came upon a few different projects, but none of them did what I wanted to do - at least in full. And quite a few of them used LLMs themselves to do that - which could be plausibly wrong (hallucinated) and non deterministic. Therefore I have built this over the last 2 months to create a base which:<p>1. Extracts routes, table schema, request and response bodies across HTTP requests, Tauri calls etc.<p>2. Gives you an overview of the architecture which you can dive into including how each handler is linked to routes or tables - it works in both directions in a fan out mode from any layer<p>3. Gives you an overview of the table schema extracted from the project and how they link together<p>4. An OpenAPI spec extracted from the project, with a try-it mode like Swagger<p>5. Change impact and what changing a particular piece of code might impact across the stack<p>6. It supports zero or more frontends, and one or more backends together in a project and how they all link together<p>It supports TypeScript &#x2F; JavaScript (Express, Next.js, Angular, Angular HttpClient, hey-api, fetch, axios, Prisma, Drizzle, Sequelize, TypeORM, Orval and Supabase clients), Python (FastAPI, SQLModel), Go (net&#x2F;http, chi, gin, GORM), and Rust (Axum, Tauri commands, Diesel). Database support is for SQL (tested with Postgres) and Java, C# and Dart get structure only in this preview release. It also has a read-only MCP server which agents can use to get Graphvein-verified information and not have to grep around files to figure things out.<p>No data leaves your computer (other than the try it environments you configure yourself), and everything is done locally, without any LLM (not even local LLMs). I do plan on adding LLM support in the future, but only building upon this base - for gap-filling, generation of wikis and other features which can use the deterministic core and build upon it. And it will remain opt-in even then.<p>Please feel free to check out the GitHub repo or the website (<a href=\"https:&#x2F;&#x2F;graphvein.com&#x2F;\" rel=\"nofollow\">https:&#x2F;&#x2F;graphvein.com&#x2F;</a>) to get more details. Please let me know which language support&#x2F;framework would make this more appealing to use, or if you have any other feature requests.",
+      "title": "Show HN: Graphvein – Trace calls to handlers and tables across repos, no LLM",
+      "url": "https://github.com/graphvein/graphvein/"
+    },
+    {
+      "analysis": {
+        "category": "javascript_framework",
+        "recommendation": "пропустить",
+        "relevance_score": 0,
+        "status": "ok",
+        "summary": "Show HN: SQLite's canonical JavaScript/WASM now builds without Emscripten",
+        "tags": [
+          "javascript",
+          "sqlite",
+          "canonical build"
+        ],
+        "why_it_matters": "The new feature allows SQLite to build without Emscripten"
+      },
+      "id": "hackernews:50947108",
+      "metadata": {
+        "author": "sgbeal",
+        "comments": 0,
+        "hn_url": "https://news.ycombinator.com/item?id=50947108",
+        "points": 5,
+        "topics": [
+          "javascript_libraries"
+        ]
+      },
+      "published_at": "2026-12-18T04:48:50Z",
+      "raw": {
+        "_highlightResult": {
+          "author": {
+            "matchLevel": "none",
+            "matchedWords": [],
+            "value": "sgbeal"
+          },
+          "story_text": {
+            "fullyHighlighted": false,
+            "matchLevel": "partial",
+            "matchedWords": [
+              "library"
+            ],
+            "value": "As the maintainer of sqlite.org/wasm and its related code, it brings me great pleasure to have reached a 4.5-year-old milestone in the project:<p>The project's canonical JS/WASM build no longer requires Emscripten. It can build with any clang capable of generating WASM (including the WASI-SDK). This removes a third-party tool from our build chain, speeds up the build _drastically_[^build-speed], and cuts the sizes of both the WASM and JS files significantly (wasm -46kb, js -155kb(!) at the point of the feature merge)<p>The one outlier is the fiddle app, which hasn't yet been worth the trouble of applying this to it because it makes active use of Emscripten capabilities (whereas the <em>library</em> never has). It will, however, eventually be ported because doing so will cut my average build time from 6s to sub-1s. (That adds up quickly when one compiles this thing 50+ times a day.)<p>Much sweat, blood, and tears have been expended the past 4.5 years bending the JS and build process in uncomfortable, unsightly, and sometimes difficult-to-justify ways to get it to a point where it had only a single connection to Emscripten: the part where it hands us the WASM imports. That long-time brick wall but has finally be eliminated.<p>The tree can still be built with Emscripten, but it requires explicitly running &quot;make toolchain=emcc&quot; from the ext/wasm subdirectory. By default it uses whatever clang Emscripten bundles (just without all of the Emscripten tooling). That is considered a stopgap fallback measure and will not be supported long-term because a primary motivation for this change was to _not_ have to adapt on-the-fly to intermittent Emscripten regressions.<p>[^build-speed]: Emscripten necessarily builds JS/WASM files in conjoined pairs, so every update to any JS file causes a rebuild of six variants (vanilla, esm, and node, each in 32- and 64-bit varieties). Now we only need to rebuild the JS for 99% of changes (edits to the C files are rare in day-to-day maintenance) and only need to build 2 wasm files for the <em>library</em>: vanilla/esm/node all share the same WASM file and build in both 32-/64-bit forms (we neither test nor support the node build but the downstream npm folks take that part on)."
+          },
+          "title": {
+            "fullyHighlighted": false,
+            "matchLevel": "partial",
+            "matchedWords": [
+              "javascript"
+            ],
+            "value": "Show HN: SQLite's canonical <em>JavaScript</em>/WASM now builds without Emscripten"
+          },
+          "url": {
+            "matchLevel": "none",
+            "matchedWords": [],
+            "value": "https://sqlite.org/forum/forumpost/3609795cdc8d"
+          }
+        },
+        "_tags": [
+          "story",
+          "author_sgbeal",
+          "story_50947108",
+          "show_hn"
+        ],
+        "author": "sgbeal",
+        "children": [
+          50947414,
+          50957924
+        ],
+        "created_at": "2026-12-18T04:48:50Z",
+        "created_at_i": 1797569330,
+        "num_comments": 0,
+        "objectID": "50947108",
+        "points": 5,
+        "story_id": 50947108,
+        "story_text": "As the maintainer of sqlite.org&#x2F;wasm and its related code, it brings me great pleasure to have reached a 4.5-year-old milestone in the project:<p>The project&#x27;s canonical JS&#x2F;WASM build no longer requires Emscripten. It can build with any clang capable of generating WASM (including the WASI-SDK). This removes a third-party tool from our build chain, speeds up the build _drastically_[^build-speed], and cuts the sizes of both the WASM and JS files significantly (wasm -46kb, js -155kb(!) at the point of the feature merge)<p>The one outlier is the fiddle app, which hasn&#x27;t yet been worth the trouble of applying this to it because it makes active use of Emscripten capabilities (whereas the library never has). It will, however, eventually be ported because doing so will cut my average build time from 6s to sub-1s. (That adds up quickly when one compiles this thing 50+ times a day.)<p>Much sweat, blood, and tears have been expended the past 4.5 years bending the JS and build process in uncomfortable, unsightly, and sometimes difficult-to-justify ways to get it to a point where it had only a single connection to Emscripten: the part where it hands us the WASM imports. That long-time brick wall but has finally be eliminated.<p>The tree can still be built with Emscripten, but it requires explicitly running &quot;make toolchain=emcc&quot; from the ext&#x2F;wasm subdirectory. By default it uses whatever clang Emscripten bundles (just without all of the Emscripten tooling). That is considered a stopgap fallback measure and will not be supported long-term because a primary motivation for this change was to _not_ have to adapt on-the-fly to intermittent Emscripten regressions.<p>[^build-speed]: Emscripten necessarily builds JS&#x2F;WASM files in conjoined pairs, so every update to any JS file causes a rebuild of six variants (vanilla, esm, and node, each in 32- and 64-bit varieties). Now we only need to rebuild the JS for 99% of changes (edits to the C files are rare in day-to-day maintenance) and only need to build 2 wasm files for the library: vanilla&#x2F;esm&#x2F;node all share the same WASM file and build in both 32-&#x2F;64-bit forms (we neither test nor support the node build but the downstream npm folks take that part on).",
+        "title": "Show HN: SQLite's canonical JavaScript/WASM now builds without Emscripten",
+        "updated_at": "2026-12-21T04:14:28Z",
+        "url": "https://sqlite.org/forum/forumpost/3609795cdc8d"
+      },
+      "source": "hackernews",
+      "summary": "As the maintainer of sqlite.org&#x2F;wasm and its related code, it brings me great pleasure to have reached a 4.5-year-old milestone in the project:<p>The project&#x27;s canonical JS&#x2F;WASM build no longer requires Emscripten. It can build with any clang capable of generating WASM (including the WASI-SDK). This removes a third-party tool from our build chain, speeds up the build _drastically_[^build-speed], and cuts the sizes of both the WASM and JS files significantly (wasm -46kb, js -155kb(!) at the point of the feature merge)<p>The one outlier is the fiddle app, which hasn&#x27;t yet been worth the trouble of applying this to it because it makes active use of Emscripten capabilities (whereas the library never has). It will, however, eventually be ported because doing so will cut my average build time from 6s to sub-1s. (That adds up quickly when one compiles this thing 50+ times a day.)<p>Much sweat, blood, and tears have been expended the past 4.5 years bending the JS and build process in uncomfortable, unsightly, and sometimes difficult-to-justify ways to get it to a point where it had only a single connection to Emscripten: the part where it hands us the WASM imports. That long-time brick wall but has finally be eliminated.<p>The tree can still be built with Emscripten, but it requires explicitly running &quot;make toolchain=emcc&quot; from the ext&#x2F;wasm subdirectory. By default it uses whatever clang Emscripten bundles (just without all of the Emscripten tooling). That is considered a stopgap fallback measure and will not be supported long-term because a primary motivation for this change was to _not_ have to adapt on-the-fly to intermittent Emscripten regressions.<p>[^build-speed]: Emscripten necessarily builds JS&#x2F;WASM files in conjoined pairs, so every update to any JS file causes a rebuild of six variants (vanilla, esm, and node, each in 32- and 64-bit varieties). Now we only need to rebuild the JS for 99% of changes (edits to the C files are rare in day-to-day maintenance) and only need to build 2 wasm files for the library: vanilla&#x2F;esm&#x2F;node all share the same WASM file and build in both 32-&#x2F;64-bit forms (we neither test nor support the node build but the downstream npm folks take that part on).",
+      "title": "Show HN: SQLite's canonical JavaScript/WASM now builds without Emscripten",
+      "url": "https://sqlite.org/forum/forumpost/3609795cdc8d"
+    },
+    {
+      "analysis": {
+        "category": "javascript_framework",
+        "recommendation": "пропустить",
+        "relevance_score": 0,
+        "status": "ok",
+        "summary": "Jatayu – a private, self-hosted suite of apps with an assistant",
+        "tags": [
+          "javascript",
+          "self-hosted",
+          "apps"
+        ],
+        "why_it_matters": "The new feature allows Jatayu to host itself"
+      },
+      "id": "hackernews:51074862",
+      "metadata": {
+        "author": "harigov",
+        "comments": 0,
+        "hn_url": "https://news.ycombinator.com/item?id=51074862",
+        "points": 3,
+        "topics": [
+          "css_tools"
+        ]
+      },
+      "published_at": "2026-12-27T15:33:31Z",
+      "raw": {
+        "_highlightResult": {
+          "author": {
+            "matchLevel": "none",
+            "matchedWords": [],
+            "value": "harigov"
+          },
+          "story_text": {
+            "fullyHighlighted": false,
+            "matchLevel": "full",
+            "matchedWords": [
+              "css",
+              "tool"
+            ],
+            "value": "I wanted an assistant that knew enough about my life to be useful, so I built one I can host myself. To fully know my current life, it needs to know my mail, meetings, calendar, plans, health and what I have promised people. I didn't want to hand all that to a company, so I built Jatayu for myself, and it's what helping me stay organized.<p>What it does over a day:<p>- *Morning:* a one-page brief of what needs me, drawn from my mail, calendar, tasks and goals.<p>- *Mail:* it shows the replies I owe and the people who never answered me, and drafts replies the way I write to that person. Quick Cleanup and Scanner finally helped me manage spam that <em>took</em> over my inbox.<p>- *Meetings:* beforehand, it reminds me of the agenda and what I might want to discuss. Afterwards you get notes and action items, and the audio is deleted.<p>- *Goals:* &quot;piano, two hours a week&quot; becomes sessions in your tasks, and you can see whether they happened and which parts of my life got my time.<p>- *Reading:* newsletters, <em>RSS</em> and podcasts share one list. Listen to an article, or read a podcast. I can control my own ranking so it surfaces what I most care about.<p>- *Health:* sleep, workouts, meals, medications and labs sit together, so you can better manage your health.<p>These are full apps you can use without the AI, but sharing one encrypted vault is what makes the assistant good.<p>You can run it on your computer, or on a server with Docker Compose, with a private vault for each person. With local models, your questions and data stay on your hardware. With a hosted one, whatever it looks up to answer you goes to that provider. There's no telemetry, and it's MIT licensed.<p>It's in beta, but I have been using this app full-time for the past few weeks now on Ubuntu/Mac/iPhone and it works well for my needs. Windows is alpha, phone apps aren't out yet, mostly because the stores need vetting. Money, Practice, and Browser Extensions are in alpha.<p>3-minute film: &lt;<a href=\"https://getjatayu.app\" rel=\"nofollow\">https://getjatayu.app</a>&gt;  \nCode: &lt;<a href=\"https://github.com/harigov/jatayu\" rel=\"nofollow\">https://github.com/harigov/jatayu</a>&gt;"
+          },
+          "title": {
+            "matchLevel": "none",
+            "matchedWords": [],
+            "value": "Show HN: Jatayu – a private, self-hosted suite of apps with an assistant"
+          },
+          "url": {
+            "matchLevel": "none",
+            "matchedWords": [],
+            "value": "https://getjatayu.app/"
+          }
+        },
+        "_tags": [
+          "story",
+          "author_harigov",
+          "story_51074862",
+          "show_hn"
+        ],
+        "author": "harigov",
+        "children": [
+          51087792
+        ],
+        "created_at": "2026-12-27T15:33:31Z",
+        "created_at_i": 1798385611,
+        "num_comments": 0,
+        "objectID": "51074862",
+        "points": 3,
+        "story_id": 51074862,
+        "story_text": "I wanted an assistant that knew enough about my life to be useful, so I built one I can host myself. To fully know my current life, it needs to know my mail, meetings, calendar, plans, health and what I have promised people. I didn&#x27;t want to hand all that to a company, so I built Jatayu for myself, and it&#x27;s what helping me stay organized.<p>What it does over a day:<p>- *Morning:* a one-page brief of what needs me, drawn from my mail, calendar, tasks and goals.<p>- *Mail:* it shows the replies I owe and the people who never answered me, and drafts replies the way I write to that person. Quick Cleanup and Scanner finally helped me manage spam that took over my inbox.<p>- *Meetings:* beforehand, it reminds me of the agenda and what I might want to discuss. Afterwards you get notes and action items, and the audio is deleted.<p>- *Goals:* &quot;piano, two hours a week&quot; becomes sessions in your tasks, and you can see whether they happened and which parts of my life got my time.<p>- *Reading:* newsletters, RSS and podcasts share one list. Listen to an article, or read a podcast. I can control my own ranking so it surfaces what I most care about.<p>- *Health:* sleep, workouts, meals, medications and labs sit together, so you can better manage your health.<p>These are full apps you can use without the AI, but sharing one encrypted vault is what makes the assistant good.<p>You can run it on your computer, or on a server with Docker Compose, with a private vault for each person. With local models, your questions and data stay on your hardware. With a hosted one, whatever it looks up to answer you goes to that provider. There&#x27;s no telemetry, and it&#x27;s MIT licensed.<p>It&#x27;s in beta, but I have been using this app full-time for the past few weeks now on Ubuntu&#x2F;Mac&#x2F;iPhone and it works well for my needs. Windows is alpha, phone apps aren&#x27;t out yet, mostly because the stores need vetting. Money, Practice, and Browser Extensions are in alpha.<p>3-minute film: &lt;<a href=\"https:&#x2F;&#x2F;getjatayu.app\" rel=\"nofollow\">https:&#x2F;&#x2F;getjatayu.app</a>&gt;  \nCode: &lt;<a href=\"https:&#x2F;&#x2F;github.com&#x2F;harigov&#x2F;jatayu\" rel=\"nofollow\">https:&#x2F;&#x2F;github.com&#x2F;harigov&#x2F;jatayu</a>&gt;",
+        "title": "Show HN: Jatayu – a private, self-hosted suite of apps with an assistant",
+        "updated_at": "2026-12-28T14:11:42Z",
+        "url": "https://getjatayu.app/"
+      },
+      "source": "hackernews",
+      "summary": "I wanted an assistant that knew enough about my life to be useful, so I built one I can host myself. To fully know my current life, it needs to know my mail, meetings, calendar, plans, health and what I have promised people. I didn&#x27;t want to hand all that to a company, so I built Jatayu for myself, and it&#x27;s what helping me stay organized.<p>What it does over a day:<p>- *Morning:* a one-page brief of what needs me, drawn from my mail, calendar, tasks and goals.<p>- *Mail:* it shows the replies I owe and the people who never answered me, and drafts replies the way I write to that person. Quick Cleanup and Scanner finally helped me manage spam that took over my inbox.<p>- *Meetings:* beforehand, it reminds me of the agenda and what I might want to discuss. Afterwards you get notes and action items, and the audio is deleted.<p>- *Goals:* &quot;piano, two hours a week&quot; becomes sessions in your tasks, and you can see whether they happened and which parts of my life got my time.<p>- *Reading:* newsletters, RSS and podcasts share one list. Listen to an article, or read a podcast. I can control my own ranking so it surfaces what I most care about.<p>- *Health:* sleep, workouts, meals, medications and labs sit together, so you can better manage your health.<p>These are full apps you can use without the AI, but sharing one encrypted vault is what makes the assistant good.<p>You can run it on your computer, or on a server with Docker Compose, with a private vault for each person. With local models, your questions and data stay on your hardware. With a hosted one, whatever it looks up to answer you goes to that provider. There&#x27;s no telemetry, and it&#x27;s MIT licensed.<p>It&#x27;s in beta, but I have been using this app full-time for the past few weeks now on Ubuntu&#x2F;Mac&#x2F;iPhone and it works well for my needs. Windows is alpha, phone apps aren&#x27;t out yet, mostly because the stores need vetting. Money, Practice, and Browser Extensions are in alpha.<p>3-minute film: &lt;<a href=\"https:&#x2F;&#x2F;getjatayu.app\" rel=\"nofollow\">https:&#x2F;&#x2F;getjatayu.app</a>&gt;  \nCode: &lt;<a href=\"https:&#x2F;&#x2F;github.com&#x2F;harigov&#x2F;jatayu\" rel=\"nofollow\">https:&#x2F;&#x2F;github.com&#x2F;harigov&#x2F;jatayu</a>&gt;",
+      "title": "Show HN: Jatayu – a private, self-hosted suite of apps with an assistant",
+      "url": "https://getjatayu.app/"
+    },
+    {
+      "analysis": {
+        "category": "css_framework",
+        "recommendation": "пропустить",
+        "relevance_score": 0,
+        "status": "ok",
+        "summary": "Kerf – a CSS framework that fails the build on accessibility errors",
+        "tags": [
+          "css",
+          "framework",
+          "build on errors"
+        ],
+        "why_it_matters": "The new framework Kerf is a CSS framework that fails to build on accessibility errors"
+      },
+      "id": "hackernews:50795839",
+      "metadata": {
+        "author": "SourceCodeES",
+        "comments": 1,
+        "hn_url": "https://news.ycombinator.com/item?id=50795839",
+        "points": 3,
+        "topics": [
+          "css_frameworks"
+        ]
+      },
+      "published_at": "2026-12-07T14:47:32Z",
+      "raw": {
+        "_highlightResult": {
+          "author": {
+            "matchLevel": "none",
+            "matchedWords": [],
+            "value": "SourceCodeES"
+          },
+          "title": {
+            "fullyHighlighted": false,
+            "matchLevel": "full",
+            "matchedWords": [
+              "css",
+              "framework"
+            ],
+            "value": "Show HN: Kerf – a <em>CSS</em> <em>framework</em> that fails the build on accessibility errors"
+          },
+          "url": {
+            "matchLevel": "none",
+            "matchedWords": [],
+            "value": "https://kerfcss.dev/"
+          }
+        },
+        "_tags": [
+          "story",
+          "author_SourceCodeES",
+          "story_50795839",
+          "show_hn"
+        ],
+        "author": "SourceCodeES",
+        "children": [
+          50805532,
+          50887421
+        ],
+        "created_at": "2026-12-07T14:47:32Z",
+        "created_at_i": 1796654852,
+        "num_comments": 1,
+        "objectID": "50795839",
+        "points": 3,
+        "story_id": 50795839,
+        "title": "Show HN: Kerf – a CSS framework that fails the build on accessibility errors",
+        "updated_at": "2026-12-14T14:08:10Z",
+        "url": "https://kerfcss.dev/"
+      },
+      "source": "hackernews",
+      "summary": "",
+      "title": "Show HN: Kerf – a CSS framework that fails the build on accessibility errors",
+      "url": "https://kerfcss.dev/"
+    },
+    {
+      "analysis": {
+        "category": "web_technology",
+        "recommendation": "пропустить",
+        "relevance_score": 0,
+        "status": "ok",
+        "summary": "Trying to replicate how engineers work with Decispher",
+        "tags": [
+          "decispher",
+          "engineering",
+          "human engineers"
+        ],
+        "why_it_matters": "The new feature allows Decispher to mimic how human engineers work"
+      },
+      "id": "hackernews:51060203",
+      "metadata": {
+        "author": "iamalizaidi",
+        "comments": 0,
+        "hn_url": "https://news.ycombinator.com/item?id=51060203",
+        "points": 2,
+        "topics": [
+          "web_technologies"
+        ]
+      },
+      "published_at": "2026-12-26T12:07:42Z",
+      "raw": {
+        "_highlightResult": {
+          "author": {
+            "matchLevel": "none",
+            "matchedWords": [],
+            "value": "iamalizaidi"
+          },
+          "story_text": {
+            "fullyHighlighted": false,
+            "matchLevel": "full",
+            "matchedWords": [
+              "frontend"
+            ],
+            "value": "Hi HN,<p>I am Ali, and I am building Decispher. AI basically mimics how the human mind thinks. With Decispher, I am trying to mimic how human engineers work.<p>What qualities does an impactful human developer have?<p>1) Context of the project and its anomalies\n2) Coding knowledge\n3) A unique way of accomplishing things<p>The 2nd point is covered by today's LLMs and AI agents. What they lack, and what's equally beneficial, is points 1 and 3. That's why we see some devs work brilliantly with AI while others struggle. It's not because their agent is dumb, it's mainly because it doesn't have context around the problem.<p>To tackle this, I have built the Decispher Context Engine. It silently captures fragments of context across engineering workflows like Slack, Jira, PRs, and coding sessions, and fuses all of them into a single queryable context. This context is later passed on smartly to a dev or agent working on a similar problem, so even a lame prompt or a new piece of work turns out great.<p>For point 3, we have Decispher Memory. It stores what an agent needs to remember while working, like coding preferences, working style and so on. You can also group similar memories into sets, like a <em>frontend</em>-set, to inject common memories in one go.<p>Hope you like it!<p>Try it here at <a href=\"https://decispher.com\" rel=\"nofollow\">https://decispher.com</a>"
+          },
+          "title": {
+            "matchLevel": "none",
+            "matchedWords": [],
+            "value": "Show HN: Trying to replicate how engineers work with Decispher"
+          }
+        },
+        "_tags": [
+          "story",
+          "author_iamalizaidi",
+          "story_51060203",
+          "show_hn"
+        ],
+        "author": "iamalizaidi",
+        "created_at": "2026-12-26T12:07:42Z",
+        "created_at_i": 1798286862,
+        "num_comments": 0,
+        "objectID": "51060203",
+        "points": 2,
+        "story_id": 51060203,
+        "story_text": "Hi HN,<p>I am Ali, and I am building Decispher. AI basically mimics how the human mind thinks. With Decispher, I am trying to mimic how human engineers work.<p>What qualities does an impactful human developer have?<p>1) Context of the project and its anomalies\n2) Coding knowledge\n3) A unique way of accomplishing things<p>The 2nd point is covered by today&#x27;s LLMs and AI agents. What they lack, and what&#x27;s equally beneficial, is points 1 and 3. That&#x27;s why we see some devs work brilliantly with AI while others struggle. It&#x27;s not because their agent is dumb, it&#x27;s mainly because it doesn&#x27;t have context around the problem.<p>To tackle this, I have built the Decispher Context Engine. It silently captures fragments of context across engineering workflows like Slack, Jira, PRs, and coding sessions, and fuses all of them into a single queryable context. This context is later passed on smartly to a dev or agent working on a similar problem, so even a lame prompt or a new piece of work turns out great.<p>For point 3, we have Decispher Memory. It stores what an agent needs to remember while working, like coding preferences, working style and so on. You can also group similar memories into sets, like a frontend-set, to inject common memories in one go.<p>Hope you like it!<p>Try it here at <a href=\"https:&#x2F;&#x2F;decispher.com\" rel=\"nofollow\">https:&#x2F;&#x2F;decispher.com</a>",
+        "title": "Show HN: Trying to replicate how engineers work with Decispher",
+        "updated_at": "2026-12-26T12:11:20Z"
+      },
+      "source": "hackernews",
+      "summary": "Hi HN,<p>I am Ali, and I am building Decispher. AI basically mimics how the human mind thinks. With Decispher, I am trying to mimic how human engineers work.<p>What qualities does an impactful human developer have?<p>1) Context of the project and its anomalies\n2) Coding knowledge\n3) A unique way of accomplishing things<p>The 2nd point is covered by today&#x27;s LLMs and AI agents. What they lack, and what&#x27;s equally beneficial, is points 1 and 3. That&#x27;s why we see some devs work brilliantly with AI while others struggle. It&#x27;s not because their agent is dumb, it&#x27;s mainly because it doesn&#x27;t have context around the problem.<p>To tackle this, I have built the Decispher Context Engine. It silently captures fragments of context across engineering workflows like Slack, Jira, PRs, and coding sessions, and fuses all of them into a single queryable context. This context is later passed on smartly to a dev or agent working on a similar problem, so even a lame prompt or a new piece of work turns out great.<p>For point 3, we have Decispher Memory. It stores what an agent needs to remember while working, like coding preferences, working style and so on. You can also group similar memories into sets, like a frontend-set, to inject common memories in one go.<p>Hope you like it!<p>Try it here at <a href=\"https:&#x2F;&#x2F;decispher.com\" rel=\"nofollow\">https:&#x2F;&#x2F;decispher.com</a>",
+      "title": "Show HN: Trying to replicate how engineers work with Decispher",
+      "url": "https://news.ycombinator.com/item?id=51060203"
+    },
+    {
+      "analysis": {
+        "category": "javascript_framework",
+        "recommendation": "пропустить",
+        "relevance_score": 0,
+        "status": "ok",
+        "summary": "Show HN: mib – A 300KiB Vim-Style Markdown Scratchpad for Linux / Wayland",
+        "tags": [
+          "vim",
+          "markdown",
+          "scratchpad"
+        ],
+        "why_it_matters": "This is a 300KiB Vim-Style Markdown Scratchpad for Linux / Wayland, which is a popular tool for text"
+      },
+      "id": "hackernews:50456803",
+      "metadata": {
+        "author": "osigurdson",
+        "comments": 0,
+        "hn_url": "https://news.ycombinator.com/item?id=50456803",
+        "points": 4,
+        "topics": [
+          "javascript_frameworks"
+        ]
+      },
+      "published_at": "2026-11-11T18:33:24Z",
+      "raw": {
+        "_highlightResult": {
+          "author": {
+            "matchLevel": "none",
+            "matchedWords": [],
+            "value": "osigurdson"
+          },
+          "story_text": {
+            "fullyHighlighted": false,
+            "matchLevel": "full",
+            "matchedWords": [
+              "javascript",
+              "framework"
+            ],
+            "value": "I tend to make a lot of scratch notes as a way to help me think. These usually don't last very long and what does survive usually ends up in a git repo, a wiki or (most often) just gets thrown away.<p>I was using Obsidian for this, but gosh, 4 or 5 Electron processes just for throwaway notes seemed like overkill. Neovim is a better fit but I like it just the way it is for coding and didn't want to install any image plug-ins for that.<p>mib is a bit like a basic Vim editor, with a few Obsidian features cherry-picked and a workflow optimized around scratch notes (with just 9 glorious pages - no files or folders to organize).<p>It's called &quot;mib&quot; because it is, and always will be under 1MiB (currently &lt; 300KiB). Its a fully local, native app that is smaller than some <em>JavaScript</em> <em>frameworks</em>.<p>Disclosure: I still write a lot of code by hand but this project is 100% AI generated (Claude and Codex). I was a tough taskmaster though - we worked through a lot of approaches to arrive at something this small."
+          },
+          "title": {
+            "matchLevel": "none",
+            "matchedWords": [],
+            "value": "Show HN: mib – A 300KiB Vim-Style Markdown Scratchpad for Linux / Wayland"
+          },
+          "url": {
+            "matchLevel": "none",
+            "matchedWords": [],
+            "value": "https://github.com/osigurdson/mib"
+          }
+        },
+        "_tags": [
+          "story",
+          "author_osigurdson",
+          "story_50456803",
+          "show_hn"
+        ],
+        "author": "osigurdson",
+        "created_at": "2026-11-11T18:33:24Z",
+        "created_at_i": 1794422004,
+        "num_comments": 0,
+        "objectID": "50456803",
+        "points": 4,
+        "story_id": 50456803,
+        "story_text": "I tend to make a lot of scratch notes as a way to help me think. These usually don&#x27;t last very long and what does survive usually ends up in a git repo, a wiki or (most often) just gets thrown away.<p>I was using Obsidian for this, but gosh, 4 or 5 Electron processes just for throwaway notes seemed like overkill. Neovim is a better fit but I like it just the way it is for coding and didn&#x27;t want to install any image plug-ins for that.<p>mib is a bit like a basic Vim editor, with a few Obsidian features cherry-picked and a workflow optimized around scratch notes (with just 9 glorious pages - no files or folders to organize).<p>It&#x27;s called &quot;mib&quot; because it is, and always will be under 1MiB (currently &lt; 300KiB). Its a fully local, native app that is smaller than some JavaScript frameworks.<p>Disclosure: I still write a lot of code by hand but this project is 100% AI generated (Claude and Codex). I was a tough taskmaster though - we worked through a lot of approaches to arrive at something this small.",
+        "title": "Show HN: mib – A 300KiB Vim-Style Markdown Scratchpad for Linux / Wayland",
+        "updated_at": "2026-11-27T01:35:13Z",
+        "url": "https://github.com/osigurdson/mib"
+      },
+      "source": "hackernews",
+      "summary": "I tend to make a lot of scratch notes as a way to help me think. These usually don&#x27;t last very long and what does survive usually ends up in a git repo, a wiki or (most often) just gets thrown away.<p>I was using Obsidian for this, but gosh, 4 or 5 Electron processes just for throwaway notes seemed like overkill. Neovim is a better fit but I like it just the way it is for coding and didn&#x27;t want to install any image plug-ins for that.<p>mib is a bit like a basic Vim editor, with a few Obsidian features cherry-picked and a workflow optimized around scratch notes (with just 9 glorious pages - no files or folders to organize).<p>It&#x27;s called &quot;mib&quot; because it is, and always will be under 1MiB (currently &lt; 300KiB). Its a fully local, native app that is smaller than some JavaScript frameworks.<p>Disclosure: I still write a lot of code by hand but this project is 100% AI generated (Claude and Codex). I was a tough taskmaster though - we worked through a lot of approaches to arrive at something this small.",
+      "title": "Show HN: mib – A 300KiB Vim-Style Markdown Scratchpad for Linux / Wayland",
+      "url": "https://github.com/osigurdson/mib"
+    },
+    {
+      "analysis": {
+        "category": "javascript_framework",
+        "recommendation": "пропустить",
+        "relevance_score": 0,
+        "status": "ok",
+        "summary": "Show HN: Python, NumPy, C++/WASM, SIMD, GPU in one editable browser benchmark",
+        "tags": [
+          "python",
+          "numpy",
+          "c++/wasm"
+        ],
+        "why_it_matters": "This is a benchmark for Python, NumPy, C++/WASM, SIMD, GPU in one editable browser, which is useful"
+      },
+      "id": "hackernews:50907484",
+      "metadata": {
+        "author": "pstomi",
+        "comments": 0,
+        "hn_url": "https://news.ycombinator.com/item?id=50907484",
+        "points": 4,
+        "topics": [
+          "javascript_libraries"
+        ]
+      },
+      "published_at": "2026-12-15T17:05:56Z",
+      "raw": {
+        "_highlightResult": {
+          "author": {
+            "matchLevel": "none",
+            "matchedWords": [],
+            "value": "pstomi"
+          },
+          "story_text": {
+            "fullyHighlighted": false,
+            "matchLevel": "full",
+            "matchedWords": [
+              "javascript",
+              "library"
+            ],
+            "value": "Hi HN, I'm Pascal, the author.<p>Mandelbench computes one Mandelbrot picture seven ways, all from Python in your browser: plain Python, NumPy, <em>JavaScript</em>, C++ compiled to WebAssembly (on one core, on all cores, and tuned with SIMD), and a GPU shader.<p>It runs on Pyodide and Dear ImGui Bundle, a <em>library</em> I wrote and maintain. An AI wrote most of the code, under my direction.<p>If you feel like it, open the &quot;Your turn&quot; tab and try to make it faster with your own code. The page checks that every pixel still matches.<p>For those interested, I wrote a short article about what I discovered along the way:<p><a href=\"https://codeballads.studio/how-fast-can-python-and-your-computer-be/\" rel=\"nofollow\">https://codeballads.studio/how-fast-can-python-and-your-comp...</a><p>And if you have a minute or two, I'd love to see your results, especially from machines I don't have (AMD GPUs, Android phones): the Compare tab lets you share your run. Nothing is sent until you click."
+          },
+          "title": {
+            "matchLevel": "none",
+            "matchedWords": [],
+            "value": "Show HN: Python, NumPy, C++/WASM, SIMD, GPU in one editable browser benchmark"
+          },
+          "url": {
+            "matchLevel": "none",
+            "matchedWords": [],
+            "value": "https://codeballads.studio/mandelbench/"
+          }
+        },
+        "_tags": [
+          "story",
+          "author_pstomi",
+          "story_50907484",
+          "show_hn"
+        ],
+        "author": "pstomi",
+        "children": [
+          50917042
+        ],
+        "created_at": "2026-12-15T17:05:56Z",
+        "created_at_i": 1797354356,
+        "num_comments": 0,
+        "objectID": "50907484",
+        "points": 4,
+        "story_id": 50907484,
+        "story_text": "Hi HN, I&#x27;m Pascal, the author.<p>Mandelbench computes one Mandelbrot picture seven ways, all from Python in your browser: plain Python, NumPy, JavaScript, C++ compiled to WebAssembly (on one core, on all cores, and tuned with SIMD), and a GPU shader.<p>It runs on Pyodide and Dear ImGui Bundle, a library I wrote and maintain. An AI wrote most of the code, under my direction.<p>If you feel like it, open the &quot;Your turn&quot; tab and try to make it faster with your own code. The page checks that every pixel still matches.<p>For those interested, I wrote a short article about what I discovered along the way:<p><a href=\"https:&#x2F;&#x2F;codeballads.studio&#x2F;how-fast-can-python-and-your-computer-be&#x2F;\" rel=\"nofollow\">https:&#x2F;&#x2F;codeballads.studio&#x2F;how-fast-can-python-and-your-comp...</a><p>And if you have a minute or two, I&#x27;d love to see your results, especially from machines I don&#x27;t have (AMD GPUs, Android phones): the Compare tab lets you share your run. Nothing is sent until you click.",
+        "title": "Show HN: Python, NumPy, C++/WASM, SIMD, GPU in one editable browser benchmark",
+        "updated_at": "2026-12-16T16:45:27Z",
+        "url": "https://codeballads.studio/mandelbench/"
+      },
+      "source": "hackernews",
+      "summary": "Hi HN, I&#x27;m Pascal, the author.<p>Mandelbench computes one Mandelbrot picture seven ways, all from Python in your browser: plain Python, NumPy, JavaScript, C++ compiled to WebAssembly (on one core, on all cores, and tuned with SIMD), and a GPU shader.<p>It runs on Pyodide and Dear ImGui Bundle, a library I wrote and maintain. An AI wrote most of the code, under my direction.<p>If you feel like it, open the &quot;Your turn&quot; tab and try to make it faster with your own code. The page checks that every pixel still matches.<p>For those interested, I wrote a short article about what I discovered along the way:<p><a href=\"https:&#x2F;&#x2F;codeballads.studio&#x2F;how-fast-can-python-and-your-computer-be&#x2F;\" rel=\"nofollow\">https:&#x2F;&#x2F;codeballads.studio&#x2F;how-fast-can-python-and-your-comp...</a><p>And if you have a minute or two, I&#x27;d love to see your results, especially from machines I don&#x27;t have (AMD GPUs, Android phones): the Compare tab lets you share your run. Nothing is sent until you click.",
+      "title": "Show HN: Python, NumPy, C++/WASM, SIMD, GPU in one editable browser benchmark",
+      "url": "https://codeballads.studio/mandelbench/"
+    },
+    {
+      "analysis": {
+        "category": "javascript_framework",
+        "recommendation": "пропустить",
+        "relevance_score": 0,
+        "status": "ok",
+        "summary": "Show HN: Bento, an IDE for back end devs in agentic coding era, built in Go",
         "tags": [
           "go",
-          "programming"
+          "ide",
+          "back-end"
         ],
-        "why_it_matters": "Bento is an IDE for back-end developers in the agentic coding era, built in Go, which offers a"
+        "why_it_matters": "This is an IDE for back-end devs in the agentic coding era, built in Go, which is useful for back-er"
       },
       "id": "hackernews:51007067",
       "metadata": {
@@ -625,783 +1386,17 @@
     },
     {
       "analysis": {
-        "category": "javascript_library",
-        "recommendation": "пропустить",
-        "relevance_score": 0,
-        "status": "ok",
-        "summary": "Surveil.watch – Magic: The Gathering Meta Viewer (Node.js, SQLite)",
-        "tags": [
-          "magic",
-          "the-gathering",
-          "meta-viewer"
-        ],
-        "why_it_matters": "Surveil.watch is a Magic: The Gathering Meta Viewer (Node.js, SQLite) that allows you to do all your"
-      },
-      "id": "hackernews:50867547",
-      "metadata": {
-        "author": "Otman77",
-        "comments": 0,
-        "hn_url": "https://news.ycombinator.com/item?id=50867547",
-        "points": 2,
-        "topics": [
-          "css_frameworks"
-        ]
-      },
-      "published_at": "2026-12-12T17:39:26Z",
-      "raw": {
-        "_highlightResult": {
-          "author": {
-            "matchLevel": "none",
-            "matchedWords": [],
-            "value": "Otman77"
-          },
-          "story_text": {
-            "fullyHighlighted": false,
-            "matchLevel": "full",
-            "matchedWords": [
-              "css",
-              "framework"
-            ],
-            "value": "Hello, I'm Otman.<p>I've made a website about Magic: The Gathering and I wanted to share it to get feedback and such.<p>I've done it because I enjoy MTG and I do programming as a hobbyist. I tried to do a scraper that I published on NPM like two or three years ago (mtg-scraper2), and after abandoning it at some point, I thought of making a website directly.<p>My goal is to have a simple and direct website about the metagame of MTG, and adding more features over time. Also I wanted it to be fast.<p>My tech stack is: Node.js (26+), Zod, Fastify, EtaJS, SQLite (node:sqlite) and as few deps as possible outside of that (mostly fastify plugins).<p>I also use BunnyNet for CDN/DNS and main storage, Ionos for VPS because it is cheap (Tho I hesitate for moving on Hetzner or OVH) with Debian on it, Porkbun for the domain. I also have Google Cloud for &quot;Archive Cloud storage&quot; and I plan to use more stuff there (I want to learn to use data stuff more, and Vertex too).<p>The views are pure HTML/<em>CSS</em> because I don't need a JS <em>framework</em> nor <em>CSS</em> <em>framework</em>, I wrote most of the HTML but I let Gemini deal with the <em>CSS</em> mostly. (It is hard for me to &quot;see things&quot; and I tend to do the bare minimum)<p>For the website in itself I have tried to make the archetypes as correct as possible but I'm not into certain formats so it will be enhanced over time, there are probably a few bugs here and there but I'm happy with the overall result.<p>At the moment the data comes from Magic Online mostly, but I want to expand to IRL events.<p>I made a prototype the past summer about the website and decided to give it a real go late September and first published late October. Gemini helped a lot on which indexes in the DB and explaining concepts to me I was not even aware of (for the FTS-ish thing for the card search, as an example).<p>It is a lot of fun to experiment and do that thing really and I plan to make more stuff.<p>Happy to get feedback about the project if you're interested."
-          },
-          "title": {
-            "matchLevel": "none",
-            "matchedWords": [],
-            "value": "Show HN: Surveil.watch – Magic: The Gathering Meta Viewer (Node.js, SQLite)"
-          },
-          "url": {
-            "matchLevel": "none",
-            "matchedWords": [],
-            "value": "https://surveil.watch/"
-          }
-        },
-        "_tags": [
-          "story",
-          "author_Otman77",
-          "story_50867547",
-          "show_hn"
-        ],
-        "author": "Otman77",
-        "created_at": "2026-12-12T17:39:26Z",
-        "created_at_i": 1797097166,
-        "num_comments": 0,
-        "objectID": "50867547",
-        "points": 2,
-        "story_id": 50867547,
-        "story_text": "Hello, I&#x27;m Otman.<p>I&#x27;ve made a website about Magic: The Gathering and I wanted to share it to get feedback and such.<p>I&#x27;ve done it because I enjoy MTG and I do programming as a hobbyist. I tried to do a scraper that I published on NPM like two or three years ago (mtg-scraper2), and after abandoning it at some point, I thought of making a website directly.<p>My goal is to have a simple and direct website about the metagame of MTG, and adding more features over time. Also I wanted it to be fast.<p>My tech stack is: Node.js (26+), Zod, Fastify, EtaJS, SQLite (node:sqlite) and as few deps as possible outside of that (mostly fastify plugins).<p>I also use BunnyNet for CDN&#x2F;DNS and main storage, Ionos for VPS because it is cheap (Tho I hesitate for moving on Hetzner or OVH) with Debian on it, Porkbun for the domain. I also have Google Cloud for &quot;Archive Cloud storage&quot; and I plan to use more stuff there (I want to learn to use data stuff more, and Vertex too).<p>The views are pure HTML&#x2F;CSS because I don&#x27;t need a JS framework nor CSS framework, I wrote most of the HTML but I let Gemini deal with the CSS mostly. (It is hard for me to &quot;see things&quot; and I tend to do the bare minimum)<p>For the website in itself I have tried to make the archetypes as correct as possible but I&#x27;m not into certain formats so it will be enhanced over time, there are probably a few bugs here and there but I&#x27;m happy with the overall result.<p>At the moment the data comes from Magic Online mostly, but I want to expand to IRL events.<p>I made a prototype the past summer about the website and decided to give it a real go late September and first published late October. Gemini helped a lot on which indexes in the DB and explaining concepts to me I was not even aware of (for the FTS-ish thing for the card search, as an example).<p>It is a lot of fun to experiment and do that thing really and I plan to make more stuff.<p>Happy to get feedback about the project if you&#x27;re interested.",
-        "title": "Show HN: Surveil.watch – Magic: The Gathering Meta Viewer (Node.js, SQLite)",
-        "updated_at": "2026-12-12T21:50:30Z",
-        "url": "https://surveil.watch/"
-      },
-      "source": "hackernews",
-      "summary": "Hello, I&#x27;m Otman.<p>I&#x27;ve made a website about Magic: The Gathering and I wanted to share it to get feedback and such.<p>I&#x27;ve done it because I enjoy MTG and I do programming as a hobbyist. I tried to do a scraper that I published on NPM like two or three years ago (mtg-scraper2), and after abandoning it at some point, I thought of making a website directly.<p>My goal is to have a simple and direct website about the metagame of MTG, and adding more features over time. Also I wanted it to be fast.<p>My tech stack is: Node.js (26+), Zod, Fastify, EtaJS, SQLite (node:sqlite) and as few deps as possible outside of that (mostly fastify plugins).<p>I also use BunnyNet for CDN&#x2F;DNS and main storage, Ionos for VPS because it is cheap (Tho I hesitate for moving on Hetzner or OVH) with Debian on it, Porkbun for the domain. I also have Google Cloud for &quot;Archive Cloud storage&quot; and I plan to use more stuff there (I want to learn to use data stuff more, and Vertex too).<p>The views are pure HTML&#x2F;CSS because I don&#x27;t need a JS framework nor CSS framework, I wrote most of the HTML but I let Gemini deal with the CSS mostly. (It is hard for me to &quot;see things&quot; and I tend to do the bare minimum)<p>For the website in itself I have tried to make the archetypes as correct as possible but I&#x27;m not into certain formats so it will be enhanced over time, there are probably a few bugs here and there but I&#x27;m happy with the overall result.<p>At the moment the data comes from Magic Online mostly, but I want to expand to IRL events.<p>I made a prototype the past summer about the website and decided to give it a real go late September and first published late October. Gemini helped a lot on which indexes in the DB and explaining concepts to me I was not even aware of (for the FTS-ish thing for the card search, as an example).<p>It is a lot of fun to experiment and do that thing really and I plan to make more stuff.<p>Happy to get feedback about the project if you&#x27;re interested.",
-      "title": "Show HN: Surveil.watch – Magic: The Gathering Meta Viewer (Node.js, SQLite)",
-      "url": "https://surveil.watch/"
-    },
-    {
-      "analysis": {
-        "category": "javascript_library",
-        "recommendation": "пропустить",
-        "relevance_score": 0,
-        "status": "ok",
-        "summary": "Clangwerk – Ultrafast compiling patch for Clang",
-        "tags": [
-          "clang",
-          "programming"
-        ],
-        "why_it_matters": "Clangwerk is a patch for Clang that allows for Ultrafast compiling, which can be useful in certain"
-      },
-      "id": "hackernews:51083774",
-      "metadata": {
-        "author": "temporal_123",
-        "comments": 0,
-        "hn_url": "https://news.ycombinator.com/item?id=51083774",
-        "points": 6,
-        "topics": [
-          "web_technologies"
-        ]
-      },
-      "published_at": "2026-12-28T08:18:52Z",
-      "raw": {
-        "_highlightResult": {
-          "author": {
-            "matchLevel": "none",
-            "matchedWords": [],
-            "value": "temporal_123"
-          },
-          "story_text": {
-            "fullyHighlighted": false,
-            "matchLevel": "full",
-            "matchedWords": [
-              "frontend"
-            ],
-            "value": "After the release of FLTC, and seeing the huge number of issues due to standard library reimplementation, I was wondering if reinventing the wheel was necessary, how much of that Clang could do while keeping its <em>front end</em> and libraries.<p>Clangwerk is Clang 23 with several small patches, plus a server that keeps parsed headers in memory. Files start as forks of a process that has already read the headers, and functions are guaranteed to compile once. TPDE generates the code and mold links it.<p>RocksDB (351 files), debug build, Ryzen 9 5950X:<p><pre><code>  Full build:         Clang 31.8 s, Clangwerk 3.07 s\n  Edit one function:  Clang 0.67-3.85 s, Clangwerk 0.14-0.34 s\n</code></pre>\nFTLC is still a bit faster on full builds: 2.05 s.<p>For now, it makes debug builds only, on x86-64 Linux (arm64 is experimental), and it doesn't build libraries yet. Optimized builds are in the works.<p>I hope it speeds up your compile and test loops, like I hope it will for mine.<p>Would you like to have this functionality integrated into mainstream Clang?"
-          },
-          "title": {
-            "matchLevel": "none",
-            "matchedWords": [],
-            "value": "Show HN: Clangwerk – Ultrafast compiling patch for Clang"
-          },
-          "url": {
-            "matchLevel": "none",
-            "matchedWords": [],
-            "value": "https://github.com/bonninr/clangwerk"
-          }
-        },
-        "_tags": [
-          "story",
-          "author_temporal_123",
-          "story_51083774",
-          "show_hn"
-        ],
-        "author": "temporal_123",
-        "created_at": "2026-12-28T08:18:52Z",
-        "created_at_i": 1798445932,
-        "num_comments": 0,
-        "objectID": "51083774",
-        "points": 6,
-        "story_id": 51083774,
-        "story_text": "After the release of FLTC, and seeing the huge number of issues due to standard library reimplementation, I was wondering if reinventing the wheel was necessary, how much of that Clang could do while keeping its front end and libraries.<p>Clangwerk is Clang 23 with several small patches, plus a server that keeps parsed headers in memory. Files start as forks of a process that has already read the headers, and functions are guaranteed to compile once. TPDE generates the code and mold links it.<p>RocksDB (351 files), debug build, Ryzen 9 5950X:<p><pre><code>  Full build:         Clang 31.8 s, Clangwerk 3.07 s\n  Edit one function:  Clang 0.67-3.85 s, Clangwerk 0.14-0.34 s\n</code></pre>\nFTLC is still a bit faster on full builds: 2.05 s.<p>For now, it makes debug builds only, on x86-64 Linux (arm64 is experimental), and it doesn&#x27;t build libraries yet. Optimized builds are in the works.<p>I hope it speeds up your compile and test loops, like I hope it will for mine.<p>Would you like to have this functionality integrated into mainstream Clang?",
-        "title": "Show HN: Clangwerk – Ultrafast compiling patch for Clang",
-        "updated_at": "2026-12-28T18:22:59Z",
-        "url": "https://github.com/bonninr/clangwerk"
-      },
-      "source": "hackernews",
-      "summary": "After the release of FLTC, and seeing the huge number of issues due to standard library reimplementation, I was wondering if reinventing the wheel was necessary, how much of that Clang could do while keeping its front end and libraries.<p>Clangwerk is Clang 23 with several small patches, plus a server that keeps parsed headers in memory. Files start as forks of a process that has already read the headers, and functions are guaranteed to compile once. TPDE generates the code and mold links it.<p>RocksDB (351 files), debug build, Ryzen 9 5950X:<p><pre><code>  Full build:         Clang 31.8 s, Clangwerk 3.07 s\n  Edit one function:  Clang 0.67-3.85 s, Clangwerk 0.14-0.34 s\n</code></pre>\nFTLC is still a bit faster on full builds: 2.05 s.<p>For now, it makes debug builds only, on x86-64 Linux (arm64 is experimental), and it doesn&#x27;t build libraries yet. Optimized builds are in the works.<p>I hope it speeds up your compile and test loops, like I hope it will for mine.<p>Would you like to have this functionality integrated into mainstream Clang?",
-      "title": "Show HN: Clangwerk – Ultrafast compiling patch for Clang",
-      "url": "https://github.com/bonninr/clangwerk"
-    },
-    {
-      "analysis": {
-        "category": "javascript_framework",
-        "recommendation": "пропустить",
-        "relevance_score": 0,
-        "status": "ok",
-        "summary": "Show HN: Graphvein – Trace calls to handlers and tables across repos, no LLM",
-        "tags": [
-          "javascript",
-          "framework",
-          "graphvein"
-        ],
-        "why_it_matters": "The new framework Graphvein aims to trace calls to handlers and tables across repositories, making a"
-      },
-      "id": "hackernews:50656925",
-      "metadata": {
-        "author": "saptashwa",
-        "comments": 1,
-        "hn_url": "https://news.ycombinator.com/item?id=50656925",
-        "points": 3,
-        "topics": [
-          "javascript_frameworks"
-        ]
-      },
-      "published_at": "2026-11-26T16:36:38Z",
-      "raw": {
-        "_highlightResult": {
-          "author": {
-            "matchLevel": "none",
-            "matchedWords": [],
-            "value": "saptashwa"
-          },
-          "story_text": {
-            "fullyHighlighted": false,
-            "matchLevel": "full",
-            "matchedWords": [
-              "javascript",
-              "framework"
-            ],
-            "value": "As I started developing more projects using AI assistance over this year, I started facing the problem that most people have voiced against using AI - the overall architecture/design of the project becomes known only to the agent, and you lose control of the project. I thought what if we could map the architecture, calls, routes, table schemas etc. from the code - that is how this project was born in October.<p>Now I searched a little bit and came upon a few different projects, but none of them did what I wanted to do - at least in full. And quite a few of them used LLMs themselves to do that - which could be plausibly wrong (hallucinated) and non deterministic. Therefore I have built this over the last 2 months to create a base which:<p>1. Extracts routes, table schema, request and response bodies across HTTP requests, Tauri calls etc.<p>2. Gives you an overview of the architecture which you can dive into including how each handler is linked to routes or tables - it works in both directions in a fan out mode from any layer<p>3. Gives you an overview of the table schema extracted from the project and how they link together<p>4. An OpenAPI spec extracted from the project, with a try-it mode like Swagger<p>5. Change impact and what changing a particular piece of code might impact across the stack<p>6. It supports zero or more frontends, and one or more backends together in a project and how they all link together<p>It supports TypeScript / <em>JavaScript</em> (Express, Next.js, Angular, Angular HttpClient, hey-api, fetch, axios, Prisma, Drizzle, Sequelize, TypeORM, Orval and Supabase clients), Python (FastAPI, SQLModel), Go (net/http, chi, gin, GORM), and Rust (Axum, Tauri commands, Diesel). Database support is for SQL (tested with Postgres) and Java, C# and Dart get structure only in this preview release. It also has a read-only MCP server which agents can use to get Graphvein-verified information and not have to grep around files to figure things out.<p>No data leaves your computer (other than the try it environments you configure yourself), and everything is done locally, without any LLM (not even local LLMs). I do plan on adding LLM support in the future, but only building upon this base - for gap-filling, generation of wikis and other features which can use the deterministic core and build upon it. And it will remain opt-in even then.<p>Please feel free to check out the GitHub repo or the website (<a href=\"https://graphvein.com/\" rel=\"nofollow\">https://graphvein.com/</a>) to get more details. Please let me know which language support/<em>framework</em> would make this more appealing to use, or if you have any other feature requests."
-          },
-          "title": {
-            "matchLevel": "none",
-            "matchedWords": [],
-            "value": "Show HN: Graphvein – Trace calls to handlers and tables across repos, no LLM"
-          },
-          "url": {
-            "matchLevel": "none",
-            "matchedWords": [],
-            "value": "https://github.com/graphvein/graphvein/"
-          }
-        },
-        "_tags": [
-          "story",
-          "author_saptashwa",
-          "story_50656925",
-          "show_hn"
-        ],
-        "author": "saptashwa",
-        "children": [
-          50656945,
-          50690016,
-          50660556
-        ],
-        "created_at": "2026-11-26T16:36:38Z",
-        "created_at_i": 1795710998,
-        "num_comments": 1,
-        "objectID": "50656925",
-        "points": 3,
-        "story_id": 50656925,
-        "story_text": "As I started developing more projects using AI assistance over this year, I started facing the problem that most people have voiced against using AI - the overall architecture&#x2F;design of the project becomes known only to the agent, and you lose control of the project. I thought what if we could map the architecture, calls, routes, table schemas etc. from the code - that is how this project was born in October.<p>Now I searched a little bit and came upon a few different projects, but none of them did what I wanted to do - at least in full. And quite a few of them used LLMs themselves to do that - which could be plausibly wrong (hallucinated) and non deterministic. Therefore I have built this over the last 2 months to create a base which:<p>1. Extracts routes, table schema, request and response bodies across HTTP requests, Tauri calls etc.<p>2. Gives you an overview of the architecture which you can dive into including how each handler is linked to routes or tables - it works in both directions in a fan out mode from any layer<p>3. Gives you an overview of the table schema extracted from the project and how they link together<p>4. An OpenAPI spec extracted from the project, with a try-it mode like Swagger<p>5. Change impact and what changing a particular piece of code might impact across the stack<p>6. It supports zero or more frontends, and one or more backends together in a project and how they all link together<p>It supports TypeScript &#x2F; JavaScript (Express, Next.js, Angular, Angular HttpClient, hey-api, fetch, axios, Prisma, Drizzle, Sequelize, TypeORM, Orval and Supabase clients), Python (FastAPI, SQLModel), Go (net&#x2F;http, chi, gin, GORM), and Rust (Axum, Tauri commands, Diesel). Database support is for SQL (tested with Postgres) and Java, C# and Dart get structure only in this preview release. It also has a read-only MCP server which agents can use to get Graphvein-verified information and not have to grep around files to figure things out.<p>No data leaves your computer (other than the try it environments you configure yourself), and everything is done locally, without any LLM (not even local LLMs). I do plan on adding LLM support in the future, but only building upon this base - for gap-filling, generation of wikis and other features which can use the deterministic core and build upon it. And it will remain opt-in even then.<p>Please feel free to check out the GitHub repo or the website (<a href=\"https:&#x2F;&#x2F;graphvein.com&#x2F;\" rel=\"nofollow\">https:&#x2F;&#x2F;graphvein.com&#x2F;</a>) to get more details. Please let me know which language support&#x2F;framework would make this more appealing to use, or if you have any other feature requests.",
-        "title": "Show HN: Graphvein – Trace calls to handlers and tables across repos, no LLM",
-        "updated_at": "2026-11-29T19:49:39Z",
-        "url": "https://github.com/graphvein/graphvein/"
-      },
-      "source": "hackernews",
-      "summary": "As I started developing more projects using AI assistance over this year, I started facing the problem that most people have voiced against using AI - the overall architecture&#x2F;design of the project becomes known only to the agent, and you lose control of the project. I thought what if we could map the architecture, calls, routes, table schemas etc. from the code - that is how this project was born in October.<p>Now I searched a little bit and came upon a few different projects, but none of them did what I wanted to do - at least in full. And quite a few of them used LLMs themselves to do that - which could be plausibly wrong (hallucinated) and non deterministic. Therefore I have built this over the last 2 months to create a base which:<p>1. Extracts routes, table schema, request and response bodies across HTTP requests, Tauri calls etc.<p>2. Gives you an overview of the architecture which you can dive into including how each handler is linked to routes or tables - it works in both directions in a fan out mode from any layer<p>3. Gives you an overview of the table schema extracted from the project and how they link together<p>4. An OpenAPI spec extracted from the project, with a try-it mode like Swagger<p>5. Change impact and what changing a particular piece of code might impact across the stack<p>6. It supports zero or more frontends, and one or more backends together in a project and how they all link together<p>It supports TypeScript &#x2F; JavaScript (Express, Next.js, Angular, Angular HttpClient, hey-api, fetch, axios, Prisma, Drizzle, Sequelize, TypeORM, Orval and Supabase clients), Python (FastAPI, SQLModel), Go (net&#x2F;http, chi, gin, GORM), and Rust (Axum, Tauri commands, Diesel). Database support is for SQL (tested with Postgres) and Java, C# and Dart get structure only in this preview release. It also has a read-only MCP server which agents can use to get Graphvein-verified information and not have to grep around files to figure things out.<p>No data leaves your computer (other than the try it environments you configure yourself), and everything is done locally, without any LLM (not even local LLMs). I do plan on adding LLM support in the future, but only building upon this base - for gap-filling, generation of wikis and other features which can use the deterministic core and build upon it. And it will remain opt-in even then.<p>Please feel free to check out the GitHub repo or the website (<a href=\"https:&#x2F;&#x2F;graphvein.com&#x2F;\" rel=\"nofollow\">https:&#x2F;&#x2F;graphvein.com&#x2F;</a>) to get more details. Please let me know which language support&#x2F;framework would make this more appealing to use, or if you have any other feature requests.",
-      "title": "Show HN: Graphvein – Trace calls to handlers and tables across repos, no LLM",
-      "url": "https://github.com/graphvein/graphvein/"
-    },
-    {
-      "analysis": {
-        "category": "javascript_library",
-        "recommendation": "пропустить",
-        "relevance_score": 0,
-        "status": "ok",
-        "summary": "Show HN: SQLite's canonical JavaScript/WASM now builds without Emscripten",
-        "tags": [
-          "javascript",
-          "library",
-          "canonical"
-        ],
-        "why_it_matters": "SQLite's canonical JavaScript/WASM now builds without Emscripten, making a"
-      },
-      "id": "hackernews:50947108",
-      "metadata": {
-        "author": "sgbeal",
-        "comments": 0,
-        "hn_url": "https://news.ycombinator.com/item?id=50947108",
-        "points": 5,
-        "topics": [
-          "javascript_libraries"
-        ]
-      },
-      "published_at": "2026-12-18T04:48:50Z",
-      "raw": {
-        "_highlightResult": {
-          "author": {
-            "matchLevel": "none",
-            "matchedWords": [],
-            "value": "sgbeal"
-          },
-          "story_text": {
-            "fullyHighlighted": false,
-            "matchLevel": "partial",
-            "matchedWords": [
-              "library"
-            ],
-            "value": "As the maintainer of sqlite.org/wasm and its related code, it brings me great pleasure to have reached a 4.5-year-old milestone in the project:<p>The project's canonical JS/WASM build no longer requires Emscripten. It can build with any clang capable of generating WASM (including the WASI-SDK). This removes a third-party tool from our build chain, speeds up the build _drastically_[^build-speed], and cuts the sizes of both the WASM and JS files significantly (wasm -46kb, js -155kb(!) at the point of the feature merge)<p>The one outlier is the fiddle app, which hasn't yet been worth the trouble of applying this to it because it makes active use of Emscripten capabilities (whereas the <em>library</em> never has). It will, however, eventually be ported because doing so will cut my average build time from 6s to sub-1s. (That adds up quickly when one compiles this thing 50+ times a day.)<p>Much sweat, blood, and tears have been expended the past 4.5 years bending the JS and build process in uncomfortable, unsightly, and sometimes difficult-to-justify ways to get it to a point where it had only a single connection to Emscripten: the part where it hands us the WASM imports. That long-time brick wall but has finally be eliminated.<p>The tree can still be built with Emscripten, but it requires explicitly running &quot;make toolchain=emcc&quot; from the ext/wasm subdirectory. By default it uses whatever clang Emscripten bundles (just without all of the Emscripten tooling). That is considered a stopgap fallback measure and will not be supported long-term because a primary motivation for this change was to _not_ have to adapt on-the-fly to intermittent Emscripten regressions.<p>[^build-speed]: Emscripten necessarily builds JS/WASM files in conjoined pairs, so every update to any JS file causes a rebuild of six variants (vanilla, esm, and node, each in 32- and 64-bit varieties). Now we only need to rebuild the JS for 99% of changes (edits to the C files are rare in day-to-day maintenance) and only need to build 2 wasm files for the <em>library</em>: vanilla/esm/node all share the same WASM file and build in both 32-/64-bit forms (we neither test nor support the node build but the downstream npm folks take that part on)."
-          },
-          "title": {
-            "fullyHighlighted": false,
-            "matchLevel": "partial",
-            "matchedWords": [
-              "javascript"
-            ],
-            "value": "Show HN: SQLite's canonical <em>JavaScript</em>/WASM now builds without Emscripten"
-          },
-          "url": {
-            "matchLevel": "none",
-            "matchedWords": [],
-            "value": "https://sqlite.org/forum/forumpost/3609795cdc8d"
-          }
-        },
-        "_tags": [
-          "story",
-          "author_sgbeal",
-          "story_50947108",
-          "show_hn"
-        ],
-        "author": "sgbeal",
-        "children": [
-          50947414,
-          50957924
-        ],
-        "created_at": "2026-12-18T04:48:50Z",
-        "created_at_i": 1797569330,
-        "num_comments": 0,
-        "objectID": "50947108",
-        "points": 5,
-        "story_id": 50947108,
-        "story_text": "As the maintainer of sqlite.org&#x2F;wasm and its related code, it brings me great pleasure to have reached a 4.5-year-old milestone in the project:<p>The project&#x27;s canonical JS&#x2F;WASM build no longer requires Emscripten. It can build with any clang capable of generating WASM (including the WASI-SDK). This removes a third-party tool from our build chain, speeds up the build _drastically_[^build-speed], and cuts the sizes of both the WASM and JS files significantly (wasm -46kb, js -155kb(!) at the point of the feature merge)<p>The one outlier is the fiddle app, which hasn&#x27;t yet been worth the trouble of applying this to it because it makes active use of Emscripten capabilities (whereas the library never has). It will, however, eventually be ported because doing so will cut my average build time from 6s to sub-1s. (That adds up quickly when one compiles this thing 50+ times a day.)<p>Much sweat, blood, and tears have been expended the past 4.5 years bending the JS and build process in uncomfortable, unsightly, and sometimes difficult-to-justify ways to get it to a point where it had only a single connection to Emscripten: the part where it hands us the WASM imports. That long-time brick wall but has finally be eliminated.<p>The tree can still be built with Emscripten, but it requires explicitly running &quot;make toolchain=emcc&quot; from the ext&#x2F;wasm subdirectory. By default it uses whatever clang Emscripten bundles (just without all of the Emscripten tooling). That is considered a stopgap fallback measure and will not be supported long-term because a primary motivation for this change was to _not_ have to adapt on-the-fly to intermittent Emscripten regressions.<p>[^build-speed]: Emscripten necessarily builds JS&#x2F;WASM files in conjoined pairs, so every update to any JS file causes a rebuild of six variants (vanilla, esm, and node, each in 32- and 64-bit varieties). Now we only need to rebuild the JS for 99% of changes (edits to the C files are rare in day-to-day maintenance) and only need to build 2 wasm files for the library: vanilla&#x2F;esm&#x2F;node all share the same WASM file and build in both 32-&#x2F;64-bit forms (we neither test nor support the node build but the downstream npm folks take that part on).",
-        "title": "Show HN: SQLite's canonical JavaScript/WASM now builds without Emscripten",
-        "updated_at": "2026-12-21T04:14:28Z",
-        "url": "https://sqlite.org/forum/forumpost/3609795cdc8d"
-      },
-      "source": "hackernews",
-      "summary": "As the maintainer of sqlite.org&#x2F;wasm and its related code, it brings me great pleasure to have reached a 4.5-year-old milestone in the project:<p>The project&#x27;s canonical JS&#x2F;WASM build no longer requires Emscripten. It can build with any clang capable of generating WASM (including the WASI-SDK). This removes a third-party tool from our build chain, speeds up the build _drastically_[^build-speed], and cuts the sizes of both the WASM and JS files significantly (wasm -46kb, js -155kb(!) at the point of the feature merge)<p>The one outlier is the fiddle app, which hasn&#x27;t yet been worth the trouble of applying this to it because it makes active use of Emscripten capabilities (whereas the library never has). It will, however, eventually be ported because doing so will cut my average build time from 6s to sub-1s. (That adds up quickly when one compiles this thing 50+ times a day.)<p>Much sweat, blood, and tears have been expended the past 4.5 years bending the JS and build process in uncomfortable, unsightly, and sometimes difficult-to-justify ways to get it to a point where it had only a single connection to Emscripten: the part where it hands us the WASM imports. That long-time brick wall but has finally be eliminated.<p>The tree can still be built with Emscripten, but it requires explicitly running &quot;make toolchain=emcc&quot; from the ext&#x2F;wasm subdirectory. By default it uses whatever clang Emscripten bundles (just without all of the Emscripten tooling). That is considered a stopgap fallback measure and will not be supported long-term because a primary motivation for this change was to _not_ have to adapt on-the-fly to intermittent Emscripten regressions.<p>[^build-speed]: Emscripten necessarily builds JS&#x2F;WASM files in conjoined pairs, so every update to any JS file causes a rebuild of six variants (vanilla, esm, and node, each in 32- and 64-bit varieties). Now we only need to rebuild the JS for 99% of changes (edits to the C files are rare in day-to-day maintenance) and only need to build 2 wasm files for the library: vanilla&#x2F;esm&#x2F;node all share the same WASM file and build in both 32-&#x2F;64-bit forms (we neither test nor support the node build but the downstream npm folks take that part on).",
-      "title": "Show HN: SQLite's canonical JavaScript/WASM now builds without Emscripten",
-      "url": "https://sqlite.org/forum/forumpost/3609795cdc8d"
-    },
-    {
-      "analysis": {
-        "category": "css_tool",
-        "recommendation": "пропустить",
-        "relevance_score": 0,
-        "status": "ok",
-        "summary": "Fold.page – Turn HTML/CSS/JS into 3D web pages",
-        "tags": [
-          "css",
-          "tool",
-          "3D rendering"
-        ],
-        "why_it_matters": "Fold.page is a 3D rendering system for standard web pages, making a"
-      },
-      "id": "hackernews:50937787",
-      "metadata": {
-        "author": "folder",
-        "comments": 4,
-        "hn_url": "https://news.ycombinator.com/item?id=50937787",
-        "points": 3,
-        "topics": [
-          "css_tools"
-        ]
-      },
-      "published_at": "2026-12-17T15:56:55Z",
-      "raw": {
-        "_highlightResult": {
-          "author": {
-            "matchLevel": "none",
-            "matchedWords": [],
-            "value": "folder"
-          },
-          "story_text": {
-            "fullyHighlighted": false,
-            "matchLevel": "full",
-            "matchedWords": [
-              "css",
-              "tool"
-            ],
-            "value": "Today I'm proud to be showing Fold.page - A 3D rendering system for standard web pages. This JS UI library reads html/<em>css</em> and faithfully generates an interactive scene that looks and works like a web page. We're so confident in Fold.page we used it on our own web page. Check it out at: <a href=\"https://fold.page\" rel=\"nofollow\">https://fold.page</a><p>This project started with the goal of being able to make 3D web pages quickly without all the complexities that are usually required. The vision is a <em>tool</em>, nay a medium, that can run on any web page and progressively enhance a 3D and XR experience while keeping the DOM in place to leverage native browser features and keep the page highly accessible. We like to think what we've made is more than a &quot;novelty&quot; and something that has the potential to transform the web as we know it.<p>Think of Fold.page as a polyfill for the immersive web we deserve. Web standards are lagging behind spatial design needs, but the browser already has everything needed to make immersive web pages. We think our API is the right approach to extend 2D browser interfaces spatially using HTML and <em>CSS</em> as an API; we hope some of our concepts may even become standards in the future.<p>If you're making or own a web page - I challenge you to try Fold.page on it. With a few easy install steps and some 3D fine-tuning, you can have an immersive experience that enhances web pages. 3D capable phones are in our pockets and headsets/glasses are maturing - web pages need become responsive to another dimension.<p>Give Fold.page a try, we're confident we hit the mark on our <em>CSS</em> api and our current 1.0 release is bug free enough for large production sites. Explore the Demos and Docs to get familiar with some of the concepts.<p>Fold.page was started over two years ago, the old fashion way - as a sweat and tears web development project. It remains a hand curated project however AI has been used to move it from a limited use-case <em>tool</em> to a mature library that works on most web pages. Our small team could not of covered a majority of the html/<em>css</em> spec features in 3D without the use of AI."
-          },
-          "title": {
-            "fullyHighlighted": false,
-            "matchLevel": "partial",
-            "matchedWords": [
-              "css"
-            ],
-            "value": "Show HN: Fold.page – Turn HTML/<em>CSS</em>/JS into 3D web pages"
-          },
-          "url": {
-            "matchLevel": "none",
-            "matchedWords": [],
-            "value": "https://fold.page/"
-          }
-        },
-        "_tags": [
-          "story",
-          "author_folder",
-          "story_50937787",
-          "show_hn"
-        ],
-        "author": "folder",
-        "children": [
-          50938584,
-          50937836,
-          51084077,
-          50938074
-        ],
-        "created_at": "2026-12-17T15:56:55Z",
-        "created_at_i": 1797523015,
-        "num_comments": 4,
-        "objectID": "50937787",
-        "points": 3,
-        "story_id": 50937787,
-        "story_text": "Today I&#x27;m proud to be showing Fold.page - A 3D rendering system for standard web pages. This JS UI library reads html&#x2F;css and faithfully generates an interactive scene that looks and works like a web page. We&#x27;re so confident in Fold.page we used it on our own web page. Check it out at: <a href=\"https:&#x2F;&#x2F;fold.page\" rel=\"nofollow\">https:&#x2F;&#x2F;fold.page</a><p>This project started with the goal of being able to make 3D web pages quickly without all the complexities that are usually required. The vision is a tool, nay a medium, that can run on any web page and progressively enhance a 3D and XR experience while keeping the DOM in place to leverage native browser features and keep the page highly accessible. We like to think what we&#x27;ve made is more than a &quot;novelty&quot; and something that has the potential to transform the web as we know it.<p>Think of Fold.page as a polyfill for the immersive web we deserve. Web standards are lagging behind spatial design needs, but the browser already has everything needed to make immersive web pages. We think our API is the right approach to extend 2D browser interfaces spatially using HTML and CSS as an API; we hope some of our concepts may even become standards in the future.<p>If you&#x27;re making or own a web page - I challenge you to try Fold.page on it. With a few easy install steps and some 3D fine-tuning, you can have an immersive experience that enhances web pages. 3D capable phones are in our pockets and headsets&#x2F;glasses are maturing - web pages need become responsive to another dimension.<p>Give Fold.page a try, we&#x27;re confident we hit the mark on our CSS api and our current 1.0 release is bug free enough for large production sites. Explore the Demos and Docs to get familiar with some of the concepts.<p>Fold.page was started over two years ago, the old fashion way - as a sweat and tears web development project. It remains a hand curated project however AI has been used to move it from a limited use-case tool to a mature library that works on most web pages. Our small team could not of covered a majority of the html&#x2F;css spec features in 3D without the use of AI.",
-        "title": "Show HN: Fold.page – Turn HTML/CSS/JS into 3D web pages",
-        "updated_at": "2026-12-28T11:12:26Z",
-        "url": "https://fold.page/"
-      },
-      "source": "hackernews",
-      "summary": "Today I&#x27;m proud to be showing Fold.page - A 3D rendering system for standard web pages. This JS UI library reads html&#x2F;css and faithfully generates an interactive scene that looks and works like a web page. We&#x27;re so confident in Fold.page we used it on our own web page. Check it out at: <a href=\"https:&#x2F;&#x2F;fold.page\" rel=\"nofollow\">https:&#x2F;&#x2F;fold.page</a><p>This project started with the goal of being able to make 3D web pages quickly without all the complexities that are usually required. The vision is a tool, nay a medium, that can run on any web page and progressively enhance a 3D and XR experience while keeping the DOM in place to leverage native browser features and keep the page highly accessible. We like to think what we&#x27;ve made is more than a &quot;novelty&quot; and something that has the potential to transform the web as we know it.<p>Think of Fold.page as a polyfill for the immersive web we deserve. Web standards are lagging behind spatial design needs, but the browser already has everything needed to make immersive web pages. We think our API is the right approach to extend 2D browser interfaces spatially using HTML and CSS as an API; we hope some of our concepts may even become standards in the future.<p>If you&#x27;re making or own a web page - I challenge you to try Fold.page on it. With a few easy install steps and some 3D fine-tuning, you can have an immersive experience that enhances web pages. 3D capable phones are in our pockets and headsets&#x2F;glasses are maturing - web pages need become responsive to another dimension.<p>Give Fold.page a try, we&#x27;re confident we hit the mark on our CSS api and our current 1.0 release is bug free enough for large production sites. Explore the Demos and Docs to get familiar with some of the concepts.<p>Fold.page was started over two years ago, the old fashion way - as a sweat and tears web development project. It remains a hand curated project however AI has been used to move it from a limited use-case tool to a mature library that works on most web pages. Our small team could not of covered a majority of the html&#x2F;css spec features in 3D without the use of AI.",
-      "title": "Show HN: Fold.page – Turn HTML/CSS/JS into 3D web pages",
-      "url": "https://fold.page/"
-    },
-    {
-      "analysis": {
         "category": "css_framework",
         "recommendation": "пропустить",
-        "relevance_score": 0,
-        "status": "ok",
-        "summary": "Show HN: Kerf – a CSS framework that fails the build on accessibility errors",
-        "tags": [
-          "css",
-          "framework",
-          "build errors"
-        ],
-        "why_it_matters": "The framework is a CSS framework that fails to build on accessibility errors, which is a significant"
-      },
-      "id": "hackernews:50795839",
-      "metadata": {
-        "author": "SourceCodeES",
-        "comments": 1,
-        "hn_url": "https://news.ycombinator.com/item?id=50795839",
-        "points": 3,
-        "topics": [
-          "css_frameworks"
-        ]
-      },
-      "published_at": "2026-12-07T14:47:32Z",
-      "raw": {
-        "_highlightResult": {
-          "author": {
-            "matchLevel": "none",
-            "matchedWords": [],
-            "value": "SourceCodeES"
-          },
-          "title": {
-            "fullyHighlighted": false,
-            "matchLevel": "full",
-            "matchedWords": [
-              "css",
-              "framework"
-            ],
-            "value": "Show HN: Kerf – a <em>CSS</em> <em>framework</em> that fails the build on accessibility errors"
-          },
-          "url": {
-            "matchLevel": "none",
-            "matchedWords": [],
-            "value": "https://kerfcss.dev/"
-          }
-        },
-        "_tags": [
-          "story",
-          "author_SourceCodeES",
-          "story_50795839",
-          "show_hn"
-        ],
-        "author": "SourceCodeES",
-        "children": [
-          50805532,
-          50887421
-        ],
-        "created_at": "2026-12-07T14:47:32Z",
-        "created_at_i": 1796654852,
-        "num_comments": 1,
-        "objectID": "50795839",
-        "points": 3,
-        "story_id": 50795839,
-        "title": "Show HN: Kerf – a CSS framework that fails the build on accessibility errors",
-        "updated_at": "2026-12-14T14:08:10Z",
-        "url": "https://kerfcss.dev/"
-      },
-      "source": "hackernews",
-      "summary": "",
-      "title": "Show HN: Kerf – a CSS framework that fails the build on accessibility errors",
-      "url": "https://kerfcss.dev/"
-    },
-    {
-      "analysis": {
-        "category": "web_technology",
-        "recommendation": "пропустить",
-        "relevance_score": 0,
-        "status": "ok",
-        "summary": "Trying to replicate how engineers work with Decispher",
-        "tags": [
-          "web",
-          "framework",
-          "decispher"
-        ],
-        "why_it_matters": "Decispher is a CSS framework that mimics how human engineers work, making a"
-      },
-      "id": "hackernews:51060203",
-      "metadata": {
-        "author": "iamalizaidi",
-        "comments": 0,
-        "hn_url": "https://news.ycombinator.com/item?id=51060203",
-        "points": 2,
-        "topics": [
-          "web_technologies"
-        ]
-      },
-      "published_at": "2026-12-26T12:07:42Z",
-      "raw": {
-        "_highlightResult": {
-          "author": {
-            "matchLevel": "none",
-            "matchedWords": [],
-            "value": "iamalizaidi"
-          },
-          "story_text": {
-            "fullyHighlighted": false,
-            "matchLevel": "full",
-            "matchedWords": [
-              "frontend"
-            ],
-            "value": "Hi HN,<p>I am Ali, and I am building Decispher. AI basically mimics how the human mind thinks. With Decispher, I am trying to mimic how human engineers work.<p>What qualities does an impactful human developer have?<p>1) Context of the project and its anomalies\n2) Coding knowledge\n3) A unique way of accomplishing things<p>The 2nd point is covered by today's LLMs and AI agents. What they lack, and what's equally beneficial, is points 1 and 3. That's why we see some devs work brilliantly with AI while others struggle. It's not because their agent is dumb, it's mainly because it doesn't have context around the problem.<p>To tackle this, I have built the Decispher Context Engine. It silently captures fragments of context across engineering workflows like Slack, Jira, PRs, and coding sessions, and fuses all of them into a single queryable context. This context is later passed on smartly to a dev or agent working on a similar problem, so even a lame prompt or a new piece of work turns out great.<p>For point 3, we have Decispher Memory. It stores what an agent needs to remember while working, like coding preferences, working style and so on. You can also group similar memories into sets, like a <em>frontend</em>-set, to inject common memories in one go.<p>Hope you like it!<p>Try it here at <a href=\"https://decispher.com\" rel=\"nofollow\">https://decispher.com</a>"
-          },
-          "title": {
-            "matchLevel": "none",
-            "matchedWords": [],
-            "value": "Show HN: Trying to replicate how engineers work with Decispher"
-          }
-        },
-        "_tags": [
-          "story",
-          "author_iamalizaidi",
-          "story_51060203",
-          "show_hn"
-        ],
-        "author": "iamalizaidi",
-        "created_at": "2026-12-26T12:07:42Z",
-        "created_at_i": 1798286862,
-        "num_comments": 0,
-        "objectID": "51060203",
-        "points": 2,
-        "story_id": 51060203,
-        "story_text": "Hi HN,<p>I am Ali, and I am building Decispher. AI basically mimics how the human mind thinks. With Decispher, I am trying to mimic how human engineers work.<p>What qualities does an impactful human developer have?<p>1) Context of the project and its anomalies\n2) Coding knowledge\n3) A unique way of accomplishing things<p>The 2nd point is covered by today&#x27;s LLMs and AI agents. What they lack, and what&#x27;s equally beneficial, is points 1 and 3. That&#x27;s why we see some devs work brilliantly with AI while others struggle. It&#x27;s not because their agent is dumb, it&#x27;s mainly because it doesn&#x27;t have context around the problem.<p>To tackle this, I have built the Decispher Context Engine. It silently captures fragments of context across engineering workflows like Slack, Jira, PRs, and coding sessions, and fuses all of them into a single queryable context. This context is later passed on smartly to a dev or agent working on a similar problem, so even a lame prompt or a new piece of work turns out great.<p>For point 3, we have Decispher Memory. It stores what an agent needs to remember while working, like coding preferences, working style and so on. You can also group similar memories into sets, like a frontend-set, to inject common memories in one go.<p>Hope you like it!<p>Try it here at <a href=\"https:&#x2F;&#x2F;decispher.com\" rel=\"nofollow\">https:&#x2F;&#x2F;decispher.com</a>",
-        "title": "Show HN: Trying to replicate how engineers work with Decispher",
-        "updated_at": "2026-12-26T12:11:20Z"
-      },
-      "source": "hackernews",
-      "summary": "Hi HN,<p>I am Ali, and I am building Decispher. AI basically mimics how the human mind thinks. With Decispher, I am trying to mimic how human engineers work.<p>What qualities does an impactful human developer have?<p>1) Context of the project and its anomalies\n2) Coding knowledge\n3) A unique way of accomplishing things<p>The 2nd point is covered by today&#x27;s LLMs and AI agents. What they lack, and what&#x27;s equally beneficial, is points 1 and 3. That&#x27;s why we see some devs work brilliantly with AI while others struggle. It&#x27;s not because their agent is dumb, it&#x27;s mainly because it doesn&#x27;t have context around the problem.<p>To tackle this, I have built the Decispher Context Engine. It silently captures fragments of context across engineering workflows like Slack, Jira, PRs, and coding sessions, and fuses all of them into a single queryable context. This context is later passed on smartly to a dev or agent working on a similar problem, so even a lame prompt or a new piece of work turns out great.<p>For point 3, we have Decispher Memory. It stores what an agent needs to remember while working, like coding preferences, working style and so on. You can also group similar memories into sets, like a frontend-set, to inject common memories in one go.<p>Hope you like it!<p>Try it here at <a href=\"https:&#x2F;&#x2F;decispher.com\" rel=\"nofollow\">https:&#x2F;&#x2F;decispher.com</a>",
-      "title": "Show HN: Trying to replicate how engineers work with Decispher",
-      "url": "https://news.ycombinator.com/item?id=51060203"
-    },
-    {
-      "analysis": {
-        "category": "javascript_framework",
-        "recommendation": "наблюдать",
-        "relevance_score": 0,
-        "status": "ok",
-        "summary": "Show HN: mib – A 300KiB Vim-Style Markdown Scratchpad for Linux / Wayland",
-        "tags": [
-          "markdown",
-          "scratchpad",
-          "linux"
-        ],
-        "why_it_matters": "This is a Markdown scratchpad for Linux / Wayland that can be used for writing notes and ideas. It's"
-      },
-      "id": "hackernews:50456803",
-      "metadata": {
-        "author": "osigurdson",
-        "comments": 0,
-        "hn_url": "https://news.ycombinator.com/item?id=50456803",
-        "points": 4,
-        "topics": [
-          "javascript_frameworks"
-        ]
-      },
-      "published_at": "2026-11-11T18:33:24Z",
-      "raw": {
-        "_highlightResult": {
-          "author": {
-            "matchLevel": "none",
-            "matchedWords": [],
-            "value": "osigurdson"
-          },
-          "story_text": {
-            "fullyHighlighted": false,
-            "matchLevel": "full",
-            "matchedWords": [
-              "javascript",
-              "framework"
-            ],
-            "value": "I tend to make a lot of scratch notes as a way to help me think. These usually don't last very long and what does survive usually ends up in a git repo, a wiki or (most often) just gets thrown away.<p>I was using Obsidian for this, but gosh, 4 or 5 Electron processes just for throwaway notes seemed like overkill. Neovim is a better fit but I like it just the way it is for coding and didn't want to install any image plug-ins for that.<p>mib is a bit like a basic Vim editor, with a few Obsidian features cherry-picked and a workflow optimized around scratch notes (with just 9 glorious pages - no files or folders to organize).<p>It's called &quot;mib&quot; because it is, and always will be under 1MiB (currently &lt; 300KiB). Its a fully local, native app that is smaller than some <em>JavaScript</em> <em>frameworks</em>.<p>Disclosure: I still write a lot of code by hand but this project is 100% AI generated (Claude and Codex). I was a tough taskmaster though - we worked through a lot of approaches to arrive at something this small."
-          },
-          "title": {
-            "matchLevel": "none",
-            "matchedWords": [],
-            "value": "Show HN: mib – A 300KiB Vim-Style Markdown Scratchpad for Linux / Wayland"
-          },
-          "url": {
-            "matchLevel": "none",
-            "matchedWords": [],
-            "value": "https://github.com/osigurdson/mib"
-          }
-        },
-        "_tags": [
-          "story",
-          "author_osigurdson",
-          "story_50456803",
-          "show_hn"
-        ],
-        "author": "osigurdson",
-        "created_at": "2026-11-11T18:33:24Z",
-        "created_at_i": 1794422004,
-        "num_comments": 0,
-        "objectID": "50456803",
-        "points": 4,
-        "story_id": 50456803,
-        "story_text": "I tend to make a lot of scratch notes as a way to help me think. These usually don&#x27;t last very long and what does survive usually ends up in a git repo, a wiki or (most often) just gets thrown away.<p>I was using Obsidian for this, but gosh, 4 or 5 Electron processes just for throwaway notes seemed like overkill. Neovim is a better fit but I like it just the way it is for coding and didn&#x27;t want to install any image plug-ins for that.<p>mib is a bit like a basic Vim editor, with a few Obsidian features cherry-picked and a workflow optimized around scratch notes (with just 9 glorious pages - no files or folders to organize).<p>It&#x27;s called &quot;mib&quot; because it is, and always will be under 1MiB (currently &lt; 300KiB). Its a fully local, native app that is smaller than some JavaScript frameworks.<p>Disclosure: I still write a lot of code by hand but this project is 100% AI generated (Claude and Codex). I was a tough taskmaster though - we worked through a lot of approaches to arrive at something this small.",
-        "title": "Show HN: mib – A 300KiB Vim-Style Markdown Scratchpad for Linux / Wayland",
-        "updated_at": "2026-11-27T01:35:13Z",
-        "url": "https://github.com/osigurdson/mib"
-      },
-      "source": "hackernews",
-      "summary": "I tend to make a lot of scratch notes as a way to help me think. These usually don&#x27;t last very long and what does survive usually ends up in a git repo, a wiki or (most often) just gets thrown away.<p>I was using Obsidian for this, but gosh, 4 or 5 Electron processes just for throwaway notes seemed like overkill. Neovim is a better fit but I like it just the way it is for coding and didn&#x27;t want to install any image plug-ins for that.<p>mib is a bit like a basic Vim editor, with a few Obsidian features cherry-picked and a workflow optimized around scratch notes (with just 9 glorious pages - no files or folders to organize).<p>It&#x27;s called &quot;mib&quot; because it is, and always will be under 1MiB (currently &lt; 300KiB). Its a fully local, native app that is smaller than some JavaScript frameworks.<p>Disclosure: I still write a lot of code by hand but this project is 100% AI generated (Claude and Codex). I was a tough taskmaster though - we worked through a lot of approaches to arrive at something this small.",
-      "title": "Show HN: mib – A 300KiB Vim-Style Markdown Scratchpad for Linux / Wayland",
-      "url": "https://github.com/osigurdson/mib"
-    },
-    {
-      "analysis": {
-        "category": "javascript_framework",
-        "recommendation": "наблюдать",
-        "relevance_score": 0,
-        "status": "ok",
-        "summary": "Show HN: Python, NumPy, C++/WASM, SIMD, GPU in one editable browser benchmark",
-        "tags": [
-          "benchmark",
-          "python",
-          "numpy"
-        ],
-        "why_it_matters": "This is a benchmark for Python, NumPy, C++/WASM, SIMD, and GPU in one editable browser. It can be"
-      },
-      "id": "hackernews:50907484",
-      "metadata": {
-        "author": "pstomi",
-        "comments": 0,
-        "hn_url": "https://news.ycombinator.com/item?id=50907484",
-        "points": 4,
-        "topics": [
-          "javascript_libraries"
-        ]
-      },
-      "published_at": "2026-12-15T17:05:56Z",
-      "raw": {
-        "_highlightResult": {
-          "author": {
-            "matchLevel": "none",
-            "matchedWords": [],
-            "value": "pstomi"
-          },
-          "story_text": {
-            "fullyHighlighted": false,
-            "matchLevel": "full",
-            "matchedWords": [
-              "javascript",
-              "library"
-            ],
-            "value": "Hi HN, I'm Pascal, the author.<p>Mandelbench computes one Mandelbrot picture seven ways, all from Python in your browser: plain Python, NumPy, <em>JavaScript</em>, C++ compiled to WebAssembly (on one core, on all cores, and tuned with SIMD), and a GPU shader.<p>It runs on Pyodide and Dear ImGui Bundle, a <em>library</em> I wrote and maintain. An AI wrote most of the code, under my direction.<p>If you feel like it, open the &quot;Your turn&quot; tab and try to make it faster with your own code. The page checks that every pixel still matches.<p>For those interested, I wrote a short article about what I discovered along the way:<p><a href=\"https://codeballads.studio/how-fast-can-python-and-your-computer-be/\" rel=\"nofollow\">https://codeballads.studio/how-fast-can-python-and-your-comp...</a><p>And if you have a minute or two, I'd love to see your results, especially from machines I don't have (AMD GPUs, Android phones): the Compare tab lets you share your run. Nothing is sent until you click."
-          },
-          "title": {
-            "matchLevel": "none",
-            "matchedWords": [],
-            "value": "Show HN: Python, NumPy, C++/WASM, SIMD, GPU in one editable browser benchmark"
-          },
-          "url": {
-            "matchLevel": "none",
-            "matchedWords": [],
-            "value": "https://codeballads.studio/mandelbench/"
-          }
-        },
-        "_tags": [
-          "story",
-          "author_pstomi",
-          "story_50907484",
-          "show_hn"
-        ],
-        "author": "pstomi",
-        "children": [
-          50917042
-        ],
-        "created_at": "2026-12-15T17:05:56Z",
-        "created_at_i": 1797354356,
-        "num_comments": 0,
-        "objectID": "50907484",
-        "points": 4,
-        "story_id": 50907484,
-        "story_text": "Hi HN, I&#x27;m Pascal, the author.<p>Mandelbench computes one Mandelbrot picture seven ways, all from Python in your browser: plain Python, NumPy, JavaScript, C++ compiled to WebAssembly (on one core, on all cores, and tuned with SIMD), and a GPU shader.<p>It runs on Pyodide and Dear ImGui Bundle, a library I wrote and maintain. An AI wrote most of the code, under my direction.<p>If you feel like it, open the &quot;Your turn&quot; tab and try to make it faster with your own code. The page checks that every pixel still matches.<p>For those interested, I wrote a short article about what I discovered along the way:<p><a href=\"https:&#x2F;&#x2F;codeballads.studio&#x2F;how-fast-can-python-and-your-computer-be&#x2F;\" rel=\"nofollow\">https:&#x2F;&#x2F;codeballads.studio&#x2F;how-fast-can-python-and-your-comp...</a><p>And if you have a minute or two, I&#x27;d love to see your results, especially from machines I don&#x27;t have (AMD GPUs, Android phones): the Compare tab lets you share your run. Nothing is sent until you click.",
-        "title": "Show HN: Python, NumPy, C++/WASM, SIMD, GPU in one editable browser benchmark",
-        "updated_at": "2026-12-16T16:45:27Z",
-        "url": "https://codeballads.studio/mandelbench/"
-      },
-      "source": "hackernews",
-      "summary": "Hi HN, I&#x27;m Pascal, the author.<p>Mandelbench computes one Mandelbrot picture seven ways, all from Python in your browser: plain Python, NumPy, JavaScript, C++ compiled to WebAssembly (on one core, on all cores, and tuned with SIMD), and a GPU shader.<p>It runs on Pyodide and Dear ImGui Bundle, a library I wrote and maintain. An AI wrote most of the code, under my direction.<p>If you feel like it, open the &quot;Your turn&quot; tab and try to make it faster with your own code. The page checks that every pixel still matches.<p>For those interested, I wrote a short article about what I discovered along the way:<p><a href=\"https:&#x2F;&#x2F;codeballads.studio&#x2F;how-fast-can-python-and-your-computer-be&#x2F;\" rel=\"nofollow\">https:&#x2F;&#x2F;codeballads.studio&#x2F;how-fast-can-python-and-your-comp...</a><p>And if you have a minute or two, I&#x27;d love to see your results, especially from machines I don&#x27;t have (AMD GPUs, Android phones): the Compare tab lets you share your run. Nothing is sent until you click.",
-      "title": "Show HN: Python, NumPy, C++/WASM, SIMD, GPU in one editable browser benchmark",
-      "url": "https://codeballads.studio/mandelbench/"
-    },
-    {
-      "analysis": {
-        "category": "css_tool",
-        "recommendation": "наблюдать",
-        "relevance_score": 0,
-        "status": "ok",
-        "summary": "Show HN: TasteLab, iterative UI design with agents",
-        "tags": [
-          "ui",
-          "design",
-          "iterative"
-        ],
-        "why_it_matters": "This is a tool for UI design that allows users to quickly explore and develop creative ideas for UIs"
-      },
-      "id": "hackernews:50922646",
-      "metadata": {
-        "author": "cerol",
-        "comments": 0,
-        "hn_url": "https://news.ycombinator.com/item?id=50922646",
-        "points": 4,
-        "topics": [
-          "css_tools"
-        ]
-      },
-      "published_at": "2026-12-16T17:21:26Z",
-      "raw": {
-        "_highlightResult": {
-          "author": {
-            "matchLevel": "none",
-            "matchedWords": [],
-            "value": "cerol"
-          },
-          "story_text": {
-            "fullyHighlighted": false,
-            "matchLevel": "full",
-            "matchedWords": [
-              "css",
-              "tool"
-            ],
-            "value": "I've been doing a lot of UI work at PostHog, and I've built this little <em>tool</em> to help me quickly explore and develop creative ideas for designing UIs.<p>Instead of asking agents for edits, you can create &quot;taste rounds&quot;. Let's say you're designing a data table. It will give you a couple of high level designs for it, and you can choose the one you like the most. It will then do another round based on that. If you explain why you didn't like something, it will take into consideration for the next round. If you decide you've gone too far and you want to start from scratch, you can just &quot;zoom out&quot;.<p>It generates each round on demand, and it only stops when you tell it to build it. It renders things with pure HTML/<em>CSS</em>/JS, so don't expect it to follow your brand pixel-perfect. It's pretty good to just iterate on ideas quickly."
-          },
-          "title": {
-            "matchLevel": "none",
-            "matchedWords": [],
-            "value": "Show HN: TasteLab, iterative UI design with agents"
-          },
-          "url": {
-            "matchLevel": "none",
-            "matchedWords": [],
-            "value": "https://github.com/posthog/tastelab"
-          }
-        },
-        "_tags": [
-          "story",
-          "author_cerol",
-          "story_50922646",
-          "show_hn"
-        ],
-        "author": "cerol",
-        "children": [
-          50922820,
-          50928565
-        ],
-        "created_at": "2026-12-16T17:21:26Z",
-        "created_at_i": 1797441686,
-        "num_comments": 0,
-        "objectID": "50922646",
-        "points": 4,
-        "story_id": 50922646,
-        "story_text": "I&#x27;ve been doing a lot of UI work at PostHog, and I&#x27;ve built this little tool to help me quickly explore and develop creative ideas for designing UIs.<p>Instead of asking agents for edits, you can create &quot;taste rounds&quot;. Let&#x27;s say you&#x27;re designing a data table. It will give you a couple of high level designs for it, and you can choose the one you like the most. It will then do another round based on that. If you explain why you didn&#x27;t like something, it will take into consideration for the next round. If you decide you&#x27;ve gone too far and you want to start from scratch, you can just &quot;zoom out&quot;.<p>It generates each round on demand, and it only stops when you tell it to build it. It renders things with pure HTML&#x2F;CSS&#x2F;JS, so don&#x27;t expect it to follow your brand pixel-perfect. It&#x27;s pretty good to just iterate on ideas quickly.",
-        "title": "Show HN: TasteLab, iterative UI design with agents",
-        "updated_at": "2026-12-18T12:24:47Z",
-        "url": "https://github.com/posthog/tastelab"
-      },
-      "source": "hackernews",
-      "summary": "I&#x27;ve been doing a lot of UI work at PostHog, and I&#x27;ve built this little tool to help me quickly explore and develop creative ideas for designing UIs.<p>Instead of asking agents for edits, you can create &quot;taste rounds&quot;. Let&#x27;s say you&#x27;re designing a data table. It will give you a couple of high level designs for it, and you can choose the one you like the most. It will then do another round based on that. If you explain why you didn&#x27;t like something, it will take into consideration for the next round. If you decide you&#x27;ve gone too far and you want to start from scratch, you can just &quot;zoom out&quot;.<p>It generates each round on demand, and it only stops when you tell it to build it. It renders things with pure HTML&#x2F;CSS&#x2F;JS, so don&#x27;t expect it to follow your brand pixel-perfect. It&#x27;s pretty good to just iterate on ideas quickly.",
-      "title": "Show HN: TasteLab, iterative UI design with agents",
-      "url": "https://github.com/posthog/tastelab"
-    },
-    {
-      "analysis": {
-        "category": "css_framework",
-        "recommendation": "наблюдать",
         "relevance_score": 0,
         "status": "ok",
         "summary": "Olive CSS: Utility class vanilla CSS framework, Lisp powered, Tailwind syntax",
         "tags": [
           "css",
-          "vanilla",
-          "lisp"
+          "lisp",
+          "vanilla"
         ],
-        "why_it_matters": "This is a CSS framework that uses vanilla CSS and is powered by Lisp. It has Tailwind CSS"
+        "why_it_matters": "This is a utility class vanilla CSS framework, Lisp powered, Tailwind syntax, which is useful for"
       },
       "id": "hackernews:50757717",
       "metadata": {
@@ -1466,17 +1461,17 @@
     },
     {
       "analysis": {
-        "category": "javascript_framework",
+        "category": "web_technology",
         "recommendation": "пропустить",
         "relevance_score": 0,
         "status": "ok",
         "summary": "When agents write the code: Lessons from rebuilding Microsoft Photos",
         "tags": [
-          "javascript",
-          "framework",
+          "photos",
+          "agent",
           "code"
         ],
-        "why_it_matters": "This news item provides insights into the process of writing code, which is a crucial aspect of web-"
+        "why_it_matters": "This is a lesson from rebuilding Microsoft Photos, which is useful for understanding how agents work"
       },
       "id": "hackernews:51058456",
       "metadata": {
@@ -1532,7 +1527,7 @@
       "url": "https://commandline.microsoft.com/photos-app-front-end-rebuilt-with-ai-agents/"
     }
   ],
-  "generated_at": "2026-12-28T21:56:54.824984+00:00",
+  "generated_at": "2026-12-29T05:45:52.679893+00:00",
   "schema_version": 1,
   "sources": {
     "css_frameworks": {

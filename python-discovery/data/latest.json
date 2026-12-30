@@ -17,7 +17,7 @@
         "tags": [
           "css_tool",
           "css_framework",
-          "css_instrumentation"
+          "web_technology"
         ],
         "why_it_matters": "This is a dark side to everything, nothing is good without the bad and the thing about lightning in\n"
       },
@@ -81,17 +81,17 @@
     },
     {
       "analysis": {
-        "category": "web_technology",
+        "category": "javascript_framework",
         "recommendation": "наблюдать",
         "relevance_score": 0,
         "status": "ok",
         "summary": "Show HN: Ixway – OSS AI gateway for coding agents, apps and teams in Elixir",
         "tags": [
-          "web_technology",
-          "web_framework",
-          "web_instrumentation"
+          "javascript_framework",
+          "css_tool",
+          "css_framework"
         ],
-        "why_it_matters": "This is a project that aims to provide a safe and secure AI experience"
+        "why_it_matters": "This is a project that aims to make coding agents, apps, and teams in Elixir more efficient and\n"
       },
       "id": "hackernews:51103735",
       "metadata": {
@@ -156,17 +156,17 @@
     },
     {
       "analysis": {
-        "category": "web_technology",
+        "category": "javascript_framework",
         "recommendation": "наблюдать",
         "relevance_score": 0,
         "status": "ok",
         "summary": "Show HN: Ixway – OSS AI gateway for coding agents, apps and teams in Elixir",
         "tags": [
-          "web_technology",
-          "web_framework",
-          "web_instrumentation"
+          "javascript_framework",
+          "css_tool",
+          "css_framework"
         ],
-        "why_it_matters": "This is a project that aims to provide a safe and secure AI experience"
+        "why_it_matters": "This is a project that aims to make coding agents, apps, and teams in Elixir more efficient and\n"
       },
       "id": "hackernews:51108296",
       "metadata": {
@@ -233,17 +233,17 @@
     },
     {
       "analysis": {
-        "category": "web_technology",
+        "category": "javascript_framework",
         "recommendation": "наблюдать",
         "relevance_score": 0,
         "status": "ok",
         "summary": "Show HN: Orbitscale – Run multiple AOFs on your infra before the attackers do",
         "tags": [
-          "web_technology",
-          "web_framework",
-          "web_instrumentation"
+          "javascript_framework",
+          "css_tool",
+          "css_framework"
         ],
-        "why_it_matters": "This is a project that aims to provide a safe and secure AI experience"
+        "why_it_matters": "This is a project that aims to make running multiple AOFs on your infrastructure before the\n"
       },
       "id": "hackernews:51099626",
       "metadata": {
@@ -310,17 +310,17 @@
     },
     {
       "analysis": {
-        "category": "web_technology",
+        "category": "javascript_framework",
         "recommendation": "наблюдать",
         "relevance_score": 0,
         "status": "ok",
         "summary": "Show HN: Hen – Modern, Safe, System Programming Language",
         "tags": [
-          "web_technology",
-          "web_framework",
-          "web_instrumentation"
+          "javascript_framework",
+          "css_tool",
+          "css_framework"
         ],
-        "why_it_matters": "This is a project that aims to provide a safe and secure AI experience"
+        "why_it_matters": "This is a language that provides the modern features and safety of C while maintaining\n"
       },
       "id": "hackernews:51093337",
       "metadata": {
@@ -541,8 +541,8 @@
         "summary": "Tilted Pint, a browser tribute to 1983's arcade game Ice Cold Beer",
         "tags": [
           "css",
-          "art",
-          "game"
+          "game",
+          "browser"
         ],
         "why_it_matters": "Tilted Pint is a browser tribute to the 1983 arcade game Ice Cold Beer"
       },
@@ -551,7 +551,7 @@
         "author": "Nathanadian",
         "comments": 0,
         "hn_url": "https://news.ycombinator.com/item?id=51107279",
-        "points": 5,
+        "points": 6,
         "topics": [
           "css_tools"
         ]
@@ -591,15 +591,18 @@
           "show_hn"
         ],
         "author": "Nathanadian",
+        "children": [
+          51111493
+        ],
         "created_at": "2026-12-29T17:51:57Z",
         "created_at_i": 1798566717,
         "num_comments": 0,
         "objectID": "51107279",
-        "points": 5,
+        "points": 6,
         "story_id": 51107279,
         "story_text": "A few months ago I discovered Taito&#x27;s 1983 mechanical arcade game Ice Cold Beer at a barcade with friends, and I couldn&#x27;t stop thinking about it for weeks. There&#x27;s something so great about the game’s simplicity and challenge, so I spent the last several weeks building a free tribute game in the browser<p>You raise and lower each end of a metal bar to roll a ball up the board, navigating past trap holes in an attempt to sink all lit targets. Desktop is the hero experience, though mobile is well supported too (with two different control modes).<p>A few technical bits that were fun to work on:<p>- Tilted Pint uses Vanilla HTML&#x2F;CSS&#x2F;JS, Three.js, and Web Audio API with no bundler. All the textures are painted procedurally on HTML5 canvases. The 3 background music tracks are inspired by arcade machine and NES soundtracks, and are synthesized in Web Audio (with additional instrumental layers as you advance through the rounds).<p>- Everyone gets the same 3-round sequence each day, with layouts that get tighter each round and run through a reachability check so they are never impossible.<p>- Scores can be posted to daily and all-time leaderboards with classic 3-letter initials (split by platform, since I found that difficulty changes with control scheme). Physics runs at a fixed 60 Hz step and the server (Vercel + Cloudflare D1) replays recorded inputs to verify the score before saving it.<p>In my mind, a good recipe for a game is being easy to learn and hard to master. I&#x27;d love your feedback on the difficulty curve and physics, especially if you&#x27;ve ever played the original Ice Cold Beer or Zeke&#x27;s Peak.",
         "title": "Show HN: Tilted Pint, a browser tribute to 1983's arcade game Ice Cold Beer",
-        "updated_at": "2026-12-29T19:36:45Z",
+        "updated_at": "2026-12-29T22:56:46Z",
         "url": "https://tiltedpint.com/"
       },
       "source": "hackernews",
@@ -693,9 +696,9 @@
         "tags": [
           "clang",
           "fast",
-          "web"
+          "compiling"
         ],
-        "why_it_matters": "Clangwerk is a patch for Clang that makes Clang faster"
+        "why_it_matters": "Clangwerk is a patch for Clang that makes Clang 23 faster"
       },
       "id": "hackernews:51083774",
       "metadata": {
@@ -765,11 +768,11 @@
         "status": "ok",
         "summary": "Show HN: Graphvein – Trace calls to handlers and tables across repos, no LLM",
         "tags": [
+          "javascript",
           "graphvein",
-          "trace calls",
-          "lambdas"
+          "trace calls to table"
         ],
-        "why_it_matters": "This is a JavaScript framework that allows developers to trace calls to handlers and tables across a"
+        "why_it_matters": "show_hn_graphvein - это инструмент для анализа и отладки кода, который позволяет отслеживать и отлад"
       },
       "id": "hackernews:50656925",
       "metadata": {
@@ -839,17 +842,17 @@
     },
     {
       "analysis": {
-        "category": "javascript_library",
+        "category": "javascript_framework",
         "recommendation": "пропустить",
         "relevance_score": 0,
         "status": "ok",
         "summary": "Show HN: Atlas: on-device Wikipedia and on-device AI",
         "tags": [
-          "wikipedia",
-          "on-device",
-          "AI"
+          "javascript",
+          "atlas",
+          "on-device"
         ],
-        "why_it_matters": "This is a JavaScript library that allows developers to store and access on-device Wikipedia and AI"
+        "why_it_matters": "show_hn_atlas - это инструмент для управления и отслеживания данных, который позволяет отслеживать и"
       },
       "id": "hackernews:51054102",
       "metadata": {
@@ -923,22 +926,22 @@
     },
     {
       "analysis": {
-        "category": "css_tool",
+        "category": "javascript_framework",
         "recommendation": "пропустить",
         "relevance_score": 0,
         "status": "ok",
         "summary": "Show HN: Feedprint: Print your RSS feeds, subreddits and HN as a morning paper",
         "tags": [
-          "rss",
+          "javascript",
           "feedprint",
-          "javascript"
+          "rss"
         ],
-        "why_it_matters": "This is a JavaScript library that allows developers to print their feeds and subreddits"
+        "why_it_matters": "show_hn_feedprint - это инструмент для отслеживания и отладки данных, который позволяет отслеживать,"
       },
       "id": "hackernews:51101973",
       "metadata": {
         "author": "m-jovan",
-        "comments": 0,
+        "comments": 1,
         "hn_url": "https://news.ycombinator.com/item?id=51101973",
         "points": 4,
         "topics": [
@@ -982,15 +985,18 @@
           "show_hn"
         ],
         "author": "m-jovan",
+        "children": [
+          51111838
+        ],
         "created_at": "2026-12-29T11:12:09Z",
         "created_at_i": 1798542729,
-        "num_comments": 0,
+        "num_comments": 1,
         "objectID": "51101973",
         "points": 4,
         "story_id": 51101973,
         "story_text": "I read too much on screens, so I started printing the things I follow and reading them in the morning as a real newspaper. The benefit of not looking at a screen first thing in the morning and having a limited feed on the paper felt really good so I built the app. Feedprint does that: add your feeds, HN, subreddits, and it lays them out as a newspaper you print.<p>It is free and in beta, any feedback is welcome",
         "title": "Show HN: Feedprint: Print your RSS feeds, subreddits and HN as a morning paper",
-        "updated_at": "2026-12-29T16:47:45Z",
+        "updated_at": "2026-12-30T03:12:45Z",
         "url": "https://feedprint.app/login"
       },
       "source": "hackernews",
@@ -1000,17 +1006,17 @@
     },
     {
       "analysis": {
-        "category": "css_tool",
+        "category": "javascript_framework",
         "recommendation": "пропустить",
         "relevance_score": 0,
         "status": "ok",
         "summary": "Show HN: Surveil.watch – Magic: The Gathering Meta Viewer (Node.js, SQLite)",
         "tags": [
-          "meta",
-          "viewer",
-          "node.js"
+          "javascript",
+          "surveilwatch",
+          "meta viewer"
         ],
-        "why_it_matters": "This is a JavaScript library that allows developers to monitor Magic: The Gathering"
+        "why_it_matters": "show_hn_surveilwatch - это инструмент для отслеживания и отладки данных, который позволяет отслежив"
       },
       "id": "hackernews:50867547",
       "metadata": {
@@ -1075,17 +1081,17 @@
     },
     {
       "analysis": {
-        "category": "css_tool",
+        "category": "javascript_framework",
         "recommendation": "пропустить",
         "relevance_score": 0,
         "status": "ok",
         "summary": "Show HN: Trying to replicate how engineers work with Decispher",
         "tags": [
+          "javascript",
           "decispher",
-          "simulate",
-          "javascript"
+          "engineering"
         ],
-        "why_it_matters": "This is a JavaScript library that allows developers to simulate how human engineers work"
+        "why_it_matters": "show_hn_decispher - это инструмент для отслеживания и отладки данных, который позволяет отслеживать,"
       },
       "id": "hackernews:51060203",
       "metadata": {
@@ -1153,7 +1159,7 @@
           "markdown",
           "scratchpad"
         ],
-        "why_it_matters": "This is a 300KiB Vim-Style Markdown Scratchpad for Linux / Wayland, which is a popular tool for text"
+        "why_it_matters": "This is a 300KiB Vim-Style Markdown Scratchpad for Linux / Wayland, which is a useful tool for Linux"
       },
       "id": "hackernews:50456803",
       "metadata": {
@@ -1228,7 +1234,7 @@
           "javascript",
           "wasm"
         ],
-        "why_it_matters": "SQLite's canonical JavaScript/WASM now builds without Emscripten, which is a significant improvement"
+        "why_it_matters": "SQLite's canonical JavaScript/WASM now builds without Emscripten, which is a useful tool for web and"
       },
       "id": "hackernews:50947108",
       "metadata": {
@@ -1305,17 +1311,18 @@
         "status": "ok",
         "summary": "Ask HN: User friendly'ish static site tools for blogs?",
         "tags": [
-          "css",
-          "tool"
+          "static site",
+          "tools",
+          "blogs"
         ],
-        "why_it_matters": "The user friendly'ish static site tools for blogs? is a question that many developers ask, and this"
+        "why_it_matters": "Ask HN: User friendly'ish static site tools for blogs? is a question about static site tools for"
       },
       "id": "hackernews:51097276",
       "metadata": {
         "author": "iainctduncan",
         "comments": 12,
         "hn_url": "https://news.ycombinator.com/item?id=51097276",
-        "points": 7,
+        "points": 8,
         "topics": [
           "css_tools"
         ]
@@ -1362,28 +1369,29 @@
           51100559,
           51098532,
           51097707,
+          51112311,
           51105073,
-          51104719,
           51100179,
           51100009,
           51100610,
+          51104719,
           51101801,
           51097597,
-          51100392,
           51098077,
           51097562,
-          51104234,
-          51097539
+          51100392,
+          51097539,
+          51104234
         ],
         "created_at": "2026-12-29T00:58:02Z",
         "created_at_i": 1798505882,
         "num_comments": 12,
         "objectID": "51097276",
-        "points": 7,
+        "points": 8,
         "story_id": 51097276,
         "story_text": "Hi folks, a friend of mine has a not-for-profit wordpress site for a conservation organization which of course has now gone down, presumably in the great site compromise tsunami of 2026, sigh.<p>I&#x27;m helping her fix it and suggested that if she doesn&#x27;t want to have to deal with these sort of things, moving to a static site generator probably makes a lot more sense. I can&#x27;t imagine WP being anything other than a world of pain from now on. I&#x27;ve used various generators myself, am wondering if people have a suggestion for what would make sense if all we want is a simple way for her team to make blog posts and upload those without having to edit HTML for the posts. The rest I can totally do statically.<p>Basically, having to use text editors and upload over sftp or github or somesuch would be fine, but  I want to spare them having to learn HTML and CSS any more than is necessary.<p>thanks! Your answers could help save some herring. :-)",
         "title": "Ask HN: User friendly'ish static site tools for blogs?",
-        "updated_at": "2026-12-29T21:40:47Z"
+        "updated_at": "2026-12-30T02:48:31Z"
       },
       "source": "hackernews",
       "summary": "Hi folks, a friend of mine has a not-for-profit wordpress site for a conservation organization which of course has now gone down, presumably in the great site compromise tsunami of 2026, sigh.<p>I&#x27;m helping her fix it and suggested that if she doesn&#x27;t want to have to deal with these sort of things, moving to a static site generator probably makes a lot more sense. I can&#x27;t imagine WP being anything other than a world of pain from now on. I&#x27;ve used various generators myself, am wondering if people have a suggestion for what would make sense if all we want is a simple way for her team to make blog posts and upload those without having to edit HTML for the posts. The rest I can totally do statically.<p>Basically, having to use text editors and upload over sftp or github or somesuch would be fine, but  I want to spare them having to learn HTML and CSS any more than is necessary.<p>thanks! Your answers could help save some herring. :-)",
@@ -1400,9 +1408,9 @@
         "tags": [
           "css",
           "framework",
-          "build"
+          "framework"
         ],
-        "why_it_matters": "The Kerf CSS framework is a CSS framework that fails the build on accessibility errors, which is a"
+        "why_it_matters": "Show HN: Kerf – a CSS framework that fails the build on accessibility errors is a problem with a CSS"
       },
       "id": "hackernews:50795839",
       "metadata": {
@@ -1475,7 +1483,7 @@
           "framework",
           "code"
         ],
-        "why_it_matters": "The article discusses the process of writing code and the lessons learned from the process of re-der"
+        "why_it_matters": "This news article provides insights into the process of writing code, which is a crucial aspect of a"
       },
       "id": "hackernews:51058456",
       "metadata": {
@@ -1531,7 +1539,7 @@
       "url": "https://commandline.microsoft.com/photos-app-front-end-rebuilt-with-ai-agents/"
     }
   ],
-  "generated_at": "2026-12-29T21:44:25.452906+00:00",
+  "generated_at": "2026-12-30T04:45:11.476425+00:00",
   "schema_version": 1,
   "sources": {
     "css_frameworks": {

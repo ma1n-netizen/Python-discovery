@@ -9,89 +9,89 @@
   "findings": [
     {
       "analysis": {
-        "category": "css_tool",
-        "recommendation": "наблюдать",
+        "category": "javascript_framework",
+        "recommendation": "пропустить",
         "relevance_score": 0,
         "status": "ok",
-        "summary": "Show HN: Monsieur No No, an arcade game with no image or audio files",
+        "summary": "I built Culm, a JavaScript framework for coding agents",
         "tags": [
-          "css_tool",
-          "css_framework",
-          "web_technology"
+          "coding",
+          "agents",
+          "frameworks"
         ],
-        "why_it_matters": "This is a dark side to everything, nothing is good without the bad and the thing about lightning in\n"
+        "why_it_matters": "JavaScript framework for coding agents"
       },
-      "id": "hackernews:51031691",
+      "id": "hackernews:51114697",
       "metadata": {
-        "author": "sfraise",
-        "comments": 3,
-        "hn_url": "https://news.ycombinator.com/item?id=51031691",
-        "points": 3,
+        "author": "yazdanimehdi",
+        "comments": 2,
+        "hn_url": "https://news.ycombinator.com/item?id=51114697",
+        "points": 4,
         "topics": [
           "javascript_frameworks"
         ]
       },
-      "published_at": "2026-12-24T01:24:57Z",
+      "published_at": "2026-12-30T05:13:21Z",
       "raw": {
         "_highlightResult": {
           "author": {
             "matchLevel": "none",
             "matchedWords": [],
-            "value": "sfraise"
+            "value": "yazdanimehdi"
           },
-          "story_text": {
+          "title": {
             "fullyHighlighted": false,
             "matchLevel": "full",
             "matchedWords": [
               "javascript",
               "framework"
             ],
-            "value": "But there's a dark side to everything, nothing is good without the bad and the thing about lightning in a bottle is you can't hold it for very long.<p>I can tell you the day Yahoo died before anyone knew it was dead.  If you know, you know.  I'd like to say MySpace was as cut and dry as Yahoo but let's be honest, the minute they let you design your own profile and auto-play music on page load had that writing on the wall rapidly lol.<p>I've spent all of these years, decades now, building my own startups and companies as well as working for other startups and companies.  I'd like to say that I hit a homerun and retired a billionaire but I didn't and I'm not.  I'm still building at 50 years old because I need a support group for compulsive founders disorder (CFD) and refuse to settle for &quot;lifestyle&quot; good enough companies and it forces me to just keep gambling on the next idea that won't let me sleep until I make it happen.  I think it might be a legit problem someone should diagnose lol.<p>I have sat with partners trying to figure out what bills we could pay this month and what bills could wait to keep the lights on and get us through one more month, and I've sat at conference tables with fortune 500 company executive teams.<p>I've gone from the old timex sinclair (still sitting here above my desk by the way), to dos to lamp stacks (php before it was actually OOP and we tried to fake it with things like cake).  To the new flavor of the week of what's hot for a <em>Javascript</em> <em>framework</em>.  Angular, React, Vue, etc.  Everybody wants their apps rewritten in the cool new <em>framework</em> right?  It works fine as is, just sayin.<p>Backstory is to just set it up to convey that I've been here a minute or two.<p>Now we get to where I said I left the AWS conference sad.<p>Every session at that conference was about AI.  Every booth in the expo regardless of if it was big blue or some startup, shouting AI.  That's fine, it's boring but it's fine and honestly expected.<p>What made me sad was the conversations I had with other &quot;developers&quot; at the conference.  Maybe I show my age but when I talk to other devs I usually ask &quot;what stack are you working with&quot; and that's never a point of confusion.  I'm a LAMP stack guy or I'm a Node.js guy and use xyz <em>framework</em> or I'm super old and running massive mainframes with COBOL (again, if you know you know lol).<p>Every single &quot;developer&quot; I talked to in Vegas and asked the question to, they looked like a deer in the headlights.  Most of them settled on Python as the stack they work with now.  What does that even mean?  Vibe coding with AI is one thing, working for actual companies as a paid dev saying Python is your main stack?  I've either gotten too old to where I don't understand and Python has evolved or we have an entirely new generation of &quot;devs&quot; that know how to vibe code with AI with no understanding of what's actually happening under the hood.<p>I'm not even saying this is all a bad thing, the most valuable thing AI has brought me (and I use a full fleet now with Claude, Codex, Grok and even a little bit of opencode go with deepseek if I have to) is they could start making sense of AWS's FUCKING DOCS!!!!  Again, if you know YOU KNOW!  I still want to find the guy that writes docs for AWS in a dark alley lmao.<p>AI is cool, AI is way more capable than I thought it would be at this point even a year ago.  Until 2 years ago I didn't even take it seriously if I'm being honest.  But here we are.<p>At what cost if we have no more actual developers out there solving hard problems with actual code and cutting their teeth learning how to just do something as simple as a foreach loop or navigate and search arrays?  We can't have an entire industry of &quot;developers&quot; that say &quot;Claude, build me this&quot;."
+            "value": "I built Culm, a <em>JavaScript</em> <em>framework</em> for coding agents"
           },
-          "title": {
+          "url": {
             "matchLevel": "none",
             "matchedWords": [],
-            "value": "Anyone Remember How YC Started and Aaron Swartz? Part 2"
+            "value": "https://culm.dev/"
           }
         },
         "_tags": [
           "story",
-          "author_sfraise",
-          "story_51031691",
-          "ask_hn"
+          "author_yazdanimehdi",
+          "story_51114697"
         ],
-        "author": "sfraise",
+        "author": "yazdanimehdi",
         "children": [
-          51032696
+          51114782,
+          51114698
         ],
-        "created_at": "2026-12-24T01:24:57Z",
-        "created_at_i": 1798075497,
-        "num_comments": 3,
-        "objectID": "51031691",
-        "points": 3,
-        "story_id": 51031691,
-        "story_text": "But there&#x27;s a dark side to everything, nothing is good without the bad and the thing about lightning in a bottle is you can&#x27;t hold it for very long.<p>I can tell you the day Yahoo died before anyone knew it was dead.  If you know, you know.  I&#x27;d like to say MySpace was as cut and dry as Yahoo but let&#x27;s be honest, the minute they let you design your own profile and auto-play music on page load had that writing on the wall rapidly lol.<p>I&#x27;ve spent all of these years, decades now, building my own startups and companies as well as working for other startups and companies.  I&#x27;d like to say that I hit a homerun and retired a billionaire but I didn&#x27;t and I&#x27;m not.  I&#x27;m still building at 50 years old because I need a support group for compulsive founders disorder (CFD) and refuse to settle for &quot;lifestyle&quot; good enough companies and it forces me to just keep gambling on the next idea that won&#x27;t let me sleep until I make it happen.  I think it might be a legit problem someone should diagnose lol.<p>I have sat with partners trying to figure out what bills we could pay this month and what bills could wait to keep the lights on and get us through one more month, and I&#x27;ve sat at conference tables with fortune 500 company executive teams.<p>I&#x27;ve gone from the old timex sinclair (still sitting here above my desk by the way), to dos to lamp stacks (php before it was actually OOP and we tried to fake it with things like cake).  To the new flavor of the week of what&#x27;s hot for a Javascript framework.  Angular, React, Vue, etc.  Everybody wants their apps rewritten in the cool new framework right?  It works fine as is, just sayin.<p>Backstory is to just set it up to convey that I&#x27;ve been here a minute or two.<p>Now we get to where I said I left the AWS conference sad.<p>Every session at that conference was about AI.  Every booth in the expo regardless of if it was big blue or some startup, shouting AI.  That&#x27;s fine, it&#x27;s boring but it&#x27;s fine and honestly expected.<p>What made me sad was the conversations I had with other &quot;developers&quot; at the conference.  Maybe I show my age but when I talk to other devs I usually ask &quot;what stack are you working with&quot; and that&#x27;s never a point of confusion.  I&#x27;m a LAMP stack guy or I&#x27;m a Node.js guy and use xyz framework or I&#x27;m super old and running massive mainframes with COBOL (again, if you know you know lol).<p>Every single &quot;developer&quot; I talked to in Vegas and asked the question to, they looked like a deer in the headlights.  Most of them settled on Python as the stack they work with now.  What does that even mean?  Vibe coding with AI is one thing, working for actual companies as a paid dev saying Python is your main stack?  I&#x27;ve either gotten too old to where I don&#x27;t understand and Python has evolved or we have an entirely new generation of &quot;devs&quot; that know how to vibe code with AI with no understanding of what&#x27;s actually happening under the hood.<p>I&#x27;m not even saying this is all a bad thing, the most valuable thing AI has brought me (and I use a full fleet now with Claude, Codex, Grok and even a little bit of opencode go with deepseek if I have to) is they could start making sense of AWS&#x27;s FUCKING DOCS!!!!  Again, if you know YOU KNOW!  I still want to find the guy that writes docs for AWS in a dark alley lmao.<p>AI is cool, AI is way more capable than I thought it would be at this point even a year ago.  Until 2 years ago I didn&#x27;t even take it seriously if I&#x27;m being honest.  But here we are.<p>At what cost if we have no more actual developers out there solving hard problems with actual code and cutting their teeth learning how to just do something as simple as a foreach loop or navigate and search arrays?  We can&#x27;t have an entire industry of &quot;developers&quot; that say &quot;Claude, build me this&quot;.",
-        "title": "Anyone Remember How YC Started and Aaron Swartz? Part 2",
-        "updated_at": "2026-12-24T05:11:26Z"
+        "created_at": "2026-12-30T05:13:21Z",
+        "created_at_i": 1798607601,
+        "num_comments": 2,
+        "objectID": "51114697",
+        "points": 4,
+        "story_id": 51114697,
+        "title": "I built Culm, a JavaScript framework for coding agents",
+        "updated_at": "2026-12-30T10:09:17Z",
+        "url": "https://culm.dev/"
       },
       "source": "hackernews",
-      "summary": "But there&#x27;s a dark side to everything, nothing is good without the bad and the thing about lightning in a bottle is you can&#x27;t hold it for very long.<p>I can tell you the day Yahoo died before anyone knew it was dead.  If you know, you know.  I&#x27;d like to say MySpace was as cut and dry as Yahoo but let&#x27;s be honest, the minute they let you design your own profile and auto-play music on page load had that writing on the wall rapidly lol.<p>I&#x27;ve spent all of these years, decades now, building my own startups and companies as well as working for other startups and companies.  I&#x27;d like to say that I hit a homerun and retired a billionaire but I didn&#x27;t and I&#x27;m not.  I&#x27;m still building at 50 years old because I need a support group for compulsive founders disorder (CFD) and refuse to settle for &quot;lifestyle&quot; good enough companies and it forces me to just keep gambling on the next idea that won&#x27;t let me sleep until I make it happen.  I think it might be a legit problem someone should diagnose lol.<p>I have sat with partners trying to figure out what bills we could pay this month and what bills could wait to keep the lights on and get us through one more month, and I&#x27;ve sat at conference tables with fortune 500 company executive teams.<p>I&#x27;ve gone from the old timex sinclair (still sitting here above my desk by the way), to dos to lamp stacks (php before it was actually OOP and we tried to fake it with things like cake).  To the new flavor of the week of what&#x27;s hot for a Javascript framework.  Angular, React, Vue, etc.  Everybody wants their apps rewritten in the cool new framework right?  It works fine as is, just sayin.<p>Backstory is to just set it up to convey that I&#x27;ve been here a minute or two.<p>Now we get to where I said I left the AWS conference sad.<p>Every session at that conference was about AI.  Every booth in the expo regardless of if it was big blue or some startup, shouting AI.  That&#x27;s fine, it&#x27;s boring but it&#x27;s fine and honestly expected.<p>What made me sad was the conversations I had with other &quot;developers&quot; at the conference.  Maybe I show my age but when I talk to other devs I usually ask &quot;what stack are you working with&quot; and that&#x27;s never a point of confusion.  I&#x27;m a LAMP stack guy or I&#x27;m a Node.js guy and use xyz framework or I&#x27;m super old and running massive mainframes with COBOL (again, if you know you know lol).<p>Every single &quot;developer&quot; I talked to in Vegas and asked the question to, they looked like a deer in the headlights.  Most of them settled on Python as the stack they work with now.  What does that even mean?  Vibe coding with AI is one thing, working for actual companies as a paid dev saying Python is your main stack?  I&#x27;ve either gotten too old to where I don&#x27;t understand and Python has evolved or we have an entirely new generation of &quot;devs&quot; that know how to vibe code with AI with no understanding of what&#x27;s actually happening under the hood.<p>I&#x27;m not even saying this is all a bad thing, the most valuable thing AI has brought me (and I use a full fleet now with Claude, Codex, Grok and even a little bit of opencode go with deepseek if I have to) is they could start making sense of AWS&#x27;s FUCKING DOCS!!!!  Again, if you know YOU KNOW!  I still want to find the guy that writes docs for AWS in a dark alley lmao.<p>AI is cool, AI is way more capable than I thought it would be at this point even a year ago.  Until 2 years ago I didn&#x27;t even take it seriously if I&#x27;m being honest.  But here we are.<p>At what cost if we have no more actual developers out there solving hard problems with actual code and cutting their teeth learning how to just do something as simple as a foreach loop or navigate and search arrays?  We can&#x27;t have an entire industry of &quot;developers&quot; that say &quot;Claude, build me this&quot;.",
-      "title": "Anyone Remember How YC Started and Aaron Swartz? Part 2",
-      "url": "https://news.ycombinator.com/item?id=51031691"
+      "summary": "",
+      "title": "I built Culm, a JavaScript framework for coding agents",
+      "url": "https://culm.dev/"
     },
     {
       "analysis": {
         "category": "javascript_framework",
-        "recommendation": "наблюдать",
+        "recommendation": "пропустить",
         "relevance_score": 0,
         "status": "ok",
-        "summary": "Show HN: Ixway – OSS AI gateway for coding agents, apps and teams in Elixir",
+        "summary": "I've always wanted to make a little arcade game, and I finally scratched that itch",
         "tags": [
-          "javascript_framework",
-          "css_tool",
-          "css_framework"
+          "arcade",
+          "game",
+          "framework"
         ],
-        "why_it_matters": "This is a project that aims to make coding agents, apps, and teams in Elixir more efficient and\n"
+        "why_it_matters": "make a little arcade game"
       },
       "id": "hackernews:51103735",
       "metadata": {
@@ -157,23 +157,22 @@
     {
       "analysis": {
         "category": "javascript_framework",
-        "recommendation": "наблюдать",
+        "recommendation": "пропустить",
         "relevance_score": 0,
         "status": "ok",
-        "summary": "Show HN: Ixway – OSS AI gateway for coding agents, apps and teams in Elixir",
+        "summary": "I've been working on this for the past month and decided to release it today",
         "tags": [
-          "javascript_framework",
-          "css_tool",
-          "css_framework"
+          "framework",
+          "release"
         ],
-        "why_it_matters": "This is a project that aims to make coding agents, apps, and teams in Elixir more efficient and\n"
+        "why_it_matters": "release a project"
       },
       "id": "hackernews:51108296",
       "metadata": {
         "author": "bloff",
-        "comments": 0,
+        "comments": 1,
         "hn_url": "https://news.ycombinator.com/item?id=51108296",
-        "points": 3,
+        "points": 4,
         "topics": [
           "css_tools"
         ]
@@ -215,15 +214,19 @@
           "show_hn"
         ],
         "author": "bloff",
+        "children": [
+          51117286,
+          51118322
+        ],
         "created_at": "2026-12-29T19:07:27Z",
         "created_at_i": 1798571247,
-        "num_comments": 0,
+        "num_comments": 1,
         "objectID": "51108296",
-        "points": 3,
+        "points": 4,
         "story_id": 51108296,
         "story_text": "Hey Hacker News! We wanted to share a project we&#x27;ve been working on for the past few months that we recently officially open-sourced (AGPL-3.0).<p>My colleague and I kept finding ourselves in the same couple of conversations regarding AI visibility, governance and cost-control: so we started playing around with some of the existing solutions out there (LiteLLM, Bifrost, OpenRouter, etc.), but none of them really did what we wanted.<p>We also grappled with the fact that we have all this extra, unused compute lying around locally in our homelabs (Mac Minis, Laptops, GPUs) that - while not powerful enough to run the largest open-weight models - could still handle some medium sized models for small tasks.<p>So we built Ixway! It&#x27;s a performant AI gateway&#x2F;router that enables insight and control over how your agents, apps and users interact with LLMs. It&#x27;s fully self-hosted and open-source. We have a number of features geared towards enterprises, but we wanted to also make sure the experience for a single user homelabber was pleasant too: so it also works super well with various LLM subscription accounts to simplify giving your agents an API interface to request inference through.<p>Ixway enables session replay down to individual tool calls, identifies wasted context, and enables experimenting with local-first inference without changing your applications.<p>Under the hood it uses Elixir&#x2F;OTP, has streaming backpressure and keeps Postgres off the inference request path to allow Ixway to only introduce added request latency in the order of microseconds <i>with</i> intelligence enabled on requests: all running on pretty minimal compute requirements.<p>We&#x27;d love for you to check it out and provide any feedback!<p>- Interactive demo — <a href=\"https:&#x2F;&#x2F;ixway.ai&#x2F;#session-example\" rel=\"nofollow\">https:&#x2F;&#x2F;ixway.ai&#x2F;#session-example</a>\n- Product Hunt (if that&#x27;s your thing) — <a href=\"https:&#x2F;&#x2F;www.producthunt.com&#x2F;products&#x2F;ixway\" rel=\"nofollow\">https:&#x2F;&#x2F;www.producthunt.com&#x2F;products&#x2F;ixway</a>",
         "title": "Show HN: Ixway – OSS AI gateway for coding agents, apps and teams in Elixir",
-        "updated_at": "2026-12-29T19:15:15Z",
+        "updated_at": "2026-12-30T12:56:02Z",
         "url": "https://github.com/Ixway-Labs/ixway"
       },
       "source": "hackernews",
@@ -234,16 +237,15 @@
     {
       "analysis": {
         "category": "javascript_framework",
-        "recommendation": "наблюдать",
+        "recommendation": "пропустить",
         "relevance_score": 0,
         "status": "ok",
-        "summary": "Show HN: Orbitscale – Run multiple AOFs on your infra before the attackers do",
+        "summary": "I have been working on this for the past month and decided to release it today",
         "tags": [
-          "javascript_framework",
-          "css_tool",
-          "css_framework"
+          "framework",
+          "release"
         ],
-        "why_it_matters": "This is a project that aims to make running multiple AOFs on your infrastructure before the\n"
+        "why_it_matters": "release a project"
       },
       "id": "hackernews:51099626",
       "metadata": {
@@ -311,16 +313,15 @@
     {
       "analysis": {
         "category": "javascript_framework",
-        "recommendation": "наблюдать",
+        "recommendation": "пропустить",
         "relevance_score": 0,
         "status": "ok",
-        "summary": "Show HN: Hen – Modern, Safe, System Programming Language",
+        "summary": "I've been working on this for the past month and decided to release it today",
         "tags": [
-          "javascript_framework",
-          "css_tool",
-          "css_framework"
+          "framework",
+          "release"
         ],
-        "why_it_matters": "This is a language that provides the modern features and safety of C while maintaining\n"
+        "why_it_matters": "release a project"
       },
       "id": "hackernews:51093337",
       "metadata": {
@@ -385,94 +386,95 @@
     {
       "analysis": {
         "category": "javascript_framework",
-        "recommendation": "пропустить",
+        "recommendation": "наблюдать",
         "relevance_score": 0,
         "status": "ok",
-        "summary": "Why build another JavaScript framework when we have React, Vue, and Angular?",
+        "summary": "JavaScript-фреймворки и библиотеки: ES3D, Tilted Pint, Universal Code Maker, QR and barcode Generers",
         "tags": [
-          "react",
-          "vue",
-          "angular"
+          "es3d",
+          "tiltedpint",
+          "universalcodemaker"
         ],
-        "why_it_matters": "JavaScript frameworks like React, Vue, and Angular are popular due to their ease of use and the fact"
+        "why_it_matters": "JavaScript-фреймворки и библиотеки: ES3D, Tilted Pint, Universal Code Maker, QR and barcode Generers"
       },
-      "id": "hackernews:50898411",
+      "id": "hackernews:51031691",
       "metadata": {
-        "author": "akhi-ninja",
-        "comments": 0,
-        "hn_url": "https://news.ycombinator.com/item?id=50898411",
-        "points": 2,
+        "author": "sfraise",
+        "comments": 3,
+        "hn_url": "https://news.ycombinator.com/item?id=51031691",
+        "points": 3,
         "topics": [
           "javascript_frameworks"
         ]
       },
-      "published_at": "2026-12-14T22:51:44Z",
+      "published_at": "2026-12-24T01:24:57Z",
       "raw": {
         "_highlightResult": {
           "author": {
             "matchLevel": "none",
             "matchedWords": [],
-            "value": "akhi-ninja"
+            "value": "sfraise"
           },
-          "title": {
+          "story_text": {
             "fullyHighlighted": false,
             "matchLevel": "full",
             "matchedWords": [
               "javascript",
               "framework"
             ],
-            "value": "Why build another <em>JavaScript</em> <em>framework</em> when we have React, Vue, and Angular?"
+            "value": "But there's a dark side to everything, nothing is good without the bad and the thing about lightning in a bottle is you can't hold it for very long.<p>I can tell you the day Yahoo died before anyone knew it was dead.  If you know, you know.  I'd like to say MySpace was as cut and dry as Yahoo but let's be honest, the minute they let you design your own profile and auto-play music on page load had that writing on the wall rapidly lol.<p>I've spent all of these years, decades now, building my own startups and companies as well as working for other startups and companies.  I'd like to say that I hit a homerun and retired a billionaire but I didn't and I'm not.  I'm still building at 50 years old because I need a support group for compulsive founders disorder (CFD) and refuse to settle for &quot;lifestyle&quot; good enough companies and it forces me to just keep gambling on the next idea that won't let me sleep until I make it happen.  I think it might be a legit problem someone should diagnose lol.<p>I have sat with partners trying to figure out what bills we could pay this month and what bills could wait to keep the lights on and get us through one more month, and I've sat at conference tables with fortune 500 company executive teams.<p>I've gone from the old timex sinclair (still sitting here above my desk by the way), to dos to lamp stacks (php before it was actually OOP and we tried to fake it with things like cake).  To the new flavor of the week of what's hot for a <em>Javascript</em> <em>framework</em>.  Angular, React, Vue, etc.  Everybody wants their apps rewritten in the cool new <em>framework</em> right?  It works fine as is, just sayin.<p>Backstory is to just set it up to convey that I've been here a minute or two.<p>Now we get to where I said I left the AWS conference sad.<p>Every session at that conference was about AI.  Every booth in the expo regardless of if it was big blue or some startup, shouting AI.  That's fine, it's boring but it's fine and honestly expected.<p>What made me sad was the conversations I had with other &quot;developers&quot; at the conference.  Maybe I show my age but when I talk to other devs I usually ask &quot;what stack are you working with&quot; and that's never a point of confusion.  I'm a LAMP stack guy or I'm a Node.js guy and use xyz <em>framework</em> or I'm super old and running massive mainframes with COBOL (again, if you know you know lol).<p>Every single &quot;developer&quot; I talked to in Vegas and asked the question to, they looked like a deer in the headlights.  Most of them settled on Python as the stack they work with now.  What does that even mean?  Vibe coding with AI is one thing, working for actual companies as a paid dev saying Python is your main stack?  I've either gotten too old to where I don't understand and Python has evolved or we have an entirely new generation of &quot;devs&quot; that know how to vibe code with AI with no understanding of what's actually happening under the hood.<p>I'm not even saying this is all a bad thing, the most valuable thing AI has brought me (and I use a full fleet now with Claude, Codex, Grok and even a little bit of opencode go with deepseek if I have to) is they could start making sense of AWS's FUCKING DOCS!!!!  Again, if you know YOU KNOW!  I still want to find the guy that writes docs for AWS in a dark alley lmao.<p>AI is cool, AI is way more capable than I thought it would be at this point even a year ago.  Until 2 years ago I didn't even take it seriously if I'm being honest.  But here we are.<p>At what cost if we have no more actual developers out there solving hard problems with actual code and cutting their teeth learning how to just do something as simple as a foreach loop or navigate and search arrays?  We can't have an entire industry of &quot;developers&quot; that say &quot;Claude, build me this&quot;."
           },
-          "url": {
+          "title": {
             "matchLevel": "none",
             "matchedWords": [],
-            "value": "https://rivunex.vercel.app/"
+            "value": "Anyone Remember How YC Started and Aaron Swartz? Part 2"
           }
         },
         "_tags": [
           "story",
-          "author_akhi-ninja",
-          "story_50898411"
+          "author_sfraise",
+          "story_51031691",
+          "ask_hn"
         ],
-        "author": "akhi-ninja",
+        "author": "sfraise",
         "children": [
-          50898412
+          51032696
         ],
-        "created_at": "2026-12-14T22:51:44Z",
-        "created_at_i": 1797288704,
-        "num_comments": 0,
-        "objectID": "50898411",
-        "points": 2,
-        "story_id": 50898411,
-        "title": "Why build another JavaScript framework when we have React, Vue, and Angular?",
-        "updated_at": "2026-12-15T04:29:37Z",
-        "url": "https://rivunex.vercel.app/"
+        "created_at": "2026-12-24T01:24:57Z",
+        "created_at_i": 1798075497,
+        "num_comments": 3,
+        "objectID": "51031691",
+        "points": 3,
+        "story_id": 51031691,
+        "story_text": "But there&#x27;s a dark side to everything, nothing is good without the bad and the thing about lightning in a bottle is you can&#x27;t hold it for very long.<p>I can tell you the day Yahoo died before anyone knew it was dead.  If you know, you know.  I&#x27;d like to say MySpace was as cut and dry as Yahoo but let&#x27;s be honest, the minute they let you design your own profile and auto-play music on page load had that writing on the wall rapidly lol.<p>I&#x27;ve spent all of these years, decades now, building my own startups and companies as well as working for other startups and companies.  I&#x27;d like to say that I hit a homerun and retired a billionaire but I didn&#x27;t and I&#x27;m not.  I&#x27;m still building at 50 years old because I need a support group for compulsive founders disorder (CFD) and refuse to settle for &quot;lifestyle&quot; good enough companies and it forces me to just keep gambling on the next idea that won&#x27;t let me sleep until I make it happen.  I think it might be a legit problem someone should diagnose lol.<p>I have sat with partners trying to figure out what bills we could pay this month and what bills could wait to keep the lights on and get us through one more month, and I&#x27;ve sat at conference tables with fortune 500 company executive teams.<p>I&#x27;ve gone from the old timex sinclair (still sitting here above my desk by the way), to dos to lamp stacks (php before it was actually OOP and we tried to fake it with things like cake).  To the new flavor of the week of what&#x27;s hot for a Javascript framework.  Angular, React, Vue, etc.  Everybody wants their apps rewritten in the cool new framework right?  It works fine as is, just sayin.<p>Backstory is to just set it up to convey that I&#x27;ve been here a minute or two.<p>Now we get to where I said I left the AWS conference sad.<p>Every session at that conference was about AI.  Every booth in the expo regardless of if it was big blue or some startup, shouting AI.  That&#x27;s fine, it&#x27;s boring but it&#x27;s fine and honestly expected.<p>What made me sad was the conversations I had with other &quot;developers&quot; at the conference.  Maybe I show my age but when I talk to other devs I usually ask &quot;what stack are you working with&quot; and that&#x27;s never a point of confusion.  I&#x27;m a LAMP stack guy or I&#x27;m a Node.js guy and use xyz framework or I&#x27;m super old and running massive mainframes with COBOL (again, if you know you know lol).<p>Every single &quot;developer&quot; I talked to in Vegas and asked the question to, they looked like a deer in the headlights.  Most of them settled on Python as the stack they work with now.  What does that even mean?  Vibe coding with AI is one thing, working for actual companies as a paid dev saying Python is your main stack?  I&#x27;ve either gotten too old to where I don&#x27;t understand and Python has evolved or we have an entirely new generation of &quot;devs&quot; that know how to vibe code with AI with no understanding of what&#x27;s actually happening under the hood.<p>I&#x27;m not even saying this is all a bad thing, the most valuable thing AI has brought me (and I use a full fleet now with Claude, Codex, Grok and even a little bit of opencode go with deepseek if I have to) is they could start making sense of AWS&#x27;s FUCKING DOCS!!!!  Again, if you know YOU KNOW!  I still want to find the guy that writes docs for AWS in a dark alley lmao.<p>AI is cool, AI is way more capable than I thought it would be at this point even a year ago.  Until 2 years ago I didn&#x27;t even take it seriously if I&#x27;m being honest.  But here we are.<p>At what cost if we have no more actual developers out there solving hard problems with actual code and cutting their teeth learning how to just do something as simple as a foreach loop or navigate and search arrays?  We can&#x27;t have an entire industry of &quot;developers&quot; that say &quot;Claude, build me this&quot;.",
+        "title": "Anyone Remember How YC Started and Aaron Swartz? Part 2",
+        "updated_at": "2026-12-24T05:11:26Z"
       },
       "source": "hackernews",
-      "summary": "",
-      "title": "Why build another JavaScript framework when we have React, Vue, and Angular?",
-      "url": "https://rivunex.vercel.app/"
+      "summary": "But there&#x27;s a dark side to everything, nothing is good without the bad and the thing about lightning in a bottle is you can&#x27;t hold it for very long.<p>I can tell you the day Yahoo died before anyone knew it was dead.  If you know, you know.  I&#x27;d like to say MySpace was as cut and dry as Yahoo but let&#x27;s be honest, the minute they let you design your own profile and auto-play music on page load had that writing on the wall rapidly lol.<p>I&#x27;ve spent all of these years, decades now, building my own startups and companies as well as working for other startups and companies.  I&#x27;d like to say that I hit a homerun and retired a billionaire but I didn&#x27;t and I&#x27;m not.  I&#x27;m still building at 50 years old because I need a support group for compulsive founders disorder (CFD) and refuse to settle for &quot;lifestyle&quot; good enough companies and it forces me to just keep gambling on the next idea that won&#x27;t let me sleep until I make it happen.  I think it might be a legit problem someone should diagnose lol.<p>I have sat with partners trying to figure out what bills we could pay this month and what bills could wait to keep the lights on and get us through one more month, and I&#x27;ve sat at conference tables with fortune 500 company executive teams.<p>I&#x27;ve gone from the old timex sinclair (still sitting here above my desk by the way), to dos to lamp stacks (php before it was actually OOP and we tried to fake it with things like cake).  To the new flavor of the week of what&#x27;s hot for a Javascript framework.  Angular, React, Vue, etc.  Everybody wants their apps rewritten in the cool new framework right?  It works fine as is, just sayin.<p>Backstory is to just set it up to convey that I&#x27;ve been here a minute or two.<p>Now we get to where I said I left the AWS conference sad.<p>Every session at that conference was about AI.  Every booth in the expo regardless of if it was big blue or some startup, shouting AI.  That&#x27;s fine, it&#x27;s boring but it&#x27;s fine and honestly expected.<p>What made me sad was the conversations I had with other &quot;developers&quot; at the conference.  Maybe I show my age but when I talk to other devs I usually ask &quot;what stack are you working with&quot; and that&#x27;s never a point of confusion.  I&#x27;m a LAMP stack guy or I&#x27;m a Node.js guy and use xyz framework or I&#x27;m super old and running massive mainframes with COBOL (again, if you know you know lol).<p>Every single &quot;developer&quot; I talked to in Vegas and asked the question to, they looked like a deer in the headlights.  Most of them settled on Python as the stack they work with now.  What does that even mean?  Vibe coding with AI is one thing, working for actual companies as a paid dev saying Python is your main stack?  I&#x27;ve either gotten too old to where I don&#x27;t understand and Python has evolved or we have an entirely new generation of &quot;devs&quot; that know how to vibe code with AI with no understanding of what&#x27;s actually happening under the hood.<p>I&#x27;m not even saying this is all a bad thing, the most valuable thing AI has brought me (and I use a full fleet now with Claude, Codex, Grok and even a little bit of opencode go with deepseek if I have to) is they could start making sense of AWS&#x27;s FUCKING DOCS!!!!  Again, if you know YOU KNOW!  I still want to find the guy that writes docs for AWS in a dark alley lmao.<p>AI is cool, AI is way more capable than I thought it would be at this point even a year ago.  Until 2 years ago I didn&#x27;t even take it seriously if I&#x27;m being honest.  But here we are.<p>At what cost if we have no more actual developers out there solving hard problems with actual code and cutting their teeth learning how to just do something as simple as a foreach loop or navigate and search arrays?  We can&#x27;t have an entire industry of &quot;developers&quot; that say &quot;Claude, build me this&quot;.",
+      "title": "Anyone Remember How YC Started and Aaron Swartz? Part 2",
+      "url": "https://news.ycombinator.com/item?id=51031691"
     },
     {
       "analysis": {
         "category": "javascript_library",
-        "recommendation": "пропустить",
+        "recommendation": "наблюдать",
         "relevance_score": 0,
         "status": "ok",
-        "summary": "ES3D – Making 3D files up to 700 times smaller",
+        "summary": "JavaScript-фреймворки и библиотеки: ES3D, Tilted Pint, Universal Code Maker, QR and barcode Generers",
         "tags": [
-          "3d",
-          "compression",
-          "javascript"
+          "es3d",
+          "tiltedpint",
+          "universalcodemaker"
         ],
-        "why_it_matters": "ES3D is a JavaScript library that compresses 3D files by sending them as a description of shapes"
+        "why_it_matters": "JavaScript-фреймворки и библиотеки: ES3D, Tilted Pint, Universal Code Maker, QR and barcode Generers"
       },
       "id": "hackernews:51061491",
       "metadata": {
         "author": "bitilia",
         "comments": 1,
         "hn_url": "https://news.ycombinator.com/item?id=51061491",
-        "points": 7,
+        "points": 8,
         "topics": [
           "javascript_libraries"
         ]
@@ -509,11 +511,13 @@
         "author": "bitilia",
         "children": [
           51067840,
+          51118533,
+          51117827,
           51103296,
           51087349,
           51086128,
-          51073083,
           51062127,
+          51073083,
           51074357,
           51086553
         ],
@@ -521,11 +525,11 @@
         "created_at_i": 1798295782,
         "num_comments": 1,
         "objectID": "51061491",
-        "points": 7,
+        "points": 8,
         "story_id": 51061491,
         "story_text": "ES3D compresses 3D files by sending them as a description of shapes rather than tessellated triangles. Procedural scenes come out 30–696 times smaller than the smallest glTF variant, Draco included, when working on models that can be built from shapes and repetition. It is a JavaScript library on npm.<p>Open-source under Apache-2.0 at <a href=\"https:&#x2F;&#x2F;github.com&#x2F;bitilia&#x2F;es3d\" rel=\"nofollow\">https:&#x2F;&#x2F;github.com&#x2F;bitilia&#x2F;es3d</a> with documentation at <a href=\"https:&#x2F;&#x2F;es3d.org&#x2F;\" rel=\"nofollow\">https:&#x2F;&#x2F;es3d.org&#x2F;</a><p>Feedback wanted: What scenes can I add to the demos? What integrations do I need to work on to make this easier to integrate for you personally? How could I test the usability of the format for modelling done by LLMs?",
         "title": "Show HN: ES3D – Making 3D files up to 700 times smaller",
-        "updated_at": "2026-12-29T17:53:00Z"
+        "updated_at": "2026-12-30T13:23:03Z"
       },
       "source": "hackernews",
       "summary": "ES3D compresses 3D files by sending them as a description of shapes rather than tessellated triangles. Procedural scenes come out 30–696 times smaller than the smallest glTF variant, Draco included, when working on models that can be built from shapes and repetition. It is a JavaScript library on npm.<p>Open-source under Apache-2.0 at <a href=\"https:&#x2F;&#x2F;github.com&#x2F;bitilia&#x2F;es3d\" rel=\"nofollow\">https:&#x2F;&#x2F;github.com&#x2F;bitilia&#x2F;es3d</a> with documentation at <a href=\"https:&#x2F;&#x2F;es3d.org&#x2F;\" rel=\"nofollow\">https:&#x2F;&#x2F;es3d.org&#x2F;</a><p>Feedback wanted: What scenes can I add to the demos? What integrations do I need to work on to make this easier to integrate for you personally? How could I test the usability of the format for modelling done by LLMs?",
@@ -535,16 +539,16 @@
     {
       "analysis": {
         "category": "css_tool",
-        "recommendation": "пропустить",
+        "recommendation": "наблюдать",
         "relevance_score": 0,
         "status": "ok",
-        "summary": "Tilted Pint, a browser tribute to 1983's arcade game Ice Cold Beer",
+        "summary": "JavaScript-фреймворки и библиотеки: ES3D, Tilted Pint, Universal Code Maker, QR and barcode Generers",
         "tags": [
-          "css",
-          "game",
-          "browser"
+          "es3d",
+          "tiltedpint",
+          "universalcodemaker"
         ],
-        "why_it_matters": "Tilted Pint is a browser tribute to the 1983 arcade game Ice Cold Beer"
+        "why_it_matters": "JavaScript-фреймворки и библиотеки: ES3D, Tilted Pint, Universal Code Maker, QR and barcode Generers"
       },
       "id": "hackernews:51107279",
       "metadata": {
@@ -613,16 +617,16 @@
     {
       "analysis": {
         "category": "web_technology",
-        "recommendation": "пропустить",
+        "recommendation": "наблюдать",
         "relevance_score": 0,
         "status": "ok",
-        "summary": "Universal Code Maker, QR and barcode generators with labels and guides",
+        "summary": "JavaScript-фреймворки и библиотеки: ES3D, Tilted Pint, Universal Code Maker, QR and barcode Generers",
         "tags": [
-          "code",
-          "generators",
-          "web"
+          "es3d",
+          "tiltedpint",
+          "universalcodemaker"
         ],
-        "why_it_matters": "Universal Code Maker is a free set of QR and barcode generators"
+        "why_it_matters": "JavaScript-фреймворки и библиотеки: ES3D, Tilted Pint, Universal Code Maker, QR and barcode Generers"
       },
       "id": "hackernews:50906378",
       "metadata": {
@@ -688,17 +692,17 @@
     },
     {
       "analysis": {
-        "category": "web_technology",
-        "recommendation": "пропустить",
+        "category": "other",
+        "recommendation": "наблюдать",
         "relevance_score": 0,
         "status": "ok",
-        "summary": "Clangwerk – Ultrafast compiling patch for Clang",
+        "summary": "JavaScript-фреймворки и библиотеки: ES3D, Tilted Pint, Universal Code Maker, QR and barcode Generers",
         "tags": [
-          "clang",
-          "fast",
-          "compiling"
+          "universalcodemaker",
+          "tiltedpint",
+          "es3d"
         ],
-        "why_it_matters": "Clangwerk is a patch for Clang that makes Clang 23 faster"
+        "why_it_matters": "JavaScript-фреймворки и библиотеки: ES3D, Tilted Pint, Universal Code Maker, QR and barcode Generers"
       },
       "id": "hackernews:51083774",
       "metadata": {
@@ -763,6 +767,386 @@
     {
       "analysis": {
         "category": "javascript_framework",
+        "recommendation": "наблюдать",
+        "relevance_score": 0,
+        "status": "ok",
+        "summary": "Why build another JavaScript framework when we have React, Vue, and Angular?",
+        "tags": [
+          "react",
+          "vue",
+          "angular"
+        ],
+        "why_it_matters": "The article discusses the advantages of using React, Vue, and Angular over other JavaScript-based UI"
+      },
+      "id": "hackernews:50898411",
+      "metadata": {
+        "author": "akhi-ninja",
+        "comments": 0,
+        "hn_url": "https://news.ycombinator.com/item?id=50898411",
+        "points": 2,
+        "topics": [
+          "javascript_frameworks"
+        ]
+      },
+      "published_at": "2026-12-14T22:51:44Z",
+      "raw": {
+        "_highlightResult": {
+          "author": {
+            "matchLevel": "none",
+            "matchedWords": [],
+            "value": "akhi-ninja"
+          },
+          "title": {
+            "fullyHighlighted": false,
+            "matchLevel": "full",
+            "matchedWords": [
+              "javascript",
+              "framework"
+            ],
+            "value": "Why build another <em>JavaScript</em> <em>framework</em> when we have React, Vue, and Angular?"
+          },
+          "url": {
+            "matchLevel": "none",
+            "matchedWords": [],
+            "value": "https://rivunex.vercel.app/"
+          }
+        },
+        "_tags": [
+          "story",
+          "author_akhi-ninja",
+          "story_50898411"
+        ],
+        "author": "akhi-ninja",
+        "children": [
+          50898412
+        ],
+        "created_at": "2026-12-14T22:51:44Z",
+        "created_at_i": 1797288704,
+        "num_comments": 0,
+        "objectID": "50898411",
+        "points": 2,
+        "story_id": 50898411,
+        "title": "Why build another JavaScript framework when we have React, Vue, and Angular?",
+        "updated_at": "2026-12-15T04:29:37Z",
+        "url": "https://rivunex.vercel.app/"
+      },
+      "source": "hackernews",
+      "summary": "",
+      "title": "Why build another JavaScript framework when we have React, Vue, and Angular?",
+      "url": "https://rivunex.vercel.app/"
+    },
+    {
+      "analysis": {
+        "category": "javascript_framework",
+        "recommendation": "наблюдать",
+        "relevance_score": 0,
+        "status": "ok",
+        "summary": "Atlas: on-device Wikipedia and on-device AI",
+        "tags": [
+          "javascript",
+          "on-device",
+          "AI"
+        ],
+        "why_it_matters": "The article describes the benefits of using on-device AI and how it can be used to improve the user-"
+      },
+      "id": "hackernews:51054102",
+      "metadata": {
+        "author": "tosh",
+        "comments": 2,
+        "hn_url": "https://news.ycombinator.com/item?id=51054102",
+        "points": 11,
+        "topics": [
+          "javascript_libraries"
+        ]
+      },
+      "published_at": "2026-12-25T21:23:34Z",
+      "raw": {
+        "_highlightResult": {
+          "author": {
+            "matchLevel": "none",
+            "matchedWords": [],
+            "value": "tosh"
+          },
+          "story_text": {
+            "fullyHighlighted": false,
+            "matchLevel": "full",
+            "matchedWords": [
+              "javascript",
+              "library"
+            ],
+            "value": "TL;DR:<p><pre><code>  * 1M wikipedia articles stored on-device\n  * Apple Foundation Model or Gemma 4 on-device AI\n  * agent has access to the on-device wikipedia search\n</code></pre>\nWorks fully offline, no account creation, no tracking, no in-app purchases<p>Hey everyone!<p>A few days ago I wondered what the current state of local models for the iPhone is.<p>While we had many big model releases in the last weeks and months it unfortunately is a bit quiet on the small model front.<p>There are a few iOS apps that allow you to download small models and quants of larger models but most feel a bit like tech demos.<p>You can chat with a model or configure tool calls (e.g. Google's Edge <em>Library</em> is quite impressive) but I was missing a somewhat polished app that combines the models with something useful.<p>That's why I built Atlas.<p>It's a curated Wikipedia snapshot, 1M most popular articles over the last 3 months (to take the edge off of popularity spikes), more popular articles have more images, less popular articles have 1 or no images.<p>Text is compressed w/ brotli, images are smaller re-encoded avif based on higher resolution Wikipedia images.<p>The Wikipedia articles are in SQLite with BM25 and the agent has a way to search, fetch a specific article or to fetch specific segments of an article.<p>The agent also has ability to evaluate <em>JavaScript</em> (e.g. for doing simple math).<p>All that said:<p>If you are used to agents powered by larger (and especially newer, larger) models: this is not like that.<p>Apple Foundation Model 3 Core + Advanced as well as Gemma 4 e2b + e4b can use tools and they are ok at fetching data, summarizing and doing a bit of <em>JavaScript</em> but they are reaching their limits fast.<p>That said: it is very magical to have all of that working in your pocket, completely off-line.<p>Also even without access to something like Wikipedia Gemma 4 e2b and especially e4b are quite knowledgeable when you consider that the weights are below 5gb of storage.<p>In any case: I can't wait for an update to the Apple Foundation Models or for Gemma 5.<p>I also hope to see more activity in this space from other labs.<p>This is not yet GPT-5 in your pocket.<p>But in many ways Gemma 4 e4b with access to Wikipedia and <em>Javascript</em> is already better than ChatGPT back when it did not yet have web access or an environment to execute code.<p>Looking forward to any feedback or thoughts you have!"
+          },
+          "title": {
+            "matchLevel": "none",
+            "matchedWords": [],
+            "value": "Show HN: Atlas: on-device Wikipedia and on-device AI"
+          },
+          "url": {
+            "fullyHighlighted": false,
+            "matchLevel": "partial",
+            "matchedWords": [
+              "library"
+            ],
+            "value": "https://apps.apple.com/at/app/atlas-<em>library</em>/id6849308820"
+          }
+        },
+        "_tags": [
+          "story",
+          "author_tosh",
+          "story_51054102",
+          "show_hn"
+        ],
+        "author": "tosh",
+        "children": [
+          51117060,
+          51054918,
+          51114832,
+          51065726,
+          51066734,
+          51057668
+        ],
+        "created_at": "2026-12-25T21:23:34Z",
+        "created_at_i": 1798233814,
+        "num_comments": 2,
+        "objectID": "51054102",
+        "points": 11,
+        "story_id": 51054102,
+        "story_text": "TL;DR:<p><pre><code>  * 1M wikipedia articles stored on-device\n  * Apple Foundation Model or Gemma 4 on-device AI\n  * agent has access to the on-device wikipedia search\n</code></pre>\nWorks fully offline, no account creation, no tracking, no in-app purchases<p>Hey everyone!<p>A few days ago I wondered what the current state of local models for the iPhone is.<p>While we had many big model releases in the last weeks and months it unfortunately is a bit quiet on the small model front.<p>There are a few iOS apps that allow you to download small models and quants of larger models but most feel a bit like tech demos.<p>You can chat with a model or configure tool calls (e.g. Google&#x27;s Edge Library is quite impressive) but I was missing a somewhat polished app that combines the models with something useful.<p>That&#x27;s why I built Atlas.<p>It&#x27;s a curated Wikipedia snapshot, 1M most popular articles over the last 3 months (to take the edge off of popularity spikes), more popular articles have more images, less popular articles have 1 or no images.<p>Text is compressed w&#x2F; brotli, images are smaller re-encoded avif based on higher resolution Wikipedia images.<p>The Wikipedia articles are in SQLite with BM25 and the agent has a way to search, fetch a specific article or to fetch specific segments of an article.<p>The agent also has ability to evaluate JavaScript (e.g. for doing simple math).<p>All that said:<p>If you are used to agents powered by larger (and especially newer, larger) models: this is not like that.<p>Apple Foundation Model 3 Core + Advanced as well as Gemma 4 e2b + e4b can use tools and they are ok at fetching data, summarizing and doing a bit of JavaScript but they are reaching their limits fast.<p>That said: it is very magical to have all of that working in your pocket, completely off-line.<p>Also even without access to something like Wikipedia Gemma 4 e2b and especially e4b are quite knowledgeable when you consider that the weights are below 5gb of storage.<p>In any case: I can&#x27;t wait for an update to the Apple Foundation Models or for Gemma 5.<p>I also hope to see more activity in this space from other labs.<p>This is not yet GPT-5 in your pocket.<p>But in many ways Gemma 4 e4b with access to Wikipedia and Javascript is already better than ChatGPT back when it did not yet have web access or an environment to execute code.<p>Looking forward to any feedback or thoughts you have!",
+        "title": "Show HN: Atlas: on-device Wikipedia and on-device AI",
+        "updated_at": "2026-12-30T10:25:02Z",
+        "url": "https://apps.apple.com/at/app/atlas-library/id6849308820"
+      },
+      "source": "hackernews",
+      "summary": "TL;DR:<p><pre><code>  * 1M wikipedia articles stored on-device\n  * Apple Foundation Model or Gemma 4 on-device AI\n  * agent has access to the on-device wikipedia search\n</code></pre>\nWorks fully offline, no account creation, no tracking, no in-app purchases<p>Hey everyone!<p>A few days ago I wondered what the current state of local models for the iPhone is.<p>While we had many big model releases in the last weeks and months it unfortunately is a bit quiet on the small model front.<p>There are a few iOS apps that allow you to download small models and quants of larger models but most feel a bit like tech demos.<p>You can chat with a model or configure tool calls (e.g. Google&#x27;s Edge Library is quite impressive) but I was missing a somewhat polished app that combines the models with something useful.<p>That&#x27;s why I built Atlas.<p>It&#x27;s a curated Wikipedia snapshot, 1M most popular articles over the last 3 months (to take the edge off of popularity spikes), more popular articles have more images, less popular articles have 1 or no images.<p>Text is compressed w&#x2F; brotli, images are smaller re-encoded avif based on higher resolution Wikipedia images.<p>The Wikipedia articles are in SQLite with BM25 and the agent has a way to search, fetch a specific article or to fetch specific segments of an article.<p>The agent also has ability to evaluate JavaScript (e.g. for doing simple math).<p>All that said:<p>If you are used to agents powered by larger (and especially newer, larger) models: this is not like that.<p>Apple Foundation Model 3 Core + Advanced as well as Gemma 4 e2b + e4b can use tools and they are ok at fetching data, summarizing and doing a bit of JavaScript but they are reaching their limits fast.<p>That said: it is very magical to have all of that working in your pocket, completely off-line.<p>Also even without access to something like Wikipedia Gemma 4 e2b and especially e4b are quite knowledgeable when you consider that the weights are below 5gb of storage.<p>In any case: I can&#x27;t wait for an update to the Apple Foundation Models or for Gemma 5.<p>I also hope to see more activity in this space from other labs.<p>This is not yet GPT-5 in your pocket.<p>But in many ways Gemma 4 e4b with access to Wikipedia and Javascript is already better than ChatGPT back when it did not yet have web access or an environment to execute code.<p>Looking forward to any feedback or thoughts you have!",
+      "title": "Show HN: Atlas: on-device Wikipedia and on-device AI",
+      "url": "https://apps.apple.com/at/app/atlas-library/id6849308820"
+    },
+    {
+      "analysis": {
+        "category": "javascript_framework",
+        "recommendation": "наблюдать",
+        "relevance_score": 0,
+        "status": "ok",
+        "summary": "Feedprint: Print your RSS feeds, subreddits and HN as a morning paper",
+        "tags": [
+          "javascript",
+          "RSS",
+          "Feedprint"
+        ],
+        "why_it_matters": "The article explains how Feedprint can help users to access their feeds and subreddits in a more eff"
+      },
+      "id": "hackernews:51101973",
+      "metadata": {
+        "author": "m-jovan",
+        "comments": 2,
+        "hn_url": "https://news.ycombinator.com/item?id=51101973",
+        "points": 4,
+        "topics": [
+          "css_tools"
+        ]
+      },
+      "published_at": "2026-12-29T11:12:09Z",
+      "raw": {
+        "_highlightResult": {
+          "author": {
+            "matchLevel": "none",
+            "matchedWords": [],
+            "value": "m-jovan"
+          },
+          "story_text": {
+            "fullyHighlighted": false,
+            "matchLevel": "partial",
+            "matchedWords": [
+              "tool"
+            ],
+            "value": "I read <em>too</em> much on screens, so I started printing the things I follow and reading them in the morning as a real newspaper. The benefit of not looking at a screen first thing in the morning and having a limited feed on the paper felt really good so I built the app. Feedprint does that: add your feeds, HN, subreddits, and it lays them out as a newspaper you print.<p>It is free and in beta, any feedback is welcome"
+          },
+          "title": {
+            "fullyHighlighted": false,
+            "matchLevel": "partial",
+            "matchedWords": [
+              "css"
+            ],
+            "value": "Show HN: Feedprint: Print your <em>RSS</em> feeds, subreddits and HN as a morning paper"
+          },
+          "url": {
+            "matchLevel": "none",
+            "matchedWords": [],
+            "value": "https://feedprint.app/login"
+          }
+        },
+        "_tags": [
+          "story",
+          "author_m-jovan",
+          "story_51101973",
+          "show_hn"
+        ],
+        "author": "m-jovan",
+        "children": [
+          51111838
+        ],
+        "created_at": "2026-12-29T11:12:09Z",
+        "created_at_i": 1798542729,
+        "num_comments": 2,
+        "objectID": "51101973",
+        "points": 4,
+        "story_id": 51101973,
+        "story_text": "I read too much on screens, so I started printing the things I follow and reading them in the morning as a real newspaper. The benefit of not looking at a screen first thing in the morning and having a limited feed on the paper felt really good so I built the app. Feedprint does that: add your feeds, HN, subreddits, and it lays them out as a newspaper you print.<p>It is free and in beta, any feedback is welcome",
+        "title": "Show HN: Feedprint: Print your RSS feeds, subreddits and HN as a morning paper",
+        "updated_at": "2026-12-30T08:23:47Z",
+        "url": "https://feedprint.app/login"
+      },
+      "source": "hackernews",
+      "summary": "I read too much on screens, so I started printing the things I follow and reading them in the morning as a real newspaper. The benefit of not looking at a screen first thing in the morning and having a limited feed on the paper felt really good so I built the app. Feedprint does that: add your feeds, HN, subreddits, and it lays them out as a newspaper you print.<p>It is free and in beta, any feedback is welcome",
+      "title": "Show HN: Feedprint: Print your RSS feeds, subreddits and HN as a morning paper",
+      "url": "https://feedprint.app/login"
+    },
+    {
+      "analysis": {
+        "category": "javascript_framework",
+        "recommendation": "наблюдать",
+        "relevance_score": 0,
+        "status": "ok",
+        "summary": "Surveil.watch – Magic: The Gathering Meta Viewer (Node.js, SQLite)",
+        "tags": [
+          "javascript",
+          "Meta Viewer",
+          "SQLite"
+        ],
+        "why_it_matters": "The article describes the features and functionality of the Magic: The Gathering Meta Viewer and how"
+      },
+      "id": "hackernews:50867547",
+      "metadata": {
+        "author": "Otman77",
+        "comments": 0,
+        "hn_url": "https://news.ycombinator.com/item?id=50867547",
+        "points": 2,
+        "topics": [
+          "css_frameworks"
+        ]
+      },
+      "published_at": "2026-12-12T17:39:26Z",
+      "raw": {
+        "_highlightResult": {
+          "author": {
+            "matchLevel": "none",
+            "matchedWords": [],
+            "value": "Otman77"
+          },
+          "story_text": {
+            "fullyHighlighted": false,
+            "matchLevel": "full",
+            "matchedWords": [
+              "css",
+              "framework"
+            ],
+            "value": "Hello, I'm Otman.<p>I've made a website about Magic: The Gathering and I wanted to share it to get feedback and such.<p>I've done it because I enjoy MTG and I do programming as a hobbyist. I tried to do a scraper that I published on NPM like two or three years ago (mtg-scraper2), and after abandoning it at some point, I thought of making a website directly.<p>My goal is to have a simple and direct website about the metagame of MTG, and adding more features over time. Also I wanted it to be fast.<p>My tech stack is: Node.js (26+), Zod, Fastify, EtaJS, SQLite (node:sqlite) and as few deps as possible outside of that (mostly fastify plugins).<p>I also use BunnyNet for CDN/DNS and main storage, Ionos for VPS because it is cheap (Tho I hesitate for moving on Hetzner or OVH) with Debian on it, Porkbun for the domain. I also have Google Cloud for &quot;Archive Cloud storage&quot; and I plan to use more stuff there (I want to learn to use data stuff more, and Vertex too).<p>The views are pure HTML/<em>CSS</em> because I don't need a JS <em>framework</em> nor <em>CSS</em> <em>framework</em>, I wrote most of the HTML but I let Gemini deal with the <em>CSS</em> mostly. (It is hard for me to &quot;see things&quot; and I tend to do the bare minimum)<p>For the website in itself I have tried to make the archetypes as correct as possible but I'm not into certain formats so it will be enhanced over time, there are probably a few bugs here and there but I'm happy with the overall result.<p>At the moment the data comes from Magic Online mostly, but I want to expand to IRL events.<p>I made a prototype the past summer about the website and decided to give it a real go late September and first published late October. Gemini helped a lot on which indexes in the DB and explaining concepts to me I was not even aware of (for the FTS-ish thing for the card search, as an example).<p>It is a lot of fun to experiment and do that thing really and I plan to make more stuff.<p>Happy to get feedback about the project if you're interested."
+          },
+          "title": {
+            "matchLevel": "none",
+            "matchedWords": [],
+            "value": "Show HN: Surveil.watch – Magic: The Gathering Meta Viewer (Node.js, SQLite)"
+          },
+          "url": {
+            "matchLevel": "none",
+            "matchedWords": [],
+            "value": "https://surveil.watch/"
+          }
+        },
+        "_tags": [
+          "story",
+          "author_Otman77",
+          "story_50867547",
+          "show_hn"
+        ],
+        "author": "Otman77",
+        "created_at": "2026-12-12T17:39:26Z",
+        "created_at_i": 1797097166,
+        "num_comments": 0,
+        "objectID": "50867547",
+        "points": 2,
+        "story_id": 50867547,
+        "story_text": "Hello, I&#x27;m Otman.<p>I&#x27;ve made a website about Magic: The Gathering and I wanted to share it to get feedback and such.<p>I&#x27;ve done it because I enjoy MTG and I do programming as a hobbyist. I tried to do a scraper that I published on NPM like two or three years ago (mtg-scraper2), and after abandoning it at some point, I thought of making a website directly.<p>My goal is to have a simple and direct website about the metagame of MTG, and adding more features over time. Also I wanted it to be fast.<p>My tech stack is: Node.js (26+), Zod, Fastify, EtaJS, SQLite (node:sqlite) and as few deps as possible outside of that (mostly fastify plugins).<p>I also use BunnyNet for CDN&#x2F;DNS and main storage, Ionos for VPS because it is cheap (Tho I hesitate for moving on Hetzner or OVH) with Debian on it, Porkbun for the domain. I also have Google Cloud for &quot;Archive Cloud storage&quot; and I plan to use more stuff there (I want to learn to use data stuff more, and Vertex too).<p>The views are pure HTML&#x2F;CSS because I don&#x27;t need a JS framework nor CSS framework, I wrote most of the HTML but I let Gemini deal with the CSS mostly. (It is hard for me to &quot;see things&quot; and I tend to do the bare minimum)<p>For the website in itself I have tried to make the archetypes as correct as possible but I&#x27;m not into certain formats so it will be enhanced over time, there are probably a few bugs here and there but I&#x27;m happy with the overall result.<p>At the moment the data comes from Magic Online mostly, but I want to expand to IRL events.<p>I made a prototype the past summer about the website and decided to give it a real go late September and first published late October. Gemini helped a lot on which indexes in the DB and explaining concepts to me I was not even aware of (for the FTS-ish thing for the card search, as an example).<p>It is a lot of fun to experiment and do that thing really and I plan to make more stuff.<p>Happy to get feedback about the project if you&#x27;re interested.",
+        "title": "Show HN: Surveil.watch – Magic: The Gathering Meta Viewer (Node.js, SQLite)",
+        "updated_at": "2026-12-12T21:50:30Z",
+        "url": "https://surveil.watch/"
+      },
+      "source": "hackernews",
+      "summary": "Hello, I&#x27;m Otman.<p>I&#x27;ve made a website about Magic: The Gathering and I wanted to share it to get feedback and such.<p>I&#x27;ve done it because I enjoy MTG and I do programming as a hobbyist. I tried to do a scraper that I published on NPM like two or three years ago (mtg-scraper2), and after abandoning it at some point, I thought of making a website directly.<p>My goal is to have a simple and direct website about the metagame of MTG, and adding more features over time. Also I wanted it to be fast.<p>My tech stack is: Node.js (26+), Zod, Fastify, EtaJS, SQLite (node:sqlite) and as few deps as possible outside of that (mostly fastify plugins).<p>I also use BunnyNet for CDN&#x2F;DNS and main storage, Ionos for VPS because it is cheap (Tho I hesitate for moving on Hetzner or OVH) with Debian on it, Porkbun for the domain. I also have Google Cloud for &quot;Archive Cloud storage&quot; and I plan to use more stuff there (I want to learn to use data stuff more, and Vertex too).<p>The views are pure HTML&#x2F;CSS because I don&#x27;t need a JS framework nor CSS framework, I wrote most of the HTML but I let Gemini deal with the CSS mostly. (It is hard for me to &quot;see things&quot; and I tend to do the bare minimum)<p>For the website in itself I have tried to make the archetypes as correct as possible but I&#x27;m not into certain formats so it will be enhanced over time, there are probably a few bugs here and there but I&#x27;m happy with the overall result.<p>At the moment the data comes from Magic Online mostly, but I want to expand to IRL events.<p>I made a prototype the past summer about the website and decided to give it a real go late September and first published late October. Gemini helped a lot on which indexes in the DB and explaining concepts to me I was not even aware of (for the FTS-ish thing for the card search, as an example).<p>It is a lot of fun to experiment and do that thing really and I plan to make more stuff.<p>Happy to get feedback about the project if you&#x27;re interested.",
+      "title": "Show HN: Surveil.watch – Magic: The Gathering Meta Viewer (Node.js, SQLite)",
+      "url": "https://surveil.watch/"
+    },
+    {
+      "analysis": {
+        "category": "javascript_framework",
+        "recommendation": "наблюдать",
+        "relevance_score": 0,
+        "status": "ok",
+        "summary": "Trying to replicate how engineers work with Decispher",
+        "tags": [
+          "javascript",
+          "Decispher",
+          "engineering"
+        ],
+        "why_it_matters": "The article explains how Decispher can be used as a tool for developers to simulate how human-engine"
+      },
+      "id": "hackernews:51060203",
+      "metadata": {
+        "author": "iamalizaidi",
+        "comments": 0,
+        "hn_url": "https://news.ycombinator.com/item?id=51060203",
+        "points": 2,
+        "topics": [
+          "web_technologies"
+        ]
+      },
+      "published_at": "2026-12-26T12:07:42Z",
+      "raw": {
+        "_highlightResult": {
+          "author": {
+            "matchLevel": "none",
+            "matchedWords": [],
+            "value": "iamalizaidi"
+          },
+          "story_text": {
+            "fullyHighlighted": false,
+            "matchLevel": "full",
+            "matchedWords": [
+              "frontend"
+            ],
+            "value": "Hi HN,<p>I am Ali, and I am building Decispher. AI basically mimics how the human mind thinks. With Decispher, I am trying to mimic how human engineers work.<p>What qualities does an impactful human developer have?<p>1) Context of the project and its anomalies\n2) Coding knowledge\n3) A unique way of accomplishing things<p>The 2nd point is covered by today's LLMs and AI agents. What they lack, and what's equally beneficial, is points 1 and 3. That's why we see some devs work brilliantly with AI while others struggle. It's not because their agent is dumb, it's mainly because it doesn't have context around the problem.<p>To tackle this, I have built the Decispher Context Engine. It silently captures fragments of context across engineering workflows like Slack, Jira, PRs, and coding sessions, and fuses all of them into a single queryable context. This context is later passed on smartly to a dev or agent working on a similar problem, so even a lame prompt or a new piece of work turns out great.<p>For point 3, we have Decispher Memory. It stores what an agent needs to remember while working, like coding preferences, working style and so on. You can also group similar memories into sets, like a <em>frontend</em>-set, to inject common memories in one go.<p>Hope you like it!<p>Try it here at <a href=\"https://decispher.com\" rel=\"nofollow\">https://decispher.com</a>"
+          },
+          "title": {
+            "matchLevel": "none",
+            "matchedWords": [],
+            "value": "Show HN: Trying to replicate how engineers work with Decispher"
+          }
+        },
+        "_tags": [
+          "story",
+          "author_iamalizaidi",
+          "story_51060203",
+          "show_hn"
+        ],
+        "author": "iamalizaidi",
+        "created_at": "2026-12-26T12:07:42Z",
+        "created_at_i": 1798286862,
+        "num_comments": 0,
+        "objectID": "51060203",
+        "points": 2,
+        "story_id": 51060203,
+        "story_text": "Hi HN,<p>I am Ali, and I am building Decispher. AI basically mimics how the human mind thinks. With Decispher, I am trying to mimic how human engineers work.<p>What qualities does an impactful human developer have?<p>1) Context of the project and its anomalies\n2) Coding knowledge\n3) A unique way of accomplishing things<p>The 2nd point is covered by today&#x27;s LLMs and AI agents. What they lack, and what&#x27;s equally beneficial, is points 1 and 3. That&#x27;s why we see some devs work brilliantly with AI while others struggle. It&#x27;s not because their agent is dumb, it&#x27;s mainly because it doesn&#x27;t have context around the problem.<p>To tackle this, I have built the Decispher Context Engine. It silently captures fragments of context across engineering workflows like Slack, Jira, PRs, and coding sessions, and fuses all of them into a single queryable context. This context is later passed on smartly to a dev or agent working on a similar problem, so even a lame prompt or a new piece of work turns out great.<p>For point 3, we have Decispher Memory. It stores what an agent needs to remember while working, like coding preferences, working style and so on. You can also group similar memories into sets, like a frontend-set, to inject common memories in one go.<p>Hope you like it!<p>Try it here at <a href=\"https:&#x2F;&#x2F;decispher.com\" rel=\"nofollow\">https:&#x2F;&#x2F;decispher.com</a>",
+        "title": "Show HN: Trying to replicate how engineers work with Decispher",
+        "updated_at": "2026-12-26T12:11:20Z"
+      },
+      "source": "hackernews",
+      "summary": "Hi HN,<p>I am Ali, and I am building Decispher. AI basically mimics how the human mind thinks. With Decispher, I am trying to mimic how human engineers work.<p>What qualities does an impactful human developer have?<p>1) Context of the project and its anomalies\n2) Coding knowledge\n3) A unique way of accomplishing things<p>The 2nd point is covered by today&#x27;s LLMs and AI agents. What they lack, and what&#x27;s equally beneficial, is points 1 and 3. That&#x27;s why we see some devs work brilliantly with AI while others struggle. It&#x27;s not because their agent is dumb, it&#x27;s mainly because it doesn&#x27;t have context around the problem.<p>To tackle this, I have built the Decispher Context Engine. It silently captures fragments of context across engineering workflows like Slack, Jira, PRs, and coding sessions, and fuses all of them into a single queryable context. This context is later passed on smartly to a dev or agent working on a similar problem, so even a lame prompt or a new piece of work turns out great.<p>For point 3, we have Decispher Memory. It stores what an agent needs to remember while working, like coding preferences, working style and so on. You can also group similar memories into sets, like a frontend-set, to inject common memories in one go.<p>Hope you like it!<p>Try it here at <a href=\"https:&#x2F;&#x2F;decispher.com\" rel=\"nofollow\">https:&#x2F;&#x2F;decispher.com</a>",
+      "title": "Show HN: Trying to replicate how engineers work with Decispher",
+      "url": "https://news.ycombinator.com/item?id=51060203"
+    },
+    {
+      "analysis": {
+        "category": "javascript_framework",
         "recommendation": "пропустить",
         "relevance_score": 0,
         "status": "ok",
@@ -772,7 +1156,7 @@
           "graphvein",
           "trace calls to table"
         ],
-        "why_it_matters": "show_hn_graphvein - это инструмент для анализа и отладки кода, который позволяет отслеживать и отлад"
+        "why_it_matters": "The new feature in Graphvein allows developers to trace calls to handlers and tables across projects"
       },
       "id": "hackernews:50656925",
       "metadata": {
@@ -846,395 +1230,13 @@
         "recommendation": "пропустить",
         "relevance_score": 0,
         "status": "ok",
-        "summary": "Show HN: Atlas: on-device Wikipedia and on-device AI",
-        "tags": [
-          "javascript",
-          "atlas",
-          "on-device"
-        ],
-        "why_it_matters": "show_hn_atlas - это инструмент для управления и отслеживания данных, который позволяет отслеживать и"
-      },
-      "id": "hackernews:51054102",
-      "metadata": {
-        "author": "tosh",
-        "comments": 1,
-        "hn_url": "https://news.ycombinator.com/item?id=51054102",
-        "points": 11,
-        "topics": [
-          "javascript_libraries"
-        ]
-      },
-      "published_at": "2026-12-25T21:23:34Z",
-      "raw": {
-        "_highlightResult": {
-          "author": {
-            "matchLevel": "none",
-            "matchedWords": [],
-            "value": "tosh"
-          },
-          "story_text": {
-            "fullyHighlighted": false,
-            "matchLevel": "full",
-            "matchedWords": [
-              "javascript",
-              "library"
-            ],
-            "value": "TL;DR:<p><pre><code>  * 1M wikipedia articles stored on-device\n  * Apple Foundation Model or Gemma 4 on-device AI\n  * agent has access to the on-device wikipedia search\n</code></pre>\nWorks fully offline, no account creation, no tracking, no in-app purchases<p>Hey everyone!<p>A few days ago I wondered what the current state of local models for the iPhone is.<p>While we had many big model releases in the last weeks and months it unfortunately is a bit quiet on the small model front.<p>There are a few iOS apps that allow you to download small models and quants of larger models but most feel a bit like tech demos.<p>You can chat with a model or configure tool calls (e.g. Google's Edge <em>Library</em> is quite impressive) but I was missing a somewhat polished app that combines the models with something useful.<p>That's why I built Atlas.<p>It's a curated Wikipedia snapshot, 1M most popular articles over the last 3 months (to take the edge off of popularity spikes), more popular articles have more images, less popular articles have 1 or no images.<p>Text is compressed w/ brotli, images are smaller re-encoded avif based on higher resolution Wikipedia images.<p>The Wikipedia articles are in SQLite with BM25 and the agent has a way to search, fetch a specific article or to fetch specific segments of an article.<p>The agent also has ability to evaluate <em>JavaScript</em> (e.g. for doing simple math).<p>All that said:<p>If you are used to agents powered by larger (and especially newer, larger) models: this is not like that.<p>Apple Foundation Model 3 Core + Advanced as well as Gemma 4 e2b + e4b can use tools and they are ok at fetching data, summarizing and doing a bit of <em>JavaScript</em> but they are reaching their limits fast.<p>That said: it is very magical to have all of that working in your pocket, completely off-line.<p>Also even without access to something like Wikipedia Gemma 4 e2b and especially e4b are quite knowledgeable when you consider that the weights are below 5gb of storage.<p>In any case: I can't wait for an update to the Apple Foundation Models or for Gemma 5.<p>I also hope to see more activity in this space from other labs.<p>This is not yet GPT-5 in your pocket.<p>But in many ways Gemma 4 e4b with access to Wikipedia and <em>Javascript</em> is already better than ChatGPT back when it did not yet have web access or an environment to execute code.<p>Looking forward to any feedback or thoughts you have!"
-          },
-          "title": {
-            "matchLevel": "none",
-            "matchedWords": [],
-            "value": "Show HN: Atlas: on-device Wikipedia and on-device AI"
-          },
-          "url": {
-            "fullyHighlighted": false,
-            "matchLevel": "partial",
-            "matchedWords": [
-              "library"
-            ],
-            "value": "https://apps.apple.com/at/app/atlas-<em>library</em>/id6849308820"
-          }
-        },
-        "_tags": [
-          "story",
-          "author_tosh",
-          "story_51054102",
-          "show_hn"
-        ],
-        "author": "tosh",
-        "children": [
-          51054918,
-          51065726,
-          51066734,
-          51057668
-        ],
-        "created_at": "2026-12-25T21:23:34Z",
-        "created_at_i": 1798233814,
-        "num_comments": 1,
-        "objectID": "51054102",
-        "points": 11,
-        "story_id": 51054102,
-        "story_text": "TL;DR:<p><pre><code>  * 1M wikipedia articles stored on-device\n  * Apple Foundation Model or Gemma 4 on-device AI\n  * agent has access to the on-device wikipedia search\n</code></pre>\nWorks fully offline, no account creation, no tracking, no in-app purchases<p>Hey everyone!<p>A few days ago I wondered what the current state of local models for the iPhone is.<p>While we had many big model releases in the last weeks and months it unfortunately is a bit quiet on the small model front.<p>There are a few iOS apps that allow you to download small models and quants of larger models but most feel a bit like tech demos.<p>You can chat with a model or configure tool calls (e.g. Google&#x27;s Edge Library is quite impressive) but I was missing a somewhat polished app that combines the models with something useful.<p>That&#x27;s why I built Atlas.<p>It&#x27;s a curated Wikipedia snapshot, 1M most popular articles over the last 3 months (to take the edge off of popularity spikes), more popular articles have more images, less popular articles have 1 or no images.<p>Text is compressed w&#x2F; brotli, images are smaller re-encoded avif based on higher resolution Wikipedia images.<p>The Wikipedia articles are in SQLite with BM25 and the agent has a way to search, fetch a specific article or to fetch specific segments of an article.<p>The agent also has ability to evaluate JavaScript (e.g. for doing simple math).<p>All that said:<p>If you are used to agents powered by larger (and especially newer, larger) models: this is not like that.<p>Apple Foundation Model 3 Core + Advanced as well as Gemma 4 e2b + e4b can use tools and they are ok at fetching data, summarizing and doing a bit of JavaScript but they are reaching their limits fast.<p>That said: it is very magical to have all of that working in your pocket, completely off-line.<p>Also even without access to something like Wikipedia Gemma 4 e2b and especially e4b are quite knowledgeable when you consider that the weights are below 5gb of storage.<p>In any case: I can&#x27;t wait for an update to the Apple Foundation Models or for Gemma 5.<p>I also hope to see more activity in this space from other labs.<p>This is not yet GPT-5 in your pocket.<p>But in many ways Gemma 4 e4b with access to Wikipedia and Javascript is already better than ChatGPT back when it did not yet have web access or an environment to execute code.<p>Looking forward to any feedback or thoughts you have!",
-        "title": "Show HN: Atlas: on-device Wikipedia and on-device AI",
-        "updated_at": "2026-12-27T02:23:06Z",
-        "url": "https://apps.apple.com/at/app/atlas-library/id6849308820"
-      },
-      "source": "hackernews",
-      "summary": "TL;DR:<p><pre><code>  * 1M wikipedia articles stored on-device\n  * Apple Foundation Model or Gemma 4 on-device AI\n  * agent has access to the on-device wikipedia search\n</code></pre>\nWorks fully offline, no account creation, no tracking, no in-app purchases<p>Hey everyone!<p>A few days ago I wondered what the current state of local models for the iPhone is.<p>While we had many big model releases in the last weeks and months it unfortunately is a bit quiet on the small model front.<p>There are a few iOS apps that allow you to download small models and quants of larger models but most feel a bit like tech demos.<p>You can chat with a model or configure tool calls (e.g. Google&#x27;s Edge Library is quite impressive) but I was missing a somewhat polished app that combines the models with something useful.<p>That&#x27;s why I built Atlas.<p>It&#x27;s a curated Wikipedia snapshot, 1M most popular articles over the last 3 months (to take the edge off of popularity spikes), more popular articles have more images, less popular articles have 1 or no images.<p>Text is compressed w&#x2F; brotli, images are smaller re-encoded avif based on higher resolution Wikipedia images.<p>The Wikipedia articles are in SQLite with BM25 and the agent has a way to search, fetch a specific article or to fetch specific segments of an article.<p>The agent also has ability to evaluate JavaScript (e.g. for doing simple math).<p>All that said:<p>If you are used to agents powered by larger (and especially newer, larger) models: this is not like that.<p>Apple Foundation Model 3 Core + Advanced as well as Gemma 4 e2b + e4b can use tools and they are ok at fetching data, summarizing and doing a bit of JavaScript but they are reaching their limits fast.<p>That said: it is very magical to have all of that working in your pocket, completely off-line.<p>Also even without access to something like Wikipedia Gemma 4 e2b and especially e4b are quite knowledgeable when you consider that the weights are below 5gb of storage.<p>In any case: I can&#x27;t wait for an update to the Apple Foundation Models or for Gemma 5.<p>I also hope to see more activity in this space from other labs.<p>This is not yet GPT-5 in your pocket.<p>But in many ways Gemma 4 e4b with access to Wikipedia and Javascript is already better than ChatGPT back when it did not yet have web access or an environment to execute code.<p>Looking forward to any feedback or thoughts you have!",
-      "title": "Show HN: Atlas: on-device Wikipedia and on-device AI",
-      "url": "https://apps.apple.com/at/app/atlas-library/id6849308820"
-    },
-    {
-      "analysis": {
-        "category": "javascript_framework",
-        "recommendation": "пропустить",
-        "relevance_score": 0,
-        "status": "ok",
-        "summary": "Show HN: Feedprint: Print your RSS feeds, subreddits and HN as a morning paper",
-        "tags": [
-          "javascript",
-          "feedprint",
-          "rss"
-        ],
-        "why_it_matters": "show_hn_feedprint - это инструмент для отслеживания и отладки данных, который позволяет отслеживать,"
-      },
-      "id": "hackernews:51101973",
-      "metadata": {
-        "author": "m-jovan",
-        "comments": 1,
-        "hn_url": "https://news.ycombinator.com/item?id=51101973",
-        "points": 4,
-        "topics": [
-          "css_tools"
-        ]
-      },
-      "published_at": "2026-12-29T11:12:09Z",
-      "raw": {
-        "_highlightResult": {
-          "author": {
-            "matchLevel": "none",
-            "matchedWords": [],
-            "value": "m-jovan"
-          },
-          "story_text": {
-            "fullyHighlighted": false,
-            "matchLevel": "partial",
-            "matchedWords": [
-              "tool"
-            ],
-            "value": "I read <em>too</em> much on screens, so I started printing the things I follow and reading them in the morning as a real newspaper. The benefit of not looking at a screen first thing in the morning and having a limited feed on the paper felt really good so I built the app. Feedprint does that: add your feeds, HN, subreddits, and it lays them out as a newspaper you print.<p>It is free and in beta, any feedback is welcome"
-          },
-          "title": {
-            "fullyHighlighted": false,
-            "matchLevel": "partial",
-            "matchedWords": [
-              "css"
-            ],
-            "value": "Show HN: Feedprint: Print your <em>RSS</em> feeds, subreddits and HN as a morning paper"
-          },
-          "url": {
-            "matchLevel": "none",
-            "matchedWords": [],
-            "value": "https://feedprint.app/login"
-          }
-        },
-        "_tags": [
-          "story",
-          "author_m-jovan",
-          "story_51101973",
-          "show_hn"
-        ],
-        "author": "m-jovan",
-        "children": [
-          51111838
-        ],
-        "created_at": "2026-12-29T11:12:09Z",
-        "created_at_i": 1798542729,
-        "num_comments": 1,
-        "objectID": "51101973",
-        "points": 4,
-        "story_id": 51101973,
-        "story_text": "I read too much on screens, so I started printing the things I follow and reading them in the morning as a real newspaper. The benefit of not looking at a screen first thing in the morning and having a limited feed on the paper felt really good so I built the app. Feedprint does that: add your feeds, HN, subreddits, and it lays them out as a newspaper you print.<p>It is free and in beta, any feedback is welcome",
-        "title": "Show HN: Feedprint: Print your RSS feeds, subreddits and HN as a morning paper",
-        "updated_at": "2026-12-30T03:12:45Z",
-        "url": "https://feedprint.app/login"
-      },
-      "source": "hackernews",
-      "summary": "I read too much on screens, so I started printing the things I follow and reading them in the morning as a real newspaper. The benefit of not looking at a screen first thing in the morning and having a limited feed on the paper felt really good so I built the app. Feedprint does that: add your feeds, HN, subreddits, and it lays them out as a newspaper you print.<p>It is free and in beta, any feedback is welcome",
-      "title": "Show HN: Feedprint: Print your RSS feeds, subreddits and HN as a morning paper",
-      "url": "https://feedprint.app/login"
-    },
-    {
-      "analysis": {
-        "category": "javascript_framework",
-        "recommendation": "пропустить",
-        "relevance_score": 0,
-        "status": "ok",
-        "summary": "Show HN: Surveil.watch – Magic: The Gathering Meta Viewer (Node.js, SQLite)",
-        "tags": [
-          "javascript",
-          "surveilwatch",
-          "meta viewer"
-        ],
-        "why_it_matters": "show_hn_surveilwatch - это инструмент для отслеживания и отладки данных, который позволяет отслежив"
-      },
-      "id": "hackernews:50867547",
-      "metadata": {
-        "author": "Otman77",
-        "comments": 0,
-        "hn_url": "https://news.ycombinator.com/item?id=50867547",
-        "points": 2,
-        "topics": [
-          "css_frameworks"
-        ]
-      },
-      "published_at": "2026-12-12T17:39:26Z",
-      "raw": {
-        "_highlightResult": {
-          "author": {
-            "matchLevel": "none",
-            "matchedWords": [],
-            "value": "Otman77"
-          },
-          "story_text": {
-            "fullyHighlighted": false,
-            "matchLevel": "full",
-            "matchedWords": [
-              "css",
-              "framework"
-            ],
-            "value": "Hello, I'm Otman.<p>I've made a website about Magic: The Gathering and I wanted to share it to get feedback and such.<p>I've done it because I enjoy MTG and I do programming as a hobbyist. I tried to do a scraper that I published on NPM like two or three years ago (mtg-scraper2), and after abandoning it at some point, I thought of making a website directly.<p>My goal is to have a simple and direct website about the metagame of MTG, and adding more features over time. Also I wanted it to be fast.<p>My tech stack is: Node.js (26+), Zod, Fastify, EtaJS, SQLite (node:sqlite) and as few deps as possible outside of that (mostly fastify plugins).<p>I also use BunnyNet for CDN/DNS and main storage, Ionos for VPS because it is cheap (Tho I hesitate for moving on Hetzner or OVH) with Debian on it, Porkbun for the domain. I also have Google Cloud for &quot;Archive Cloud storage&quot; and I plan to use more stuff there (I want to learn to use data stuff more, and Vertex too).<p>The views are pure HTML/<em>CSS</em> because I don't need a JS <em>framework</em> nor <em>CSS</em> <em>framework</em>, I wrote most of the HTML but I let Gemini deal with the <em>CSS</em> mostly. (It is hard for me to &quot;see things&quot; and I tend to do the bare minimum)<p>For the website in itself I have tried to make the archetypes as correct as possible but I'm not into certain formats so it will be enhanced over time, there are probably a few bugs here and there but I'm happy with the overall result.<p>At the moment the data comes from Magic Online mostly, but I want to expand to IRL events.<p>I made a prototype the past summer about the website and decided to give it a real go late September and first published late October. Gemini helped a lot on which indexes in the DB and explaining concepts to me I was not even aware of (for the FTS-ish thing for the card search, as an example).<p>It is a lot of fun to experiment and do that thing really and I plan to make more stuff.<p>Happy to get feedback about the project if you're interested."
-          },
-          "title": {
-            "matchLevel": "none",
-            "matchedWords": [],
-            "value": "Show HN: Surveil.watch – Magic: The Gathering Meta Viewer (Node.js, SQLite)"
-          },
-          "url": {
-            "matchLevel": "none",
-            "matchedWords": [],
-            "value": "https://surveil.watch/"
-          }
-        },
-        "_tags": [
-          "story",
-          "author_Otman77",
-          "story_50867547",
-          "show_hn"
-        ],
-        "author": "Otman77",
-        "created_at": "2026-12-12T17:39:26Z",
-        "created_at_i": 1797097166,
-        "num_comments": 0,
-        "objectID": "50867547",
-        "points": 2,
-        "story_id": 50867547,
-        "story_text": "Hello, I&#x27;m Otman.<p>I&#x27;ve made a website about Magic: The Gathering and I wanted to share it to get feedback and such.<p>I&#x27;ve done it because I enjoy MTG and I do programming as a hobbyist. I tried to do a scraper that I published on NPM like two or three years ago (mtg-scraper2), and after abandoning it at some point, I thought of making a website directly.<p>My goal is to have a simple and direct website about the metagame of MTG, and adding more features over time. Also I wanted it to be fast.<p>My tech stack is: Node.js (26+), Zod, Fastify, EtaJS, SQLite (node:sqlite) and as few deps as possible outside of that (mostly fastify plugins).<p>I also use BunnyNet for CDN&#x2F;DNS and main storage, Ionos for VPS because it is cheap (Tho I hesitate for moving on Hetzner or OVH) with Debian on it, Porkbun for the domain. I also have Google Cloud for &quot;Archive Cloud storage&quot; and I plan to use more stuff there (I want to learn to use data stuff more, and Vertex too).<p>The views are pure HTML&#x2F;CSS because I don&#x27;t need a JS framework nor CSS framework, I wrote most of the HTML but I let Gemini deal with the CSS mostly. (It is hard for me to &quot;see things&quot; and I tend to do the bare minimum)<p>For the website in itself I have tried to make the archetypes as correct as possible but I&#x27;m not into certain formats so it will be enhanced over time, there are probably a few bugs here and there but I&#x27;m happy with the overall result.<p>At the moment the data comes from Magic Online mostly, but I want to expand to IRL events.<p>I made a prototype the past summer about the website and decided to give it a real go late September and first published late October. Gemini helped a lot on which indexes in the DB and explaining concepts to me I was not even aware of (for the FTS-ish thing for the card search, as an example).<p>It is a lot of fun to experiment and do that thing really and I plan to make more stuff.<p>Happy to get feedback about the project if you&#x27;re interested.",
-        "title": "Show HN: Surveil.watch – Magic: The Gathering Meta Viewer (Node.js, SQLite)",
-        "updated_at": "2026-12-12T21:50:30Z",
-        "url": "https://surveil.watch/"
-      },
-      "source": "hackernews",
-      "summary": "Hello, I&#x27;m Otman.<p>I&#x27;ve made a website about Magic: The Gathering and I wanted to share it to get feedback and such.<p>I&#x27;ve done it because I enjoy MTG and I do programming as a hobbyist. I tried to do a scraper that I published on NPM like two or three years ago (mtg-scraper2), and after abandoning it at some point, I thought of making a website directly.<p>My goal is to have a simple and direct website about the metagame of MTG, and adding more features over time. Also I wanted it to be fast.<p>My tech stack is: Node.js (26+), Zod, Fastify, EtaJS, SQLite (node:sqlite) and as few deps as possible outside of that (mostly fastify plugins).<p>I also use BunnyNet for CDN&#x2F;DNS and main storage, Ionos for VPS because it is cheap (Tho I hesitate for moving on Hetzner or OVH) with Debian on it, Porkbun for the domain. I also have Google Cloud for &quot;Archive Cloud storage&quot; and I plan to use more stuff there (I want to learn to use data stuff more, and Vertex too).<p>The views are pure HTML&#x2F;CSS because I don&#x27;t need a JS framework nor CSS framework, I wrote most of the HTML but I let Gemini deal with the CSS mostly. (It is hard for me to &quot;see things&quot; and I tend to do the bare minimum)<p>For the website in itself I have tried to make the archetypes as correct as possible but I&#x27;m not into certain formats so it will be enhanced over time, there are probably a few bugs here and there but I&#x27;m happy with the overall result.<p>At the moment the data comes from Magic Online mostly, but I want to expand to IRL events.<p>I made a prototype the past summer about the website and decided to give it a real go late September and first published late October. Gemini helped a lot on which indexes in the DB and explaining concepts to me I was not even aware of (for the FTS-ish thing for the card search, as an example).<p>It is a lot of fun to experiment and do that thing really and I plan to make more stuff.<p>Happy to get feedback about the project if you&#x27;re interested.",
-      "title": "Show HN: Surveil.watch – Magic: The Gathering Meta Viewer (Node.js, SQLite)",
-      "url": "https://surveil.watch/"
-    },
-    {
-      "analysis": {
-        "category": "javascript_framework",
-        "recommendation": "пропустить",
-        "relevance_score": 0,
-        "status": "ok",
-        "summary": "Show HN: Trying to replicate how engineers work with Decispher",
-        "tags": [
-          "javascript",
-          "decispher",
-          "engineering"
-        ],
-        "why_it_matters": "show_hn_decispher - это инструмент для отслеживания и отладки данных, который позволяет отслеживать,"
-      },
-      "id": "hackernews:51060203",
-      "metadata": {
-        "author": "iamalizaidi",
-        "comments": 0,
-        "hn_url": "https://news.ycombinator.com/item?id=51060203",
-        "points": 2,
-        "topics": [
-          "web_technologies"
-        ]
-      },
-      "published_at": "2026-12-26T12:07:42Z",
-      "raw": {
-        "_highlightResult": {
-          "author": {
-            "matchLevel": "none",
-            "matchedWords": [],
-            "value": "iamalizaidi"
-          },
-          "story_text": {
-            "fullyHighlighted": false,
-            "matchLevel": "full",
-            "matchedWords": [
-              "frontend"
-            ],
-            "value": "Hi HN,<p>I am Ali, and I am building Decispher. AI basically mimics how the human mind thinks. With Decispher, I am trying to mimic how human engineers work.<p>What qualities does an impactful human developer have?<p>1) Context of the project and its anomalies\n2) Coding knowledge\n3) A unique way of accomplishing things<p>The 2nd point is covered by today's LLMs and AI agents. What they lack, and what's equally beneficial, is points 1 and 3. That's why we see some devs work brilliantly with AI while others struggle. It's not because their agent is dumb, it's mainly because it doesn't have context around the problem.<p>To tackle this, I have built the Decispher Context Engine. It silently captures fragments of context across engineering workflows like Slack, Jira, PRs, and coding sessions, and fuses all of them into a single queryable context. This context is later passed on smartly to a dev or agent working on a similar problem, so even a lame prompt or a new piece of work turns out great.<p>For point 3, we have Decispher Memory. It stores what an agent needs to remember while working, like coding preferences, working style and so on. You can also group similar memories into sets, like a <em>frontend</em>-set, to inject common memories in one go.<p>Hope you like it!<p>Try it here at <a href=\"https://decispher.com\" rel=\"nofollow\">https://decispher.com</a>"
-          },
-          "title": {
-            "matchLevel": "none",
-            "matchedWords": [],
-            "value": "Show HN: Trying to replicate how engineers work with Decispher"
-          }
-        },
-        "_tags": [
-          "story",
-          "author_iamalizaidi",
-          "story_51060203",
-          "show_hn"
-        ],
-        "author": "iamalizaidi",
-        "created_at": "2026-12-26T12:07:42Z",
-        "created_at_i": 1798286862,
-        "num_comments": 0,
-        "objectID": "51060203",
-        "points": 2,
-        "story_id": 51060203,
-        "story_text": "Hi HN,<p>I am Ali, and I am building Decispher. AI basically mimics how the human mind thinks. With Decispher, I am trying to mimic how human engineers work.<p>What qualities does an impactful human developer have?<p>1) Context of the project and its anomalies\n2) Coding knowledge\n3) A unique way of accomplishing things<p>The 2nd point is covered by today&#x27;s LLMs and AI agents. What they lack, and what&#x27;s equally beneficial, is points 1 and 3. That&#x27;s why we see some devs work brilliantly with AI while others struggle. It&#x27;s not because their agent is dumb, it&#x27;s mainly because it doesn&#x27;t have context around the problem.<p>To tackle this, I have built the Decispher Context Engine. It silently captures fragments of context across engineering workflows like Slack, Jira, PRs, and coding sessions, and fuses all of them into a single queryable context. This context is later passed on smartly to a dev or agent working on a similar problem, so even a lame prompt or a new piece of work turns out great.<p>For point 3, we have Decispher Memory. It stores what an agent needs to remember while working, like coding preferences, working style and so on. You can also group similar memories into sets, like a frontend-set, to inject common memories in one go.<p>Hope you like it!<p>Try it here at <a href=\"https:&#x2F;&#x2F;decispher.com\" rel=\"nofollow\">https:&#x2F;&#x2F;decispher.com</a>",
-        "title": "Show HN: Trying to replicate how engineers work with Decispher",
-        "updated_at": "2026-12-26T12:11:20Z"
-      },
-      "source": "hackernews",
-      "summary": "Hi HN,<p>I am Ali, and I am building Decispher. AI basically mimics how the human mind thinks. With Decispher, I am trying to mimic how human engineers work.<p>What qualities does an impactful human developer have?<p>1) Context of the project and its anomalies\n2) Coding knowledge\n3) A unique way of accomplishing things<p>The 2nd point is covered by today&#x27;s LLMs and AI agents. What they lack, and what&#x27;s equally beneficial, is points 1 and 3. That&#x27;s why we see some devs work brilliantly with AI while others struggle. It&#x27;s not because their agent is dumb, it&#x27;s mainly because it doesn&#x27;t have context around the problem.<p>To tackle this, I have built the Decispher Context Engine. It silently captures fragments of context across engineering workflows like Slack, Jira, PRs, and coding sessions, and fuses all of them into a single queryable context. This context is later passed on smartly to a dev or agent working on a similar problem, so even a lame prompt or a new piece of work turns out great.<p>For point 3, we have Decispher Memory. It stores what an agent needs to remember while working, like coding preferences, working style and so on. You can also group similar memories into sets, like a frontend-set, to inject common memories in one go.<p>Hope you like it!<p>Try it here at <a href=\"https:&#x2F;&#x2F;decispher.com\" rel=\"nofollow\">https:&#x2F;&#x2F;decispher.com</a>",
-      "title": "Show HN: Trying to replicate how engineers work with Decispher",
-      "url": "https://news.ycombinator.com/item?id=51060203"
-    },
-    {
-      "analysis": {
-        "category": "javascript_framework",
-        "recommendation": "пропустить",
-        "relevance_score": 0,
-        "status": "ok",
-        "summary": "Show HN: mib – A 300KiB Vim-Style Markdown Scratchpad for Linux / Wayland",
-        "tags": [
-          "vim",
-          "markdown",
-          "scratchpad"
-        ],
-        "why_it_matters": "This is a 300KiB Vim-Style Markdown Scratchpad for Linux / Wayland, which is a useful tool for Linux"
-      },
-      "id": "hackernews:50456803",
-      "metadata": {
-        "author": "osigurdson",
-        "comments": 0,
-        "hn_url": "https://news.ycombinator.com/item?id=50456803",
-        "points": 4,
-        "topics": [
-          "javascript_frameworks"
-        ]
-      },
-      "published_at": "2026-11-11T18:33:24Z",
-      "raw": {
-        "_highlightResult": {
-          "author": {
-            "matchLevel": "none",
-            "matchedWords": [],
-            "value": "osigurdson"
-          },
-          "story_text": {
-            "fullyHighlighted": false,
-            "matchLevel": "full",
-            "matchedWords": [
-              "javascript",
-              "framework"
-            ],
-            "value": "I tend to make a lot of scratch notes as a way to help me think. These usually don't last very long and what does survive usually ends up in a git repo, a wiki or (most often) just gets thrown away.<p>I was using Obsidian for this, but gosh, 4 or 5 Electron processes just for throwaway notes seemed like overkill. Neovim is a better fit but I like it just the way it is for coding and didn't want to install any image plug-ins for that.<p>mib is a bit like a basic Vim editor, with a few Obsidian features cherry-picked and a workflow optimized around scratch notes (with just 9 glorious pages - no files or folders to organize).<p>It's called &quot;mib&quot; because it is, and always will be under 1MiB (currently &lt; 300KiB). Its a fully local, native app that is smaller than some <em>JavaScript</em> <em>frameworks</em>.<p>Disclosure: I still write a lot of code by hand but this project is 100% AI generated (Claude and Codex). I was a tough taskmaster though - we worked through a lot of approaches to arrive at something this small."
-          },
-          "title": {
-            "matchLevel": "none",
-            "matchedWords": [],
-            "value": "Show HN: mib – A 300KiB Vim-Style Markdown Scratchpad for Linux / Wayland"
-          },
-          "url": {
-            "matchLevel": "none",
-            "matchedWords": [],
-            "value": "https://github.com/osigurdson/mib"
-          }
-        },
-        "_tags": [
-          "story",
-          "author_osigurdson",
-          "story_50456803",
-          "show_hn"
-        ],
-        "author": "osigurdson",
-        "created_at": "2026-11-11T18:33:24Z",
-        "created_at_i": 1794422004,
-        "num_comments": 0,
-        "objectID": "50456803",
-        "points": 4,
-        "story_id": 50456803,
-        "story_text": "I tend to make a lot of scratch notes as a way to help me think. These usually don&#x27;t last very long and what does survive usually ends up in a git repo, a wiki or (most often) just gets thrown away.<p>I was using Obsidian for this, but gosh, 4 or 5 Electron processes just for throwaway notes seemed like overkill. Neovim is a better fit but I like it just the way it is for coding and didn&#x27;t want to install any image plug-ins for that.<p>mib is a bit like a basic Vim editor, with a few Obsidian features cherry-picked and a workflow optimized around scratch notes (with just 9 glorious pages - no files or folders to organize).<p>It&#x27;s called &quot;mib&quot; because it is, and always will be under 1MiB (currently &lt; 300KiB). Its a fully local, native app that is smaller than some JavaScript frameworks.<p>Disclosure: I still write a lot of code by hand but this project is 100% AI generated (Claude and Codex). I was a tough taskmaster though - we worked through a lot of approaches to arrive at something this small.",
-        "title": "Show HN: mib – A 300KiB Vim-Style Markdown Scratchpad for Linux / Wayland",
-        "updated_at": "2026-11-27T01:35:13Z",
-        "url": "https://github.com/osigurdson/mib"
-      },
-      "source": "hackernews",
-      "summary": "I tend to make a lot of scratch notes as a way to help me think. These usually don&#x27;t last very long and what does survive usually ends up in a git repo, a wiki or (most often) just gets thrown away.<p>I was using Obsidian for this, but gosh, 4 or 5 Electron processes just for throwaway notes seemed like overkill. Neovim is a better fit but I like it just the way it is for coding and didn&#x27;t want to install any image plug-ins for that.<p>mib is a bit like a basic Vim editor, with a few Obsidian features cherry-picked and a workflow optimized around scratch notes (with just 9 glorious pages - no files or folders to organize).<p>It&#x27;s called &quot;mib&quot; because it is, and always will be under 1MiB (currently &lt; 300KiB). Its a fully local, native app that is smaller than some JavaScript frameworks.<p>Disclosure: I still write a lot of code by hand but this project is 100% AI generated (Claude and Codex). I was a tough taskmaster though - we worked through a lot of approaches to arrive at something this small.",
-      "title": "Show HN: mib – A 300KiB Vim-Style Markdown Scratchpad for Linux / Wayland",
-      "url": "https://github.com/osigurdson/mib"
-    },
-    {
-      "analysis": {
-        "category": "javascript_framework",
-        "recommendation": "пропустить",
-        "relevance_score": 0,
-        "status": "ok",
         "summary": "Show HN: SQLite's canonical JavaScript/WASM now builds without Emscripten",
         "tags": [
-          "sqlite",
           "javascript",
-          "wasm"
+          "sqlite",
+          "canonical JS/WASM"
         ],
-        "why_it_matters": "SQLite's canonical JavaScript/WASM now builds without Emscripten, which is a useful tool for web and"
+        "why_it_matters": "The new feature in SQLite's canonical JavaScript/WASM now builds without Emscripten"
       },
       "id": "hackernews:50947108",
       "metadata": {
@@ -1311,18 +1313,18 @@
         "status": "ok",
         "summary": "Ask HN: User friendly'ish static site tools for blogs?",
         "tags": [
-          "static site",
-          "tools",
-          "blogs"
+          "css",
+          "ask hn",
+          "user friendly static"
         ],
-        "why_it_matters": "Ask HN: User friendly'ish static site tools for blogs? is a question about static site tools for"
+        "why_it_matters": "The new feature in Ask HN: User friendly'ish static site tools for blogs?"
       },
       "id": "hackernews:51097276",
       "metadata": {
         "author": "iainctduncan",
-        "comments": 12,
+        "comments": 13,
         "hn_url": "https://news.ycombinator.com/item?id=51097276",
-        "points": 8,
+        "points": 9,
         "topics": [
           "css_tools"
         ]
@@ -1364,17 +1366,20 @@
           51105561,
           51098882,
           51101150,
-          51101555,
           51097866,
+          51101555,
           51100559,
+          51114816,
           51098532,
           51097707,
+          51117952,
           51112311,
+          51114876,
           51105073,
+          51104719,
           51100179,
           51100009,
           51100610,
-          51104719,
           51101801,
           51097597,
           51098077,
@@ -1385,13 +1390,13 @@
         ],
         "created_at": "2026-12-29T00:58:02Z",
         "created_at_i": 1798505882,
-        "num_comments": 12,
+        "num_comments": 13,
         "objectID": "51097276",
-        "points": 8,
+        "points": 9,
         "story_id": 51097276,
         "story_text": "Hi folks, a friend of mine has a not-for-profit wordpress site for a conservation organization which of course has now gone down, presumably in the great site compromise tsunami of 2026, sigh.<p>I&#x27;m helping her fix it and suggested that if she doesn&#x27;t want to have to deal with these sort of things, moving to a static site generator probably makes a lot more sense. I can&#x27;t imagine WP being anything other than a world of pain from now on. I&#x27;ve used various generators myself, am wondering if people have a suggestion for what would make sense if all we want is a simple way for her team to make blog posts and upload those without having to edit HTML for the posts. The rest I can totally do statically.<p>Basically, having to use text editors and upload over sftp or github or somesuch would be fine, but  I want to spare them having to learn HTML and CSS any more than is necessary.<p>thanks! Your answers could help save some herring. :-)",
         "title": "Ask HN: User friendly'ish static site tools for blogs?",
-        "updated_at": "2026-12-30T02:48:31Z"
+        "updated_at": "2026-12-30T13:29:02Z"
       },
       "source": "hackernews",
       "summary": "Hi folks, a friend of mine has a not-for-profit wordpress site for a conservation organization which of course has now gone down, presumably in the great site compromise tsunami of 2026, sigh.<p>I&#x27;m helping her fix it and suggested that if she doesn&#x27;t want to have to deal with these sort of things, moving to a static site generator probably makes a lot more sense. I can&#x27;t imagine WP being anything other than a world of pain from now on. I&#x27;ve used various generators myself, am wondering if people have a suggestion for what would make sense if all we want is a simple way for her team to make blog posts and upload those without having to edit HTML for the posts. The rest I can totally do statically.<p>Basically, having to use text editors and upload over sftp or github or somesuch would be fine, but  I want to spare them having to learn HTML and CSS any more than is necessary.<p>thanks! Your answers could help save some herring. :-)",
@@ -1407,10 +1412,10 @@
         "summary": "Show HN: Kerf – a CSS framework that fails the build on accessibility errors",
         "tags": [
           "css",
-          "framework",
-          "framework"
+          "kerf",
+          "build on accessiblty"
         ],
-        "why_it_matters": "Show HN: Kerf – a CSS framework that fails the build on accessibility errors is a problem with a CSS"
+        "why_it_matters": "The new feature in Kerf – a CSS framework that fails the build on accessibility errors"
       },
       "id": "hackernews:50795839",
       "metadata": {
@@ -1483,7 +1488,7 @@
           "framework",
           "code"
         ],
-        "why_it_matters": "This news article provides insights into the process of writing code, which is a crucial aspect of a"
+        "why_it_matters": "This news article is about the process of writing code, which is a fundamental aspect of web design."
       },
       "id": "hackernews:51058456",
       "metadata": {
@@ -1539,7 +1544,7 @@
       "url": "https://commandline.microsoft.com/photos-app-front-end-rebuilt-with-ai-agents/"
     }
   ],
-  "generated_at": "2026-12-30T04:45:11.476425+00:00",
+  "generated_at": "2026-12-30T13:36:34.741641+00:00",
   "schema_version": 1,
   "sources": {
     "css_frameworks": {

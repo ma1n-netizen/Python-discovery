@@ -16,10 +16,10 @@
         "summary": "I built Culm, a JavaScript framework for coding agents",
         "tags": [
           "javascript",
-          "coding",
-          "agents"
+          "framework",
+          "coding agents"
         ],
-        "why_it_matters": "This is a JavaScript framework that allows for the creation of custom coding agents, which can be a "
+        "why_it_matters": "JavaScript framework for coding agents"
       },
       "id": "hackernews:51114697",
       "metadata": {
@@ -82,17 +82,17 @@
     },
     {
       "analysis": {
-        "category": "javascript_library",
+        "category": "javascript_framework",
         "recommendation": "наблюдать",
         "relevance_score": 0,
         "status": "ok",
         "summary": "Show HN: Partingclouds a tool for getting your data out of Apple Shared Albums",
         "tags": [
           "javascript",
-          "data",
-          "sharing"
+          "framework",
+          "data out of shared"
         ],
-        "why_it_matters": "This is a tool that allows for the retrieval of data from Apple Shared Albums, which can be useful"
+        "why_it_matters": "tool for getting data out of Apple Shared Albums"
       },
       "id": "hackernews:51119965",
       "metadata": {
@@ -158,24 +158,24 @@
     },
     {
       "analysis": {
-        "category": "css_tool",
+        "category": "javascript_framework",
         "recommendation": "наблюдать",
         "relevance_score": 0,
         "status": "ok",
         "summary": "Show HN: Crane – A Text Editor for huge Files",
         "tags": [
-          "css",
-          "text",
-          "editor"
+          "javascript",
+          "framework",
+          "text editor"
         ],
-        "why_it_matters": "This is a text editor that is designed for handling large files, which can be useful for"
+        "why_it_matters": "text editor for huge files"
       },
       "id": "hackernews:51132327",
       "metadata": {
         "author": "the-hangry-dev",
         "comments": 0,
         "hn_url": "https://news.ycombinator.com/item?id=51132327",
-        "points": 2,
+        "points": 3,
         "topics": [
           "css_tools"
         ]
@@ -214,11 +214,11 @@
         "created_at_i": 1798722941,
         "num_comments": 0,
         "objectID": "51132327",
-        "points": 2,
+        "points": 3,
         "story_id": 51132327,
         "story_text": "Hi,<p>I&#x27;ve been working on Crane - a native, cross-platform text editor for files that are too big for most editors (e.g. multi-GB logs, CSV, JSON and SQL dumps, FASTA&#x2F;FASTQ and others...).<p>It&#x27;s written in C++23 and uses its own UI library (so not Qt or Electron).<p>It&#x27;s now approaching v1.0 but still officially in beta (currently free, no signups or e-mails required) and has basic required features from any text editor (i.e. syntax highlighting for multiple file formats, search&#x2F;replace, vim mode, minimap among others) - it simply performs them on huge files.<p>Some more techy details on how it works on the hood:<p>* Files are memory-mapped and the underlying data structure is a piece table, so open-to-first paint is pretty much instant. The line index builds in the background and you can scroll, search and edit while it does. Currently, editing or any mutating operation is only possible once the file has finished loading.<p>* Search, highlighting, the minimap and save are performed on immutable snapshots, so none of them block typing.<p>* Regex search uses RE2 with a PCRE2 fallback. The search is parallelized, naturally.<p>A demo video I posted on my X is at <a href=\"https:&#x2F;&#x2F;x.com&#x2F;hangrydeveloper&#x2F;status&#x2F;2113182353887478220\" rel=\"nofollow\">https:&#x2F;&#x2F;x.com&#x2F;hangrydeveloper&#x2F;status&#x2F;2113182353887478220</a> for those interested. There are also other posts showing some screenshots and details.<p>I hope some of you might find this interesting and useful and perhaps give it a try (signed installers for Windows &amp; macOS, rpm&#x2F;deb for Linux) on <a href=\"https:&#x2F;&#x2F;crane-editor.com\" rel=\"nofollow\">https:&#x2F;&#x2F;crane-editor.com</a> and provide some feedback &amp; questions.<p>Thank you.",
         "title": "Show HN: Crane – A Text Editor for huge Files",
-        "updated_at": "2026-12-31T13:30:06Z"
+        "updated_at": "2026-12-31T16:57:07Z"
       },
       "source": "hackernews",
       "summary": "Hi,<p>I&#x27;ve been working on Crane - a native, cross-platform text editor for files that are too big for most editors (e.g. multi-GB logs, CSV, JSON and SQL dumps, FASTA&#x2F;FASTQ and others...).<p>It&#x27;s written in C++23 and uses its own UI library (so not Qt or Electron).<p>It&#x27;s now approaching v1.0 but still officially in beta (currently free, no signups or e-mails required) and has basic required features from any text editor (i.e. syntax highlighting for multiple file formats, search&#x2F;replace, vim mode, minimap among others) - it simply performs them on huge files.<p>Some more techy details on how it works on the hood:<p>* Files are memory-mapped and the underlying data structure is a piece table, so open-to-first paint is pretty much instant. The line index builds in the background and you can scroll, search and edit while it does. Currently, editing or any mutating operation is only possible once the file has finished loading.<p>* Search, highlighting, the minimap and save are performed on immutable snapshots, so none of them block typing.<p>* Regex search uses RE2 with a PCRE2 fallback. The search is parallelized, naturally.<p>A demo video I posted on my X is at <a href=\"https:&#x2F;&#x2F;x.com&#x2F;hangrydeveloper&#x2F;status&#x2F;2113182353887478220\" rel=\"nofollow\">https:&#x2F;&#x2F;x.com&#x2F;hangrydeveloper&#x2F;status&#x2F;2113182353887478220</a> for those interested. There are also other posts showing some screenshots and details.<p>I hope some of you might find this interesting and useful and perhaps give it a try (signed installers for Windows &amp; macOS, rpm&#x2F;deb for Linux) on <a href=\"https:&#x2F;&#x2F;crane-editor.com\" rel=\"nofollow\">https:&#x2F;&#x2F;crane-editor.com</a> and provide some feedback &amp; questions.<p>Thank you.",
@@ -227,17 +227,17 @@
     },
     {
       "analysis": {
-        "category": "web_technology",
+        "category": "javascript_framework",
         "recommendation": "наблюдать",
         "relevance_score": 0,
         "status": "ok",
         "summary": "Show HN: Universal Code Maker, QR and barcode generators with labels and guides",
         "tags": [
-          "web",
-          "code",
-          "generators"
+          "javascript",
+          "framework",
+          "code generator"
         ],
-        "why_it_matters": "This is a code generator that allows for the creation of QR and barcode generators with labels and"
+        "why_it_matters": "code generator, QR and barcode generator, labels and guides"
       },
       "id": "hackernews:50906378",
       "metadata": {
@@ -307,73 +307,73 @@
         "recommendation": "наблюдать",
         "relevance_score": 0,
         "status": "ok",
-        "summary": "FrontEye – private, on-device eye screening in a phone browser",
+        "summary": "Show HN: Self-hosting Rust compiler from the Language Reference (badr)",
         "tags": [
           "javascript",
-          "eye",
-          "screening"
+          "framework",
+          "Rust compiler"
         ],
-        "why_it_matters": "This is a private, on-device eye screening tool that allows for the on-device eye screening of a"
+        "why_it_matters": "self-hosting Rust compiler from the Language Reference (badr)"
       },
-      "id": "hackernews:51126556",
+      "id": "hackernews:51137639",
       "metadata": {
-        "author": "maxuguiang",
+        "author": "kromych",
         "comments": 0,
-        "hn_url": "https://news.ycombinator.com/item?id=51126556",
-        "points": 1,
+        "hn_url": "https://news.ycombinator.com/item?id=51137639",
+        "points": 2,
         "topics": [
           "web_technologies"
         ]
       },
-      "published_at": "2026-12-31T00:09:30Z",
+      "published_at": "2026-12-31T19:29:12Z",
       "raw": {
         "_highlightResult": {
           "author": {
             "matchLevel": "none",
             "matchedWords": [],
-            "value": "maxuguiang"
+            "value": "kromych"
+          },
+          "story_text": {
+            "fullyHighlighted": false,
+            "matchLevel": "full",
+            "matchedWords": [
+              "frontend"
+            ],
+            "value": "TLDR; badr compiles rustc and itself to the fixed point, also builds and runs DOOM, Zed, OpenVMM, Firecracker and cloud-hypervisor for fun. These projects pass their test suites.<p>It took almost a year and a 1M LoC (<a href=\"https://github.com/kromych/badc\" rel=\"nofollow\">https://github.com/kromych/badc</a>). Five dozens minus one issues have been found in rustc, and about two dozens aren't already known ones, and are being reported - takes time. Other languages are supported as well (C, C3, Hare, Fortran, Modula-2, Zig) and were implemented before Rust to test the codegen and the backend thoroughly before taking on the complexity of the Rust <em>frontend</em>. Performance does not look bad given the nature of the project (<a href=\"https://badc.dev/performance/\" rel=\"nofollow\">https://badc.dev/performance/</a> has breakdown by languages, perf kernels, cycles and IPC, branch misses, and L1D cache misses).<p>There are an optimizer, vectorizer and other things that are now quite mundane, well-researched and described/implemented many times over. The runtime and build perf seem to be not that bad (<a href=\"https://badc.dev/performance/\" rel=\"nofollow\">https://badc.dev/performance/</a>) at all for a project like this yet _the correctness question will never go away for such a compiler_. It is fuzzed and tested in the open pretty exentsively though. Then again, *use at your own risk. I won't be held responsible thanks to the MIT license.*<p>Maybe you'd get a kick out of playing and debugging DOOM implemented in Rust: All You Need Is Doom in times like these: <a href=\"https://badc.dev/playground/#ex=doom?l=rust\" rel=\"nofollow\">https://badc.dev/playground/#ex=doom?l=rust</a>. Also there you can build and sign Windows drivers in the browser if you absolutely want to :)"
           },
           "title": {
-            "fullyHighlighted": false,
-            "matchLevel": "full",
-            "matchedWords": [
-              "frontend"
-            ],
-            "value": "<em>FrontEye</em> – private, on-device eye screening in a phone browser"
+            "matchLevel": "none",
+            "matchedWords": [],
+            "value": "Show HN: Self-hosting Rust compiler from the Language Reference (badr)"
           },
           "url": {
-            "fullyHighlighted": false,
-            "matchLevel": "full",
-            "matchedWords": [
-              "frontend"
-            ],
-            "value": "https://<em>fronteye</em>.pages.dev/demo"
+            "matchLevel": "none",
+            "matchedWords": [],
+            "value": "https://github.com/kromych/badc"
           }
         },
         "_tags": [
           "story",
-          "author_maxuguiang",
-          "story_51126556"
+          "author_kromych",
+          "story_51137639",
+          "show_hn"
         ],
-        "author": "maxuguiang",
-        "children": [
-          51126557,
-          51126562
-        ],
-        "created_at": "2026-12-31T00:09:30Z",
-        "created_at_i": 1798675770,
+        "author": "kromych",
+        "created_at": "2026-12-31T19:29:12Z",
+        "created_at_i": 1798745352,
         "num_comments": 0,
-        "objectID": "51126556",
-        "points": 1,
-        "story_id": 51126556,
-        "title": "FrontEye – private, on-device eye screening in a phone browser",
-        "updated_at": "2026-12-31T00:14:50Z",
-        "url": "https://fronteye.pages.dev/demo"
+        "objectID": "51137639",
+        "points": 2,
+        "story_id": 51137639,
+        "story_text": "TLDR; badr compiles rustc and itself to the fixed point, also builds and runs DOOM, Zed, OpenVMM, Firecracker and cloud-hypervisor for fun. These projects pass their test suites.<p>It took almost a year and a 1M LoC (<a href=\"https:&#x2F;&#x2F;github.com&#x2F;kromych&#x2F;badc\" rel=\"nofollow\">https:&#x2F;&#x2F;github.com&#x2F;kromych&#x2F;badc</a>). Five dozens minus one issues have been found in rustc, and about two dozens aren&#x27;t already known ones, and are being reported - takes time. Other languages are supported as well (C, C3, Hare, Fortran, Modula-2, Zig) and were implemented before Rust to test the codegen and the backend thoroughly before taking on the complexity of the Rust frontend. Performance does not look bad given the nature of the project (<a href=\"https:&#x2F;&#x2F;badc.dev&#x2F;performance&#x2F;\" rel=\"nofollow\">https:&#x2F;&#x2F;badc.dev&#x2F;performance&#x2F;</a> has breakdown by languages, perf kernels, cycles and IPC, branch misses, and L1D cache misses).<p>There are an optimizer, vectorizer and other things that are now quite mundane, well-researched and described&#x2F;implemented many times over. The runtime and build perf seem to be not that bad (<a href=\"https:&#x2F;&#x2F;badc.dev&#x2F;performance&#x2F;\" rel=\"nofollow\">https:&#x2F;&#x2F;badc.dev&#x2F;performance&#x2F;</a>) at all for a project like this yet _the correctness question will never go away for such a compiler_. It is fuzzed and tested in the open pretty exentsively though. Then again, *use at your own risk. I won&#x27;t be held responsible thanks to the MIT license.*<p>Maybe you&#x27;d get a kick out of playing and debugging DOOM implemented in Rust: All You Need Is Doom in times like these: <a href=\"https:&#x2F;&#x2F;badc.dev&#x2F;playground&#x2F;#ex=doom?l=rust\" rel=\"nofollow\">https:&#x2F;&#x2F;badc.dev&#x2F;playground&#x2F;#ex=doom?l=rust</a>. Also there you can build and sign Windows drivers in the browser if you absolutely want to :)",
+        "title": "Show HN: Self-hosting Rust compiler from the Language Reference (badr)",
+        "updated_at": "2026-12-31T20:03:40Z",
+        "url": "https://github.com/kromych/badc"
       },
       "source": "hackernews",
-      "summary": "",
-      "title": "FrontEye – private, on-device eye screening in a phone browser",
-      "url": "https://fronteye.pages.dev/demo"
+      "summary": "TLDR; badr compiles rustc and itself to the fixed point, also builds and runs DOOM, Zed, OpenVMM, Firecracker and cloud-hypervisor for fun. These projects pass their test suites.<p>It took almost a year and a 1M LoC (<a href=\"https:&#x2F;&#x2F;github.com&#x2F;kromych&#x2F;badc\" rel=\"nofollow\">https:&#x2F;&#x2F;github.com&#x2F;kromych&#x2F;badc</a>). Five dozens minus one issues have been found in rustc, and about two dozens aren&#x27;t already known ones, and are being reported - takes time. Other languages are supported as well (C, C3, Hare, Fortran, Modula-2, Zig) and were implemented before Rust to test the codegen and the backend thoroughly before taking on the complexity of the Rust frontend. Performance does not look bad given the nature of the project (<a href=\"https:&#x2F;&#x2F;badc.dev&#x2F;performance&#x2F;\" rel=\"nofollow\">https:&#x2F;&#x2F;badc.dev&#x2F;performance&#x2F;</a> has breakdown by languages, perf kernels, cycles and IPC, branch misses, and L1D cache misses).<p>There are an optimizer, vectorizer and other things that are now quite mundane, well-researched and described&#x2F;implemented many times over. The runtime and build perf seem to be not that bad (<a href=\"https:&#x2F;&#x2F;badc.dev&#x2F;performance&#x2F;\" rel=\"nofollow\">https:&#x2F;&#x2F;badc.dev&#x2F;performance&#x2F;</a>) at all for a project like this yet _the correctness question will never go away for such a compiler_. It is fuzzed and tested in the open pretty exentsively though. Then again, *use at your own risk. I won&#x27;t be held responsible thanks to the MIT license.*<p>Maybe you&#x27;d get a kick out of playing and debugging DOOM implemented in Rust: All You Need Is Doom in times like these: <a href=\"https:&#x2F;&#x2F;badc.dev&#x2F;playground&#x2F;#ex=doom?l=rust\" rel=\"nofollow\">https:&#x2F;&#x2F;badc.dev&#x2F;playground&#x2F;#ex=doom?l=rust</a>. Also there you can build and sign Windows drivers in the browser if you absolutely want to :)",
+      "title": "Show HN: Self-hosting Rust compiler from the Language Reference (badr)",
+      "url": "https://github.com/kromych/badc"
     },
     {
       "analysis": {
@@ -387,7 +387,7 @@
           "framework",
           "reactjs"
         ],
-        "why_it_matters": "The dark side of everything, nothing is good without the bad and the thing about lightning in a book"
+        "why_it_matters": "The dark side of everything, nothing is good without the bad and the thing about lightning in a bott"
       },
       "id": "hackernews:51031691",
       "metadata": {
@@ -459,7 +459,7 @@
           "library",
           "arcsen"
         ],
-        "why_it_matters": "I can tell you the day Yahoo died before anyone knew it was dead"
+        "why_it_matters": "I can tell you the day Yahoo died before anyone knew it was dead.  If you know, you know.  I'd like "
       },
       "id": "hackernews:51103735",
       "metadata": {
@@ -532,9 +532,9 @@
         "tags": [
           "css",
           "tool",
-          "nodejs"
+          "magic"
         ],
-        "why_it_matters": "Hello, I&#x27;m Otman"
+        "why_it_matters": "Hello, I'm Otman. I've made a website about Magic: The Gathering and I wanted to share it to get"
       },
       "id": "hackernews:50867547",
       "metadata": {
@@ -599,35 +599,35 @@
     },
     {
       "analysis": {
-        "category": "css_framework",
+        "category": "web_technology",
         "recommendation": "наблюдать",
         "relevance_score": 0,
         "status": "ok",
-        "summary": "Show HN: Hen – Modern, Safe, System Programming Language",
+        "summary": "Show HN: Helios ADE, all your coding agents in single chat, across machines",
         "tags": [
-          "css",
-          "framework",
-          "modern"
+          "web",
+          "technology",
+          "helios"
         ],
-        "why_it_matters": "I&#x27;m Alrick. I&#x27;ve been writing code for over 10 years, and I made Hen because I felt C was "
+        "why_it_matters": "Hi HN, I'm Vidit and I've been building Helios for the past few weeks because I work with a lot of"
       },
-      "id": "hackernews:51093337",
+      "id": "hackernews:51135972",
       "metadata": {
-        "author": "Rickodesea",
+        "author": "vidit-vidit",
         "comments": 0,
-        "hn_url": "https://news.ycombinator.com/item?id=51093337",
-        "points": 1,
+        "hn_url": "https://news.ycombinator.com/item?id=51135972",
+        "points": 3,
         "topics": [
           "web_technologies"
         ]
       },
-      "published_at": "2026-12-28T20:05:37Z",
+      "published_at": "2026-12-31T17:36:35Z",
       "raw": {
         "_highlightResult": {
           "author": {
             "matchLevel": "none",
             "matchedWords": [],
-            "value": "Rickodesea"
+            "value": "vidit-vidit"
           },
           "story_text": {
             "fullyHighlighted": false,
@@ -635,55 +635,55 @@
             "matchedWords": [
               "frontend"
             ],
-            "value": "I'm Alrick. I've been writing code for over 10 years, and I made Hen because I felt C was rudimentary and I needed a language that had the same low-level access and simplicity as C but provided the modern features as well as provided safety.<p>Hen is a low-level language for the work C does: drivers, libraries and native programs. It calls C directly, and a tool named heni turns C headers into Hen bindings.<p>Some features:\n- Compiler Resource Management: A resource, such as a file or allocated memory, has one owner. Forgetting to release it is a compile error.\n- Tread Safety: Data that two threads can reach must be read-only, atomic, guarded by a lock, or lent to one thread until it is joined. The compiler checks this.\n- Any code can run at compile time with # run. No preprocessor like C, macros are part of the language.\n- Anything you can do in C, you can do in Hen and more.<p><em>Front-end</em>:\nThe parser is generated from a grammar by the Algodal Parser Machine, my own commercial parser generator: <a href=\"https://algodal.github.io/Algodal_Parser_Machine_Manual/\" rel=\"nofollow\">https://algodal.github.io/Algodal_Parser_Machine_Manual/</a>. You can check this out too if interested<p>Backend: LLVM.<p>AI Use and Policy: \nI designed the language and made every decision about how it works. AI assisted with compiler code under my direction, and I completed reviews and test during development. I used a strict TDD approach.<p>It's early: syntax can still change, there's no standard library, and it builds programs for Windows and Linux x64 only. The compiler is closed source for now; the binaries are free: <a href=\"https://algodal.itch.io/hen-programming-language\" rel=\"nofollow\">https://algodal.itch.io/hen-programming-language</a>.\nThere are other indirect projects open sourced at <a href=\"https://github.com/orgs/Henlang/repositories\" rel=\"nofollow\">https://github.com/orgs/Henlang/repositories</a><p>I am currently working on a RTS game in my language. This work helps me to catch bugs and find areas to improve the language.<p>Thanks,\nAlrick"
+            "value": "Hi HN, I'm Vidit and I've been building Helios for the past few weeks because I work with a lot of coding agents. I like using different agents for different tasks, but switching applications, transferring context and managing development across machines got annoying. This was also an issue I faced at work with the amount of different servers and subscriptions I work with in parallel, while having my own set of same.<p>So I went down the ADE rabbit hole and tried the known ones: herdr, orca, t3code but I didn't find myself liking those, they were either too complex, or just had a long learning curve, so ended building one myself with a simple goal: making a light weight and native-feeling ADE.<p>How is it any different from other ADEs?<p>1. Native session continuity, its bidirectional so you can continue a codex chat in helios, then if ever needed, go back after continuing it in helios, so no context is lost.<p>2. One true chat for all agents, unlike most ADEs that 'tab' / isolate the agents by putting them in terminals (i dont like TUI agents), a Helios chat is truly multi-agent/participant.<p>3. Native /commands support, I could be wrong here but the tools ive tried did not expose the agent's native /commands, and its something that i really like. Sure there are ADEs that have terminal based multi-agent implementations but kills the first point of it being truly multi-participant.<p>Some of my favorite features:<p>1. Agent handoffs: start with Claude Code, continue with Codex and have another agent review the implementation, have tried making everything feel agent-native, and the whole process is as simple as just switching the agent. It all stays in one thread.<p>2. Devices &amp; remote execution: delegation can also work across devices, you can have backend work running on a different system, while working on <em>frontend</em> locally. Also supports moving conversations and changes without committing between your system and connected Linux machines, by just selecting and switching your working machine.<p>3. Multiple accounts: use your existing agent accounts or add more, Helios detects installed agents and works on Agent Context Protocol, with Codex also supporting app server. You can also install new agents available via ACP catalog on any device of choice. Agents and runtime can be updated from Helios all at once in your other devices.<p>4. Scratchpads: I like working with excalidraw when working or having development discussions with my team, Helios allows drawing diagrams, connecting them, adding notes (in a dedicated notes mode) and referencing the scratchpad directly in conversations.<p>5. Stateful threads: chat sidebar can be seen in 2 views: Projects view, the one all agents have and we are used to, or the Activity view (a blend of Cursor/T3's approach to this) with states: Working, Completed, Review and Needs Attention.<p>6. Visual Responses: similar to ChatGPT's intelligent UI, Helios provides visual and interactive responses, HTML outputs (good for before-after comparisons when working on <em>frontend</em>), LaTeX/KaTeX, Mermaid, keeping the usually verbose and long agent responses simpler and easier to understand.<p>7. Native commands: /commands from your coding agents are available here, something I like having from Codex and Antigravity that I missed in other ADEs.<p>It works with Codex, Claude Code, Cursor, Antigravity and other ACP agents and is built with TypeScript and Tauri, it’s MIT licensed, and it’s an early preview, so some things will break. Builds are on the releases page.<p>Github: <a href=\"https://github.com/viditvidit/helios-ade\" rel=\"nofollow\">https://github.com/viditvidit/helios-ade</a>\nWebsite (has the documentation): <a href=\"https://heliosade.vercel.app/\" rel=\"nofollow\">https://heliosade.vercel.app/</a><p>Some tools might cover parts mentioned, but again I feel like the abstractions they bring along (in most tools) just overcomplicates it/tries reinventing the wheel all over again."
           },
           "title": {
             "matchLevel": "none",
             "matchedWords": [],
-            "value": "Show HN: Hen – Modern, Safe, System Programming Language"
+            "value": "Show HN: Helios ADE, all your coding agents in single chat, across machines"
           },
           "url": {
             "matchLevel": "none",
             "matchedWords": [],
-            "value": "https://henlang.github.io/Manual/"
+            "value": "https://github.com/viditvidit/helios-ade"
           }
         },
         "_tags": [
           "story",
-          "author_Rickodesea",
-          "story_51093337",
+          "author_vidit-vidit",
+          "story_51135972",
           "show_hn"
         ],
-        "author": "Rickodesea",
-        "created_at": "2026-12-28T20:05:37Z",
-        "created_at_i": 1798488337,
+        "author": "vidit-vidit",
+        "created_at": "2026-12-31T17:36:35Z",
+        "created_at_i": 1798738595,
         "num_comments": 0,
-        "objectID": "51093337",
-        "points": 1,
-        "story_id": 51093337,
-        "story_text": "I&#x27;m Alrick. I&#x27;ve been writing code for over 10 years, and I made Hen because I felt C was rudimentary and I needed a language that had the same low-level access and simplicity as C but provided the modern features as well as provided safety.<p>Hen is a low-level language for the work C does: drivers, libraries and native programs. It calls C directly, and a tool named heni turns C headers into Hen bindings.<p>Some features:\n- Compiler Resource Management: A resource, such as a file or allocated memory, has one owner. Forgetting to release it is a compile error.\n- Tread Safety: Data that two threads can reach must be read-only, atomic, guarded by a lock, or lent to one thread until it is joined. The compiler checks this.\n- Any code can run at compile time with # run. No preprocessor like C, macros are part of the language.\n- Anything you can do in C, you can do in Hen and more.<p>Front-end:\nThe parser is generated from a grammar by the Algodal Parser Machine, my own commercial parser generator: <a href=\"https:&#x2F;&#x2F;algodal.github.io&#x2F;Algodal_Parser_Machine_Manual&#x2F;\" rel=\"nofollow\">https:&#x2F;&#x2F;algodal.github.io&#x2F;Algodal_Parser_Machine_Manual&#x2F;</a>. You can check this out too if interested<p>Backend: LLVM.<p>AI Use and Policy: \nI designed the language and made every decision about how it works. AI assisted with compiler code under my direction, and I completed reviews and test during development. I used a strict TDD approach.<p>It&#x27;s early: syntax can still change, there&#x27;s no standard library, and it builds programs for Windows and Linux x64 only. The compiler is closed source for now; the binaries are free: <a href=\"https:&#x2F;&#x2F;algodal.itch.io&#x2F;hen-programming-language\" rel=\"nofollow\">https:&#x2F;&#x2F;algodal.itch.io&#x2F;hen-programming-language</a>.\nThere are other indirect projects open sourced at <a href=\"https:&#x2F;&#x2F;github.com&#x2F;orgs&#x2F;Henlang&#x2F;repositories\" rel=\"nofollow\">https:&#x2F;&#x2F;github.com&#x2F;orgs&#x2F;Henlang&#x2F;repositories</a><p>I am currently working on a RTS game in my language. This work helps me to catch bugs and find areas to improve the language.<p>Thanks,\nAlrick",
-        "title": "Show HN: Hen – Modern, Safe, System Programming Language",
-        "updated_at": "2026-12-28T20:08:31Z",
-        "url": "https://henlang.github.io/Manual/"
+        "objectID": "51135972",
+        "points": 3,
+        "story_id": 51135972,
+        "story_text": "Hi HN, I&#x27;m Vidit and I&#x27;ve been building Helios for the past few weeks because I work with a lot of coding agents. I like using different agents for different tasks, but switching applications, transferring context and managing development across machines got annoying. This was also an issue I faced at work with the amount of different servers and subscriptions I work with in parallel, while having my own set of same.<p>So I went down the ADE rabbit hole and tried the known ones: herdr, orca, t3code but I didn&#x27;t find myself liking those, they were either too complex, or just had a long learning curve, so ended building one myself with a simple goal: making a light weight and native-feeling ADE.<p>How is it any different from other ADEs?<p>1. Native session continuity, its bidirectional so you can continue a codex chat in helios, then if ever needed, go back after continuing it in helios, so no context is lost.<p>2. One true chat for all agents, unlike most ADEs that &#x27;tab&#x27; &#x2F; isolate the agents by putting them in terminals (i dont like TUI agents), a Helios chat is truly multi-agent&#x2F;participant.<p>3. Native &#x2F;commands support, I could be wrong here but the tools ive tried did not expose the agent&#x27;s native &#x2F;commands, and its something that i really like. Sure there are ADEs that have terminal based multi-agent implementations but kills the first point of it being truly multi-participant.<p>Some of my favorite features:<p>1. Agent handoffs: start with Claude Code, continue with Codex and have another agent review the implementation, have tried making everything feel agent-native, and the whole process is as simple as just switching the agent. It all stays in one thread.<p>2. Devices &amp; remote execution: delegation can also work across devices, you can have backend work running on a different system, while working on frontend locally. Also supports moving conversations and changes without committing between your system and connected Linux machines, by just selecting and switching your working machine.<p>3. Multiple accounts: use your existing agent accounts or add more, Helios detects installed agents and works on Agent Context Protocol, with Codex also supporting app server. You can also install new agents available via ACP catalog on any device of choice. Agents and runtime can be updated from Helios all at once in your other devices.<p>4. Scratchpads: I like working with excalidraw when working or having development discussions with my team, Helios allows drawing diagrams, connecting them, adding notes (in a dedicated notes mode) and referencing the scratchpad directly in conversations.<p>5. Stateful threads: chat sidebar can be seen in 2 views: Projects view, the one all agents have and we are used to, or the Activity view (a blend of Cursor&#x2F;T3&#x27;s approach to this) with states: Working, Completed, Review and Needs Attention.<p>6. Visual Responses: similar to ChatGPT&#x27;s intelligent UI, Helios provides visual and interactive responses, HTML outputs (good for before-after comparisons when working on frontend), LaTeX&#x2F;KaTeX, Mermaid, keeping the usually verbose and long agent responses simpler and easier to understand.<p>7. Native commands: &#x2F;commands from your coding agents are available here, something I like having from Codex and Antigravity that I missed in other ADEs.<p>It works with Codex, Claude Code, Cursor, Antigravity and other ACP agents and is built with TypeScript and Tauri, it’s MIT licensed, and it’s an early preview, so some things will break. Builds are on the releases page.<p>Github: <a href=\"https:&#x2F;&#x2F;github.com&#x2F;viditvidit&#x2F;helios-ade\" rel=\"nofollow\">https:&#x2F;&#x2F;github.com&#x2F;viditvidit&#x2F;helios-ade</a>\nWebsite (has the documentation): <a href=\"https:&#x2F;&#x2F;heliosade.vercel.app&#x2F;\" rel=\"nofollow\">https:&#x2F;&#x2F;heliosade.vercel.app&#x2F;</a><p>Some tools might cover parts mentioned, but again I feel like the abstractions they bring along (in most tools) just overcomplicates it&#x2F;tries reinventing the wheel all over again.",
+        "title": "Show HN: Helios ADE, all your coding agents in single chat, across machines",
+        "updated_at": "2026-12-31T18:10:36Z",
+        "url": "https://github.com/viditvidit/helios-ade"
       },
       "source": "hackernews",
-      "summary": "I&#x27;m Alrick. I&#x27;ve been writing code for over 10 years, and I made Hen because I felt C was rudimentary and I needed a language that had the same low-level access and simplicity as C but provided the modern features as well as provided safety.<p>Hen is a low-level language for the work C does: drivers, libraries and native programs. It calls C directly, and a tool named heni turns C headers into Hen bindings.<p>Some features:\n- Compiler Resource Management: A resource, such as a file or allocated memory, has one owner. Forgetting to release it is a compile error.\n- Tread Safety: Data that two threads can reach must be read-only, atomic, guarded by a lock, or lent to one thread until it is joined. The compiler checks this.\n- Any code can run at compile time with # run. No preprocessor like C, macros are part of the language.\n- Anything you can do in C, you can do in Hen and more.<p>Front-end:\nThe parser is generated from a grammar by the Algodal Parser Machine, my own commercial parser generator: <a href=\"https:&#x2F;&#x2F;algodal.github.io&#x2F;Algodal_Parser_Machine_Manual&#x2F;\" rel=\"nofollow\">https:&#x2F;&#x2F;algodal.github.io&#x2F;Algodal_Parser_Machine_Manual&#x2F;</a>. You can check this out too if interested<p>Backend: LLVM.<p>AI Use and Policy: \nI designed the language and made every decision about how it works. AI assisted with compiler code under my direction, and I completed reviews and test during development. I used a strict TDD approach.<p>It&#x27;s early: syntax can still change, there&#x27;s no standard library, and it builds programs for Windows and Linux x64 only. The compiler is closed source for now; the binaries are free: <a href=\"https:&#x2F;&#x2F;algodal.itch.io&#x2F;hen-programming-language\" rel=\"nofollow\">https:&#x2F;&#x2F;algodal.itch.io&#x2F;hen-programming-language</a>.\nThere are other indirect projects open sourced at <a href=\"https:&#x2F;&#x2F;github.com&#x2F;orgs&#x2F;Henlang&#x2F;repositories\" rel=\"nofollow\">https:&#x2F;&#x2F;github.com&#x2F;orgs&#x2F;Henlang&#x2F;repositories</a><p>I am currently working on a RTS game in my language. This work helps me to catch bugs and find areas to improve the language.<p>Thanks,\nAlrick",
-      "title": "Show HN: Hen – Modern, Safe, System Programming Language",
-      "url": "https://henlang.github.io/Manual/"
+      "summary": "Hi HN, I&#x27;m Vidit and I&#x27;ve been building Helios for the past few weeks because I work with a lot of coding agents. I like using different agents for different tasks, but switching applications, transferring context and managing development across machines got annoying. This was also an issue I faced at work with the amount of different servers and subscriptions I work with in parallel, while having my own set of same.<p>So I went down the ADE rabbit hole and tried the known ones: herdr, orca, t3code but I didn&#x27;t find myself liking those, they were either too complex, or just had a long learning curve, so ended building one myself with a simple goal: making a light weight and native-feeling ADE.<p>How is it any different from other ADEs?<p>1. Native session continuity, its bidirectional so you can continue a codex chat in helios, then if ever needed, go back after continuing it in helios, so no context is lost.<p>2. One true chat for all agents, unlike most ADEs that &#x27;tab&#x27; &#x2F; isolate the agents by putting them in terminals (i dont like TUI agents), a Helios chat is truly multi-agent&#x2F;participant.<p>3. Native &#x2F;commands support, I could be wrong here but the tools ive tried did not expose the agent&#x27;s native &#x2F;commands, and its something that i really like. Sure there are ADEs that have terminal based multi-agent implementations but kills the first point of it being truly multi-participant.<p>Some of my favorite features:<p>1. Agent handoffs: start with Claude Code, continue with Codex and have another agent review the implementation, have tried making everything feel agent-native, and the whole process is as simple as just switching the agent. It all stays in one thread.<p>2. Devices &amp; remote execution: delegation can also work across devices, you can have backend work running on a different system, while working on frontend locally. Also supports moving conversations and changes without committing between your system and connected Linux machines, by just selecting and switching your working machine.<p>3. Multiple accounts: use your existing agent accounts or add more, Helios detects installed agents and works on Agent Context Protocol, with Codex also supporting app server. You can also install new agents available via ACP catalog on any device of choice. Agents and runtime can be updated from Helios all at once in your other devices.<p>4. Scratchpads: I like working with excalidraw when working or having development discussions with my team, Helios allows drawing diagrams, connecting them, adding notes (in a dedicated notes mode) and referencing the scratchpad directly in conversations.<p>5. Stateful threads: chat sidebar can be seen in 2 views: Projects view, the one all agents have and we are used to, or the Activity view (a blend of Cursor&#x2F;T3&#x27;s approach to this) with states: Working, Completed, Review and Needs Attention.<p>6. Visual Responses: similar to ChatGPT&#x27;s intelligent UI, Helios provides visual and interactive responses, HTML outputs (good for before-after comparisons when working on frontend), LaTeX&#x2F;KaTeX, Mermaid, keeping the usually verbose and long agent responses simpler and easier to understand.<p>7. Native commands: &#x2F;commands from your coding agents are available here, something I like having from Codex and Antigravity that I missed in other ADEs.<p>It works with Codex, Claude Code, Cursor, Antigravity and other ACP agents and is built with TypeScript and Tauri, it’s MIT licensed, and it’s an early preview, so some things will break. Builds are on the releases page.<p>Github: <a href=\"https:&#x2F;&#x2F;github.com&#x2F;viditvidit&#x2F;helios-ade\" rel=\"nofollow\">https:&#x2F;&#x2F;github.com&#x2F;viditvidit&#x2F;helios-ade</a>\nWebsite (has the documentation): <a href=\"https:&#x2F;&#x2F;heliosade.vercel.app&#x2F;\" rel=\"nofollow\">https:&#x2F;&#x2F;heliosade.vercel.app&#x2F;</a><p>Some tools might cover parts mentioned, but again I feel like the abstractions they bring along (in most tools) just overcomplicates it&#x2F;tries reinventing the wheel all over again.",
+      "title": "Show HN: Helios ADE, all your coding agents in single chat, across machines",
+      "url": "https://github.com/viditvidit/helios-ade"
     },
     {
       "analysis": {
-        "category": "web_technology",
-        "recommendation": "наблюдать",
+        "category": "javascript_framework",
+        "recommendation": "пропустить",
         "relevance_score": 0,
         "status": "ok",
         "summary": "Why build another JavaScript framework when we have React, Vue, and Angular?",
         "tags": [
-          "javascript",
-          "framework",
-          "reactjs"
+          "react",
+          "vue",
+          "angular"
         ],
-        "why_it_matters": "Why build another JavaScript framework when we have React, Vue, and Angular?"
+        "why_it_matters": "The question is about the reasons why developers choose different JavaScript frameworks. React, Vue,"
       },
       "id": "hackernews:50898411",
       "metadata": {
@@ -750,8 +750,8 @@
         "status": "ok",
         "summary": "ES3D – Making 3D files up to 700 times smaller",
         "tags": [
-          "ES3D",
-          "3D",
+          "es3d",
+          "3d",
           "compression"
         ],
         "why_it_matters": "JavaScript library on np"
@@ -761,7 +761,7 @@
         "author": "bitilia",
         "comments": 1,
         "hn_url": "https://news.ycombinator.com/item?id=51061491",
-        "points": 9,
+        "points": 10,
         "topics": [
           "javascript_libraries"
         ]
@@ -798,13 +798,14 @@
         "author": "bitilia",
         "children": [
           51067840,
+          51132806,
           51131433,
           51117827,
           51118533,
           51087349,
           51103296,
-          51086128,
           51062127,
+          51086128,
           51073083,
           51074357,
           51086553
@@ -813,11 +814,11 @@
         "created_at_i": 1798295782,
         "num_comments": 1,
         "objectID": "51061491",
-        "points": 9,
+        "points": 10,
         "story_id": 51061491,
         "story_text": "ES3D compresses 3D files by sending them as a description of shapes rather than tessellated triangles. Procedural scenes come out 30–696 times smaller than the smallest glTF variant, Draco included, when working on models that can be built from shapes and repetition. It is a JavaScript library on npm.<p>Open-source under Apache-2.0 at <a href=\"https:&#x2F;&#x2F;github.com&#x2F;bitilia&#x2F;es3d\" rel=\"nofollow\">https:&#x2F;&#x2F;github.com&#x2F;bitilia&#x2F;es3d</a> with documentation at <a href=\"https:&#x2F;&#x2F;es3d.org&#x2F;\" rel=\"nofollow\">https:&#x2F;&#x2F;es3d.org&#x2F;</a><p>Feedback wanted: What scenes can I add to the demos? What integrations do I need to work on to make this easier to integrate for you personally? How could I test the usability of the format for modelling done by LLMs?",
         "title": "Show HN: ES3D – Making 3D files up to 700 times smaller",
-        "updated_at": "2026-12-31T11:38:06Z"
+        "updated_at": "2026-12-31T18:33:27Z"
       },
       "source": "hackernews",
       "summary": "ES3D compresses 3D files by sending them as a description of shapes rather than tessellated triangles. Procedural scenes come out 30–696 times smaller than the smallest glTF variant, Draco included, when working on models that can be built from shapes and repetition. It is a JavaScript library on npm.<p>Open-source under Apache-2.0 at <a href=\"https:&#x2F;&#x2F;github.com&#x2F;bitilia&#x2F;es3d\" rel=\"nofollow\">https:&#x2F;&#x2F;github.com&#x2F;bitilia&#x2F;es3d</a> with documentation at <a href=\"https:&#x2F;&#x2F;es3d.org&#x2F;\" rel=\"nofollow\">https:&#x2F;&#x2F;es3d.org&#x2F;</a><p>Feedback wanted: What scenes can I add to the demos? What integrations do I need to work on to make this easier to integrate for you personally? How could I test the usability of the format for modelling done by LLMs?",
@@ -832,9 +833,9 @@
         "status": "ok",
         "summary": "Ixway – OSS AI gateway for coding agents, apps and teams in Elixir",
         "tags": [
-          "Ixway",
-          "AI",
-          "OSS"
+          "ixway",
+          "elixir",
+          "ai"
         ],
         "why_it_matters": "JavaScript library on np"
       },
@@ -916,8 +917,8 @@
         "status": "ok",
         "summary": "Kerf – a CSS framework that fails the build on accessibility errors",
         "tags": [
-          "Kerf",
-          "CSS",
+          "kerf",
+          "css",
           "build"
         ],
         "why_it_matters": "CSS framework on np"
@@ -983,35 +984,35 @@
     },
     {
       "analysis": {
-        "category": "css_framework",
+        "category": "web_technology",
         "recommendation": "пропустить",
         "relevance_score": 0,
         "status": "ok",
-        "summary": "Clangwerk – Ultrafast compiling patch for Clang",
+        "summary": "XBill 2.1 game ported to WebAssembly",
         "tags": [
-          "Clangwerk",
-          "Clang",
-          "compiling"
+          "xbill",
+          "webassembly",
+          "game"
         ],
-        "why_it_matters": "CSS framework on np"
+        "why_it_matters": "WebAssembly port"
       },
-      "id": "hackernews:51083774",
+      "id": "hackernews:51133719",
       "metadata": {
-        "author": "temporal_123",
+        "author": "syx",
         "comments": 1,
-        "hn_url": "https://news.ycombinator.com/item?id=51083774",
-        "points": 7,
+        "hn_url": "https://news.ycombinator.com/item?id=51133719",
+        "points": 1,
         "topics": [
           "web_technologies"
         ]
       },
-      "published_at": "2026-12-28T08:18:52Z",
+      "published_at": "2026-12-31T15:04:24Z",
       "raw": {
         "_highlightResult": {
           "author": {
             "matchLevel": "none",
             "matchedWords": [],
-            "value": "temporal_123"
+            "value": "syx"
           },
           "story_text": {
             "fullyHighlighted": false,
@@ -1019,44 +1020,44 @@
             "matchedWords": [
               "frontend"
             ],
-            "value": "After the release of FLTC, and seeing the huge number of issues due to standard library reimplementation, I was wondering if reinventing the wheel was necessary, how much of that Clang could do while keeping its <em>front end</em> and libraries.<p>Clangwerk is Clang 23 with several small patches, plus a server that keeps parsed headers in memory. Files start as forks of a process that has already read the headers, and functions are guaranteed to compile once. TPDE generates the code and mold links it.<p>RocksDB (351 files), debug build, Ryzen 9 5950X:<p><pre><code>  Full build:         Clang 31.8 s, Clangwerk 3.07 s\n  Edit one function:  Clang 0.67-3.85 s, Clangwerk 0.14-0.34 s\n</code></pre>\nFTLC is still a bit faster on full builds: 2.05 s.<p>For now, it makes debug builds only, on x86-64 Linux (arm64 is experimental), and it doesn't build libraries yet. Optimized builds are in the works.<p>I hope it speeds up your compile and test loops, like I hope it will for mine.<p>Would you like to have this functionality integrated into mainstream Clang?"
+            "value": "XBill is a Unix game from 1994 that shipped with many Linux distros in the early 2000s. You're a sysadmin stopping little Bills from installing &quot;Wingdows&quot; on your computers.<p>This is a WebAssembly port of version 2.1. The game logic is almost untouched: I just added a web <em>front end</em> (web.c and page.js) alongside the existing GTK, Motif and Athena ones. The port was done using Opus 5.6.<p>Play: <a href=\"http://simone.computer/xbill\" rel=\"nofollow\">http://simone.computer/xbill</a>\nSource: <a href=\"https://github.com/syxanash/xbill-wasm\" rel=\"nofollow\">https://github.com/syxanash/xbill-wasm</a>"
           },
           "title": {
             "matchLevel": "none",
             "matchedWords": [],
-            "value": "Show HN: Clangwerk – Ultrafast compiling patch for Clang"
+            "value": "Show HN: XBill 2.1 game ported to WebAssembly"
           },
           "url": {
             "matchLevel": "none",
             "matchedWords": [],
-            "value": "https://github.com/bonninr/clangwerk"
+            "value": "https://simone.computer/xbill/"
           }
         },
         "_tags": [
           "story",
-          "author_temporal_123",
-          "story_51083774",
+          "author_syx",
+          "story_51133719",
           "show_hn"
         ],
-        "author": "temporal_123",
+        "author": "syx",
         "children": [
-          51131498
+          51138191
         ],
-        "created_at": "2026-12-28T08:18:52Z",
-        "created_at_i": 1798445932,
+        "created_at": "2026-12-31T15:04:24Z",
+        "created_at_i": 1798729464,
         "num_comments": 1,
-        "objectID": "51083774",
-        "points": 7,
-        "story_id": 51083774,
-        "story_text": "After the release of FLTC, and seeing the huge number of issues due to standard library reimplementation, I was wondering if reinventing the wheel was necessary, how much of that Clang could do while keeping its front end and libraries.<p>Clangwerk is Clang 23 with several small patches, plus a server that keeps parsed headers in memory. Files start as forks of a process that has already read the headers, and functions are guaranteed to compile once. TPDE generates the code and mold links it.<p>RocksDB (351 files), debug build, Ryzen 9 5950X:<p><pre><code>  Full build:         Clang 31.8 s, Clangwerk 3.07 s\n  Edit one function:  Clang 0.67-3.85 s, Clangwerk 0.14-0.34 s\n</code></pre>\nFTLC is still a bit faster on full builds: 2.05 s.<p>For now, it makes debug builds only, on x86-64 Linux (arm64 is experimental), and it doesn&#x27;t build libraries yet. Optimized builds are in the works.<p>I hope it speeds up your compile and test loops, like I hope it will for mine.<p>Would you like to have this functionality integrated into mainstream Clang?",
-        "title": "Show HN: Clangwerk – Ultrafast compiling patch for Clang",
-        "updated_at": "2026-12-31T11:41:20Z",
-        "url": "https://github.com/bonninr/clangwerk"
+        "objectID": "51133719",
+        "points": 1,
+        "story_id": 51133719,
+        "story_text": "XBill is a Unix game from 1994 that shipped with many Linux distros in the early 2000s. You&#x27;re a sysadmin stopping little Bills from installing &quot;Wingdows&quot; on your computers.<p>This is a WebAssembly port of version 2.1. The game logic is almost untouched: I just added a web front end (web.c and page.js) alongside the existing GTK, Motif and Athena ones. The port was done using Opus 5.6.<p>Play: <a href=\"http:&#x2F;&#x2F;simone.computer&#x2F;xbill\" rel=\"nofollow\">http:&#x2F;&#x2F;simone.computer&#x2F;xbill</a>\nSource: <a href=\"https:&#x2F;&#x2F;github.com&#x2F;syxanash&#x2F;xbill-wasm\" rel=\"nofollow\">https:&#x2F;&#x2F;github.com&#x2F;syxanash&#x2F;xbill-wasm</a>",
+        "title": "Show HN: XBill 2.1 game ported to WebAssembly",
+        "updated_at": "2026-12-31T20:12:44Z",
+        "url": "https://simone.computer/xbill/"
       },
       "source": "hackernews",
-      "summary": "After the release of FLTC, and seeing the huge number of issues due to standard library reimplementation, I was wondering if reinventing the wheel was necessary, how much of that Clang could do while keeping its front end and libraries.<p>Clangwerk is Clang 23 with several small patches, plus a server that keeps parsed headers in memory. Files start as forks of a process that has already read the headers, and functions are guaranteed to compile once. TPDE generates the code and mold links it.<p>RocksDB (351 files), debug build, Ryzen 9 5950X:<p><pre><code>  Full build:         Clang 31.8 s, Clangwerk 3.07 s\n  Edit one function:  Clang 0.67-3.85 s, Clangwerk 0.14-0.34 s\n</code></pre>\nFTLC is still a bit faster on full builds: 2.05 s.<p>For now, it makes debug builds only, on x86-64 Linux (arm64 is experimental), and it doesn&#x27;t build libraries yet. Optimized builds are in the works.<p>I hope it speeds up your compile and test loops, like I hope it will for mine.<p>Would you like to have this functionality integrated into mainstream Clang?",
-      "title": "Show HN: Clangwerk – Ultrafast compiling patch for Clang",
-      "url": "https://github.com/bonninr/clangwerk"
+      "summary": "XBill is a Unix game from 1994 that shipped with many Linux distros in the early 2000s. You&#x27;re a sysadmin stopping little Bills from installing &quot;Wingdows&quot; on your computers.<p>This is a WebAssembly port of version 2.1. The game logic is almost untouched: I just added a web front end (web.c and page.js) alongside the existing GTK, Motif and Athena ones. The port was done using Opus 5.6.<p>Play: <a href=\"http:&#x2F;&#x2F;simone.computer&#x2F;xbill\" rel=\"nofollow\">http:&#x2F;&#x2F;simone.computer&#x2F;xbill</a>\nSource: <a href=\"https:&#x2F;&#x2F;github.com&#x2F;syxanash&#x2F;xbill-wasm\" rel=\"nofollow\">https:&#x2F;&#x2F;github.com&#x2F;syxanash&#x2F;xbill-wasm</a>",
+      "title": "Show HN: XBill 2.1 game ported to WebAssembly",
+      "url": "https://simone.computer/xbill/"
     },
     {
       "analysis": {
@@ -1066,11 +1067,11 @@
         "status": "ok",
         "summary": "Graphvein – Trace calls to handlers and tables across repos, no LLM",
         "tags": [
-          "Graphvein",
-          "LLM",
+          "graphvein",
+          "llm",
           "trace"
         ],
-        "why_it_matters": "JavaScript library on np"
+        "why_it_matters": "trace calls to handlers and tables across repos"
       },
       "id": "hackernews:50656925",
       "metadata": {
@@ -1144,11 +1145,11 @@
         "recommendation": "пропустить",
         "relevance_score": 0,
         "status": "ok",
-        "summary": "Show HN: Atlas: on-device Wikipedia and on-device AI",
+        "summary": "Atlas: on-device Wikipedia and on-device AI",
         "tags": [
           "javascript",
-          "on-device",
-          "AI"
+          "web",
+          "javascript_library"
         ],
         "why_it_matters": "Works fully offline, no account creation, no tracking, no in-app purchases"
       },
@@ -1227,17 +1228,17 @@
     },
     {
       "analysis": {
-        "category": "javascript_framework",
+        "category": "css_tool",
         "recommendation": "пропустить",
         "relevance_score": 0,
         "status": "ok",
-        "summary": "Ask HN: User friendly'ish static site tools for blogs?",
+        "summary": "User friendly'ish static site tools for blogs?",
         "tags": [
-          "javascript",
-          "static site",
-          "tool"
+          "css",
+          "web",
+          "css_framework"
         ],
-        "why_it_matters": "Hi folks, a friend of mine has a not-for-profit wordpress site for a conservation organization which"
+        "why_it_matters": "works fully offline, no account creation, no tracking, no in-app purchases"
       },
       "id": "hackernews:51097276",
       "metadata": {
@@ -1285,8 +1286,8 @@
           51105598,
           51098882,
           51105561,
-          51120511,
           51098532,
+          51120511,
           51101150,
           51097866,
           51101555,
@@ -1294,8 +1295,8 @@
           51114816,
           51097707,
           51117952,
-          51120910,
           51112311,
+          51120910,
           51105073,
           51104719,
           51100179,
@@ -1318,7 +1319,7 @@
         "story_id": 51097276,
         "story_text": "Hi folks, a friend of mine has a not-for-profit wordpress site for a conservation organization which of course has now gone down, presumably in the great site compromise tsunami of 2026, sigh.<p>I&#x27;m helping her fix it and suggested that if she doesn&#x27;t want to have to deal with these sort of things, moving to a static site generator probably makes a lot more sense. I can&#x27;t imagine WP being anything other than a world of pain from now on. I&#x27;ve used various generators myself, am wondering if people have a suggestion for what would make sense if all we want is a simple way for her team to make blog posts and upload those without having to edit HTML for the posts. The rest I can totally do statically.<p>Basically, having to use text editors and upload over sftp or github or somesuch would be fine, but  I want to spare them having to learn HTML and CSS any more than is necessary.<p>thanks! Your answers could help save some herring. :-)",
         "title": "Ask HN: User friendly'ish static site tools for blogs?",
-        "updated_at": "2026-12-31T13:04:36Z"
+        "updated_at": "2026-12-31T17:23:52Z"
       },
       "source": "hackernews",
       "summary": "Hi folks, a friend of mine has a not-for-profit wordpress site for a conservation organization which of course has now gone down, presumably in the great site compromise tsunami of 2026, sigh.<p>I&#x27;m helping her fix it and suggested that if she doesn&#x27;t want to have to deal with these sort of things, moving to a static site generator probably makes a lot more sense. I can&#x27;t imagine WP being anything other than a world of pain from now on. I&#x27;ve used various generators myself, am wondering if people have a suggestion for what would make sense if all we want is a simple way for her team to make blog posts and upload those without having to edit HTML for the posts. The rest I can totally do statically.<p>Basically, having to use text editors and upload over sftp or github or somesuch would be fine, but  I want to spare them having to learn HTML and CSS any more than is necessary.<p>thanks! Your answers could help save some herring. :-)",
@@ -1334,10 +1335,10 @@
         "summary": "Olive CSS: Utility class vanilla CSS framework, Lisp powered, Tailwind syntax",
         "tags": [
           "css",
-          "framework",
-          "utility"
+          "web",
+          "css_framework"
         ],
-        "why_it_matters": "Hi HN,<p>I am Ali, and I am building Decispher. AI basically mimics how the human mind thinks. With"
+        "why_it_matters": "works fully offline, no account creation, no tracking, no in-app purchases"
       },
       "id": "hackernews:50757717",
       "metadata": {
@@ -1406,67 +1407,73 @@
         "recommendation": "пропустить",
         "relevance_score": 0,
         "status": "ok",
-        "summary": "Show HN: Trying to replicate how engineers work with Decispher",
+        "summary": "FrontEye – private, on-device eye screening in a phone browser",
         "tags": [
           "web",
-          "technology",
-          "engineering"
+          "javascript",
+          "javascript_framework"
         ],
-        "why_it_matters": "Hi HN,<p>I am Ali, and I am building Decispher. AI basically mimics how the human mind thinks. With"
+        "why_it_matters": "works fully offline, no account creation, no tracking, no in-app purchases"
       },
-      "id": "hackernews:51060203",
+      "id": "hackernews:51126556",
       "metadata": {
-        "author": "iamalizaidi",
+        "author": "maxuguiang",
         "comments": 0,
-        "hn_url": "https://news.ycombinator.com/item?id=51060203",
-        "points": 2,
+        "hn_url": "https://news.ycombinator.com/item?id=51126556",
+        "points": 1,
         "topics": [
           "web_technologies"
         ]
       },
-      "published_at": "2026-12-26T12:07:42Z",
+      "published_at": "2026-12-31T00:09:30Z",
       "raw": {
         "_highlightResult": {
           "author": {
             "matchLevel": "none",
             "matchedWords": [],
-            "value": "iamalizaidi"
+            "value": "maxuguiang"
           },
-          "story_text": {
+          "title": {
             "fullyHighlighted": false,
             "matchLevel": "full",
             "matchedWords": [
               "frontend"
             ],
-            "value": "Hi HN,<p>I am Ali, and I am building Decispher. AI basically mimics how the human mind thinks. With Decispher, I am trying to mimic how human engineers work.<p>What qualities does an impactful human developer have?<p>1) Context of the project and its anomalies\n2) Coding knowledge\n3) A unique way of accomplishing things<p>The 2nd point is covered by today's LLMs and AI agents. What they lack, and what's equally beneficial, is points 1 and 3. That's why we see some devs work brilliantly with AI while others struggle. It's not because their agent is dumb, it's mainly because it doesn't have context around the problem.<p>To tackle this, I have built the Decispher Context Engine. It silently captures fragments of context across engineering workflows like Slack, Jira, PRs, and coding sessions, and fuses all of them into a single queryable context. This context is later passed on smartly to a dev or agent working on a similar problem, so even a lame prompt or a new piece of work turns out great.<p>For point 3, we have Decispher Memory. It stores what an agent needs to remember while working, like coding preferences, working style and so on. You can also group similar memories into sets, like a <em>frontend</em>-set, to inject common memories in one go.<p>Hope you like it!<p>Try it here at <a href=\"https://decispher.com\" rel=\"nofollow\">https://decispher.com</a>"
+            "value": "<em>FrontEye</em> – private, on-device eye screening in a phone browser"
           },
-          "title": {
-            "matchLevel": "none",
-            "matchedWords": [],
-            "value": "Show HN: Trying to replicate how engineers work with Decispher"
+          "url": {
+            "fullyHighlighted": false,
+            "matchLevel": "full",
+            "matchedWords": [
+              "frontend"
+            ],
+            "value": "https://<em>fronteye</em>.pages.dev/demo"
           }
         },
         "_tags": [
           "story",
-          "author_iamalizaidi",
-          "story_51060203",
-          "show_hn"
+          "author_maxuguiang",
+          "story_51126556"
         ],
-        "author": "iamalizaidi",
-        "created_at": "2026-12-26T12:07:42Z",
-        "created_at_i": 1798286862,
+        "author": "maxuguiang",
+        "children": [
+          51126557,
+          51126562
+        ],
+        "created_at": "2026-12-31T00:09:30Z",
+        "created_at_i": 1798675770,
         "num_comments": 0,
-        "objectID": "51060203",
-        "points": 2,
-        "story_id": 51060203,
-        "story_text": "Hi HN,<p>I am Ali, and I am building Decispher. AI basically mimics how the human mind thinks. With Decispher, I am trying to mimic how human engineers work.<p>What qualities does an impactful human developer have?<p>1) Context of the project and its anomalies\n2) Coding knowledge\n3) A unique way of accomplishing things<p>The 2nd point is covered by today&#x27;s LLMs and AI agents. What they lack, and what&#x27;s equally beneficial, is points 1 and 3. That&#x27;s why we see some devs work brilliantly with AI while others struggle. It&#x27;s not because their agent is dumb, it&#x27;s mainly because it doesn&#x27;t have context around the problem.<p>To tackle this, I have built the Decispher Context Engine. It silently captures fragments of context across engineering workflows like Slack, Jira, PRs, and coding sessions, and fuses all of them into a single queryable context. This context is later passed on smartly to a dev or agent working on a similar problem, so even a lame prompt or a new piece of work turns out great.<p>For point 3, we have Decispher Memory. It stores what an agent needs to remember while working, like coding preferences, working style and so on. You can also group similar memories into sets, like a frontend-set, to inject common memories in one go.<p>Hope you like it!<p>Try it here at <a href=\"https:&#x2F;&#x2F;decispher.com\" rel=\"nofollow\">https:&#x2F;&#x2F;decispher.com</a>",
-        "title": "Show HN: Trying to replicate how engineers work with Decispher",
-        "updated_at": "2026-12-26T12:11:20Z"
+        "objectID": "51126556",
+        "points": 1,
+        "story_id": 51126556,
+        "title": "FrontEye – private, on-device eye screening in a phone browser",
+        "updated_at": "2026-12-31T00:14:50Z",
+        "url": "https://fronteye.pages.dev/demo"
       },
       "source": "hackernews",
-      "summary": "Hi HN,<p>I am Ali, and I am building Decispher. AI basically mimics how the human mind thinks. With Decispher, I am trying to mimic how human engineers work.<p>What qualities does an impactful human developer have?<p>1) Context of the project and its anomalies\n2) Coding knowledge\n3) A unique way of accomplishing things<p>The 2nd point is covered by today&#x27;s LLMs and AI agents. What they lack, and what&#x27;s equally beneficial, is points 1 and 3. That&#x27;s why we see some devs work brilliantly with AI while others struggle. It&#x27;s not because their agent is dumb, it&#x27;s mainly because it doesn&#x27;t have context around the problem.<p>To tackle this, I have built the Decispher Context Engine. It silently captures fragments of context across engineering workflows like Slack, Jira, PRs, and coding sessions, and fuses all of them into a single queryable context. This context is later passed on smartly to a dev or agent working on a similar problem, so even a lame prompt or a new piece of work turns out great.<p>For point 3, we have Decispher Memory. It stores what an agent needs to remember while working, like coding preferences, working style and so on. You can also group similar memories into sets, like a frontend-set, to inject common memories in one go.<p>Hope you like it!<p>Try it here at <a href=\"https:&#x2F;&#x2F;decispher.com\" rel=\"nofollow\">https:&#x2F;&#x2F;decispher.com</a>",
-      "title": "Show HN: Trying to replicate how engineers work with Decispher",
-      "url": "https://news.ycombinator.com/item?id=51060203"
+      "summary": "",
+      "title": "FrontEye – private, on-device eye screening in a phone browser",
+      "url": "https://fronteye.pages.dev/demo"
     },
     {
       "analysis": {
@@ -1474,13 +1481,13 @@
         "recommendation": "пропустить",
         "relevance_score": 0,
         "status": "ok",
-        "summary": "Show HN: mib – A 300KiB Vim-Style Markdown Scratchpad for Linux / Wayland",
+        "summary": "mib – A 300KiB Vim-Style Markdown Scratchpad for Linux / Wayland",
         "tags": [
           "javascript",
-          "scratch",
-          "markdown"
+          "web",
+          "javascript_library"
         ],
-        "why_it_matters": "I tend to make a lot of scratch notes as a way to help me think. These usually don&#x27;t last very"
+        "why_it_matters": "works fully offline, no account creation, no tracking, no in-app purchases"
       },
       "id": "hackernews:50456803",
       "metadata": {
@@ -1544,7 +1551,7 @@
       "url": "https://github.com/osigurdson/mib"
     }
   ],
-  "generated_at": "2026-12-31T13:51:28.882982+00:00",
+  "generated_at": "2026-12-31T21:12:43.386428+00:00",
   "schema_version": 1,
   "sources": {
     "css_frameworks": {

@@ -16,10 +16,10 @@
         "summary": "I built Culm, a JavaScript framework for coding agents",
         "tags": [
           "javascript",
-          "framework",
-          "coding agents"
+          "coding",
+          "agents"
         ],
-        "why_it_matters": "JavaScript framework for coding agents"
+        "why_it_matters": "This is a JavaScript framework that allows for the creation of custom coding agents, which can be a "
       },
       "id": "hackernews:51114697",
       "metadata": {
@@ -89,10 +89,10 @@
         "summary": "Show HN: Partingclouds a tool for getting your data out of Apple Shared Albums",
         "tags": [
           "javascript",
-          "library",
-          "data out of shared"
+          "data",
+          "sharing"
         ],
-        "why_it_matters": "tool for getting data out of shared albums"
+        "why_it_matters": "This is a tool that allows for the retrieval of data from Apple Shared Albums, which can be useful"
       },
       "id": "hackernews:51119965",
       "metadata": {
@@ -162,13 +162,82 @@
         "recommendation": "наблюдать",
         "relevance_score": 0,
         "status": "ok",
-        "summary": "Show HN: Universal Code Maker, QR and barcode generators with labels and guides",
+        "summary": "Show HN: Crane – A Text Editor for huge Files",
         "tags": [
           "css",
-          "tool",
-          "code maker"
+          "text",
+          "editor"
         ],
-        "why_it_matters": "code maker, QR, barcode generator, labels and guides"
+        "why_it_matters": "This is a text editor that is designed for handling large files, which can be useful for"
+      },
+      "id": "hackernews:51132327",
+      "metadata": {
+        "author": "the-hangry-dev",
+        "comments": 0,
+        "hn_url": "https://news.ycombinator.com/item?id=51132327",
+        "points": 2,
+        "topics": [
+          "css_tools"
+        ]
+      },
+      "published_at": "2026-12-31T13:15:41Z",
+      "raw": {
+        "_highlightResult": {
+          "author": {
+            "matchLevel": "none",
+            "matchedWords": [],
+            "value": "the-hangry-dev"
+          },
+          "story_text": {
+            "fullyHighlighted": false,
+            "matchLevel": "full",
+            "matchedWords": [
+              "css",
+              "tool"
+            ],
+            "value": "Hi,<p>I've been working on Crane - a native, cross-platform text editor for files that are <em>too</em> big for most editors (e.g. multi-GB logs, <em>CSV</em>, JSON and SQL dumps, FASTA/FASTQ and others...).<p>It's written in C++23 and uses its own UI library (so not Qt or Electron).<p>It's now approaching v1.0 but still officially in beta (currently free, no signups or e-mails required) and has basic required features from any text editor (i.e. syntax highlighting for multiple file formats, search/replace, vim mode, minimap among others) - it simply performs them on huge files.<p>Some more techy details on how it works on the hood:<p>* Files are memory-mapped and the underlying data structure is a piece table, so open-to-first paint is pretty much instant. The line index builds in the background and you can scroll, search and edit while it does. Currently, editing or any mutating operation is only possible once the file has finished loading.<p>* Search, highlighting, the minimap and save are performed on immutable snapshots, so none of them block typing.<p>* Regex search uses RE2 with a PCRE2 fallback. The search is parallelized, naturally.<p>A demo video I posted on my X is at <a href=\"https://x.com/hangrydeveloper/status/2113182353887478220\" rel=\"nofollow\">https://x.com/hangrydeveloper/status/2113182353887478220</a> for those interested. There are also other posts showing some screenshots and details.<p>I hope some of you might find this interesting and useful and perhaps give it a try (signed installers for Windows &amp; macOS, rpm/deb for Linux) on <a href=\"https://crane-editor.com\" rel=\"nofollow\">https://crane-editor.com</a> and provide some feedback &amp; questions.<p>Thank you."
+          },
+          "title": {
+            "matchLevel": "none",
+            "matchedWords": [],
+            "value": "Show HN: Crane – A Text Editor for huge Files"
+          }
+        },
+        "_tags": [
+          "story",
+          "author_the-hangry-dev",
+          "story_51132327",
+          "show_hn"
+        ],
+        "author": "the-hangry-dev",
+        "created_at": "2026-12-31T13:15:41Z",
+        "created_at_i": 1798722941,
+        "num_comments": 0,
+        "objectID": "51132327",
+        "points": 2,
+        "story_id": 51132327,
+        "story_text": "Hi,<p>I&#x27;ve been working on Crane - a native, cross-platform text editor for files that are too big for most editors (e.g. multi-GB logs, CSV, JSON and SQL dumps, FASTA&#x2F;FASTQ and others...).<p>It&#x27;s written in C++23 and uses its own UI library (so not Qt or Electron).<p>It&#x27;s now approaching v1.0 but still officially in beta (currently free, no signups or e-mails required) and has basic required features from any text editor (i.e. syntax highlighting for multiple file formats, search&#x2F;replace, vim mode, minimap among others) - it simply performs them on huge files.<p>Some more techy details on how it works on the hood:<p>* Files are memory-mapped and the underlying data structure is a piece table, so open-to-first paint is pretty much instant. The line index builds in the background and you can scroll, search and edit while it does. Currently, editing or any mutating operation is only possible once the file has finished loading.<p>* Search, highlighting, the minimap and save are performed on immutable snapshots, so none of them block typing.<p>* Regex search uses RE2 with a PCRE2 fallback. The search is parallelized, naturally.<p>A demo video I posted on my X is at <a href=\"https:&#x2F;&#x2F;x.com&#x2F;hangrydeveloper&#x2F;status&#x2F;2113182353887478220\" rel=\"nofollow\">https:&#x2F;&#x2F;x.com&#x2F;hangrydeveloper&#x2F;status&#x2F;2113182353887478220</a> for those interested. There are also other posts showing some screenshots and details.<p>I hope some of you might find this interesting and useful and perhaps give it a try (signed installers for Windows &amp; macOS, rpm&#x2F;deb for Linux) on <a href=\"https:&#x2F;&#x2F;crane-editor.com\" rel=\"nofollow\">https:&#x2F;&#x2F;crane-editor.com</a> and provide some feedback &amp; questions.<p>Thank you.",
+        "title": "Show HN: Crane – A Text Editor for huge Files",
+        "updated_at": "2026-12-31T13:30:06Z"
+      },
+      "source": "hackernews",
+      "summary": "Hi,<p>I&#x27;ve been working on Crane - a native, cross-platform text editor for files that are too big for most editors (e.g. multi-GB logs, CSV, JSON and SQL dumps, FASTA&#x2F;FASTQ and others...).<p>It&#x27;s written in C++23 and uses its own UI library (so not Qt or Electron).<p>It&#x27;s now approaching v1.0 but still officially in beta (currently free, no signups or e-mails required) and has basic required features from any text editor (i.e. syntax highlighting for multiple file formats, search&#x2F;replace, vim mode, minimap among others) - it simply performs them on huge files.<p>Some more techy details on how it works on the hood:<p>* Files are memory-mapped and the underlying data structure is a piece table, so open-to-first paint is pretty much instant. The line index builds in the background and you can scroll, search and edit while it does. Currently, editing or any mutating operation is only possible once the file has finished loading.<p>* Search, highlighting, the minimap and save are performed on immutable snapshots, so none of them block typing.<p>* Regex search uses RE2 with a PCRE2 fallback. The search is parallelized, naturally.<p>A demo video I posted on my X is at <a href=\"https:&#x2F;&#x2F;x.com&#x2F;hangrydeveloper&#x2F;status&#x2F;2113182353887478220\" rel=\"nofollow\">https:&#x2F;&#x2F;x.com&#x2F;hangrydeveloper&#x2F;status&#x2F;2113182353887478220</a> for those interested. There are also other posts showing some screenshots and details.<p>I hope some of you might find this interesting and useful and perhaps give it a try (signed installers for Windows &amp; macOS, rpm&#x2F;deb for Linux) on <a href=\"https:&#x2F;&#x2F;crane-editor.com\" rel=\"nofollow\">https:&#x2F;&#x2F;crane-editor.com</a> and provide some feedback &amp; questions.<p>Thank you.",
+      "title": "Show HN: Crane – A Text Editor for huge Files",
+      "url": "https://news.ycombinator.com/item?id=51132327"
+    },
+    {
+      "analysis": {
+        "category": "web_technology",
+        "recommendation": "наблюдать",
+        "relevance_score": 0,
+        "status": "ok",
+        "summary": "Show HN: Universal Code Maker, QR and barcode generators with labels and guides",
+        "tags": [
+          "web",
+          "code",
+          "generators"
+        ],
+        "why_it_matters": "This is a code generator that allows for the creation of QR and barcode generators with labels and"
       },
       "id": "hackernews:50906378",
       "metadata": {
@@ -234,17 +303,17 @@
     },
     {
       "analysis": {
-        "category": "web_technology",
+        "category": "javascript_framework",
         "recommendation": "наблюдать",
         "relevance_score": 0,
         "status": "ok",
         "summary": "FrontEye – private, on-device eye screening in a phone browser",
         "tags": [
-          "web",
-          "technology",
-          "eye screening"
+          "javascript",
+          "eye",
+          "screening"
         ],
-        "why_it_matters": "private, on-device eye screening in a phone browser"
+        "why_it_matters": "This is a private, on-device eye screening tool that allows for the on-device eye screening of a"
       },
       "id": "hackernews:51126556",
       "metadata": {
@@ -308,17 +377,17 @@
     },
     {
       "analysis": {
-        "category": "other",
+        "category": "javascript_framework",
         "recommendation": "наблюдать",
         "relevance_score": 0,
         "status": "ok",
-        "summary": "Anyone Remember How YC Started and Aaron Swartz? Part 2",
+        "summary": "Anyone Remember How YC Started and Aaron Swartz?",
         "tags": [
-          "other",
-          "yc",
-          "aaron swartz"
+          "javascript",
+          "framework",
+          "reactjs"
         ],
-        "why_it_matters": "anyone remember how yc started and aaron swartz"
+        "why_it_matters": "The dark side of everything, nothing is good without the bad and the thing about lightning in a book"
       },
       "id": "hackernews:51031691",
       "metadata": {
@@ -380,17 +449,17 @@
     },
     {
       "analysis": {
-        "category": "javascript_framework",
-        "recommendation": "пропустить",
+        "category": "javascript_library",
+        "recommendation": "наблюдать",
         "relevance_score": 0,
         "status": "ok",
         "summary": "Show HN: Monsieur No No, an arcade game with no image or audio files",
         "tags": [
-          "react",
-          "vue",
-          "angular"
+          "javascript",
+          "library",
+          "arcsen"
         ],
-        "why_it_matters": "The game is simple and easy to play, with a goal of being user-friendly. It has a level system and a"
+        "why_it_matters": "I can tell you the day Yahoo died before anyone knew it was dead"
       },
       "id": "hackernews:51103735",
       "metadata": {
@@ -456,114 +525,16 @@
     {
       "analysis": {
         "category": "css_tool",
-        "recommendation": "пропустить",
-        "relevance_score": 0,
-        "status": "ok",
-        "summary": "Ask HN: User friendly'ish static site tools for blogs?",
-        "tags": [
-          "css",
-          "html"
-        ],
-        "why_it_matters": "The user-friendly tool is a feature that makes the site easy to use and navigate. It is a static"
-      },
-      "id": "hackernews:51097276",
-      "metadata": {
-        "author": "iainctduncan",
-        "comments": 14,
-        "hn_url": "https://news.ycombinator.com/item?id=51097276",
-        "points": 10,
-        "topics": [
-          "css_tools"
-        ]
-      },
-      "published_at": "2026-12-29T00:58:02Z",
-      "raw": {
-        "_highlightResult": {
-          "author": {
-            "matchLevel": "none",
-            "matchedWords": [],
-            "value": "iainctduncan"
-          },
-          "story_text": {
-            "fullyHighlighted": false,
-            "matchLevel": "partial",
-            "matchedWords": [
-              "css"
-            ],
-            "value": "Hi folks, a friend of mine has a not-for-profit wordpress site for a conservation organization which of course has now gone down, presumably in the great site compromise tsunami of 2026, sigh.<p>I'm helping her fix it and suggested that if she doesn't want to have to deal with these sort of things, moving to a static site generator probably makes a lot more sense. I can't imagine WP being anything other than a world of pain from now on. I've used various generators myself, am wondering if people have a suggestion for what would make sense if all we want is a simple way for her team to make blog posts and upload those without having to edit HTML for the posts. The rest I can totally do statically.<p>Basically, having to use text editors and upload over sftp or github or somesuch would be fine, but  I want to spare them having to learn HTML and <em>CSS</em> any more than is necessary.<p>thanks! Your answers could help save some herring. :-)"
-          },
-          "title": {
-            "fullyHighlighted": false,
-            "matchLevel": "partial",
-            "matchedWords": [
-              "tool"
-            ],
-            "value": "Ask HN: User friendly'ish static site <em>tools</em> for blogs?"
-          }
-        },
-        "_tags": [
-          "story",
-          "author_iainctduncan",
-          "story_51097276",
-          "ask_hn"
-        ],
-        "author": "iainctduncan",
-        "children": [
-          51105598,
-          51120511,
-          51098882,
-          51105561,
-          51098532,
-          51101150,
-          51097866,
-          51101555,
-          51100559,
-          51114816,
-          51097707,
-          51117952,
-          51120910,
-          51112311,
-          51105073,
-          51104719,
-          51100179,
-          51100009,
-          51114876,
-          51100610,
-          51097597,
-          51101801,
-          51098077,
-          51097562,
-          51100392,
-          51097539,
-          51104234
-        ],
-        "created_at": "2026-12-29T00:58:02Z",
-        "created_at_i": 1798505882,
-        "num_comments": 14,
-        "objectID": "51097276",
-        "points": 10,
-        "story_id": 51097276,
-        "story_text": "Hi folks, a friend of mine has a not-for-profit wordpress site for a conservation organization which of course has now gone down, presumably in the great site compromise tsunami of 2026, sigh.<p>I&#x27;m helping her fix it and suggested that if she doesn&#x27;t want to have to deal with these sort of things, moving to a static site generator probably makes a lot more sense. I can&#x27;t imagine WP being anything other than a world of pain from now on. I&#x27;ve used various generators myself, am wondering if people have a suggestion for what would make sense if all we want is a simple way for her team to make blog posts and upload those without having to edit HTML for the posts. The rest I can totally do statically.<p>Basically, having to use text editors and upload over sftp or github or somesuch would be fine, but  I want to spare them having to learn HTML and CSS any more than is necessary.<p>thanks! Your answers could help save some herring. :-)",
-        "title": "Ask HN: User friendly'ish static site tools for blogs?",
-        "updated_at": "2026-12-31T04:45:35Z"
-      },
-      "source": "hackernews",
-      "summary": "Hi folks, a friend of mine has a not-for-profit wordpress site for a conservation organization which of course has now gone down, presumably in the great site compromise tsunami of 2026, sigh.<p>I&#x27;m helping her fix it and suggested that if she doesn&#x27;t want to have to deal with these sort of things, moving to a static site generator probably makes a lot more sense. I can&#x27;t imagine WP being anything other than a world of pain from now on. I&#x27;ve used various generators myself, am wondering if people have a suggestion for what would make sense if all we want is a simple way for her team to make blog posts and upload those without having to edit HTML for the posts. The rest I can totally do statically.<p>Basically, having to use text editors and upload over sftp or github or somesuch would be fine, but  I want to spare them having to learn HTML and CSS any more than is necessary.<p>thanks! Your answers could help save some herring. :-)",
-      "title": "Ask HN: User friendly'ish static site tools for blogs?",
-      "url": "https://news.ycombinator.com/item?id=51097276"
-    },
-    {
-      "analysis": {
-        "category": "css_framework",
-        "recommendation": "пропустить",
+        "recommendation": "наблюдать",
         "relevance_score": 0,
         "status": "ok",
         "summary": "Show HN: Surveil.watch – Magic: The Gathering Meta Viewer (Node.js, SQLite)",
         "tags": [
           "css",
-          "javascript"
+          "tool",
+          "nodejs"
         ],
-        "why_it_matters": "The Meta Viewer is a tool that allows users to view and manage the Meta of Magic: The Gathering."
+        "why_it_matters": "Hello, I&#x27;m Otman"
       },
       "id": "hackernews:50867547",
       "metadata": {
@@ -628,16 +599,17 @@
     },
     {
       "analysis": {
-        "category": "web_technology",
-        "recommendation": "пропустить",
+        "category": "css_framework",
+        "recommendation": "наблюдать",
         "relevance_score": 0,
         "status": "ok",
         "summary": "Show HN: Hen – Modern, Safe, System Programming Language",
         "tags": [
-          "c",
-          "programming"
+          "css",
+          "framework",
+          "modern"
         ],
-        "why_it_matters": "The Hen is a modern, safe, and system programming language that is designed for use in the work C."
+        "why_it_matters": "I&#x27;m Alrick. I&#x27;ve been writing code for over 10 years, and I made Hen because I felt C was "
       },
       "id": "hackernews:51093337",
       "metadata": {
@@ -701,17 +673,17 @@
     },
     {
       "analysis": {
-        "category": "javascript_framework",
-        "recommendation": "пропустить",
+        "category": "web_technology",
+        "recommendation": "наблюдать",
         "relevance_score": 0,
         "status": "ok",
         "summary": "Why build another JavaScript framework when we have React, Vue, and Angular?",
         "tags": [
-          "react",
-          "vue",
-          "angular"
+          "javascript",
+          "framework",
+          "reactjs"
         ],
-        "why_it_matters": "The question is about the reasons why developers choose different JavaScript frameworks. React, Vue,"
+        "why_it_matters": "Why build another JavaScript framework when we have React, Vue, and Angular?"
       },
       "id": "hackernews:50898411",
       "metadata": {
@@ -789,7 +761,7 @@
         "author": "bitilia",
         "comments": 1,
         "hn_url": "https://news.ycombinator.com/item?id=51061491",
-        "points": 8,
+        "points": 9,
         "topics": [
           "javascript_libraries"
         ]
@@ -826,6 +798,7 @@
         "author": "bitilia",
         "children": [
           51067840,
+          51131433,
           51117827,
           51118533,
           51087349,
@@ -840,11 +813,11 @@
         "created_at_i": 1798295782,
         "num_comments": 1,
         "objectID": "51061491",
-        "points": 8,
+        "points": 9,
         "story_id": 51061491,
         "story_text": "ES3D compresses 3D files by sending them as a description of shapes rather than tessellated triangles. Procedural scenes come out 30–696 times smaller than the smallest glTF variant, Draco included, when working on models that can be built from shapes and repetition. It is a JavaScript library on npm.<p>Open-source under Apache-2.0 at <a href=\"https:&#x2F;&#x2F;github.com&#x2F;bitilia&#x2F;es3d\" rel=\"nofollow\">https:&#x2F;&#x2F;github.com&#x2F;bitilia&#x2F;es3d</a> with documentation at <a href=\"https:&#x2F;&#x2F;es3d.org&#x2F;\" rel=\"nofollow\">https:&#x2F;&#x2F;es3d.org&#x2F;</a><p>Feedback wanted: What scenes can I add to the demos? What integrations do I need to work on to make this easier to integrate for you personally? How could I test the usability of the format for modelling done by LLMs?",
         "title": "Show HN: ES3D – Making 3D files up to 700 times smaller",
-        "updated_at": "2026-12-31T02:13:19Z"
+        "updated_at": "2026-12-31T11:38:06Z"
       },
       "source": "hackernews",
       "summary": "ES3D compresses 3D files by sending them as a description of shapes rather than tessellated triangles. Procedural scenes come out 30–696 times smaller than the smallest glTF variant, Draco included, when working on models that can be built from shapes and repetition. It is a JavaScript library on npm.<p>Open-source under Apache-2.0 at <a href=\"https:&#x2F;&#x2F;github.com&#x2F;bitilia&#x2F;es3d\" rel=\"nofollow\">https:&#x2F;&#x2F;github.com&#x2F;bitilia&#x2F;es3d</a> with documentation at <a href=\"https:&#x2F;&#x2F;es3d.org&#x2F;\" rel=\"nofollow\">https:&#x2F;&#x2F;es3d.org&#x2F;</a><p>Feedback wanted: What scenes can I add to the demos? What integrations do I need to work on to make this easier to integrate for you personally? How could I test the usability of the format for modelling done by LLMs?",
@@ -857,86 +830,97 @@
         "recommendation": "пропустить",
         "relevance_score": 0,
         "status": "ok",
-        "summary": "Anyone Remember How YC Started and Aaron Swartz? Part 1",
+        "summary": "Ixway – OSS AI gateway for coding agents, apps and teams in Elixir",
         "tags": [
-          "YC",
-          "Aaron Swartz",
-          "JavaScript"
+          "Ixway",
+          "AI",
+          "OSS"
         ],
         "why_it_matters": "JavaScript library on np"
       },
-      "id": "hackernews:51031674",
+      "id": "hackernews:51108296",
       "metadata": {
-        "author": "sfraise",
-        "comments": 2,
-        "hn_url": "https://news.ycombinator.com/item?id=51031674",
-        "points": 3,
+        "author": "bloff",
+        "comments": 1,
+        "hn_url": "https://news.ycombinator.com/item?id=51108296",
+        "points": 6,
         "topics": [
           "css_tools"
         ]
       },
-      "published_at": "2026-12-24T01:23:05Z",
+      "published_at": "2026-12-29T19:07:27Z",
       "raw": {
         "_highlightResult": {
           "author": {
             "matchLevel": "none",
             "matchedWords": [],
-            "value": "sfraise"
+            "value": "bloff"
           },
           "story_text": {
             "fullyHighlighted": false,
-            "matchLevel": "full",
+            "matchLevel": "partial",
             "matchedWords": [
-              "css",
               "tool"
             ],
-            "value": "Yes I am old.<p>Wrote my first code on a Timex Sinclair in the 80's on a black and white tv for a monitor with the software ran off of a cassette tape with RCA cables on a boom box.<p>Wrote my first &quot;hello world&quot; program in college in 1998 or maybe 1999, I don't really remember now but I know it was in Visual Basic and Netscape was my browser of choice (shoutout to Marc Andreessen lol).<p>Times change, things evolve, we get old and I'm aware that at my age we look back at &quot;the good old days&quot; while the younger generations are working on the next evolution.  In theory my time has come and gone except if not for me than who?<p>All of that said...<p>I just came back from re:Invent in Vegas a couple of weeks ago and I left there kind of sad.  Not nostalgic, just sad.<p>I grew up when ALL of our phones were connected to a wall and the day the cordless phone showed up in my house was like MAGIC.  Cell phone concepts were like sci-fi voodoo.<p>I played Oregon Trail on an Apple II in middle school and thought that was the <em>cool</em>est thing ever.  I can still remember the boot sequence because that was important and the first thing we had to learn before we could sit down and use an Apple II.  If you know, you know lol.<p>I watched Yahoo become a massive company overnight that became almost an unbeatable monopoly on search, social networking, advertising and everything in-between.  Until they pissed it all away.  I mean you really had to try to piss it all away as fast as that company did.  This is a company that I got a cease and desist letter from and then a few years later I went through 3 rounds of interviews with just to hammer home how fast and far that company had fallen.<p>I watched Google replace Yahoo, I watch Facebook replace MySpace.  I wouldn't have bet $1 on either to do it until they did.<p>I watched the first batch of YC...<p>Who the hell is Y Combinator and what does the name even mean?  I admit I had no clue and what the hell is an accelerator anyway?  If you're going to raise money, go raise money.  Talk to David Hornik or Fred Wilson, what the hell is an angel investor anyway?  You don't know what you don't know out of the gate right?  You damn sure can't come out of the gate swinging throwing weight like your $100k/yr revenue is impressive, impressive for you, not so much for them lmao.<p>But boy did YC get lightning in a bottle that first batch and all props go to Paul Graham because without him you'd have none of this and you'd probably have a very different landscape in this industry right now.  Before Paul, founders were just left to the wolves to try and figure it all out on the fly on their own.  If you're not in the valley and plugged in then I guess good luck.  Go make an <em>ass</em> out of yourself which is basically what we did.  I damn sure did."
+            "value": "Hey Hacker News! We wanted to share a project we've been working on for the past few months that we recently officially open-sourced (AGPL-3.0).<p>My colleague and I kept finding ourselves in the same couple of conversations regarding AI visibility, governance and cost-control: so we started playing around with some of the existing solutions out there (LiteLLM, Bifrost, OpenRouter, etc.), but none of them really did what we wanted.<p>We also grappled with the fact that we have all this extra, unused compute lying around locally in our homelabs (Mac Minis, Laptops, GPUs) that - while not powerful enough to run the largest open-weight models - could still handle some medium sized models for small tasks.<p>So we built Ixway! It's a performant AI gateway/router that enables insight and control over how your agents, apps and users interact with LLMs. It's fully self-hosted and open-source. We have a number of features geared towards enterprises, but we wanted to also make sure the experience for a single user homelabber was pleasant too: so it also works super well with various LLM subscription accounts to simplify giving your agents an API interface to request inference through.<p>Ixway enables session replay down to individual <em>tool</em> calls, identifies wasted context, and enables experimenting with local-first inference without changing your applications.<p>Under the hood it uses Elixir/OTP, has streaming backpressure and keeps Postgres off the inference request path to allow Ixway to only introduce added request latency in the order of microseconds <i>with</i> intelligence enabled on requests: all running on pretty minimal compute requirements.<p>We'd love for you to check it out and provide any feedback!<p>- Interactive demo — <a href=\"https://ixway.ai/#session-example\" rel=\"nofollow\">https://ixway.ai/#session-example</a>\n- Product Hunt (if that's your thing) — <a href=\"https://www.producthunt.com/products/ixway\" rel=\"nofollow\">https://www.producthunt.com/products/ixway</a>"
           },
           "title": {
+            "fullyHighlighted": false,
+            "matchLevel": "partial",
+            "matchedWords": [
+              "css"
+            ],
+            "value": "Show HN: Ixway – <em>OSS</em> AI gateway for coding agents, apps and teams in Elixir"
+          },
+          "url": {
             "matchLevel": "none",
             "matchedWords": [],
-            "value": "Anyone Remember How YC Started and Aaron Swartz? Part 1"
+            "value": "https://github.com/Ixway-Labs/ixway"
           }
         },
         "_tags": [
           "story",
-          "author_sfraise",
-          "story_51031674",
-          "ask_hn"
+          "author_bloff",
+          "story_51108296",
+          "show_hn"
         ],
-        "author": "sfraise",
+        "author": "bloff",
         "children": [
-          51041436,
-          51101832
+          51117286,
+          51132594,
+          51131685,
+          51129894,
+          51118322
         ],
-        "created_at": "2026-12-24T01:23:05Z",
-        "created_at_i": 1798075385,
-        "num_comments": 2,
-        "objectID": "51031674",
-        "points": 3,
-        "story_id": 51031674,
-        "story_text": "Yes I am old.<p>Wrote my first code on a Timex Sinclair in the 80&#x27;s on a black and white tv for a monitor with the software ran off of a cassette tape with RCA cables on a boom box.<p>Wrote my first &quot;hello world&quot; program in college in 1998 or maybe 1999, I don&#x27;t really remember now but I know it was in Visual Basic and Netscape was my browser of choice (shoutout to Marc Andreessen lol).<p>Times change, things evolve, we get old and I&#x27;m aware that at my age we look back at &quot;the good old days&quot; while the younger generations are working on the next evolution.  In theory my time has come and gone except if not for me than who?<p>All of that said...<p>I just came back from re:Invent in Vegas a couple of weeks ago and I left there kind of sad.  Not nostalgic, just sad.<p>I grew up when ALL of our phones were connected to a wall and the day the cordless phone showed up in my house was like MAGIC.  Cell phone concepts were like sci-fi voodoo.<p>I played Oregon Trail on an Apple II in middle school and thought that was the coolest thing ever.  I can still remember the boot sequence because that was important and the first thing we had to learn before we could sit down and use an Apple II.  If you know, you know lol.<p>I watched Yahoo become a massive company overnight that became almost an unbeatable monopoly on search, social networking, advertising and everything in-between.  Until they pissed it all away.  I mean you really had to try to piss it all away as fast as that company did.  This is a company that I got a cease and desist letter from and then a few years later I went through 3 rounds of interviews with just to hammer home how fast and far that company had fallen.<p>I watched Google replace Yahoo, I watch Facebook replace MySpace.  I wouldn&#x27;t have bet $1 on either to do it until they did.<p>I watched the first batch of YC...<p>Who the hell is Y Combinator and what does the name even mean?  I admit I had no clue and what the hell is an accelerator anyway?  If you&#x27;re going to raise money, go raise money.  Talk to David Hornik or Fred Wilson, what the hell is an angel investor anyway?  You don&#x27;t know what you don&#x27;t know out of the gate right?  You damn sure can&#x27;t come out of the gate swinging throwing weight like your $100k&#x2F;yr revenue is impressive, impressive for you, not so much for them lmao.<p>But boy did YC get lightning in a bottle that first batch and all props go to Paul Graham because without him you&#x27;d have none of this and you&#x27;d probably have a very different landscape in this industry right now.  Before Paul, founders were just left to the wolves to try and figure it all out on the fly on their own.  If you&#x27;re not in the valley and plugged in then I guess good luck.  Go make an ass out of yourself which is basically what we did.  I damn sure did.",
-        "title": "Anyone Remember How YC Started and Aaron Swartz? Part 1",
-        "updated_at": "2026-12-31T04:01:20Z"
+        "created_at": "2026-12-29T19:07:27Z",
+        "created_at_i": 1798571247,
+        "num_comments": 1,
+        "objectID": "51108296",
+        "points": 6,
+        "story_id": 51108296,
+        "story_text": "Hey Hacker News! We wanted to share a project we&#x27;ve been working on for the past few months that we recently officially open-sourced (AGPL-3.0).<p>My colleague and I kept finding ourselves in the same couple of conversations regarding AI visibility, governance and cost-control: so we started playing around with some of the existing solutions out there (LiteLLM, Bifrost, OpenRouter, etc.), but none of them really did what we wanted.<p>We also grappled with the fact that we have all this extra, unused compute lying around locally in our homelabs (Mac Minis, Laptops, GPUs) that - while not powerful enough to run the largest open-weight models - could still handle some medium sized models for small tasks.<p>So we built Ixway! It&#x27;s a performant AI gateway&#x2F;router that enables insight and control over how your agents, apps and users interact with LLMs. It&#x27;s fully self-hosted and open-source. We have a number of features geared towards enterprises, but we wanted to also make sure the experience for a single user homelabber was pleasant too: so it also works super well with various LLM subscription accounts to simplify giving your agents an API interface to request inference through.<p>Ixway enables session replay down to individual tool calls, identifies wasted context, and enables experimenting with local-first inference without changing your applications.<p>Under the hood it uses Elixir&#x2F;OTP, has streaming backpressure and keeps Postgres off the inference request path to allow Ixway to only introduce added request latency in the order of microseconds <i>with</i> intelligence enabled on requests: all running on pretty minimal compute requirements.<p>We&#x27;d love for you to check it out and provide any feedback!<p>- Interactive demo — <a href=\"https:&#x2F;&#x2F;ixway.ai&#x2F;#session-example\" rel=\"nofollow\">https:&#x2F;&#x2F;ixway.ai&#x2F;#session-example</a>\n- Product Hunt (if that&#x27;s your thing) — <a href=\"https:&#x2F;&#x2F;www.producthunt.com&#x2F;products&#x2F;ixway\" rel=\"nofollow\">https:&#x2F;&#x2F;www.producthunt.com&#x2F;products&#x2F;ixway</a>",
+        "title": "Show HN: Ixway – OSS AI gateway for coding agents, apps and teams in Elixir",
+        "updated_at": "2026-12-31T13:43:50Z",
+        "url": "https://github.com/Ixway-Labs/ixway"
       },
       "source": "hackernews",
-      "summary": "Yes I am old.<p>Wrote my first code on a Timex Sinclair in the 80&#x27;s on a black and white tv for a monitor with the software ran off of a cassette tape with RCA cables on a boom box.<p>Wrote my first &quot;hello world&quot; program in college in 1998 or maybe 1999, I don&#x27;t really remember now but I know it was in Visual Basic and Netscape was my browser of choice (shoutout to Marc Andreessen lol).<p>Times change, things evolve, we get old and I&#x27;m aware that at my age we look back at &quot;the good old days&quot; while the younger generations are working on the next evolution.  In theory my time has come and gone except if not for me than who?<p>All of that said...<p>I just came back from re:Invent in Vegas a couple of weeks ago and I left there kind of sad.  Not nostalgic, just sad.<p>I grew up when ALL of our phones were connected to a wall and the day the cordless phone showed up in my house was like MAGIC.  Cell phone concepts were like sci-fi voodoo.<p>I played Oregon Trail on an Apple II in middle school and thought that was the coolest thing ever.  I can still remember the boot sequence because that was important and the first thing we had to learn before we could sit down and use an Apple II.  If you know, you know lol.<p>I watched Yahoo become a massive company overnight that became almost an unbeatable monopoly on search, social networking, advertising and everything in-between.  Until they pissed it all away.  I mean you really had to try to piss it all away as fast as that company did.  This is a company that I got a cease and desist letter from and then a few years later I went through 3 rounds of interviews with just to hammer home how fast and far that company had fallen.<p>I watched Google replace Yahoo, I watch Facebook replace MySpace.  I wouldn&#x27;t have bet $1 on either to do it until they did.<p>I watched the first batch of YC...<p>Who the hell is Y Combinator and what does the name even mean?  I admit I had no clue and what the hell is an accelerator anyway?  If you&#x27;re going to raise money, go raise money.  Talk to David Hornik or Fred Wilson, what the hell is an angel investor anyway?  You don&#x27;t know what you don&#x27;t know out of the gate right?  You damn sure can&#x27;t come out of the gate swinging throwing weight like your $100k&#x2F;yr revenue is impressive, impressive for you, not so much for them lmao.<p>But boy did YC get lightning in a bottle that first batch and all props go to Paul Graham because without him you&#x27;d have none of this and you&#x27;d probably have a very different landscape in this industry right now.  Before Paul, founders were just left to the wolves to try and figure it all out on the fly on their own.  If you&#x27;re not in the valley and plugged in then I guess good luck.  Go make an ass out of yourself which is basically what we did.  I damn sure did.",
-      "title": "Anyone Remember How YC Started and Aaron Swartz? Part 1",
-      "url": "https://news.ycombinator.com/item?id=51031674"
+      "summary": "Hey Hacker News! We wanted to share a project we&#x27;ve been working on for the past few months that we recently officially open-sourced (AGPL-3.0).<p>My colleague and I kept finding ourselves in the same couple of conversations regarding AI visibility, governance and cost-control: so we started playing around with some of the existing solutions out there (LiteLLM, Bifrost, OpenRouter, etc.), but none of them really did what we wanted.<p>We also grappled with the fact that we have all this extra, unused compute lying around locally in our homelabs (Mac Minis, Laptops, GPUs) that - while not powerful enough to run the largest open-weight models - could still handle some medium sized models for small tasks.<p>So we built Ixway! It&#x27;s a performant AI gateway&#x2F;router that enables insight and control over how your agents, apps and users interact with LLMs. It&#x27;s fully self-hosted and open-source. We have a number of features geared towards enterprises, but we wanted to also make sure the experience for a single user homelabber was pleasant too: so it also works super well with various LLM subscription accounts to simplify giving your agents an API interface to request inference through.<p>Ixway enables session replay down to individual tool calls, identifies wasted context, and enables experimenting with local-first inference without changing your applications.<p>Under the hood it uses Elixir&#x2F;OTP, has streaming backpressure and keeps Postgres off the inference request path to allow Ixway to only introduce added request latency in the order of microseconds <i>with</i> intelligence enabled on requests: all running on pretty minimal compute requirements.<p>We&#x27;d love for you to check it out and provide any feedback!<p>- Interactive demo — <a href=\"https:&#x2F;&#x2F;ixway.ai&#x2F;#session-example\" rel=\"nofollow\">https:&#x2F;&#x2F;ixway.ai&#x2F;#session-example</a>\n- Product Hunt (if that&#x27;s your thing) — <a href=\"https:&#x2F;&#x2F;www.producthunt.com&#x2F;products&#x2F;ixway\" rel=\"nofollow\">https:&#x2F;&#x2F;www.producthunt.com&#x2F;products&#x2F;ixway</a>",
+      "title": "Show HN: Ixway – OSS AI gateway for coding agents, apps and teams in Elixir",
+      "url": "https://github.com/Ixway-Labs/ixway"
     },
     {
       "analysis": {
-        "category": "javascript_framework",
+        "category": "css_framework",
         "recommendation": "пропустить",
         "relevance_score": 0,
         "status": "ok",
-        "summary": "Show HN: Kerf – a CSS framework that fails the build on accessibility errors",
+        "summary": "Kerf – a CSS framework that fails the build on accessibility errors",
         "tags": [
+          "Kerf",
           "CSS",
-          "framework",
           "build"
         ],
-        "why_it_matters": "JavaScript library on np"
+        "why_it_matters": "CSS framework on np"
       },
       "id": "hackernews:50795839",
       "metadata": {
@@ -999,24 +983,24 @@
     },
     {
       "analysis": {
-        "category": "javascript_framework",
+        "category": "css_framework",
         "recommendation": "пропустить",
         "relevance_score": 0,
         "status": "ok",
-        "summary": "Show HN: Clangwerk – Ultrafast compiling patch for Clang",
+        "summary": "Clangwerk – Ultrafast compiling patch for Clang",
         "tags": [
           "Clangwerk",
           "Clang",
-          "fast"
+          "compiling"
         ],
-        "why_it_matters": "JavaScript library on np"
+        "why_it_matters": "CSS framework on np"
       },
       "id": "hackernews:51083774",
       "metadata": {
         "author": "temporal_123",
-        "comments": 0,
+        "comments": 1,
         "hn_url": "https://news.ycombinator.com/item?id=51083774",
-        "points": 6,
+        "points": 7,
         "topics": [
           "web_technologies"
         ]
@@ -1055,15 +1039,18 @@
           "show_hn"
         ],
         "author": "temporal_123",
+        "children": [
+          51131498
+        ],
         "created_at": "2026-12-28T08:18:52Z",
         "created_at_i": 1798445932,
-        "num_comments": 0,
+        "num_comments": 1,
         "objectID": "51083774",
-        "points": 6,
+        "points": 7,
         "story_id": 51083774,
         "story_text": "After the release of FLTC, and seeing the huge number of issues due to standard library reimplementation, I was wondering if reinventing the wheel was necessary, how much of that Clang could do while keeping its front end and libraries.<p>Clangwerk is Clang 23 with several small patches, plus a server that keeps parsed headers in memory. Files start as forks of a process that has already read the headers, and functions are guaranteed to compile once. TPDE generates the code and mold links it.<p>RocksDB (351 files), debug build, Ryzen 9 5950X:<p><pre><code>  Full build:         Clang 31.8 s, Clangwerk 3.07 s\n  Edit one function:  Clang 0.67-3.85 s, Clangwerk 0.14-0.34 s\n</code></pre>\nFTLC is still a bit faster on full builds: 2.05 s.<p>For now, it makes debug builds only, on x86-64 Linux (arm64 is experimental), and it doesn&#x27;t build libraries yet. Optimized builds are in the works.<p>I hope it speeds up your compile and test loops, like I hope it will for mine.<p>Would you like to have this functionality integrated into mainstream Clang?",
         "title": "Show HN: Clangwerk – Ultrafast compiling patch for Clang",
-        "updated_at": "2026-12-28T18:22:59Z",
+        "updated_at": "2026-12-31T11:41:20Z",
         "url": "https://github.com/bonninr/clangwerk"
       },
       "source": "hackernews",
@@ -1073,14 +1060,14 @@
     },
     {
       "analysis": {
-        "category": "javascript_framework",
+        "category": "javascript_library",
         "recommendation": "пропустить",
         "relevance_score": 0,
         "status": "ok",
-        "summary": "Show HN: Graphvein – Trace calls to handlers and tables across repos, no LLM",
+        "summary": "Graphvein – Trace calls to handlers and tables across repos, no LLM",
         "tags": [
+          "Graphvein",
           "LLM",
-          "LLVM",
           "trace"
         ],
         "why_it_matters": "JavaScript library on np"
@@ -1244,85 +1231,99 @@
         "recommendation": "пропустить",
         "relevance_score": 0,
         "status": "ok",
-        "summary": "Freehands – Minimal harness unleashes frontier models via code modes",
+        "summary": "Ask HN: User friendly'ish static site tools for blogs?",
         "tags": [
           "javascript",
-          "minimal",
-          "harness"
+          "static site",
+          "tool"
         ],
-        "why_it_matters": "Works fully offline, no account creation, no tracking, no in-app purchases"
+        "why_it_matters": "Hi folks, a friend of mine has a not-for-profit wordpress site for a conservation organization which"
       },
-      "id": "hackernews:51017780",
+      "id": "hackernews:51097276",
       "metadata": {
-        "author": "zachgray",
-        "comments": 13,
-        "hn_url": "https://news.ycombinator.com/item?id=51017780",
-        "points": 20,
+        "author": "iainctduncan",
+        "comments": 14,
+        "hn_url": "https://news.ycombinator.com/item?id=51097276",
+        "points": 10,
         "topics": [
           "css_tools"
         ]
       },
-      "published_at": "2026-12-23T03:00:31Z",
+      "published_at": "2026-12-29T00:58:02Z",
       "raw": {
         "_highlightResult": {
           "author": {
             "matchLevel": "none",
             "matchedWords": [],
-            "value": "zachgray"
+            "value": "iainctduncan"
           },
           "story_text": {
             "fullyHighlighted": false,
-            "matchLevel": "full",
+            "matchLevel": "partial",
             "matchedWords": [
-              "css",
-              "tool"
+              "css"
             ],
-            "value": "If you're interested in the lore:<p>I was inspired by Microsoft's findings in the Freehand paper: all current harnesses are proven to degrade performance of frontier models and should just get out of the way. Disappointed that the reference impl is Python + web ui and as a gamedev working sometimes on Windows, the lack of support was a dealbreaker. Being a long time rust enjoyer, I figured I'd take a crack at doing it natively and fully cross-platform and taking full advantage of my hardware (GPU go Brrrr).<p>Apart from the freehand baseline, it struck me that further (token and cost) efficiency could be gained by allowing the models to use other languages to interact with the system (code mode) as bash isn't necessarily ideal, so I first replaced it with a single &quot;code mode&quot; <em>tool</em> via OCaml and Shexp (shout out to the homie Gleb for the inspiration, and Jane Street for the awesome tools), and was blown away by the improvements on evals and fascinated to see comprehensible intelligible programs in the chat rather than the typical hellish wall of bash. One thing led to another, and I ended up with the first set of novel contributions:<p>1: a code mode protocol allowing other languages to easily be added to the harness without rebuilding/relinking<p>2: stateful code notebooks that allow the model to define and reuse helper functions and values across tasks and turns tailored specifically to its specific approach to a given assignment (and a collaborative UI where the user can view and interact directly with these notebooks)<p>3: auto code mode: the model picks among a set of languages for the task at hand<p>Interpreted languages are the obvious choice here but surprisingly, I found that the powerful models are actually sometimes more token efficient and faster using C++ across the common SWE-bench and similar tasks. And with enough sweat and tears, the performance delta of a few ms of JIT is negligible compared to long API calls.<p>Using the protocol it was simple to add SQL support via DuckDB, and this radically improves performance at numerical and analytic tasks such as DABstep; the model can directly emit SQL right against the data files and get the values back, so this was like a 70% improvement over typical harnesses in tokens and 50% improvement in overall completion time.<p>The final thing I found here that I think is promising is that frontier models can actually collaborate quite well in the same local workspace without git worktrees if given the tools to do so. Worktrees are IMO not a solution if you work in large monorepos or in gamedev; its not feasible to have multiple 500gib+ output dirs and the build overhead, even with sccache, bazel remote cache, etc, it is not solved. And even with worktrees, you've just deferred the merge conflict for later.<p>So the last contribution is a &quot;peering&quot; protocol that allows any instance of the agent to automatically connect to its peers sharing a project dir over a shared memory message bus and exchange information such as:\n- file write locks for overlapping updates\n- notifications about other writes a model should know about and react to before writing its batch\n- future goals on the horizon, such as &quot;I am going to delete package A&quot; which other sessions can plan around<p>I benchmarked this with concurrent agents working in the same workdir on cooperbench problems as well as a few clustered commits from <em>OSS</em> projects, and found that peered instances reliably complete the task faster and with less input/output tokens than unpeered, or than another flagship harness given the same set of overlapping tasks.<p>More details can be found in the docs and code, including benchmark results and the evals and runner for all of this stuff.<p>Disclaimer: I used this <em>tool</em> to implement the entire project after bootstrapping with a throwaway python prototype. There may be some rough edges, especially in documents.<p>Happy holidays!"
+            "value": "Hi folks, a friend of mine has a not-for-profit wordpress site for a conservation organization which of course has now gone down, presumably in the great site compromise tsunami of 2026, sigh.<p>I'm helping her fix it and suggested that if she doesn't want to have to deal with these sort of things, moving to a static site generator probably makes a lot more sense. I can't imagine WP being anything other than a world of pain from now on. I've used various generators myself, am wondering if people have a suggestion for what would make sense if all we want is a simple way for her team to make blog posts and upload those without having to edit HTML for the posts. The rest I can totally do statically.<p>Basically, having to use text editors and upload over sftp or github or somesuch would be fine, but  I want to spare them having to learn HTML and <em>CSS</em> any more than is necessary.<p>thanks! Your answers could help save some herring. :-)"
           },
           "title": {
-            "matchLevel": "none",
-            "matchedWords": [],
-            "value": "Show HN: Freehands – Minimal harness unleashes frontier models via code modes"
-          },
-          "url": {
-            "matchLevel": "none",
-            "matchedWords": [],
-            "value": "https://github.com/zachgrayio/freehands"
+            "fullyHighlighted": false,
+            "matchLevel": "partial",
+            "matchedWords": [
+              "tool"
+            ],
+            "value": "Ask HN: User friendly'ish static site <em>tools</em> for blogs?"
           }
         },
         "_tags": [
           "story",
-          "author_zachgray",
-          "story_51017780",
-          "show_hn"
+          "author_iainctduncan",
+          "story_51097276",
+          "ask_hn"
         ],
-        "author": "zachgray",
+        "author": "iainctduncan",
         "children": [
-          51018819,
-          51018532,
-          51026723,
-          51020811,
-          51023135,
-          51059285,
-          51017992,
-          51055513,
-          51017872
+          51105598,
+          51098882,
+          51105561,
+          51120511,
+          51098532,
+          51101150,
+          51097866,
+          51101555,
+          51100559,
+          51114816,
+          51097707,
+          51117952,
+          51120910,
+          51112311,
+          51105073,
+          51104719,
+          51100179,
+          51100009,
+          51100610,
+          51114876,
+          51097597,
+          51101801,
+          51098077,
+          51097562,
+          51100392,
+          51097539,
+          51104234
         ],
-        "created_at": "2026-12-23T03:00:31Z",
-        "created_at_i": 1797994831,
-        "num_comments": 13,
-        "objectID": "51017780",
-        "points": 20,
-        "story_id": 51017780,
-        "story_text": "If you&#x27;re interested in the lore:<p>I was inspired by Microsoft&#x27;s findings in the Freehand paper: all current harnesses are proven to degrade performance of frontier models and should just get out of the way. Disappointed that the reference impl is Python + web ui and as a gamedev working sometimes on Windows, the lack of support was a dealbreaker. Being a long time rust enjoyer, I figured I&#x27;d take a crack at doing it natively and fully cross-platform and taking full advantage of my hardware (GPU go Brrrr).<p>Apart from the freehand baseline, it struck me that further (token and cost) efficiency could be gained by allowing the models to use other languages to interact with the system (code mode) as bash isn&#x27;t necessarily ideal, so I first replaced it with a single &quot;code mode&quot; tool via OCaml and Shexp (shout out to the homie Gleb for the inspiration, and Jane Street for the awesome tools), and was blown away by the improvements on evals and fascinated to see comprehensible intelligible programs in the chat rather than the typical hellish wall of bash. One thing led to another, and I ended up with the first set of novel contributions:<p>1: a code mode protocol allowing other languages to easily be added to the harness without rebuilding&#x2F;relinking<p>2: stateful code notebooks that allow the model to define and reuse helper functions and values across tasks and turns tailored specifically to its specific approach to a given assignment (and a collaborative UI where the user can view and interact directly with these notebooks)<p>3: auto code mode: the model picks among a set of languages for the task at hand<p>Interpreted languages are the obvious choice here but surprisingly, I found that the powerful models are actually sometimes more token efficient and faster using C++ across the common SWE-bench and similar tasks. And with enough sweat and tears, the performance delta of a few ms of JIT is negligible compared to long API calls.<p>Using the protocol it was simple to add SQL support via DuckDB, and this radically improves performance at numerical and analytic tasks such as DABstep; the model can directly emit SQL right against the data files and get the values back, so this was like a 70% improvement over typical harnesses in tokens and 50% improvement in overall completion time.<p>The final thing I found here that I think is promising is that frontier models can actually collaborate quite well in the same local workspace without git worktrees if given the tools to do so. Worktrees are IMO not a solution if you work in large monorepos or in gamedev; its not feasible to have multiple 500gib+ output dirs and the build overhead, even with sccache, bazel remote cache, etc, it is not solved. And even with worktrees, you&#x27;ve just deferred the merge conflict for later.<p>So the last contribution is a &quot;peering&quot; protocol that allows any instance of the agent to automatically connect to its peers sharing a project dir over a shared memory message bus and exchange information such as:\n- file write locks for overlapping updates\n- notifications about other writes a model should know about and react to before writing its batch\n- future goals on the horizon, such as &quot;I am going to delete package A&quot; which other sessions can plan around<p>I benchmarked this with concurrent agents working in the same workdir on cooperbench problems as well as a few clustered commits from OSS projects, and found that peered instances reliably complete the task faster and with less input&#x2F;output tokens than unpeered, or than another flagship harness given the same set of overlapping tasks.<p>More details can be found in the docs and code, including benchmark results and the evals and runner for all of this stuff.<p>Disclaimer: I used this tool to implement the entire project after bootstrapping with a throwaway python prototype. There may be some rough edges, especially in documents.<p>Happy holidays!",
-        "title": "Show HN: Freehands – Minimal harness unleashes frontier models via code modes",
-        "updated_at": "2026-12-31T03:30:49Z",
-        "url": "https://github.com/zachgrayio/freehands"
+        "created_at": "2026-12-29T00:58:02Z",
+        "created_at_i": 1798505882,
+        "num_comments": 14,
+        "objectID": "51097276",
+        "points": 10,
+        "story_id": 51097276,
+        "story_text": "Hi folks, a friend of mine has a not-for-profit wordpress site for a conservation organization which of course has now gone down, presumably in the great site compromise tsunami of 2026, sigh.<p>I&#x27;m helping her fix it and suggested that if she doesn&#x27;t want to have to deal with these sort of things, moving to a static site generator probably makes a lot more sense. I can&#x27;t imagine WP being anything other than a world of pain from now on. I&#x27;ve used various generators myself, am wondering if people have a suggestion for what would make sense if all we want is a simple way for her team to make blog posts and upload those without having to edit HTML for the posts. The rest I can totally do statically.<p>Basically, having to use text editors and upload over sftp or github or somesuch would be fine, but  I want to spare them having to learn HTML and CSS any more than is necessary.<p>thanks! Your answers could help save some herring. :-)",
+        "title": "Ask HN: User friendly'ish static site tools for blogs?",
+        "updated_at": "2026-12-31T13:04:36Z"
       },
       "source": "hackernews",
-      "summary": "If you&#x27;re interested in the lore:<p>I was inspired by Microsoft&#x27;s findings in the Freehand paper: all current harnesses are proven to degrade performance of frontier models and should just get out of the way. Disappointed that the reference impl is Python + web ui and as a gamedev working sometimes on Windows, the lack of support was a dealbreaker. Being a long time rust enjoyer, I figured I&#x27;d take a crack at doing it natively and fully cross-platform and taking full advantage of my hardware (GPU go Brrrr).<p>Apart from the freehand baseline, it struck me that further (token and cost) efficiency could be gained by allowing the models to use other languages to interact with the system (code mode) as bash isn&#x27;t necessarily ideal, so I first replaced it with a single &quot;code mode&quot; tool via OCaml and Shexp (shout out to the homie Gleb for the inspiration, and Jane Street for the awesome tools), and was blown away by the improvements on evals and fascinated to see comprehensible intelligible programs in the chat rather than the typical hellish wall of bash. One thing led to another, and I ended up with the first set of novel contributions:<p>1: a code mode protocol allowing other languages to easily be added to the harness without rebuilding&#x2F;relinking<p>2: stateful code notebooks that allow the model to define and reuse helper functions and values across tasks and turns tailored specifically to its specific approach to a given assignment (and a collaborative UI where the user can view and interact directly with these notebooks)<p>3: auto code mode: the model picks among a set of languages for the task at hand<p>Interpreted languages are the obvious choice here but surprisingly, I found that the powerful models are actually sometimes more token efficient and faster using C++ across the common SWE-bench and similar tasks. And with enough sweat and tears, the performance delta of a few ms of JIT is negligible compared to long API calls.<p>Using the protocol it was simple to add SQL support via DuckDB, and this radically improves performance at numerical and analytic tasks such as DABstep; the model can directly emit SQL right against the data files and get the values back, so this was like a 70% improvement over typical harnesses in tokens and 50% improvement in overall completion time.<p>The final thing I found here that I think is promising is that frontier models can actually collaborate quite well in the same local workspace without git worktrees if given the tools to do so. Worktrees are IMO not a solution if you work in large monorepos or in gamedev; its not feasible to have multiple 500gib+ output dirs and the build overhead, even with sccache, bazel remote cache, etc, it is not solved. And even with worktrees, you&#x27;ve just deferred the merge conflict for later.<p>So the last contribution is a &quot;peering&quot; protocol that allows any instance of the agent to automatically connect to its peers sharing a project dir over a shared memory message bus and exchange information such as:\n- file write locks for overlapping updates\n- notifications about other writes a model should know about and react to before writing its batch\n- future goals on the horizon, such as &quot;I am going to delete package A&quot; which other sessions can plan around<p>I benchmarked this with concurrent agents working in the same workdir on cooperbench problems as well as a few clustered commits from OSS projects, and found that peered instances reliably complete the task faster and with less input&#x2F;output tokens than unpeered, or than another flagship harness given the same set of overlapping tasks.<p>More details can be found in the docs and code, including benchmark results and the evals and runner for all of this stuff.<p>Disclaimer: I used this tool to implement the entire project after bootstrapping with a throwaway python prototype. There may be some rough edges, especially in documents.<p>Happy holidays!",
-      "title": "Show HN: Freehands – Minimal harness unleashes frontier models via code modes",
-      "url": "https://github.com/zachgrayio/freehands"
+      "summary": "Hi folks, a friend of mine has a not-for-profit wordpress site for a conservation organization which of course has now gone down, presumably in the great site compromise tsunami of 2026, sigh.<p>I&#x27;m helping her fix it and suggested that if she doesn&#x27;t want to have to deal with these sort of things, moving to a static site generator probably makes a lot more sense. I can&#x27;t imagine WP being anything other than a world of pain from now on. I&#x27;ve used various generators myself, am wondering if people have a suggestion for what would make sense if all we want is a simple way for her team to make blog posts and upload those without having to edit HTML for the posts. The rest I can totally do statically.<p>Basically, having to use text editors and upload over sftp or github or somesuch would be fine, but  I want to spare them having to learn HTML and CSS any more than is necessary.<p>thanks! Your answers could help save some herring. :-)",
+      "title": "Ask HN: User friendly'ish static site tools for blogs?",
+      "url": "https://news.ycombinator.com/item?id=51097276"
     },
     {
       "analysis": {
@@ -1333,10 +1334,10 @@
         "summary": "Olive CSS: Utility class vanilla CSS framework, Lisp powered, Tailwind syntax",
         "tags": [
           "css",
-          "utility",
-          "vanilla"
+          "framework",
+          "utility"
         ],
-        "why_it_matters": "Works fully offline, no account creation, no tracking, no in-app purchases"
+        "why_it_matters": "Hi HN,<p>I am Ali, and I am building Decispher. AI basically mimics how the human mind thinks. With"
       },
       "id": "hackernews:50757717",
       "metadata": {
@@ -1408,10 +1409,10 @@
         "summary": "Show HN: Trying to replicate how engineers work with Decispher",
         "tags": [
           "web",
-          "engineering",
-          "decispher"
+          "technology",
+          "engineering"
         ],
-        "why_it_matters": "Works fully offline, no account creation, no tracking, no in-app purchases"
+        "why_it_matters": "Hi HN,<p>I am Ali, and I am building Decispher. AI basically mimics how the human mind thinks. With"
       },
       "id": "hackernews:51060203",
       "metadata": {
@@ -1476,10 +1477,10 @@
         "summary": "Show HN: mib – A 300KiB Vim-Style Markdown Scratchpad for Linux / Wayland",
         "tags": [
           "javascript",
-          "vim",
-          "style"
+          "scratch",
+          "markdown"
         ],
-        "why_it_matters": "Works fully offline, no account creation, no tracking, no in-app purchases"
+        "why_it_matters": "I tend to make a lot of scratch notes as a way to help me think. These usually don&#x27;t last very"
       },
       "id": "hackernews:50456803",
       "metadata": {
@@ -1543,7 +1544,7 @@
       "url": "https://github.com/osigurdson/mib"
     }
   ],
-  "generated_at": "2026-12-31T04:51:14.260366+00:00",
+  "generated_at": "2026-12-31T13:51:28.882982+00:00",
   "schema_version": 1,
   "sources": {
     "css_frameworks": {

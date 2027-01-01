@@ -19,7 +19,7 @@
           "framework",
           "coding agents"
         ],
-        "why_it_matters": "JavaScript framework for coding agents"
+        "why_it_matters": "It's a JavaScript framework for coding agents, which is a new trend in web development. It's a good,"
       },
       "id": "hackernews:51114697",
       "metadata": {
@@ -90,9 +90,9 @@
         "tags": [
           "javascript",
           "library",
-          "data out"
+          "data"
         ],
-        "why_it_matters": "tool for getting data out of shared albums"
+        "why_it_matters": "It's a tool for getting your data out of Apple Shared Albums, which is a common problem in the data"
       },
       "id": "hackernews:51119965",
       "metadata": {
@@ -162,31 +162,31 @@
         "recommendation": "наблюдать",
         "relevance_score": 0,
         "status": "ok",
-        "summary": "Show HN: Crane – A Text Editor for huge Files",
+        "summary": "Show HN: A language server for PSS, the chip-verification stimulus language",
         "tags": [
           "css",
-          "tool",
-          "huge files"
+          "language",
+          "server"
         ],
-        "why_it_matters": "text editor for huge files"
+        "why_it_matters": "It's a language server for PSS, which is a language server for the chip-verification stimulus, which"
       },
-      "id": "hackernews:51132327",
+      "id": "hackernews:51144026",
       "metadata": {
-        "author": "the-hangry-dev",
+        "author": "why_prem",
         "comments": 0,
-        "hn_url": "https://news.ycombinator.com/item?id=51132327",
-        "points": 3,
+        "hn_url": "https://news.ycombinator.com/item?id=51144026",
+        "points": 2,
         "topics": [
           "css_tools"
         ]
       },
-      "published_at": "2026-12-31T13:15:41Z",
+      "published_at": "2027-01-01T07:44:37Z",
       "raw": {
         "_highlightResult": {
           "author": {
             "matchLevel": "none",
             "matchedWords": [],
-            "value": "the-hangry-dev"
+            "value": "why_prem"
           },
           "story_text": {
             "fullyHighlighted": false,
@@ -195,49 +195,61 @@
               "css",
               "tool"
             ],
-            "value": "Hi,<p>I've been working on Crane - a native, cross-platform text editor for files that are <em>too</em> big for most editors (e.g. multi-GB logs, <em>CSV</em>, JSON and SQL dumps, FASTA/FASTQ and others...).<p>It's written in C++23 and uses its own UI library (so not Qt or Electron).<p>It's now approaching v1.0 but still officially in beta (currently free, no signups or e-mails required) and has basic required features from any text editor (i.e. syntax highlighting for multiple file formats, search/replace, vim mode, minimap among others) - it simply performs them on huge files.<p>Some more techy details on how it works on the hood:<p>* Files are memory-mapped and the underlying data structure is a piece table, so open-to-first paint is pretty much instant. The line index builds in the background and you can scroll, search and edit while it does. Currently, editing or any mutating operation is only possible once the file has finished loading.<p>* Search, highlighting, the minimap and save are performed on immutable snapshots, so none of them block typing.<p>* Regex search uses RE2 with a PCRE2 fallback. The search is parallelized, naturally.<p>A demo video I posted on my X is at <a href=\"https://x.com/hangrydeveloper/status/2113182353887478220\" rel=\"nofollow\">https://x.com/hangrydeveloper/status/2113182353887478220</a> for those interested. There are also other posts showing some screenshots and details.<p>I hope some of you might find this interesting and useful and perhaps give it a try (signed installers for Windows &amp; macOS, rpm/deb for Linux) on <a href=\"https://crane-editor.com\" rel=\"nofollow\">https://crane-editor.com</a> and provide some feedback &amp; questions.<p>Thank you."
+            "value": "I wrote a language server and a VS Code extension for <em>PSS</em> because I wanted to be able to visualise what I am writing (and maybe, speed things up with autocompletion).<p>I work with clients who need us to write test libraries in <em>PSS</em>. I had codebases that exceeded 15,000 lines (a very conservative estimate, I think it was over 20k at least), with one file over 10k lines. Going to definitions, finding references and autocompletion was a headache; and looking at all of that in plain text was boring. Syntax highlighting was the first goal of the VS Code extension, which later led to developing the LSP server for autocompletion and IntelliSense. Highlighting makes code easier on the eyes :P<p>Portable Test and Stimulus Standard (<em>PSS</em>) is an Accellera standard language for chip verification. You describe 'actions' (units of behaviour, along with what each one needs and produces) and combine them into a 'scenario'. <em>PSS</em> <em>tools</em> then generate tests for you to run in simulation, emulation or IIP-VIP setups (C code on a processor or IIP side, with a VIP environment on the other).<p>You write one test spec and it stays portable across multiple test setups. Need SV for one and C for another? The same spec covers both. Tests stay reproducible across the different stages of chip development - pre to post silicon.<p>The server does diagnostics, autocompletion, hover, go to definition, find references and formatting. It's built to run for any editor that can support the Language Server Protocol (thanks Microsoft!) - including the infamous vim :D<p>It doesn't support constraint solving (at least for now) so you might need a standard <em>PSS</em> <em>tool</em> like VC Portable Stimulus (by Synopsys), Perspec (by Cadence), Questa Portable Stimulus (by Siemens), and others.<p>To try it in VS Code, simply go onto this link and click install - <a href=\"https://marketplace.visualstudio.com/items?itemName=darshan.dsp-vsc-pss\" rel=\"nofollow\">https://marketplace.visualstudio.com/items?itemName=darshan....</a><p>Using a VS Code-like editor (Antigravity, Cursor IDE, etc.)? Get the extension from OpenVSX (<a href=\"https://open-vsx.org/extension/Darshan/dsp-vsc-pss\" rel=\"nofollow\">https://open-vsx.org/extension/Darshan/dsp-vsc-<em>pss</em></a>) or simply search for &quot;<em>PSS</em>&quot; in your extensions tab.<p>Check out the source code for the VS Code extension here - <a href=\"https://github.com/thisisthedarshan/vscode-pss\" rel=\"nofollow\">https://github.com/thisisthedarshan/vscode-<em>pss</em></a><p>For other editors: npm install -g <em>pss</em>-langserver<p>Check out the GitHub page to set it up for your IDE - <a href=\"https://github.com/thisisthedarshan/pss-langserver/blob/main/IDE-Setup.md\" rel=\"nofollow\">https://github.com/thisisthedarshan/<em>pss</em>-langserver/blob/main...</a><p>The server is GPL-3.0 and the extension is MIT. If you write <em>PSS</em>, I'd like to know what it gets wrong on your code. I'm also happy to hear from people who have built language servers for other niche languages."
           },
           "title": {
-            "matchLevel": "none",
-            "matchedWords": [],
-            "value": "Show HN: Crane – A Text Editor for huge Files"
+            "fullyHighlighted": false,
+            "matchLevel": "partial",
+            "matchedWords": [
+              "css"
+            ],
+            "value": "Show HN: A language server for <em>PSS</em>, the chip-verification stimulus language"
+          },
+          "url": {
+            "fullyHighlighted": false,
+            "matchLevel": "partial",
+            "matchedWords": [
+              "css"
+            ],
+            "value": "https://www.npmjs.com/package/<em>pss</em>-langserver"
           }
         },
         "_tags": [
           "story",
-          "author_the-hangry-dev",
-          "story_51132327",
+          "author_why_prem",
+          "story_51144026",
           "show_hn"
         ],
-        "author": "the-hangry-dev",
-        "created_at": "2026-12-31T13:15:41Z",
-        "created_at_i": 1798722941,
+        "author": "why_prem",
+        "created_at": "2027-01-01T07:44:37Z",
+        "created_at_i": 1798789477,
         "num_comments": 0,
-        "objectID": "51132327",
-        "points": 3,
-        "story_id": 51132327,
-        "story_text": "Hi,<p>I&#x27;ve been working on Crane - a native, cross-platform text editor for files that are too big for most editors (e.g. multi-GB logs, CSV, JSON and SQL dumps, FASTA&#x2F;FASTQ and others...).<p>It&#x27;s written in C++23 and uses its own UI library (so not Qt or Electron).<p>It&#x27;s now approaching v1.0 but still officially in beta (currently free, no signups or e-mails required) and has basic required features from any text editor (i.e. syntax highlighting for multiple file formats, search&#x2F;replace, vim mode, minimap among others) - it simply performs them on huge files.<p>Some more techy details on how it works on the hood:<p>* Files are memory-mapped and the underlying data structure is a piece table, so open-to-first paint is pretty much instant. The line index builds in the background and you can scroll, search and edit while it does. Currently, editing or any mutating operation is only possible once the file has finished loading.<p>* Search, highlighting, the minimap and save are performed on immutable snapshots, so none of them block typing.<p>* Regex search uses RE2 with a PCRE2 fallback. The search is parallelized, naturally.<p>A demo video I posted on my X is at <a href=\"https:&#x2F;&#x2F;x.com&#x2F;hangrydeveloper&#x2F;status&#x2F;2113182353887478220\" rel=\"nofollow\">https:&#x2F;&#x2F;x.com&#x2F;hangrydeveloper&#x2F;status&#x2F;2113182353887478220</a> for those interested. There are also other posts showing some screenshots and details.<p>I hope some of you might find this interesting and useful and perhaps give it a try (signed installers for Windows &amp; macOS, rpm&#x2F;deb for Linux) on <a href=\"https:&#x2F;&#x2F;crane-editor.com\" rel=\"nofollow\">https:&#x2F;&#x2F;crane-editor.com</a> and provide some feedback &amp; questions.<p>Thank you.",
-        "title": "Show HN: Crane – A Text Editor for huge Files",
-        "updated_at": "2026-12-31T16:57:07Z"
+        "objectID": "51144026",
+        "points": 2,
+        "story_id": 51144026,
+        "story_text": "I wrote a language server and a VS Code extension for PSS because I wanted to be able to visualise what I am writing (and maybe, speed things up with autocompletion).<p>I work with clients who need us to write test libraries in PSS. I had codebases that exceeded 15,000 lines (a very conservative estimate, I think it was over 20k at least), with one file over 10k lines. Going to definitions, finding references and autocompletion was a headache; and looking at all of that in plain text was boring. Syntax highlighting was the first goal of the VS Code extension, which later led to developing the LSP server for autocompletion and IntelliSense. Highlighting makes code easier on the eyes :P<p>Portable Test and Stimulus Standard (PSS) is an Accellera standard language for chip verification. You describe &#x27;actions&#x27; (units of behaviour, along with what each one needs and produces) and combine them into a &#x27;scenario&#x27;. PSS tools then generate tests for you to run in simulation, emulation or IIP-VIP setups (C code on a processor or IIP side, with a VIP environment on the other).<p>You write one test spec and it stays portable across multiple test setups. Need SV for one and C for another? The same spec covers both. Tests stay reproducible across the different stages of chip development - pre to post silicon.<p>The server does diagnostics, autocompletion, hover, go to definition, find references and formatting. It&#x27;s built to run for any editor that can support the Language Server Protocol (thanks Microsoft!) - including the infamous vim :D<p>It doesn&#x27;t support constraint solving (at least for now) so you might need a standard PSS tool like VC Portable Stimulus (by Synopsys), Perspec (by Cadence), Questa Portable Stimulus (by Siemens), and others.<p>To try it in VS Code, simply go onto this link and click install - <a href=\"https:&#x2F;&#x2F;marketplace.visualstudio.com&#x2F;items?itemName=darshan.dsp-vsc-pss\" rel=\"nofollow\">https:&#x2F;&#x2F;marketplace.visualstudio.com&#x2F;items?itemName=darshan....</a><p>Using a VS Code-like editor (Antigravity, Cursor IDE, etc.)? Get the extension from OpenVSX (<a href=\"https:&#x2F;&#x2F;open-vsx.org&#x2F;extension&#x2F;Darshan&#x2F;dsp-vsc-pss\" rel=\"nofollow\">https:&#x2F;&#x2F;open-vsx.org&#x2F;extension&#x2F;Darshan&#x2F;dsp-vsc-pss</a>) or simply search for &quot;PSS&quot; in your extensions tab.<p>Check out the source code for the VS Code extension here - <a href=\"https:&#x2F;&#x2F;github.com&#x2F;thisisthedarshan&#x2F;vscode-pss\" rel=\"nofollow\">https:&#x2F;&#x2F;github.com&#x2F;thisisthedarshan&#x2F;vscode-pss</a><p>For other editors: npm install -g pss-langserver<p>Check out the GitHub page to set it up for your IDE - <a href=\"https:&#x2F;&#x2F;github.com&#x2F;thisisthedarshan&#x2F;pss-langserver&#x2F;blob&#x2F;main&#x2F;IDE-Setup.md\" rel=\"nofollow\">https:&#x2F;&#x2F;github.com&#x2F;thisisthedarshan&#x2F;pss-langserver&#x2F;blob&#x2F;main...</a><p>The server is GPL-3.0 and the extension is MIT. If you write PSS, I&#x27;d like to know what it gets wrong on your code. I&#x27;m also happy to hear from people who have built language servers for other niche languages.",
+        "title": "Show HN: A language server for PSS, the chip-verification stimulus language",
+        "updated_at": "2027-01-01T08:24:38Z",
+        "url": "https://www.npmjs.com/package/pss-langserver"
       },
       "source": "hackernews",
-      "summary": "Hi,<p>I&#x27;ve been working on Crane - a native, cross-platform text editor for files that are too big for most editors (e.g. multi-GB logs, CSV, JSON and SQL dumps, FASTA&#x2F;FASTQ and others...).<p>It&#x27;s written in C++23 and uses its own UI library (so not Qt or Electron).<p>It&#x27;s now approaching v1.0 but still officially in beta (currently free, no signups or e-mails required) and has basic required features from any text editor (i.e. syntax highlighting for multiple file formats, search&#x2F;replace, vim mode, minimap among others) - it simply performs them on huge files.<p>Some more techy details on how it works on the hood:<p>* Files are memory-mapped and the underlying data structure is a piece table, so open-to-first paint is pretty much instant. The line index builds in the background and you can scroll, search and edit while it does. Currently, editing or any mutating operation is only possible once the file has finished loading.<p>* Search, highlighting, the minimap and save are performed on immutable snapshots, so none of them block typing.<p>* Regex search uses RE2 with a PCRE2 fallback. The search is parallelized, naturally.<p>A demo video I posted on my X is at <a href=\"https:&#x2F;&#x2F;x.com&#x2F;hangrydeveloper&#x2F;status&#x2F;2113182353887478220\" rel=\"nofollow\">https:&#x2F;&#x2F;x.com&#x2F;hangrydeveloper&#x2F;status&#x2F;2113182353887478220</a> for those interested. There are also other posts showing some screenshots and details.<p>I hope some of you might find this interesting and useful and perhaps give it a try (signed installers for Windows &amp; macOS, rpm&#x2F;deb for Linux) on <a href=\"https:&#x2F;&#x2F;crane-editor.com\" rel=\"nofollow\">https:&#x2F;&#x2F;crane-editor.com</a> and provide some feedback &amp; questions.<p>Thank you.",
-      "title": "Show HN: Crane – A Text Editor for huge Files",
-      "url": "https://news.ycombinator.com/item?id=51132327"
+      "summary": "I wrote a language server and a VS Code extension for PSS because I wanted to be able to visualise what I am writing (and maybe, speed things up with autocompletion).<p>I work with clients who need us to write test libraries in PSS. I had codebases that exceeded 15,000 lines (a very conservative estimate, I think it was over 20k at least), with one file over 10k lines. Going to definitions, finding references and autocompletion was a headache; and looking at all of that in plain text was boring. Syntax highlighting was the first goal of the VS Code extension, which later led to developing the LSP server for autocompletion and IntelliSense. Highlighting makes code easier on the eyes :P<p>Portable Test and Stimulus Standard (PSS) is an Accellera standard language for chip verification. You describe &#x27;actions&#x27; (units of behaviour, along with what each one needs and produces) and combine them into a &#x27;scenario&#x27;. PSS tools then generate tests for you to run in simulation, emulation or IIP-VIP setups (C code on a processor or IIP side, with a VIP environment on the other).<p>You write one test spec and it stays portable across multiple test setups. Need SV for one and C for another? The same spec covers both. Tests stay reproducible across the different stages of chip development - pre to post silicon.<p>The server does diagnostics, autocompletion, hover, go to definition, find references and formatting. It&#x27;s built to run for any editor that can support the Language Server Protocol (thanks Microsoft!) - including the infamous vim :D<p>It doesn&#x27;t support constraint solving (at least for now) so you might need a standard PSS tool like VC Portable Stimulus (by Synopsys), Perspec (by Cadence), Questa Portable Stimulus (by Siemens), and others.<p>To try it in VS Code, simply go onto this link and click install - <a href=\"https:&#x2F;&#x2F;marketplace.visualstudio.com&#x2F;items?itemName=darshan.dsp-vsc-pss\" rel=\"nofollow\">https:&#x2F;&#x2F;marketplace.visualstudio.com&#x2F;items?itemName=darshan....</a><p>Using a VS Code-like editor (Antigravity, Cursor IDE, etc.)? Get the extension from OpenVSX (<a href=\"https:&#x2F;&#x2F;open-vsx.org&#x2F;extension&#x2F;Darshan&#x2F;dsp-vsc-pss\" rel=\"nofollow\">https:&#x2F;&#x2F;open-vsx.org&#x2F;extension&#x2F;Darshan&#x2F;dsp-vsc-pss</a>) or simply search for &quot;PSS&quot; in your extensions tab.<p>Check out the source code for the VS Code extension here - <a href=\"https:&#x2F;&#x2F;github.com&#x2F;thisisthedarshan&#x2F;vscode-pss\" rel=\"nofollow\">https:&#x2F;&#x2F;github.com&#x2F;thisisthedarshan&#x2F;vscode-pss</a><p>For other editors: npm install -g pss-langserver<p>Check out the GitHub page to set it up for your IDE - <a href=\"https:&#x2F;&#x2F;github.com&#x2F;thisisthedarshan&#x2F;pss-langserver&#x2F;blob&#x2F;main&#x2F;IDE-Setup.md\" rel=\"nofollow\">https:&#x2F;&#x2F;github.com&#x2F;thisisthedarshan&#x2F;pss-langserver&#x2F;blob&#x2F;main...</a><p>The server is GPL-3.0 and the extension is MIT. If you write PSS, I&#x27;d like to know what it gets wrong on your code. I&#x27;m also happy to hear from people who have built language servers for other niche languages.",
+      "title": "Show HN: A language server for PSS, the chip-verification stimulus language",
+      "url": "https://www.npmjs.com/package/pss-langserver"
     },
     {
       "analysis": {
-        "category": "javascript_framework",
+        "category": "web_technology",
         "recommendation": "наблюдать",
         "relevance_score": 0,
         "status": "ok",
-        "summary": "I Made an Application Development Framework for Rust",
+        "summary": "Show HN: I Made an Application Development Framework for Rust",
         "tags": [
-          "javascript",
+          "rust",
           "framework",
-          "Rust"
+          "web development"
         ],
-        "why_it_matters": "application development framework for Rust"
+        "why_it_matters": "It's a framework for Rust, which is a popular language for web development, and it's a good"
       },
       "id": "hackernews:51142241",
       "metadata": {
@@ -305,17 +317,17 @@
     },
     {
       "analysis": {
-        "category": "css_framework",
+        "category": "javascript_framework",
         "recommendation": "наблюдать",
         "relevance_score": 0,
         "status": "ok",
-        "summary": "Self-hosting Rust compiler from the Language Reference (badr)",
+        "summary": "Show HN: Self-hosting Rust compiler from the Language Reference (badr)",
         "tags": [
-          "css",
+          "javascript",
           "framework",
-          "Rust"
+          "rust"
         ],
-        "why_it_matters": "self-hosting Rust compiler from the Language Reference (badr)"
+        "why_it_matters": "It's a Rust compiler from the Language Reference (badr), which is a tool for Rust developers, and it"
       },
       "id": "hackernews:51137639",
       "metadata": {
@@ -379,17 +391,17 @@
     },
     {
       "analysis": {
-        "category": "javascript_framework",
+        "category": "css_framework",
         "recommendation": "пропустить",
         "relevance_score": 0,
         "status": "ok",
-        "summary": "Anyone Remember How YC Started and Aaron Swartz?",
+        "summary": "Show HN: Monsieur No No, an arcade game with no image or audio files",
         "tags": [
-          "react",
-          "vue",
-          "angular"
+          "css_framework",
+          "arcs",
+          "arcs.js"
         ],
-        "why_it_matters": "The dark side of everything, nothing is good without the bad and the thing about lightning in a bott"
+        "why_it_matters": "This is a dark side to everything, nothing is good without the bad and the thing about lightning in "
       },
       "id": "hackernews:51031691",
       "metadata": {
@@ -451,16 +463,17 @@
     },
     {
       "analysis": {
-        "category": "javascript_library",
+        "category": "css_framework",
         "recommendation": "пропустить",
         "relevance_score": 0,
         "status": "ok",
         "summary": "Show HN: Monsieur No No, an arcade game with no image or audio files",
         "tags": [
-          "arcade",
-          "game"
+          "css_framework",
+          "arcs",
+          "arcs.js"
         ],
-        "why_it_matters": "I've always wanted to make a little arcade game, and I finally scratched that itch"
+        "why_it_matters": "This is a dark side to everything, nothing is good without the bad and the thing about lightning in "
       },
       "id": "hackernews:51103735",
       "metadata": {
@@ -529,13 +542,97 @@
         "recommendation": "пропустить",
         "relevance_score": 0,
         "status": "ok",
-        "summary": "Coral: The First End-to-End Verified Framework for LLM Serving",
+        "summary": "Show HN: A ~1400 ELO chess engine in pure CSS. No JavaScript/WASM",
         "tags": [
-          "LLM",
-          "LLM serving",
-          "framework"
+          "css_framework",
+          "arcs",
+          "arcs.js"
         ],
-        "why_it_matters": "Hi HN, I'm Vidit and I've been building Helios for the past few weeks because I work with a lot of"
+        "why_it_matters": "This is a dark side to everything, nothing is good without the bad and the thing about lightning in "
+      },
+      "id": "hackernews:51143334",
+      "metadata": {
+        "author": "mitchellazj",
+        "comments": 5,
+        "hn_url": "https://news.ycombinator.com/item?id=51143334",
+        "points": 6,
+        "topics": [
+          "css_tools"
+        ]
+      },
+      "published_at": "2027-01-01T05:41:18Z",
+      "raw": {
+        "_highlightResult": {
+          "author": {
+            "matchLevel": "none",
+            "matchedWords": [],
+            "value": "mitchellazj"
+          },
+          "story_text": {
+            "fullyHighlighted": false,
+            "matchLevel": "partial",
+            "matchedWords": [
+              "tool"
+            ],
+            "value": "pretty proud of this one. <em>took</em> me years to pull it together, started poking at it back in 2024 with a functional human vs human chessboard, got a working engine prototype together around Feb-March 2026 (but it was slowwwww, <em>took</em> ~120s to respond and was only around ~700 ELO), then spent some time over Christmas working with Neon to get it up to ~10s per response and ~1400 ELO.<p>Neon was the first LLM that was able to productively spar with me on the codebase, every other model before it was just too clumsy / would mess things up too much for me to be happy.<p>Overall I'm sooooo happy with the results though. It had been an on-and-off obsession of mine for some time.<p>You can play it live at <a href=\"https://canyoubeatastylesheet.com\" rel=\"nofollow\">https://canyoubeatastylesheet.com</a> (note that it does need Chromium-based browser, Safari can't handle this right now)<p>If you successfully (and provably) make it stronger (in same time limit) or faster (with same strength) or both, I'd love PRs! Kinda curious to see how much better it could get."
+          },
+          "title": {
+            "fullyHighlighted": false,
+            "matchLevel": "partial",
+            "matchedWords": [
+              "css"
+            ],
+            "value": "Show HN: A ~1400 ELO chess engine in pure <em>CSS</em>. No JavaScript/WASM"
+          },
+          "url": {
+            "fullyHighlighted": false,
+            "matchLevel": "partial",
+            "matchedWords": [
+              "css"
+            ],
+            "value": "https://github.com/mitchazj/pure-<em>css</em>-chess"
+          }
+        },
+        "_tags": [
+          "story",
+          "author_mitchellazj",
+          "story_51143334",
+          "show_hn"
+        ],
+        "author": "mitchellazj",
+        "children": [
+          51143681,
+          51143412
+        ],
+        "created_at": "2027-01-01T05:41:18Z",
+        "created_at_i": 1798782078,
+        "num_comments": 5,
+        "objectID": "51143334",
+        "points": 6,
+        "story_id": 51143334,
+        "story_text": "pretty proud of this one. took me years to pull it together, started poking at it back in 2024 with a functional human vs human chessboard, got a working engine prototype together around Feb-March 2026 (but it was slowwwww, took ~120s to respond and was only around ~700 ELO), then spent some time over Christmas working with Neon to get it up to ~10s per response and ~1400 ELO.<p>Neon was the first LLM that was able to productively spar with me on the codebase, every other model before it was just too clumsy &#x2F; would mess things up too much for me to be happy.<p>Overall I&#x27;m sooooo happy with the results though. It had been an on-and-off obsession of mine for some time.<p>You can play it live at <a href=\"https:&#x2F;&#x2F;canyoubeatastylesheet.com\" rel=\"nofollow\">https:&#x2F;&#x2F;canyoubeatastylesheet.com</a> (note that it does need Chromium-based browser, Safari can&#x27;t handle this right now)<p>If you successfully (and provably) make it stronger (in same time limit) or faster (with same strength) or both, I&#x27;d love PRs! Kinda curious to see how much better it could get.",
+        "title": "Show HN: A ~1400 ELO chess engine in pure CSS. No JavaScript/WASM",
+        "updated_at": "2027-01-01T11:36:38Z",
+        "url": "https://github.com/mitchazj/pure-css-chess"
+      },
+      "source": "hackernews",
+      "summary": "pretty proud of this one. took me years to pull it together, started poking at it back in 2024 with a functional human vs human chessboard, got a working engine prototype together around Feb-March 2026 (but it was slowwwww, took ~120s to respond and was only around ~700 ELO), then spent some time over Christmas working with Neon to get it up to ~10s per response and ~1400 ELO.<p>Neon was the first LLM that was able to productively spar with me on the codebase, every other model before it was just too clumsy &#x2F; would mess things up too much for me to be happy.<p>Overall I&#x27;m sooooo happy with the results though. It had been an on-and-off obsession of mine for some time.<p>You can play it live at <a href=\"https:&#x2F;&#x2F;canyoubeatastylesheet.com\" rel=\"nofollow\">https:&#x2F;&#x2F;canyoubeatastylesheet.com</a> (note that it does need Chromium-based browser, Safari can&#x27;t handle this right now)<p>If you successfully (and provably) make it stronger (in same time limit) or faster (with same strength) or both, I&#x27;d love PRs! Kinda curious to see how much better it could get.",
+      "title": "Show HN: A ~1400 ELO chess engine in pure CSS. No JavaScript/WASM",
+      "url": "https://github.com/mitchazj/pure-css-chess"
+    },
+    {
+      "analysis": {
+        "category": "css_framework",
+        "recommendation": "пропустить",
+        "relevance_score": 0,
+        "status": "ok",
+        "summary": "Show HN: Helios ADE, all your coding agents in single chat, across machines",
+        "tags": [
+          "css_framework",
+          "arcs",
+          "arcs.js"
+        ],
+        "why_it_matters": "This is a dark side to everything, nothing is good without the bad and the thing about lightning in "
       },
       "id": "hackernews:51140734",
       "metadata": {
@@ -595,17 +692,17 @@
     },
     {
       "analysis": {
-        "category": "web_technology",
+        "category": "css_framework",
         "recommendation": "пропустить",
         "relevance_score": 0,
         "status": "ok",
         "summary": "Show HN: Helios ADE, all your coding agents in single chat, across machines",
         "tags": [
-          "LLM",
-          "LLM serving",
-          "framework"
+          "css_framework",
+          "arcs",
+          "arcs.js"
         ],
-        "why_it_matters": "Hi HN, I'm Vidit and I've been building Helios for the past few weeks because I work with a lot of"
+        "why_it_matters": "This is a dark side to everything, nothing is good without the bad and the thing about lightning in "
       },
       "id": "hackernews:51135972",
       "metadata": {
@@ -675,11 +772,11 @@
         "status": "ok",
         "summary": "Why build another JavaScript framework when we have React, Vue, and Angular?",
         "tags": [
-          "javascript",
-          "framework",
-          "reactjs"
+          "react",
+          "vue",
+          "angular"
         ],
-        "why_it_matters": "JavaScript frameworks like React, Vue, and Angular are popular because they provide a common set of "
+        "why_it_matters": "JavaScript frameworks like React, Vue, and Angular are popular due to their ease of use and the fact"
       },
       "id": "hackernews:50898411",
       "metadata": {
@@ -740,24 +837,24 @@
     },
     {
       "analysis": {
-        "category": "javascript_framework",
+        "category": "javascript_library",
         "recommendation": "пропустить",
         "relevance_score": 0,
         "status": "ok",
         "summary": "ES3D – Making 3D files up to 700 times smaller",
         "tags": [
-          "es3d",
           "3d",
-          "compression"
+          "compression",
+          "javascript"
         ],
-        "why_it_matters": "JavaScript library on np"
+        "why_it_matters": "ES3D is a JavaScript library that compresses 3D files by sending them as a description of shapes"
       },
       "id": "hackernews:51061491",
       "metadata": {
         "author": "bitilia",
         "comments": 1,
         "hn_url": "https://news.ycombinator.com/item?id=51061491",
-        "points": 10,
+        "points": 12,
         "topics": [
           "javascript_libraries"
         ]
@@ -793,7 +890,9 @@
         ],
         "author": "bitilia",
         "children": [
+          51146932,
           51067840,
+          51145584,
           51132806,
           51131433,
           51117827,
@@ -801,8 +900,8 @@
           51087349,
           51062127,
           51086128,
-          51103296,
           51073083,
+          51103296,
           51074357,
           51086553
         ],
@@ -810,11 +909,11 @@
         "created_at_i": 1798295782,
         "num_comments": 1,
         "objectID": "51061491",
-        "points": 10,
+        "points": 12,
         "story_id": 51061491,
         "story_text": "ES3D compresses 3D files by sending them as a description of shapes rather than tessellated triangles. Procedural scenes come out 30–696 times smaller than the smallest glTF variant, Draco included, when working on models that can be built from shapes and repetition. It is a JavaScript library on npm.<p>Open-source under Apache-2.0 at <a href=\"https:&#x2F;&#x2F;github.com&#x2F;bitilia&#x2F;es3d\" rel=\"nofollow\">https:&#x2F;&#x2F;github.com&#x2F;bitilia&#x2F;es3d</a> with documentation at <a href=\"https:&#x2F;&#x2F;es3d.org&#x2F;\" rel=\"nofollow\">https:&#x2F;&#x2F;es3d.org&#x2F;</a><p>Feedback wanted: What scenes can I add to the demos? What integrations do I need to work on to make this easier to integrate for you personally? How could I test the usability of the format for modelling done by LLMs?",
         "title": "Show HN: ES3D – Making 3D files up to 700 times smaller",
-        "updated_at": "2027-01-01T01:18:08Z"
+        "updated_at": "2027-01-01T14:06:55Z"
       },
       "source": "hackernews",
       "summary": "ES3D compresses 3D files by sending them as a description of shapes rather than tessellated triangles. Procedural scenes come out 30–696 times smaller than the smallest glTF variant, Draco included, when working on models that can be built from shapes and repetition. It is a JavaScript library on npm.<p>Open-source under Apache-2.0 at <a href=\"https:&#x2F;&#x2F;github.com&#x2F;bitilia&#x2F;es3d\" rel=\"nofollow\">https:&#x2F;&#x2F;github.com&#x2F;bitilia&#x2F;es3d</a> with documentation at <a href=\"https:&#x2F;&#x2F;es3d.org&#x2F;\" rel=\"nofollow\">https:&#x2F;&#x2F;es3d.org&#x2F;</a><p>Feedback wanted: What scenes can I add to the demos? What integrations do I need to work on to make this easier to integrate for you personally? How could I test the usability of the format for modelling done by LLMs?",
@@ -823,101 +922,86 @@
     },
     {
       "analysis": {
-        "category": "javascript_framework",
+        "category": "css_tool",
         "recommendation": "пропустить",
         "relevance_score": 0,
         "status": "ok",
-        "summary": "Ixway – OSS AI gateway for coding agents, apps and teams in Elixir",
+        "summary": "Crane – A Text Editor for huge Files",
         "tags": [
-          "ixway",
-          "elixir",
-          "ai"
+          "text editor",
+          "large files",
+          "compression"
         ],
-        "why_it_matters": "JavaScript library on np"
+        "why_it_matters": "Crane is a text editor for files that are too big for most editors (e.g. multi-GB logs, CSV, JSON, &"
       },
-      "id": "hackernews:51108296",
+      "id": "hackernews:51132327",
       "metadata": {
-        "author": "bloff",
-        "comments": 1,
-        "hn_url": "https://news.ycombinator.com/item?id=51108296",
-        "points": 6,
+        "author": "the-hangry-dev",
+        "comments": 0,
+        "hn_url": "https://news.ycombinator.com/item?id=51132327",
+        "points": 3,
         "topics": [
           "css_tools"
         ]
       },
-      "published_at": "2026-12-29T19:07:27Z",
+      "published_at": "2026-12-31T13:15:41Z",
       "raw": {
         "_highlightResult": {
           "author": {
             "matchLevel": "none",
             "matchedWords": [],
-            "value": "bloff"
+            "value": "the-hangry-dev"
           },
           "story_text": {
             "fullyHighlighted": false,
-            "matchLevel": "partial",
+            "matchLevel": "full",
             "matchedWords": [
+              "css",
               "tool"
             ],
-            "value": "Hey Hacker News! We wanted to share a project we've been working on for the past few months that we recently officially open-sourced (AGPL-3.0).<p>My colleague and I kept finding ourselves in the same couple of conversations regarding AI visibility, governance and cost-control: so we started playing around with some of the existing solutions out there (LiteLLM, Bifrost, OpenRouter, etc.), but none of them really did what we wanted.<p>We also grappled with the fact that we have all this extra, unused compute lying around locally in our homelabs (Mac Minis, Laptops, GPUs) that - while not powerful enough to run the largest open-weight models - could still handle some medium sized models for small tasks.<p>So we built Ixway! It's a performant AI gateway/router that enables insight and control over how your agents, apps and users interact with LLMs. It's fully self-hosted and open-source. We have a number of features geared towards enterprises, but we wanted to also make sure the experience for a single user homelabber was pleasant too: so it also works super well with various LLM subscription accounts to simplify giving your agents an API interface to request inference through.<p>Ixway enables session replay down to individual <em>tool</em> calls, identifies wasted context, and enables experimenting with local-first inference without changing your applications.<p>Under the hood it uses Elixir/OTP, has streaming backpressure and keeps Postgres off the inference request path to allow Ixway to only introduce added request latency in the order of microseconds <i>with</i> intelligence enabled on requests: all running on pretty minimal compute requirements.<p>We'd love for you to check it out and provide any feedback!<p>- Interactive demo — <a href=\"https://ixway.ai/#session-example\" rel=\"nofollow\">https://ixway.ai/#session-example</a>\n- Product Hunt (if that's your thing) — <a href=\"https://www.producthunt.com/products/ixway\" rel=\"nofollow\">https://www.producthunt.com/products/ixway</a>"
+            "value": "Hi,<p>I've been working on Crane - a native, cross-platform text editor for files that are <em>too</em> big for most editors (e.g. multi-GB logs, <em>CSV</em>, JSON and SQL dumps, FASTA/FASTQ and others...).<p>It's written in C++23 and uses its own UI library (so not Qt or Electron).<p>It's now approaching v1.0 but still officially in beta (currently free, no signups or e-mails required) and has basic required features from any text editor (i.e. syntax highlighting for multiple file formats, search/replace, vim mode, minimap among others) - it simply performs them on huge files.<p>Some more techy details on how it works on the hood:<p>* Files are memory-mapped and the underlying data structure is a piece table, so open-to-first paint is pretty much instant. The line index builds in the background and you can scroll, search and edit while it does. Currently, editing or any mutating operation is only possible once the file has finished loading.<p>* Search, highlighting, the minimap and save are performed on immutable snapshots, so none of them block typing.<p>* Regex search uses RE2 with a PCRE2 fallback. The search is parallelized, naturally.<p>A demo video I posted on my X is at <a href=\"https://x.com/hangrydeveloper/status/2113182353887478220\" rel=\"nofollow\">https://x.com/hangrydeveloper/status/2113182353887478220</a> for those interested. There are also other posts showing some screenshots and details.<p>I hope some of you might find this interesting and useful and perhaps give it a try (signed installers for Windows &amp; macOS, rpm/deb for Linux) on <a href=\"https://crane-editor.com\" rel=\"nofollow\">https://crane-editor.com</a> and provide some feedback &amp; questions.<p>Thank you."
           },
           "title": {
-            "fullyHighlighted": false,
-            "matchLevel": "partial",
-            "matchedWords": [
-              "css"
-            ],
-            "value": "Show HN: Ixway – <em>OSS</em> AI gateway for coding agents, apps and teams in Elixir"
-          },
-          "url": {
             "matchLevel": "none",
             "matchedWords": [],
-            "value": "https://github.com/Ixway-Labs/ixway"
+            "value": "Show HN: Crane – A Text Editor for huge Files"
           }
         },
         "_tags": [
           "story",
-          "author_bloff",
-          "story_51108296",
+          "author_the-hangry-dev",
+          "story_51132327",
           "show_hn"
         ],
-        "author": "bloff",
-        "children": [
-          51117286,
-          51132594,
-          51131685,
-          51129894,
-          51118322
-        ],
-        "created_at": "2026-12-29T19:07:27Z",
-        "created_at_i": 1798571247,
-        "num_comments": 1,
-        "objectID": "51108296",
-        "points": 6,
-        "story_id": 51108296,
-        "story_text": "Hey Hacker News! We wanted to share a project we&#x27;ve been working on for the past few months that we recently officially open-sourced (AGPL-3.0).<p>My colleague and I kept finding ourselves in the same couple of conversations regarding AI visibility, governance and cost-control: so we started playing around with some of the existing solutions out there (LiteLLM, Bifrost, OpenRouter, etc.), but none of them really did what we wanted.<p>We also grappled with the fact that we have all this extra, unused compute lying around locally in our homelabs (Mac Minis, Laptops, GPUs) that - while not powerful enough to run the largest open-weight models - could still handle some medium sized models for small tasks.<p>So we built Ixway! It&#x27;s a performant AI gateway&#x2F;router that enables insight and control over how your agents, apps and users interact with LLMs. It&#x27;s fully self-hosted and open-source. We have a number of features geared towards enterprises, but we wanted to also make sure the experience for a single user homelabber was pleasant too: so it also works super well with various LLM subscription accounts to simplify giving your agents an API interface to request inference through.<p>Ixway enables session replay down to individual tool calls, identifies wasted context, and enables experimenting with local-first inference without changing your applications.<p>Under the hood it uses Elixir&#x2F;OTP, has streaming backpressure and keeps Postgres off the inference request path to allow Ixway to only introduce added request latency in the order of microseconds <i>with</i> intelligence enabled on requests: all running on pretty minimal compute requirements.<p>We&#x27;d love for you to check it out and provide any feedback!<p>- Interactive demo — <a href=\"https:&#x2F;&#x2F;ixway.ai&#x2F;#session-example\" rel=\"nofollow\">https:&#x2F;&#x2F;ixway.ai&#x2F;#session-example</a>\n- Product Hunt (if that&#x27;s your thing) — <a href=\"https:&#x2F;&#x2F;www.producthunt.com&#x2F;products&#x2F;ixway\" rel=\"nofollow\">https:&#x2F;&#x2F;www.producthunt.com&#x2F;products&#x2F;ixway</a>",
-        "title": "Show HN: Ixway – OSS AI gateway for coding agents, apps and teams in Elixir",
-        "updated_at": "2026-12-31T13:43:50Z",
-        "url": "https://github.com/Ixway-Labs/ixway"
+        "author": "the-hangry-dev",
+        "created_at": "2026-12-31T13:15:41Z",
+        "created_at_i": 1798722941,
+        "num_comments": 0,
+        "objectID": "51132327",
+        "points": 3,
+        "story_id": 51132327,
+        "story_text": "Hi,<p>I&#x27;ve been working on Crane - a native, cross-platform text editor for files that are too big for most editors (e.g. multi-GB logs, CSV, JSON and SQL dumps, FASTA&#x2F;FASTQ and others...).<p>It&#x27;s written in C++23 and uses its own UI library (so not Qt or Electron).<p>It&#x27;s now approaching v1.0 but still officially in beta (currently free, no signups or e-mails required) and has basic required features from any text editor (i.e. syntax highlighting for multiple file formats, search&#x2F;replace, vim mode, minimap among others) - it simply performs them on huge files.<p>Some more techy details on how it works on the hood:<p>* Files are memory-mapped and the underlying data structure is a piece table, so open-to-first paint is pretty much instant. The line index builds in the background and you can scroll, search and edit while it does. Currently, editing or any mutating operation is only possible once the file has finished loading.<p>* Search, highlighting, the minimap and save are performed on immutable snapshots, so none of them block typing.<p>* Regex search uses RE2 with a PCRE2 fallback. The search is parallelized, naturally.<p>A demo video I posted on my X is at <a href=\"https:&#x2F;&#x2F;x.com&#x2F;hangrydeveloper&#x2F;status&#x2F;2113182353887478220\" rel=\"nofollow\">https:&#x2F;&#x2F;x.com&#x2F;hangrydeveloper&#x2F;status&#x2F;2113182353887478220</a> for those interested. There are also other posts showing some screenshots and details.<p>I hope some of you might find this interesting and useful and perhaps give it a try (signed installers for Windows &amp; macOS, rpm&#x2F;deb for Linux) on <a href=\"https:&#x2F;&#x2F;crane-editor.com\" rel=\"nofollow\">https:&#x2F;&#x2F;crane-editor.com</a> and provide some feedback &amp; questions.<p>Thank you.",
+        "title": "Show HN: Crane – A Text Editor for huge Files",
+        "updated_at": "2026-12-31T16:57:07Z"
       },
       "source": "hackernews",
-      "summary": "Hey Hacker News! We wanted to share a project we&#x27;ve been working on for the past few months that we recently officially open-sourced (AGPL-3.0).<p>My colleague and I kept finding ourselves in the same couple of conversations regarding AI visibility, governance and cost-control: so we started playing around with some of the existing solutions out there (LiteLLM, Bifrost, OpenRouter, etc.), but none of them really did what we wanted.<p>We also grappled with the fact that we have all this extra, unused compute lying around locally in our homelabs (Mac Minis, Laptops, GPUs) that - while not powerful enough to run the largest open-weight models - could still handle some medium sized models for small tasks.<p>So we built Ixway! It&#x27;s a performant AI gateway&#x2F;router that enables insight and control over how your agents, apps and users interact with LLMs. It&#x27;s fully self-hosted and open-source. We have a number of features geared towards enterprises, but we wanted to also make sure the experience for a single user homelabber was pleasant too: so it also works super well with various LLM subscription accounts to simplify giving your agents an API interface to request inference through.<p>Ixway enables session replay down to individual tool calls, identifies wasted context, and enables experimenting with local-first inference without changing your applications.<p>Under the hood it uses Elixir&#x2F;OTP, has streaming backpressure and keeps Postgres off the inference request path to allow Ixway to only introduce added request latency in the order of microseconds <i>with</i> intelligence enabled on requests: all running on pretty minimal compute requirements.<p>We&#x27;d love for you to check it out and provide any feedback!<p>- Interactive demo — <a href=\"https:&#x2F;&#x2F;ixway.ai&#x2F;#session-example\" rel=\"nofollow\">https:&#x2F;&#x2F;ixway.ai&#x2F;#session-example</a>\n- Product Hunt (if that&#x27;s your thing) — <a href=\"https:&#x2F;&#x2F;www.producthunt.com&#x2F;products&#x2F;ixway\" rel=\"nofollow\">https:&#x2F;&#x2F;www.producthunt.com&#x2F;products&#x2F;ixway</a>",
-      "title": "Show HN: Ixway – OSS AI gateway for coding agents, apps and teams in Elixir",
-      "url": "https://github.com/Ixway-Labs/ixway"
+      "summary": "Hi,<p>I&#x27;ve been working on Crane - a native, cross-platform text editor for files that are too big for most editors (e.g. multi-GB logs, CSV, JSON and SQL dumps, FASTA&#x2F;FASTQ and others...).<p>It&#x27;s written in C++23 and uses its own UI library (so not Qt or Electron).<p>It&#x27;s now approaching v1.0 but still officially in beta (currently free, no signups or e-mails required) and has basic required features from any text editor (i.e. syntax highlighting for multiple file formats, search&#x2F;replace, vim mode, minimap among others) - it simply performs them on huge files.<p>Some more techy details on how it works on the hood:<p>* Files are memory-mapped and the underlying data structure is a piece table, so open-to-first paint is pretty much instant. The line index builds in the background and you can scroll, search and edit while it does. Currently, editing or any mutating operation is only possible once the file has finished loading.<p>* Search, highlighting, the minimap and save are performed on immutable snapshots, so none of them block typing.<p>* Regex search uses RE2 with a PCRE2 fallback. The search is parallelized, naturally.<p>A demo video I posted on my X is at <a href=\"https:&#x2F;&#x2F;x.com&#x2F;hangrydeveloper&#x2F;status&#x2F;2113182353887478220\" rel=\"nofollow\">https:&#x2F;&#x2F;x.com&#x2F;hangrydeveloper&#x2F;status&#x2F;2113182353887478220</a> for those interested. There are also other posts showing some screenshots and details.<p>I hope some of you might find this interesting and useful and perhaps give it a try (signed installers for Windows &amp; macOS, rpm&#x2F;deb for Linux) on <a href=\"https:&#x2F;&#x2F;crane-editor.com\" rel=\"nofollow\">https:&#x2F;&#x2F;crane-editor.com</a> and provide some feedback &amp; questions.<p>Thank you.",
+      "title": "Show HN: Crane – A Text Editor for huge Files",
+      "url": "https://news.ycombinator.com/item?id=51132327"
     },
     {
       "analysis": {
-        "category": "javascript_framework",
+        "category": "web_technology",
         "recommendation": "пропустить",
         "relevance_score": 0,
         "status": "ok",
         "summary": "Universal Code Maker, QR and barcode generators with labels and guides",
         "tags": [
-          "universal-code-maker",
-          "qr",
-          "barcode-generator"
+          "code",
+          "generators",
+          "local use"
         ],
-        "why_it_matters": "JavaScript library on np"
+        "why_it_matters": "Universal Code Maker is a free set of QR and barcode generators for local use."
       },
       "id": "hackernews:50906378",
       "metadata": {
@@ -983,22 +1067,22 @@
     },
     {
       "analysis": {
-        "category": "javascript_framework",
+        "category": "web_technology",
         "recommendation": "пропустить",
         "relevance_score": 0,
         "status": "ok",
         "summary": "XBill 2.1 game ported to WebAssembly",
         "tags": [
-          "xbill",
-          "webassembly",
-          "game"
+          "game",
+          "porting",
+          "WebAssembly"
         ],
-        "why_it_matters": "JavaScript library on np"
+        "why_it_matters": "XBill is a Unix game from 1994 that shipped with many Linux distros in the early 2000s. It is a Web"
       },
       "id": "hackernews:51133719",
       "metadata": {
         "author": "syx",
-        "comments": 1,
+        "comments": 2,
         "hn_url": "https://news.ycombinator.com/item?id=51133719",
         "points": 1,
         "topics": [
@@ -1044,13 +1128,13 @@
         ],
         "created_at": "2026-12-31T15:04:24Z",
         "created_at_i": 1798729464,
-        "num_comments": 1,
+        "num_comments": 2,
         "objectID": "51133719",
         "points": 1,
         "story_id": 51133719,
         "story_text": "XBill is a Unix game from 1994 that shipped with many Linux distros in the early 2000s. You&#x27;re a sysadmin stopping little Bills from installing &quot;Wingdows&quot; on your computers.<p>This is a WebAssembly port of version 2.1. The game logic is almost untouched: I just added a web front end (web.c and page.js) alongside the existing GTK, Motif and Athena ones. The port was done using Opus 5.6.<p>Play: <a href=\"http:&#x2F;&#x2F;simone.computer&#x2F;xbill\" rel=\"nofollow\">http:&#x2F;&#x2F;simone.computer&#x2F;xbill</a>\nSource: <a href=\"https:&#x2F;&#x2F;github.com&#x2F;syxanash&#x2F;xbill-wasm\" rel=\"nofollow\">https:&#x2F;&#x2F;github.com&#x2F;syxanash&#x2F;xbill-wasm</a>",
         "title": "Show HN: XBill 2.1 game ported to WebAssembly",
-        "updated_at": "2026-12-31T20:12:44Z",
+        "updated_at": "2027-01-01T11:13:39Z",
         "url": "https://simone.computer/xbill/"
       },
       "source": "hackernews",
@@ -1064,13 +1148,13 @@
         "recommendation": "пропустить",
         "relevance_score": 0,
         "status": "ok",
-        "summary": "Graphvein – Trace calls to handlers and tables across repos, no LLM",
+        "summary": "Show HN: Graphvein – Trace calls to handlers and tables across repos, no LLM",
         "tags": [
+          "javascript",
           "graphvein",
-          "llm",
-          "call-tracing"
+          "trace calls to table"
         ],
-        "why_it_matters": "JavaScript library on np"
+        "why_it_matters": "show_hn_graphvein"
       },
       "id": "hackernews:50656925",
       "metadata": {
@@ -1147,10 +1231,10 @@
         "summary": "Show HN: Atlas: on-device Wikipedia and on-device AI",
         "tags": [
           "javascript",
-          "web",
-          "javascript_framework"
+          "atlas",
+          "on-device"
         ],
-        "why_it_matters": "Works fully offline, no account creation, no tracking, no in-app purchases"
+        "why_it_matters": "show_hn_atlas"
       },
       "id": "hackernews:51054102",
       "metadata": {
@@ -1231,93 +1315,13 @@
         "recommendation": "пропустить",
         "relevance_score": 0,
         "status": "ok",
-        "summary": "Show HN: Feedprint: Print your RSS feeds, subreddits and HN as a morning paper",
-        "tags": [
-          "javascript",
-          "web",
-          "javascript_framework"
-        ],
-        "why_it_matters": "Works fully offline, no account creation, no tracking, no in-app purchases"
-      },
-      "id": "hackernews:51101973",
-      "metadata": {
-        "author": "m-jovan",
-        "comments": 3,
-        "hn_url": "https://news.ycombinator.com/item?id=51101973",
-        "points": 4,
-        "topics": [
-          "css_tools"
-        ]
-      },
-      "published_at": "2026-12-29T11:12:09Z",
-      "raw": {
-        "_highlightResult": {
-          "author": {
-            "matchLevel": "none",
-            "matchedWords": [],
-            "value": "m-jovan"
-          },
-          "story_text": {
-            "fullyHighlighted": false,
-            "matchLevel": "partial",
-            "matchedWords": [
-              "tool"
-            ],
-            "value": "I read <em>too</em> much on screens, so I started printing the things I follow and reading them in the morning as a real newspaper. The benefit of not looking at a screen first thing in the morning and having a limited feed on the paper felt really good so I built the app. Feedprint does that: add your feeds, HN, subreddits, and it lays them out as a newspaper you print.<p>It is free and in beta, any feedback is welcome"
-          },
-          "title": {
-            "fullyHighlighted": false,
-            "matchLevel": "partial",
-            "matchedWords": [
-              "css"
-            ],
-            "value": "Show HN: Feedprint: Print your <em>RSS</em> feeds, subreddits and HN as a morning paper"
-          },
-          "url": {
-            "matchLevel": "none",
-            "matchedWords": [],
-            "value": "https://feedprint.app/login"
-          }
-        },
-        "_tags": [
-          "story",
-          "author_m-jovan",
-          "story_51101973",
-          "show_hn"
-        ],
-        "author": "m-jovan",
-        "children": [
-          51111838
-        ],
-        "created_at": "2026-12-29T11:12:09Z",
-        "created_at_i": 1798542729,
-        "num_comments": 3,
-        "objectID": "51101973",
-        "points": 4,
-        "story_id": 51101973,
-        "story_text": "I read too much on screens, so I started printing the things I follow and reading them in the morning as a real newspaper. The benefit of not looking at a screen first thing in the morning and having a limited feed on the paper felt really good so I built the app. Feedprint does that: add your feeds, HN, subreddits, and it lays them out as a newspaper you print.<p>It is free and in beta, any feedback is welcome",
-        "title": "Show HN: Feedprint: Print your RSS feeds, subreddits and HN as a morning paper",
-        "updated_at": "2026-12-31T23:44:09Z",
-        "url": "https://feedprint.app/login"
-      },
-      "source": "hackernews",
-      "summary": "I read too much on screens, so I started printing the things I follow and reading them in the morning as a real newspaper. The benefit of not looking at a screen first thing in the morning and having a limited feed on the paper felt really good so I built the app. Feedprint does that: add your feeds, HN, subreddits, and it lays them out as a newspaper you print.<p>It is free and in beta, any feedback is welcome",
-      "title": "Show HN: Feedprint: Print your RSS feeds, subreddits and HN as a morning paper",
-      "url": "https://feedprint.app/login"
-    },
-    {
-      "analysis": {
-        "category": "javascript_framework",
-        "recommendation": "пропустить",
-        "relevance_score": 0,
-        "status": "ok",
         "summary": "Show HN: Surveil.watch – Magic: The Gathering Meta Viewer (Node.js, SQLite)",
         "tags": [
           "javascript",
-          "web",
-          "javascript_framework"
+          "surveilwatch",
+          "magic_the_gathering"
         ],
-        "why_it_matters": "Works fully offline, no account creation, no tracking, no in-app purchases"
+        "why_it_matters": "show_hn_surveilwatch"
       },
       "id": "hackernews:50867547",
       "metadata": {
@@ -1386,73 +1390,73 @@
         "recommendation": "пропустить",
         "relevance_score": 0,
         "status": "ok",
-        "summary": "FrontEye – private, on-device eye screening in a phone browser",
+        "summary": "Show HN: Hen – Modern, Safe, System Programming Language",
         "tags": [
           "javascript",
-          "web",
-          "javascript_framework"
+          "hen",
+          "modern-safe"
         ],
-        "why_it_matters": "Works fully offline, no account creation, no tracking, no in-app purchases"
+        "why_it_matters": "show_hn_hen"
       },
-      "id": "hackernews:51126556",
+      "id": "hackernews:51093337",
       "metadata": {
-        "author": "maxuguiang",
+        "author": "Rickodesea",
         "comments": 0,
-        "hn_url": "https://news.ycombinator.com/item?id=51126556",
+        "hn_url": "https://news.ycombinator.com/item?id=51093337",
         "points": 1,
         "topics": [
           "web_technologies"
         ]
       },
-      "published_at": "2026-12-31T00:09:30Z",
+      "published_at": "2026-12-28T20:05:37Z",
       "raw": {
         "_highlightResult": {
           "author": {
             "matchLevel": "none",
             "matchedWords": [],
-            "value": "maxuguiang"
+            "value": "Rickodesea"
+          },
+          "story_text": {
+            "fullyHighlighted": false,
+            "matchLevel": "full",
+            "matchedWords": [
+              "frontend"
+            ],
+            "value": "I'm Alrick. I've been writing code for over 10 years, and I made Hen because I felt C was rudimentary and I needed a language that had the same low-level access and simplicity as C but provided the modern features as well as provided safety.<p>Hen is a low-level language for the work C does: drivers, libraries and native programs. It calls C directly, and a tool named heni turns C headers into Hen bindings.<p>Some features:\n- Compiler Resource Management: A resource, such as a file or allocated memory, has one owner. Forgetting to release it is a compile error.\n- Tread Safety: Data that two threads can reach must be read-only, atomic, guarded by a lock, or lent to one thread until it is joined. The compiler checks this.\n- Any code can run at compile time with # run. No preprocessor like C, macros are part of the language.\n- Anything you can do in C, you can do in Hen and more.<p><em>Front-end</em>:\nThe parser is generated from a grammar by the Algodal Parser Machine, my own commercial parser generator: <a href=\"https://algodal.github.io/Algodal_Parser_Machine_Manual/\" rel=\"nofollow\">https://algodal.github.io/Algodal_Parser_Machine_Manual/</a>. You can check this out too if interested<p>Backend: LLVM.<p>AI Use and Policy: \nI designed the language and made every decision about how it works. AI assisted with compiler code under my direction, and I completed reviews and test during development. I used a strict TDD approach.<p>It's early: syntax can still change, there's no standard library, and it builds programs for Windows and Linux x64 only. The compiler is closed source for now; the binaries are free: <a href=\"https://algodal.itch.io/hen-programming-language\" rel=\"nofollow\">https://algodal.itch.io/hen-programming-language</a>.\nThere are other indirect projects open sourced at <a href=\"https://github.com/orgs/Henlang/repositories\" rel=\"nofollow\">https://github.com/orgs/Henlang/repositories</a><p>I am currently working on a RTS game in my language. This work helps me to catch bugs and find areas to improve the language.<p>Thanks,\nAlrick"
           },
           "title": {
-            "fullyHighlighted": false,
-            "matchLevel": "full",
-            "matchedWords": [
-              "frontend"
-            ],
-            "value": "<em>FrontEye</em> – private, on-device eye screening in a phone browser"
+            "matchLevel": "none",
+            "matchedWords": [],
+            "value": "Show HN: Hen – Modern, Safe, System Programming Language"
           },
           "url": {
-            "fullyHighlighted": false,
-            "matchLevel": "full",
-            "matchedWords": [
-              "frontend"
-            ],
-            "value": "https://<em>fronteye</em>.pages.dev/demo"
+            "matchLevel": "none",
+            "matchedWords": [],
+            "value": "https://henlang.github.io/Manual/"
           }
         },
         "_tags": [
           "story",
-          "author_maxuguiang",
-          "story_51126556"
+          "author_Rickodesea",
+          "story_51093337",
+          "show_hn"
         ],
-        "author": "maxuguiang",
-        "children": [
-          51126557,
-          51126562
-        ],
-        "created_at": "2026-12-31T00:09:30Z",
-        "created_at_i": 1798675770,
+        "author": "Rickodesea",
+        "created_at": "2026-12-28T20:05:37Z",
+        "created_at_i": 1798488337,
         "num_comments": 0,
-        "objectID": "51126556",
+        "objectID": "51093337",
         "points": 1,
-        "story_id": 51126556,
-        "title": "FrontEye – private, on-device eye screening in a phone browser",
-        "updated_at": "2026-12-31T00:14:50Z",
-        "url": "https://fronteye.pages.dev/demo"
+        "story_id": 51093337,
+        "story_text": "I&#x27;m Alrick. I&#x27;ve been writing code for over 10 years, and I made Hen because I felt C was rudimentary and I needed a language that had the same low-level access and simplicity as C but provided the modern features as well as provided safety.<p>Hen is a low-level language for the work C does: drivers, libraries and native programs. It calls C directly, and a tool named heni turns C headers into Hen bindings.<p>Some features:\n- Compiler Resource Management: A resource, such as a file or allocated memory, has one owner. Forgetting to release it is a compile error.\n- Tread Safety: Data that two threads can reach must be read-only, atomic, guarded by a lock, or lent to one thread until it is joined. The compiler checks this.\n- Any code can run at compile time with # run. No preprocessor like C, macros are part of the language.\n- Anything you can do in C, you can do in Hen and more.<p>Front-end:\nThe parser is generated from a grammar by the Algodal Parser Machine, my own commercial parser generator: <a href=\"https:&#x2F;&#x2F;algodal.github.io&#x2F;Algodal_Parser_Machine_Manual&#x2F;\" rel=\"nofollow\">https:&#x2F;&#x2F;algodal.github.io&#x2F;Algodal_Parser_Machine_Manual&#x2F;</a>. You can check this out too if interested<p>Backend: LLVM.<p>AI Use and Policy: \nI designed the language and made every decision about how it works. AI assisted with compiler code under my direction, and I completed reviews and test during development. I used a strict TDD approach.<p>It&#x27;s early: syntax can still change, there&#x27;s no standard library, and it builds programs for Windows and Linux x64 only. The compiler is closed source for now; the binaries are free: <a href=\"https:&#x2F;&#x2F;algodal.itch.io&#x2F;hen-programming-language\" rel=\"nofollow\">https:&#x2F;&#x2F;algodal.itch.io&#x2F;hen-programming-language</a>.\nThere are other indirect projects open sourced at <a href=\"https:&#x2F;&#x2F;github.com&#x2F;orgs&#x2F;Henlang&#x2F;repositories\" rel=\"nofollow\">https:&#x2F;&#x2F;github.com&#x2F;orgs&#x2F;Henlang&#x2F;repositories</a><p>I am currently working on a RTS game in my language. This work helps me to catch bugs and find areas to improve the language.<p>Thanks,\nAlrick",
+        "title": "Show HN: Hen – Modern, Safe, System Programming Language",
+        "updated_at": "2026-12-28T20:08:31Z",
+        "url": "https://henlang.github.io/Manual/"
       },
       "source": "hackernews",
-      "summary": "",
-      "title": "FrontEye – private, on-device eye screening in a phone browser",
-      "url": "https://fronteye.pages.dev/demo"
+      "summary": "I&#x27;m Alrick. I&#x27;ve been writing code for over 10 years, and I made Hen because I felt C was rudimentary and I needed a language that had the same low-level access and simplicity as C but provided the modern features as well as provided safety.<p>Hen is a low-level language for the work C does: drivers, libraries and native programs. It calls C directly, and a tool named heni turns C headers into Hen bindings.<p>Some features:\n- Compiler Resource Management: A resource, such as a file or allocated memory, has one owner. Forgetting to release it is a compile error.\n- Tread Safety: Data that two threads can reach must be read-only, atomic, guarded by a lock, or lent to one thread until it is joined. The compiler checks this.\n- Any code can run at compile time with # run. No preprocessor like C, macros are part of the language.\n- Anything you can do in C, you can do in Hen and more.<p>Front-end:\nThe parser is generated from a grammar by the Algodal Parser Machine, my own commercial parser generator: <a href=\"https:&#x2F;&#x2F;algodal.github.io&#x2F;Algodal_Parser_Machine_Manual&#x2F;\" rel=\"nofollow\">https:&#x2F;&#x2F;algodal.github.io&#x2F;Algodal_Parser_Machine_Manual&#x2F;</a>. You can check this out too if interested<p>Backend: LLVM.<p>AI Use and Policy: \nI designed the language and made every decision about how it works. AI assisted with compiler code under my direction, and I completed reviews and test during development. I used a strict TDD approach.<p>It&#x27;s early: syntax can still change, there&#x27;s no standard library, and it builds programs for Windows and Linux x64 only. The compiler is closed source for now; the binaries are free: <a href=\"https:&#x2F;&#x2F;algodal.itch.io&#x2F;hen-programming-language\" rel=\"nofollow\">https:&#x2F;&#x2F;algodal.itch.io&#x2F;hen-programming-language</a>.\nThere are other indirect projects open sourced at <a href=\"https:&#x2F;&#x2F;github.com&#x2F;orgs&#x2F;Henlang&#x2F;repositories\" rel=\"nofollow\">https:&#x2F;&#x2F;github.com&#x2F;orgs&#x2F;Henlang&#x2F;repositories</a><p>I am currently working on a RTS game in my language. This work helps me to catch bugs and find areas to improve the language.<p>Thanks,\nAlrick",
+      "title": "Show HN: Hen – Modern, Safe, System Programming Language",
+      "url": "https://henlang.github.io/Manual/"
     },
     {
       "analysis": {
@@ -1463,10 +1467,10 @@
         "summary": "Show HN: mib – A 300KiB Vim-Style Markdown Scratchpad for Linux / Wayland",
         "tags": [
           "javascript",
-          "web",
-          "javascript_framework"
+          "mib",
+          "vim-style"
         ],
-        "why_it_matters": "Works fully offline, no account creation, no tracking, no in-app purchases"
+        "why_it_matters": "show_hn_mib"
       },
       "id": "hackernews:50456803",
       "metadata": {
@@ -1530,7 +1534,7 @@
       "url": "https://github.com/osigurdson/mib"
     }
   ],
-  "generated_at": "2027-01-01T05:06:49.441111+00:00",
+  "generated_at": "2027-01-01T14:27:52.997033+00:00",
   "schema_version": 1,
   "sources": {
     "css_frameworks": {

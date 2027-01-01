@@ -82,17 +82,17 @@
     },
     {
       "analysis": {
-        "category": "javascript_framework",
+        "category": "javascript_library",
         "recommendation": "наблюдать",
         "relevance_score": 0,
         "status": "ok",
         "summary": "Show HN: Partingclouds a tool for getting your data out of Apple Shared Albums",
         "tags": [
           "javascript",
-          "framework",
-          "data out of shared"
+          "library",
+          "data out"
         ],
-        "why_it_matters": "tool for getting data out of Apple Shared Albums"
+        "why_it_matters": "tool for getting data out of shared albums"
       },
       "id": "hackernews:51119965",
       "metadata": {
@@ -158,15 +158,15 @@
     },
     {
       "analysis": {
-        "category": "javascript_framework",
+        "category": "css_tool",
         "recommendation": "наблюдать",
         "relevance_score": 0,
         "status": "ok",
         "summary": "Show HN: Crane – A Text Editor for huge Files",
         "tags": [
-          "javascript",
-          "framework",
-          "text editor"
+          "css",
+          "tool",
+          "huge files"
         ],
         "why_it_matters": "text editor for huge files"
       },
@@ -231,87 +231,89 @@
         "recommendation": "наблюдать",
         "relevance_score": 0,
         "status": "ok",
-        "summary": "Show HN: Universal Code Maker, QR and barcode generators with labels and guides",
+        "summary": "I Made an Application Development Framework for Rust",
         "tags": [
           "javascript",
           "framework",
-          "code generator"
+          "Rust"
         ],
-        "why_it_matters": "code generator, QR and barcode generator, labels and guides"
+        "why_it_matters": "application development framework for Rust"
       },
-      "id": "hackernews:50906378",
+      "id": "hackernews:51142241",
       "metadata": {
-        "author": "chandramani1451",
+        "author": "xuckless",
         "comments": 0,
-        "hn_url": "https://news.ycombinator.com/item?id=50906378",
-        "points": 1,
+        "hn_url": "https://news.ycombinator.com/item?id=51142241",
+        "points": 2,
         "topics": [
-          "css_tools",
           "css_frameworks"
         ]
       },
-      "published_at": "2026-12-15T15:48:03Z",
+      "published_at": "2027-01-01T02:57:58Z",
       "raw": {
         "_highlightResult": {
           "author": {
             "matchLevel": "none",
             "matchedWords": [],
-            "value": "chandramani1451"
+            "value": "xuckless"
           },
           "story_text": {
             "fullyHighlighted": false,
             "matchLevel": "full",
             "matchedWords": [
               "css",
-              "tool"
+              "framework"
             ],
-            "value": "Hi, \nThis project offers a free set of QR and barcode generators.\nThe <em>tool</em> is completely free to use, as it's browser based application we are not uploading any of your codes or camera frames, it all stays locally in your browser.\nThis project is intended as a suite that offers generation to customization of codes and labels complete with guides.\nCurrently this project supports 10 barcode and 13 QR code types. \nUnder the hood, it's plain HTML, <em>CSS</em> and JS with no frameworks or backend. All of the generation of codes and scanning is done in your browser locally using unmodified open-source libraries.\nThings to know before use:\n    Every code is static only (we are not doing dynamic codes for now)\n    The <em>tool</em> can generate retail barcodes but you have to get the number from legitimate source (Check for your country specific requirements), we also offer guides on how to get those.\n    Always check the generated codes with a scanner before mass printing.\n    We use Google Analytics, AdSense, Cloudflare Web Analytics, normal server logs, and disclosed Amazon affiliate links on barcode pages.<p>I would appreciate some feedback on how our <em>tool</em> is helping you out, or if you need more features or some modifications. We are open to suggestions."
+            "value": "Hi, I'm xuckless. I built an Application <em>Framework</em> called Parallax. I wanted developers to have a set of pre-built parts that they can effortlessly use and plug together into their apps. I found nothing like it in the market, so I built it myself.<p>Parallax builds on top of GPUI (Zed’s UI <em>Framework</em>), it uses it as a renderer/base, and extends its reach. You might ask me, &quot;Why do I need Parallax when I have GPUI?&quot; Well, for the following additional features:<p>You get the constant GPUI updates while having a set of pre-built widgets and a solid motion library; <em>CSS</em> Style widget styling; real native integrations such as passkeys, web views, and other types of native views; live activities, notifications etc — per platform; Custom shaders per widget; morphing icons; SVG rendering engine;<p>Everything, from one Rust codebase. And did I mention that Parallax targets ALL platforms (Mac, iPhone, Windows, Linux, Android, Web) with full accessibility support AND touchscreen and gesture support!<p>I built Parallax for people to just build their software without hassle. Please check it out if you’re interested."
           },
           "title": {
-            "matchLevel": "none",
-            "matchedWords": [],
-            "value": "Show HN: Universal Code Maker, QR and barcode generators with labels and guides"
+            "fullyHighlighted": false,
+            "matchLevel": "partial",
+            "matchedWords": [
+              "framework"
+            ],
+            "value": "Show HN: I Made an Application Development <em>Framework</em> for Rust"
           },
           "url": {
             "matchLevel": "none",
             "matchedWords": [],
-            "value": "https://universalcodemaker.com/"
+            "value": "https://github.com/xuckless/parallax"
           }
         },
         "_tags": [
           "story",
-          "author_chandramani1451",
-          "story_50906378",
+          "author_xuckless",
+          "story_51142241",
           "show_hn"
         ],
-        "author": "chandramani1451",
-        "created_at": "2026-12-15T15:48:03Z",
-        "created_at_i": 1797349683,
+        "author": "xuckless",
+        "created_at": "2027-01-01T02:57:58Z",
+        "created_at_i": 1798772278,
         "num_comments": 0,
-        "objectID": "50906378",
-        "points": 1,
-        "story_id": 50906378,
-        "story_text": "Hi, \nThis project offers a free set of QR and barcode generators.\nThe tool is completely free to use, as it&#x27;s browser based application we are not uploading any of your codes or camera frames, it all stays locally in your browser.\nThis project is intended as a suite that offers generation to customization of codes and labels complete with guides.\nCurrently this project supports 10 barcode and 13 QR code types. \nUnder the hood, it&#x27;s plain HTML, CSS and JS with no frameworks or backend. All of the generation of codes and scanning is done in your browser locally using unmodified open-source libraries.\nThings to know before use:\n    Every code is static only (we are not doing dynamic codes for now)\n    The tool can generate retail barcodes but you have to get the number from legitimate source (Check for your country specific requirements), we also offer guides on how to get those.\n    Always check the generated codes with a scanner before mass printing.\n    We use Google Analytics, AdSense, Cloudflare Web Analytics, normal server logs, and disclosed Amazon affiliate links on barcode pages.<p>I would appreciate some feedback on how our tool is helping you out, or if you need more features or some modifications. We are open to suggestions.",
-        "title": "Show HN: Universal Code Maker, QR and barcode generators with labels and guides",
-        "updated_at": "2026-12-15T15:54:38Z",
-        "url": "https://universalcodemaker.com/"
+        "objectID": "51142241",
+        "points": 2,
+        "story_id": 51142241,
+        "story_text": "Hi, I&#x27;m xuckless. I built an Application Framework called Parallax. I wanted developers to have a set of pre-built parts that they can effortlessly use and plug together into their apps. I found nothing like it in the market, so I built it myself.<p>Parallax builds on top of GPUI (Zed’s UI Framework), it uses it as a renderer&#x2F;base, and extends its reach. You might ask me, &quot;Why do I need Parallax when I have GPUI?&quot; Well, for the following additional features:<p>You get the constant GPUI updates while having a set of pre-built widgets and a solid motion library; CSS Style widget styling; real native integrations such as passkeys, web views, and other types of native views; live activities, notifications etc — per platform; Custom shaders per widget; morphing icons; SVG rendering engine;<p>Everything, from one Rust codebase. And did I mention that Parallax targets ALL platforms (Mac, iPhone, Windows, Linux, Android, Web) with full accessibility support AND touchscreen and gesture support!<p>I built Parallax for people to just build their software without hassle. Please check it out if you’re interested.",
+        "title": "Show HN: I Made an Application Development Framework for Rust",
+        "updated_at": "2027-01-01T03:07:08Z",
+        "url": "https://github.com/xuckless/parallax"
       },
       "source": "hackernews",
-      "summary": "Hi, \nThis project offers a free set of QR and barcode generators.\nThe tool is completely free to use, as it&#x27;s browser based application we are not uploading any of your codes or camera frames, it all stays locally in your browser.\nThis project is intended as a suite that offers generation to customization of codes and labels complete with guides.\nCurrently this project supports 10 barcode and 13 QR code types. \nUnder the hood, it&#x27;s plain HTML, CSS and JS with no frameworks or backend. All of the generation of codes and scanning is done in your browser locally using unmodified open-source libraries.\nThings to know before use:\n    Every code is static only (we are not doing dynamic codes for now)\n    The tool can generate retail barcodes but you have to get the number from legitimate source (Check for your country specific requirements), we also offer guides on how to get those.\n    Always check the generated codes with a scanner before mass printing.\n    We use Google Analytics, AdSense, Cloudflare Web Analytics, normal server logs, and disclosed Amazon affiliate links on barcode pages.<p>I would appreciate some feedback on how our tool is helping you out, or if you need more features or some modifications. We are open to suggestions.",
-      "title": "Show HN: Universal Code Maker, QR and barcode generators with labels and guides",
-      "url": "https://universalcodemaker.com/"
+      "summary": "Hi, I&#x27;m xuckless. I built an Application Framework called Parallax. I wanted developers to have a set of pre-built parts that they can effortlessly use and plug together into their apps. I found nothing like it in the market, so I built it myself.<p>Parallax builds on top of GPUI (Zed’s UI Framework), it uses it as a renderer&#x2F;base, and extends its reach. You might ask me, &quot;Why do I need Parallax when I have GPUI?&quot; Well, for the following additional features:<p>You get the constant GPUI updates while having a set of pre-built widgets and a solid motion library; CSS Style widget styling; real native integrations such as passkeys, web views, and other types of native views; live activities, notifications etc — per platform; Custom shaders per widget; morphing icons; SVG rendering engine;<p>Everything, from one Rust codebase. And did I mention that Parallax targets ALL platforms (Mac, iPhone, Windows, Linux, Android, Web) with full accessibility support AND touchscreen and gesture support!<p>I built Parallax for people to just build their software without hassle. Please check it out if you’re interested.",
+      "title": "Show HN: I Made an Application Development Framework for Rust",
+      "url": "https://github.com/xuckless/parallax"
     },
     {
       "analysis": {
-        "category": "javascript_framework",
+        "category": "css_framework",
         "recommendation": "наблюдать",
         "relevance_score": 0,
         "status": "ok",
-        "summary": "Show HN: Self-hosting Rust compiler from the Language Reference (badr)",
+        "summary": "Self-hosting Rust compiler from the Language Reference (badr)",
         "tags": [
-          "javascript",
+          "css",
           "framework",
-          "Rust compiler"
+          "Rust"
         ],
         "why_it_matters": "self-hosting Rust compiler from the Language Reference (badr)"
       },
@@ -320,7 +322,7 @@
         "author": "kromych",
         "comments": 0,
         "hn_url": "https://news.ycombinator.com/item?id=51137639",
-        "points": 2,
+        "points": 3,
         "topics": [
           "web_technologies"
         ]
@@ -363,11 +365,11 @@
         "created_at_i": 1798745352,
         "num_comments": 0,
         "objectID": "51137639",
-        "points": 2,
+        "points": 3,
         "story_id": 51137639,
         "story_text": "TLDR; badr compiles rustc and itself to the fixed point, also builds and runs DOOM, Zed, OpenVMM, Firecracker and cloud-hypervisor for fun. These projects pass their test suites.<p>It took almost a year and a 1M LoC (<a href=\"https:&#x2F;&#x2F;github.com&#x2F;kromych&#x2F;badc\" rel=\"nofollow\">https:&#x2F;&#x2F;github.com&#x2F;kromych&#x2F;badc</a>). Five dozens minus one issues have been found in rustc, and about two dozens aren&#x27;t already known ones, and are being reported - takes time. Other languages are supported as well (C, C3, Hare, Fortran, Modula-2, Zig) and were implemented before Rust to test the codegen and the backend thoroughly before taking on the complexity of the Rust frontend. Performance does not look bad given the nature of the project (<a href=\"https:&#x2F;&#x2F;badc.dev&#x2F;performance&#x2F;\" rel=\"nofollow\">https:&#x2F;&#x2F;badc.dev&#x2F;performance&#x2F;</a> has breakdown by languages, perf kernels, cycles and IPC, branch misses, and L1D cache misses).<p>There are an optimizer, vectorizer and other things that are now quite mundane, well-researched and described&#x2F;implemented many times over. The runtime and build perf seem to be not that bad (<a href=\"https:&#x2F;&#x2F;badc.dev&#x2F;performance&#x2F;\" rel=\"nofollow\">https:&#x2F;&#x2F;badc.dev&#x2F;performance&#x2F;</a>) at all for a project like this yet _the correctness question will never go away for such a compiler_. It is fuzzed and tested in the open pretty exentsively though. Then again, *use at your own risk. I won&#x27;t be held responsible thanks to the MIT license.*<p>Maybe you&#x27;d get a kick out of playing and debugging DOOM implemented in Rust: All You Need Is Doom in times like these: <a href=\"https:&#x2F;&#x2F;badc.dev&#x2F;playground&#x2F;#ex=doom?l=rust\" rel=\"nofollow\">https:&#x2F;&#x2F;badc.dev&#x2F;playground&#x2F;#ex=doom?l=rust</a>. Also there you can build and sign Windows drivers in the browser if you absolutely want to :)",
         "title": "Show HN: Self-hosting Rust compiler from the Language Reference (badr)",
-        "updated_at": "2026-12-31T20:03:40Z",
+        "updated_at": "2027-01-01T01:52:23Z",
         "url": "https://github.com/kromych/badc"
       },
       "source": "hackernews",
@@ -378,14 +380,14 @@
     {
       "analysis": {
         "category": "javascript_framework",
-        "recommendation": "наблюдать",
+        "recommendation": "пропустить",
         "relevance_score": 0,
         "status": "ok",
         "summary": "Anyone Remember How YC Started and Aaron Swartz?",
         "tags": [
-          "javascript",
-          "framework",
-          "reactjs"
+          "react",
+          "vue",
+          "angular"
         ],
         "why_it_matters": "The dark side of everything, nothing is good without the bad and the thing about lightning in a bott"
       },
@@ -450,16 +452,15 @@
     {
       "analysis": {
         "category": "javascript_library",
-        "recommendation": "наблюдать",
+        "recommendation": "пропустить",
         "relevance_score": 0,
         "status": "ok",
         "summary": "Show HN: Monsieur No No, an arcade game with no image or audio files",
         "tags": [
-          "javascript",
-          "library",
-          "arcsen"
+          "arcade",
+          "game"
         ],
-        "why_it_matters": "I can tell you the day Yahoo died before anyone knew it was dead.  If you know, you know.  I'd like "
+        "why_it_matters": "I've always wanted to make a little arcade game, and I finally scratched that itch"
       },
       "id": "hackernews:51103735",
       "metadata": {
@@ -524,90 +525,85 @@
     },
     {
       "analysis": {
-        "category": "css_tool",
-        "recommendation": "наблюдать",
+        "category": "css_framework",
+        "recommendation": "пропустить",
         "relevance_score": 0,
         "status": "ok",
-        "summary": "Show HN: Surveil.watch – Magic: The Gathering Meta Viewer (Node.js, SQLite)",
+        "summary": "Coral: The First End-to-End Verified Framework for LLM Serving",
         "tags": [
-          "css",
-          "tool",
-          "magic"
+          "LLM",
+          "LLM serving",
+          "framework"
         ],
-        "why_it_matters": "Hello, I'm Otman. I've made a website about Magic: The Gathering and I wanted to share it to get"
+        "why_it_matters": "Hi HN, I'm Vidit and I've been building Helios for the past few weeks because I work with a lot of"
       },
-      "id": "hackernews:50867547",
+      "id": "hackernews:51140734",
       "metadata": {
-        "author": "Otman77",
+        "author": "matt_d",
         "comments": 0,
-        "hn_url": "https://news.ycombinator.com/item?id=50867547",
+        "hn_url": "https://news.ycombinator.com/item?id=51140734",
         "points": 2,
         "topics": [
           "css_frameworks"
         ]
       },
-      "published_at": "2026-12-12T17:39:26Z",
+      "published_at": "2027-01-01T00:22:56Z",
       "raw": {
         "_highlightResult": {
           "author": {
             "matchLevel": "none",
             "matchedWords": [],
-            "value": "Otman77"
-          },
-          "story_text": {
-            "fullyHighlighted": false,
-            "matchLevel": "full",
-            "matchedWords": [
-              "css",
-              "framework"
-            ],
-            "value": "Hello, I'm Otman.<p>I've made a website about Magic: The Gathering and I wanted to share it to get feedback and such.<p>I've done it because I enjoy MTG and I do programming as a hobbyist. I tried to do a scraper that I published on NPM like two or three years ago (mtg-scraper2), and after abandoning it at some point, I thought of making a website directly.<p>My goal is to have a simple and direct website about the metagame of MTG, and adding more features over time. Also I wanted it to be fast.<p>My tech stack is: Node.js (26+), Zod, Fastify, EtaJS, SQLite (node:sqlite) and as few deps as possible outside of that (mostly fastify plugins).<p>I also use BunnyNet for CDN/DNS and main storage, Ionos for VPS because it is cheap (Tho I hesitate for moving on Hetzner or OVH) with Debian on it, Porkbun for the domain. I also have Google Cloud for &quot;Archive Cloud storage&quot; and I plan to use more stuff there (I want to learn to use data stuff more, and Vertex too).<p>The views are pure HTML/<em>CSS</em> because I don't need a JS <em>framework</em> nor <em>CSS</em> <em>framework</em>, I wrote most of the HTML but I let Gemini deal with the <em>CSS</em> mostly. (It is hard for me to &quot;see things&quot; and I tend to do the bare minimum)<p>For the website in itself I have tried to make the archetypes as correct as possible but I'm not into certain formats so it will be enhanced over time, there are probably a few bugs here and there but I'm happy with the overall result.<p>At the moment the data comes from Magic Online mostly, but I want to expand to IRL events.<p>I made a prototype the past summer about the website and decided to give it a real go late September and first published late October. Gemini helped a lot on which indexes in the DB and explaining concepts to me I was not even aware of (for the FTS-ish thing for the card search, as an example).<p>It is a lot of fun to experiment and do that thing really and I plan to make more stuff.<p>Happy to get feedback about the project if you're interested."
+            "value": "matt_d"
           },
           "title": {
-            "matchLevel": "none",
-            "matchedWords": [],
-            "value": "Show HN: Surveil.watch – Magic: The Gathering Meta Viewer (Node.js, SQLite)"
+            "fullyHighlighted": false,
+            "matchLevel": "partial",
+            "matchedWords": [
+              "framework"
+            ],
+            "value": "Coral: The First End-to-End Verified <em>Framework</em> for LLM Serving"
           },
           "url": {
-            "matchLevel": "none",
-            "matchedWords": [],
-            "value": "https://surveil.watch/"
+            "fullyHighlighted": false,
+            "matchLevel": "partial",
+            "matchedWords": [
+              "css"
+            ],
+            "value": "https://syfi.<em>cs</em>.washington.edu/blog/2026-12-30-coral/"
           }
         },
         "_tags": [
           "story",
-          "author_Otman77",
-          "story_50867547",
-          "show_hn"
+          "author_matt_d",
+          "story_51140734"
         ],
-        "author": "Otman77",
-        "created_at": "2026-12-12T17:39:26Z",
-        "created_at_i": 1797097166,
+        "author": "matt_d",
+        "created_at": "2027-01-01T00:22:56Z",
+        "created_at_i": 1798762976,
         "num_comments": 0,
-        "objectID": "50867547",
+        "objectID": "51140734",
         "points": 2,
-        "story_id": 50867547,
-        "story_text": "Hello, I&#x27;m Otman.<p>I&#x27;ve made a website about Magic: The Gathering and I wanted to share it to get feedback and such.<p>I&#x27;ve done it because I enjoy MTG and I do programming as a hobbyist. I tried to do a scraper that I published on NPM like two or three years ago (mtg-scraper2), and after abandoning it at some point, I thought of making a website directly.<p>My goal is to have a simple and direct website about the metagame of MTG, and adding more features over time. Also I wanted it to be fast.<p>My tech stack is: Node.js (26+), Zod, Fastify, EtaJS, SQLite (node:sqlite) and as few deps as possible outside of that (mostly fastify plugins).<p>I also use BunnyNet for CDN&#x2F;DNS and main storage, Ionos for VPS because it is cheap (Tho I hesitate for moving on Hetzner or OVH) with Debian on it, Porkbun for the domain. I also have Google Cloud for &quot;Archive Cloud storage&quot; and I plan to use more stuff there (I want to learn to use data stuff more, and Vertex too).<p>The views are pure HTML&#x2F;CSS because I don&#x27;t need a JS framework nor CSS framework, I wrote most of the HTML but I let Gemini deal with the CSS mostly. (It is hard for me to &quot;see things&quot; and I tend to do the bare minimum)<p>For the website in itself I have tried to make the archetypes as correct as possible but I&#x27;m not into certain formats so it will be enhanced over time, there are probably a few bugs here and there but I&#x27;m happy with the overall result.<p>At the moment the data comes from Magic Online mostly, but I want to expand to IRL events.<p>I made a prototype the past summer about the website and decided to give it a real go late September and first published late October. Gemini helped a lot on which indexes in the DB and explaining concepts to me I was not even aware of (for the FTS-ish thing for the card search, as an example).<p>It is a lot of fun to experiment and do that thing really and I plan to make more stuff.<p>Happy to get feedback about the project if you&#x27;re interested.",
-        "title": "Show HN: Surveil.watch – Magic: The Gathering Meta Viewer (Node.js, SQLite)",
-        "updated_at": "2026-12-12T21:50:30Z",
-        "url": "https://surveil.watch/"
+        "story_id": 51140734,
+        "title": "Coral: The First End-to-End Verified Framework for LLM Serving",
+        "updated_at": "2027-01-01T01:49:41Z",
+        "url": "https://syfi.cs.washington.edu/blog/2026-12-30-coral/"
       },
       "source": "hackernews",
-      "summary": "Hello, I&#x27;m Otman.<p>I&#x27;ve made a website about Magic: The Gathering and I wanted to share it to get feedback and such.<p>I&#x27;ve done it because I enjoy MTG and I do programming as a hobbyist. I tried to do a scraper that I published on NPM like two or three years ago (mtg-scraper2), and after abandoning it at some point, I thought of making a website directly.<p>My goal is to have a simple and direct website about the metagame of MTG, and adding more features over time. Also I wanted it to be fast.<p>My tech stack is: Node.js (26+), Zod, Fastify, EtaJS, SQLite (node:sqlite) and as few deps as possible outside of that (mostly fastify plugins).<p>I also use BunnyNet for CDN&#x2F;DNS and main storage, Ionos for VPS because it is cheap (Tho I hesitate for moving on Hetzner or OVH) with Debian on it, Porkbun for the domain. I also have Google Cloud for &quot;Archive Cloud storage&quot; and I plan to use more stuff there (I want to learn to use data stuff more, and Vertex too).<p>The views are pure HTML&#x2F;CSS because I don&#x27;t need a JS framework nor CSS framework, I wrote most of the HTML but I let Gemini deal with the CSS mostly. (It is hard for me to &quot;see things&quot; and I tend to do the bare minimum)<p>For the website in itself I have tried to make the archetypes as correct as possible but I&#x27;m not into certain formats so it will be enhanced over time, there are probably a few bugs here and there but I&#x27;m happy with the overall result.<p>At the moment the data comes from Magic Online mostly, but I want to expand to IRL events.<p>I made a prototype the past summer about the website and decided to give it a real go late September and first published late October. Gemini helped a lot on which indexes in the DB and explaining concepts to me I was not even aware of (for the FTS-ish thing for the card search, as an example).<p>It is a lot of fun to experiment and do that thing really and I plan to make more stuff.<p>Happy to get feedback about the project if you&#x27;re interested.",
-      "title": "Show HN: Surveil.watch – Magic: The Gathering Meta Viewer (Node.js, SQLite)",
-      "url": "https://surveil.watch/"
+      "summary": "",
+      "title": "Coral: The First End-to-End Verified Framework for LLM Serving",
+      "url": "https://syfi.cs.washington.edu/blog/2026-12-30-coral/"
     },
     {
       "analysis": {
         "category": "web_technology",
-        "recommendation": "наблюдать",
+        "recommendation": "пропустить",
         "relevance_score": 0,
         "status": "ok",
         "summary": "Show HN: Helios ADE, all your coding agents in single chat, across machines",
         "tags": [
-          "web",
-          "technology",
-          "helios"
+          "LLM",
+          "LLM serving",
+          "framework"
         ],
         "why_it_matters": "Hi HN, I'm Vidit and I've been building Helios for the past few weeks because I work with a lot of"
       },
@@ -616,7 +612,7 @@
         "author": "vidit-vidit",
         "comments": 0,
         "hn_url": "https://news.ycombinator.com/item?id=51135972",
-        "points": 3,
+        "points": 4,
         "topics": [
           "web_technologies"
         ]
@@ -659,11 +655,11 @@
         "created_at_i": 1798738595,
         "num_comments": 0,
         "objectID": "51135972",
-        "points": 3,
+        "points": 4,
         "story_id": 51135972,
         "story_text": "Hi HN, I&#x27;m Vidit and I&#x27;ve been building Helios for the past few weeks because I work with a lot of coding agents. I like using different agents for different tasks, but switching applications, transferring context and managing development across machines got annoying. This was also an issue I faced at work with the amount of different servers and subscriptions I work with in parallel, while having my own set of same.<p>So I went down the ADE rabbit hole and tried the known ones: herdr, orca, t3code but I didn&#x27;t find myself liking those, they were either too complex, or just had a long learning curve, so ended building one myself with a simple goal: making a light weight and native-feeling ADE.<p>How is it any different from other ADEs?<p>1. Native session continuity, its bidirectional so you can continue a codex chat in helios, then if ever needed, go back after continuing it in helios, so no context is lost.<p>2. One true chat for all agents, unlike most ADEs that &#x27;tab&#x27; &#x2F; isolate the agents by putting them in terminals (i dont like TUI agents), a Helios chat is truly multi-agent&#x2F;participant.<p>3. Native &#x2F;commands support, I could be wrong here but the tools ive tried did not expose the agent&#x27;s native &#x2F;commands, and its something that i really like. Sure there are ADEs that have terminal based multi-agent implementations but kills the first point of it being truly multi-participant.<p>Some of my favorite features:<p>1. Agent handoffs: start with Claude Code, continue with Codex and have another agent review the implementation, have tried making everything feel agent-native, and the whole process is as simple as just switching the agent. It all stays in one thread.<p>2. Devices &amp; remote execution: delegation can also work across devices, you can have backend work running on a different system, while working on frontend locally. Also supports moving conversations and changes without committing between your system and connected Linux machines, by just selecting and switching your working machine.<p>3. Multiple accounts: use your existing agent accounts or add more, Helios detects installed agents and works on Agent Context Protocol, with Codex also supporting app server. You can also install new agents available via ACP catalog on any device of choice. Agents and runtime can be updated from Helios all at once in your other devices.<p>4. Scratchpads: I like working with excalidraw when working or having development discussions with my team, Helios allows drawing diagrams, connecting them, adding notes (in a dedicated notes mode) and referencing the scratchpad directly in conversations.<p>5. Stateful threads: chat sidebar can be seen in 2 views: Projects view, the one all agents have and we are used to, or the Activity view (a blend of Cursor&#x2F;T3&#x27;s approach to this) with states: Working, Completed, Review and Needs Attention.<p>6. Visual Responses: similar to ChatGPT&#x27;s intelligent UI, Helios provides visual and interactive responses, HTML outputs (good for before-after comparisons when working on frontend), LaTeX&#x2F;KaTeX, Mermaid, keeping the usually verbose and long agent responses simpler and easier to understand.<p>7. Native commands: &#x2F;commands from your coding agents are available here, something I like having from Codex and Antigravity that I missed in other ADEs.<p>It works with Codex, Claude Code, Cursor, Antigravity and other ACP agents and is built with TypeScript and Tauri, it’s MIT licensed, and it’s an early preview, so some things will break. Builds are on the releases page.<p>Github: <a href=\"https:&#x2F;&#x2F;github.com&#x2F;viditvidit&#x2F;helios-ade\" rel=\"nofollow\">https:&#x2F;&#x2F;github.com&#x2F;viditvidit&#x2F;helios-ade</a>\nWebsite (has the documentation): <a href=\"https:&#x2F;&#x2F;heliosade.vercel.app&#x2F;\" rel=\"nofollow\">https:&#x2F;&#x2F;heliosade.vercel.app&#x2F;</a><p>Some tools might cover parts mentioned, but again I feel like the abstractions they bring along (in most tools) just overcomplicates it&#x2F;tries reinventing the wheel all over again.",
         "title": "Show HN: Helios ADE, all your coding agents in single chat, across machines",
-        "updated_at": "2026-12-31T18:10:36Z",
+        "updated_at": "2027-01-01T01:54:38Z",
         "url": "https://github.com/viditvidit/helios-ade"
       },
       "source": "hackernews",
@@ -679,11 +675,11 @@
         "status": "ok",
         "summary": "Why build another JavaScript framework when we have React, Vue, and Angular?",
         "tags": [
-          "react",
-          "vue",
-          "angular"
+          "javascript",
+          "framework",
+          "reactjs"
         ],
-        "why_it_matters": "The question is about the reasons why developers choose different JavaScript frameworks. React, Vue,"
+        "why_it_matters": "JavaScript frameworks like React, Vue, and Angular are popular because they provide a common set of "
       },
       "id": "hackernews:50898411",
       "metadata": {
@@ -803,9 +799,9 @@
           51117827,
           51118533,
           51087349,
-          51103296,
           51062127,
           51086128,
+          51103296,
           51073083,
           51074357,
           51086553
@@ -818,7 +814,7 @@
         "story_id": 51061491,
         "story_text": "ES3D compresses 3D files by sending them as a description of shapes rather than tessellated triangles. Procedural scenes come out 30–696 times smaller than the smallest glTF variant, Draco included, when working on models that can be built from shapes and repetition. It is a JavaScript library on npm.<p>Open-source under Apache-2.0 at <a href=\"https:&#x2F;&#x2F;github.com&#x2F;bitilia&#x2F;es3d\" rel=\"nofollow\">https:&#x2F;&#x2F;github.com&#x2F;bitilia&#x2F;es3d</a> with documentation at <a href=\"https:&#x2F;&#x2F;es3d.org&#x2F;\" rel=\"nofollow\">https:&#x2F;&#x2F;es3d.org&#x2F;</a><p>Feedback wanted: What scenes can I add to the demos? What integrations do I need to work on to make this easier to integrate for you personally? How could I test the usability of the format for modelling done by LLMs?",
         "title": "Show HN: ES3D – Making 3D files up to 700 times smaller",
-        "updated_at": "2026-12-31T18:33:27Z"
+        "updated_at": "2027-01-01T01:18:08Z"
       },
       "source": "hackernews",
       "summary": "ES3D compresses 3D files by sending them as a description of shapes rather than tessellated triangles. Procedural scenes come out 30–696 times smaller than the smallest glTF variant, Draco included, when working on models that can be built from shapes and repetition. It is a JavaScript library on npm.<p>Open-source under Apache-2.0 at <a href=\"https:&#x2F;&#x2F;github.com&#x2F;bitilia&#x2F;es3d\" rel=\"nofollow\">https:&#x2F;&#x2F;github.com&#x2F;bitilia&#x2F;es3d</a> with documentation at <a href=\"https:&#x2F;&#x2F;es3d.org&#x2F;\" rel=\"nofollow\">https:&#x2F;&#x2F;es3d.org&#x2F;</a><p>Feedback wanted: What scenes can I add to the demos? What integrations do I need to work on to make this easier to integrate for you personally? How could I test the usability of the format for modelling done by LLMs?",
@@ -911,80 +907,83 @@
     },
     {
       "analysis": {
-        "category": "css_framework",
+        "category": "javascript_framework",
         "recommendation": "пропустить",
         "relevance_score": 0,
         "status": "ok",
-        "summary": "Kerf – a CSS framework that fails the build on accessibility errors",
+        "summary": "Universal Code Maker, QR and barcode generators with labels and guides",
         "tags": [
-          "kerf",
-          "css",
-          "build"
+          "universal-code-maker",
+          "qr",
+          "barcode-generator"
         ],
-        "why_it_matters": "CSS framework on np"
+        "why_it_matters": "JavaScript library on np"
       },
-      "id": "hackernews:50795839",
+      "id": "hackernews:50906378",
       "metadata": {
-        "author": "SourceCodeES",
-        "comments": 1,
-        "hn_url": "https://news.ycombinator.com/item?id=50795839",
-        "points": 3,
+        "author": "chandramani1451",
+        "comments": 0,
+        "hn_url": "https://news.ycombinator.com/item?id=50906378",
+        "points": 1,
         "topics": [
+          "css_tools",
           "css_frameworks"
         ]
       },
-      "published_at": "2026-12-07T14:47:32Z",
+      "published_at": "2026-12-15T15:48:03Z",
       "raw": {
         "_highlightResult": {
           "author": {
             "matchLevel": "none",
             "matchedWords": [],
-            "value": "SourceCodeES"
+            "value": "chandramani1451"
           },
-          "title": {
+          "story_text": {
             "fullyHighlighted": false,
             "matchLevel": "full",
             "matchedWords": [
               "css",
-              "framework"
+              "tool"
             ],
-            "value": "Show HN: Kerf – a <em>CSS</em> <em>framework</em> that fails the build on accessibility errors"
+            "value": "Hi, \nThis project offers a free set of QR and barcode generators.\nThe <em>tool</em> is completely free to use, as it's browser based application we are not uploading any of your codes or camera frames, it all stays locally in your browser.\nThis project is intended as a suite that offers generation to customization of codes and labels complete with guides.\nCurrently this project supports 10 barcode and 13 QR code types. \nUnder the hood, it's plain HTML, <em>CSS</em> and JS with no frameworks or backend. All of the generation of codes and scanning is done in your browser locally using unmodified open-source libraries.\nThings to know before use:\n    Every code is static only (we are not doing dynamic codes for now)\n    The <em>tool</em> can generate retail barcodes but you have to get the number from legitimate source (Check for your country specific requirements), we also offer guides on how to get those.\n    Always check the generated codes with a scanner before mass printing.\n    We use Google Analytics, AdSense, Cloudflare Web Analytics, normal server logs, and disclosed Amazon affiliate links on barcode pages.<p>I would appreciate some feedback on how our <em>tool</em> is helping you out, or if you need more features or some modifications. We are open to suggestions."
+          },
+          "title": {
+            "matchLevel": "none",
+            "matchedWords": [],
+            "value": "Show HN: Universal Code Maker, QR and barcode generators with labels and guides"
           },
           "url": {
             "matchLevel": "none",
             "matchedWords": [],
-            "value": "https://kerfcss.dev/"
+            "value": "https://universalcodemaker.com/"
           }
         },
         "_tags": [
           "story",
-          "author_SourceCodeES",
-          "story_50795839",
+          "author_chandramani1451",
+          "story_50906378",
           "show_hn"
         ],
-        "author": "SourceCodeES",
-        "children": [
-          50805532,
-          50887421
-        ],
-        "created_at": "2026-12-07T14:47:32Z",
-        "created_at_i": 1796654852,
-        "num_comments": 1,
-        "objectID": "50795839",
-        "points": 3,
-        "story_id": 50795839,
-        "title": "Show HN: Kerf – a CSS framework that fails the build on accessibility errors",
-        "updated_at": "2026-12-14T14:08:10Z",
-        "url": "https://kerfcss.dev/"
+        "author": "chandramani1451",
+        "created_at": "2026-12-15T15:48:03Z",
+        "created_at_i": 1797349683,
+        "num_comments": 0,
+        "objectID": "50906378",
+        "points": 1,
+        "story_id": 50906378,
+        "story_text": "Hi, \nThis project offers a free set of QR and barcode generators.\nThe tool is completely free to use, as it&#x27;s browser based application we are not uploading any of your codes or camera frames, it all stays locally in your browser.\nThis project is intended as a suite that offers generation to customization of codes and labels complete with guides.\nCurrently this project supports 10 barcode and 13 QR code types. \nUnder the hood, it&#x27;s plain HTML, CSS and JS with no frameworks or backend. All of the generation of codes and scanning is done in your browser locally using unmodified open-source libraries.\nThings to know before use:\n    Every code is static only (we are not doing dynamic codes for now)\n    The tool can generate retail barcodes but you have to get the number from legitimate source (Check for your country specific requirements), we also offer guides on how to get those.\n    Always check the generated codes with a scanner before mass printing.\n    We use Google Analytics, AdSense, Cloudflare Web Analytics, normal server logs, and disclosed Amazon affiliate links on barcode pages.<p>I would appreciate some feedback on how our tool is helping you out, or if you need more features or some modifications. We are open to suggestions.",
+        "title": "Show HN: Universal Code Maker, QR and barcode generators with labels and guides",
+        "updated_at": "2026-12-15T15:54:38Z",
+        "url": "https://universalcodemaker.com/"
       },
       "source": "hackernews",
-      "summary": "",
-      "title": "Show HN: Kerf – a CSS framework that fails the build on accessibility errors",
-      "url": "https://kerfcss.dev/"
+      "summary": "Hi, \nThis project offers a free set of QR and barcode generators.\nThe tool is completely free to use, as it&#x27;s browser based application we are not uploading any of your codes or camera frames, it all stays locally in your browser.\nThis project is intended as a suite that offers generation to customization of codes and labels complete with guides.\nCurrently this project supports 10 barcode and 13 QR code types. \nUnder the hood, it&#x27;s plain HTML, CSS and JS with no frameworks or backend. All of the generation of codes and scanning is done in your browser locally using unmodified open-source libraries.\nThings to know before use:\n    Every code is static only (we are not doing dynamic codes for now)\n    The tool can generate retail barcodes but you have to get the number from legitimate source (Check for your country specific requirements), we also offer guides on how to get those.\n    Always check the generated codes with a scanner before mass printing.\n    We use Google Analytics, AdSense, Cloudflare Web Analytics, normal server logs, and disclosed Amazon affiliate links on barcode pages.<p>I would appreciate some feedback on how our tool is helping you out, or if you need more features or some modifications. We are open to suggestions.",
+      "title": "Show HN: Universal Code Maker, QR and barcode generators with labels and guides",
+      "url": "https://universalcodemaker.com/"
     },
     {
       "analysis": {
-        "category": "web_technology",
+        "category": "javascript_framework",
         "recommendation": "пропустить",
         "relevance_score": 0,
         "status": "ok",
@@ -994,7 +993,7 @@
           "webassembly",
           "game"
         ],
-        "why_it_matters": "WebAssembly port"
+        "why_it_matters": "JavaScript library on np"
       },
       "id": "hackernews:51133719",
       "metadata": {
@@ -1061,7 +1060,7 @@
     },
     {
       "analysis": {
-        "category": "javascript_library",
+        "category": "javascript_framework",
         "recommendation": "пропустить",
         "relevance_score": 0,
         "status": "ok",
@@ -1069,9 +1068,9 @@
         "tags": [
           "graphvein",
           "llm",
-          "trace"
+          "call-tracing"
         ],
-        "why_it_matters": "trace calls to handlers and tables across repos"
+        "why_it_matters": "JavaScript library on np"
       },
       "id": "hackernews:50656925",
       "metadata": {
@@ -1145,11 +1144,11 @@
         "recommendation": "пропустить",
         "relevance_score": 0,
         "status": "ok",
-        "summary": "Atlas: on-device Wikipedia and on-device AI",
+        "summary": "Show HN: Atlas: on-device Wikipedia and on-device AI",
         "tags": [
           "javascript",
           "web",
-          "javascript_library"
+          "javascript_framework"
         ],
         "why_it_matters": "Works fully offline, no account creation, no tracking, no in-app purchases"
       },
@@ -1228,192 +1227,172 @@
     },
     {
       "analysis": {
-        "category": "css_tool",
+        "category": "javascript_framework",
         "recommendation": "пропустить",
         "relevance_score": 0,
         "status": "ok",
-        "summary": "User friendly'ish static site tools for blogs?",
+        "summary": "Show HN: Feedprint: Print your RSS feeds, subreddits and HN as a morning paper",
         "tags": [
-          "css",
+          "javascript",
           "web",
-          "css_framework"
+          "javascript_framework"
         ],
-        "why_it_matters": "works fully offline, no account creation, no tracking, no in-app purchases"
+        "why_it_matters": "Works fully offline, no account creation, no tracking, no in-app purchases"
       },
-      "id": "hackernews:51097276",
+      "id": "hackernews:51101973",
       "metadata": {
-        "author": "iainctduncan",
-        "comments": 14,
-        "hn_url": "https://news.ycombinator.com/item?id=51097276",
-        "points": 10,
+        "author": "m-jovan",
+        "comments": 3,
+        "hn_url": "https://news.ycombinator.com/item?id=51101973",
+        "points": 4,
         "topics": [
           "css_tools"
         ]
       },
-      "published_at": "2026-12-29T00:58:02Z",
+      "published_at": "2026-12-29T11:12:09Z",
       "raw": {
         "_highlightResult": {
           "author": {
             "matchLevel": "none",
             "matchedWords": [],
-            "value": "iainctduncan"
+            "value": "m-jovan"
           },
           "story_text": {
             "fullyHighlighted": false,
             "matchLevel": "partial",
             "matchedWords": [
-              "css"
+              "tool"
             ],
-            "value": "Hi folks, a friend of mine has a not-for-profit wordpress site for a conservation organization which of course has now gone down, presumably in the great site compromise tsunami of 2026, sigh.<p>I'm helping her fix it and suggested that if she doesn't want to have to deal with these sort of things, moving to a static site generator probably makes a lot more sense. I can't imagine WP being anything other than a world of pain from now on. I've used various generators myself, am wondering if people have a suggestion for what would make sense if all we want is a simple way for her team to make blog posts and upload those without having to edit HTML for the posts. The rest I can totally do statically.<p>Basically, having to use text editors and upload over sftp or github or somesuch would be fine, but  I want to spare them having to learn HTML and <em>CSS</em> any more than is necessary.<p>thanks! Your answers could help save some herring. :-)"
+            "value": "I read <em>too</em> much on screens, so I started printing the things I follow and reading them in the morning as a real newspaper. The benefit of not looking at a screen first thing in the morning and having a limited feed on the paper felt really good so I built the app. Feedprint does that: add your feeds, HN, subreddits, and it lays them out as a newspaper you print.<p>It is free and in beta, any feedback is welcome"
           },
           "title": {
             "fullyHighlighted": false,
             "matchLevel": "partial",
             "matchedWords": [
-              "tool"
+              "css"
             ],
-            "value": "Ask HN: User friendly'ish static site <em>tools</em> for blogs?"
+            "value": "Show HN: Feedprint: Print your <em>RSS</em> feeds, subreddits and HN as a morning paper"
+          },
+          "url": {
+            "matchLevel": "none",
+            "matchedWords": [],
+            "value": "https://feedprint.app/login"
           }
         },
         "_tags": [
           "story",
-          "author_iainctduncan",
-          "story_51097276",
-          "ask_hn"
+          "author_m-jovan",
+          "story_51101973",
+          "show_hn"
         ],
-        "author": "iainctduncan",
+        "author": "m-jovan",
         "children": [
-          51105598,
-          51098882,
-          51105561,
-          51098532,
-          51120511,
-          51101150,
-          51097866,
-          51101555,
-          51100559,
-          51114816,
-          51097707,
-          51117952,
-          51112311,
-          51120910,
-          51105073,
-          51104719,
-          51100179,
-          51100009,
-          51100610,
-          51114876,
-          51097597,
-          51101801,
-          51098077,
-          51097562,
-          51100392,
-          51097539,
-          51104234
+          51111838
         ],
-        "created_at": "2026-12-29T00:58:02Z",
-        "created_at_i": 1798505882,
-        "num_comments": 14,
-        "objectID": "51097276",
-        "points": 10,
-        "story_id": 51097276,
-        "story_text": "Hi folks, a friend of mine has a not-for-profit wordpress site for a conservation organization which of course has now gone down, presumably in the great site compromise tsunami of 2026, sigh.<p>I&#x27;m helping her fix it and suggested that if she doesn&#x27;t want to have to deal with these sort of things, moving to a static site generator probably makes a lot more sense. I can&#x27;t imagine WP being anything other than a world of pain from now on. I&#x27;ve used various generators myself, am wondering if people have a suggestion for what would make sense if all we want is a simple way for her team to make blog posts and upload those without having to edit HTML for the posts. The rest I can totally do statically.<p>Basically, having to use text editors and upload over sftp or github or somesuch would be fine, but  I want to spare them having to learn HTML and CSS any more than is necessary.<p>thanks! Your answers could help save some herring. :-)",
-        "title": "Ask HN: User friendly'ish static site tools for blogs?",
-        "updated_at": "2026-12-31T17:23:52Z"
+        "created_at": "2026-12-29T11:12:09Z",
+        "created_at_i": 1798542729,
+        "num_comments": 3,
+        "objectID": "51101973",
+        "points": 4,
+        "story_id": 51101973,
+        "story_text": "I read too much on screens, so I started printing the things I follow and reading them in the morning as a real newspaper. The benefit of not looking at a screen first thing in the morning and having a limited feed on the paper felt really good so I built the app. Feedprint does that: add your feeds, HN, subreddits, and it lays them out as a newspaper you print.<p>It is free and in beta, any feedback is welcome",
+        "title": "Show HN: Feedprint: Print your RSS feeds, subreddits and HN as a morning paper",
+        "updated_at": "2026-12-31T23:44:09Z",
+        "url": "https://feedprint.app/login"
       },
       "source": "hackernews",
-      "summary": "Hi folks, a friend of mine has a not-for-profit wordpress site for a conservation organization which of course has now gone down, presumably in the great site compromise tsunami of 2026, sigh.<p>I&#x27;m helping her fix it and suggested that if she doesn&#x27;t want to have to deal with these sort of things, moving to a static site generator probably makes a lot more sense. I can&#x27;t imagine WP being anything other than a world of pain from now on. I&#x27;ve used various generators myself, am wondering if people have a suggestion for what would make sense if all we want is a simple way for her team to make blog posts and upload those without having to edit HTML for the posts. The rest I can totally do statically.<p>Basically, having to use text editors and upload over sftp or github or somesuch would be fine, but  I want to spare them having to learn HTML and CSS any more than is necessary.<p>thanks! Your answers could help save some herring. :-)",
-      "title": "Ask HN: User friendly'ish static site tools for blogs?",
-      "url": "https://news.ycombinator.com/item?id=51097276"
+      "summary": "I read too much on screens, so I started printing the things I follow and reading them in the morning as a real newspaper. The benefit of not looking at a screen first thing in the morning and having a limited feed on the paper felt really good so I built the app. Feedprint does that: add your feeds, HN, subreddits, and it lays them out as a newspaper you print.<p>It is free and in beta, any feedback is welcome",
+      "title": "Show HN: Feedprint: Print your RSS feeds, subreddits and HN as a morning paper",
+      "url": "https://feedprint.app/login"
     },
     {
       "analysis": {
-        "category": "css_framework",
+        "category": "javascript_framework",
         "recommendation": "пропустить",
         "relevance_score": 0,
         "status": "ok",
-        "summary": "Olive CSS: Utility class vanilla CSS framework, Lisp powered, Tailwind syntax",
+        "summary": "Show HN: Surveil.watch – Magic: The Gathering Meta Viewer (Node.js, SQLite)",
         "tags": [
-          "css",
+          "javascript",
           "web",
-          "css_framework"
+          "javascript_framework"
         ],
-        "why_it_matters": "works fully offline, no account creation, no tracking, no in-app purchases"
+        "why_it_matters": "Works fully offline, no account creation, no tracking, no in-app purchases"
       },
-      "id": "hackernews:50757717",
+      "id": "hackernews:50867547",
       "metadata": {
-        "author": "jjba23",
-        "comments": 2,
-        "hn_url": "https://news.ycombinator.com/item?id=50757717",
-        "points": 4,
+        "author": "Otman77",
+        "comments": 0,
+        "hn_url": "https://news.ycombinator.com/item?id=50867547",
+        "points": 2,
         "topics": [
           "css_frameworks"
         ]
       },
-      "published_at": "2026-12-04T07:52:06Z",
+      "published_at": "2026-12-12T17:39:26Z",
       "raw": {
         "_highlightResult": {
           "author": {
             "matchLevel": "none",
             "matchedWords": [],
-            "value": "jjba23"
+            "value": "Otman77"
           },
-          "title": {
+          "story_text": {
             "fullyHighlighted": false,
             "matchLevel": "full",
             "matchedWords": [
               "css",
               "framework"
             ],
-            "value": "Olive <em>CSS</em>: Utility class vanilla <em>CSS</em> <em>framework</em>, Lisp powered, Tailwind syntax"
+            "value": "Hello, I'm Otman.<p>I've made a website about Magic: The Gathering and I wanted to share it to get feedback and such.<p>I've done it because I enjoy MTG and I do programming as a hobbyist. I tried to do a scraper that I published on NPM like two or three years ago (mtg-scraper2), and after abandoning it at some point, I thought of making a website directly.<p>My goal is to have a simple and direct website about the metagame of MTG, and adding more features over time. Also I wanted it to be fast.<p>My tech stack is: Node.js (26+), Zod, Fastify, EtaJS, SQLite (node:sqlite) and as few deps as possible outside of that (mostly fastify plugins).<p>I also use BunnyNet for CDN/DNS and main storage, Ionos for VPS because it is cheap (Tho I hesitate for moving on Hetzner or OVH) with Debian on it, Porkbun for the domain. I also have Google Cloud for &quot;Archive Cloud storage&quot; and I plan to use more stuff there (I want to learn to use data stuff more, and Vertex too).<p>The views are pure HTML/<em>CSS</em> because I don't need a JS <em>framework</em> nor <em>CSS</em> <em>framework</em>, I wrote most of the HTML but I let Gemini deal with the <em>CSS</em> mostly. (It is hard for me to &quot;see things&quot; and I tend to do the bare minimum)<p>For the website in itself I have tried to make the archetypes as correct as possible but I'm not into certain formats so it will be enhanced over time, there are probably a few bugs here and there but I'm happy with the overall result.<p>At the moment the data comes from Magic Online mostly, but I want to expand to IRL events.<p>I made a prototype the past summer about the website and decided to give it a real go late September and first published late October. Gemini helped a lot on which indexes in the DB and explaining concepts to me I was not even aware of (for the FTS-ish thing for the card search, as an example).<p>It is a lot of fun to experiment and do that thing really and I plan to make more stuff.<p>Happy to get feedback about the project if you're interested."
+          },
+          "title": {
+            "matchLevel": "none",
+            "matchedWords": [],
+            "value": "Show HN: Surveil.watch – Magic: The Gathering Meta Viewer (Node.js, SQLite)"
           },
           "url": {
-            "fullyHighlighted": false,
-            "matchLevel": "partial",
-            "matchedWords": [
-              "css"
-            ],
-            "value": "https://jointhefreeworld.org/blog/articles/development/olive-<em>css</em>-tailwinds-class-names-lisp-engine/"
+            "matchLevel": "none",
+            "matchedWords": [],
+            "value": "https://surveil.watch/"
           }
         },
         "_tags": [
           "story",
-          "author_jjba23",
-          "story_50757717"
+          "author_Otman77",
+          "story_50867547",
+          "show_hn"
         ],
-        "author": "jjba23",
-        "children": [
-          50757859,
-          50764606
-        ],
-        "created_at": "2026-12-04T07:52:06Z",
-        "created_at_i": 1796370726,
-        "num_comments": 2,
-        "objectID": "50757717",
-        "points": 4,
-        "story_id": 50757717,
-        "title": "Olive CSS: Utility class vanilla CSS framework, Lisp powered, Tailwind syntax",
-        "updated_at": "2026-12-09T05:46:18Z",
-        "url": "https://jointhefreeworld.org/blog/articles/development/olive-css-tailwinds-class-names-lisp-engine/"
+        "author": "Otman77",
+        "created_at": "2026-12-12T17:39:26Z",
+        "created_at_i": 1797097166,
+        "num_comments": 0,
+        "objectID": "50867547",
+        "points": 2,
+        "story_id": 50867547,
+        "story_text": "Hello, I&#x27;m Otman.<p>I&#x27;ve made a website about Magic: The Gathering and I wanted to share it to get feedback and such.<p>I&#x27;ve done it because I enjoy MTG and I do programming as a hobbyist. I tried to do a scraper that I published on NPM like two or three years ago (mtg-scraper2), and after abandoning it at some point, I thought of making a website directly.<p>My goal is to have a simple and direct website about the metagame of MTG, and adding more features over time. Also I wanted it to be fast.<p>My tech stack is: Node.js (26+), Zod, Fastify, EtaJS, SQLite (node:sqlite) and as few deps as possible outside of that (mostly fastify plugins).<p>I also use BunnyNet for CDN&#x2F;DNS and main storage, Ionos for VPS because it is cheap (Tho I hesitate for moving on Hetzner or OVH) with Debian on it, Porkbun for the domain. I also have Google Cloud for &quot;Archive Cloud storage&quot; and I plan to use more stuff there (I want to learn to use data stuff more, and Vertex too).<p>The views are pure HTML&#x2F;CSS because I don&#x27;t need a JS framework nor CSS framework, I wrote most of the HTML but I let Gemini deal with the CSS mostly. (It is hard for me to &quot;see things&quot; and I tend to do the bare minimum)<p>For the website in itself I have tried to make the archetypes as correct as possible but I&#x27;m not into certain formats so it will be enhanced over time, there are probably a few bugs here and there but I&#x27;m happy with the overall result.<p>At the moment the data comes from Magic Online mostly, but I want to expand to IRL events.<p>I made a prototype the past summer about the website and decided to give it a real go late September and first published late October. Gemini helped a lot on which indexes in the DB and explaining concepts to me I was not even aware of (for the FTS-ish thing for the card search, as an example).<p>It is a lot of fun to experiment and do that thing really and I plan to make more stuff.<p>Happy to get feedback about the project if you&#x27;re interested.",
+        "title": "Show HN: Surveil.watch – Magic: The Gathering Meta Viewer (Node.js, SQLite)",
+        "updated_at": "2026-12-12T21:50:30Z",
+        "url": "https://surveil.watch/"
       },
       "source": "hackernews",
-      "summary": "",
-      "title": "Olive CSS: Utility class vanilla CSS framework, Lisp powered, Tailwind syntax",
-      "url": "https://jointhefreeworld.org/blog/articles/development/olive-css-tailwinds-class-names-lisp-engine/"
+      "summary": "Hello, I&#x27;m Otman.<p>I&#x27;ve made a website about Magic: The Gathering and I wanted to share it to get feedback and such.<p>I&#x27;ve done it because I enjoy MTG and I do programming as a hobbyist. I tried to do a scraper that I published on NPM like two or three years ago (mtg-scraper2), and after abandoning it at some point, I thought of making a website directly.<p>My goal is to have a simple and direct website about the metagame of MTG, and adding more features over time. Also I wanted it to be fast.<p>My tech stack is: Node.js (26+), Zod, Fastify, EtaJS, SQLite (node:sqlite) and as few deps as possible outside of that (mostly fastify plugins).<p>I also use BunnyNet for CDN&#x2F;DNS and main storage, Ionos for VPS because it is cheap (Tho I hesitate for moving on Hetzner or OVH) with Debian on it, Porkbun for the domain. I also have Google Cloud for &quot;Archive Cloud storage&quot; and I plan to use more stuff there (I want to learn to use data stuff more, and Vertex too).<p>The views are pure HTML&#x2F;CSS because I don&#x27;t need a JS framework nor CSS framework, I wrote most of the HTML but I let Gemini deal with the CSS mostly. (It is hard for me to &quot;see things&quot; and I tend to do the bare minimum)<p>For the website in itself I have tried to make the archetypes as correct as possible but I&#x27;m not into certain formats so it will be enhanced over time, there are probably a few bugs here and there but I&#x27;m happy with the overall result.<p>At the moment the data comes from Magic Online mostly, but I want to expand to IRL events.<p>I made a prototype the past summer about the website and decided to give it a real go late September and first published late October. Gemini helped a lot on which indexes in the DB and explaining concepts to me I was not even aware of (for the FTS-ish thing for the card search, as an example).<p>It is a lot of fun to experiment and do that thing really and I plan to make more stuff.<p>Happy to get feedback about the project if you&#x27;re interested.",
+      "title": "Show HN: Surveil.watch – Magic: The Gathering Meta Viewer (Node.js, SQLite)",
+      "url": "https://surveil.watch/"
     },
     {
       "analysis": {
-        "category": "web_technology",
+        "category": "javascript_framework",
         "recommendation": "пропустить",
         "relevance_score": 0,
         "status": "ok",
         "summary": "FrontEye – private, on-device eye screening in a phone browser",
         "tags": [
-          "web",
           "javascript",
+          "web",
           "javascript_framework"
         ],
-        "why_it_matters": "works fully offline, no account creation, no tracking, no in-app purchases"
+        "why_it_matters": "Works fully offline, no account creation, no tracking, no in-app purchases"
       },
       "id": "hackernews:51126556",
       "metadata": {
@@ -1481,13 +1460,13 @@
         "recommendation": "пропустить",
         "relevance_score": 0,
         "status": "ok",
-        "summary": "mib – A 300KiB Vim-Style Markdown Scratchpad for Linux / Wayland",
+        "summary": "Show HN: mib – A 300KiB Vim-Style Markdown Scratchpad for Linux / Wayland",
         "tags": [
           "javascript",
           "web",
-          "javascript_library"
+          "javascript_framework"
         ],
-        "why_it_matters": "works fully offline, no account creation, no tracking, no in-app purchases"
+        "why_it_matters": "Works fully offline, no account creation, no tracking, no in-app purchases"
       },
       "id": "hackernews:50456803",
       "metadata": {
@@ -1551,7 +1530,7 @@
       "url": "https://github.com/osigurdson/mib"
     }
   ],
-  "generated_at": "2026-12-31T21:12:43.386428+00:00",
+  "generated_at": "2027-01-01T05:06:49.441111+00:00",
   "schema_version": 1,
   "sources": {
     "css_frameworks": {

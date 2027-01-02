@@ -17,9 +17,9 @@
         "tags": [
           "javascript",
           "framework",
-          "agents"
+          "agent building"
         ],
-        "why_it_matters": "This is a new JavaScript framework that allows developers to build agents for coding tasks. It is a "
+        "why_it_matters": "This is a JavaScript framework that allows developers to build agents for coding tasks. It is a new,"
       },
       "id": "hackernews:51114697",
       "metadata": {
@@ -92,7 +92,7 @@
           "framework",
           "reverse engineering"
         ],
-        "why_it_matters": "This is a new Rust framework that allows developers to reverse engineer the bytecode VM and the int"
+        "why_it_matters": "This is a reverse engineering project that aims to understand the bytecode and integrity header of a"
       },
       "id": "hackernews:51152264",
       "metadata": {
@@ -157,35 +157,44 @@
     },
     {
       "analysis": {
-        "category": "javascript_framework",
+        "category": "css_tool",
         "recommendation": "наблюдать",
         "relevance_score": 0,
         "status": "ok",
-        "summary": "Convert Japanese invoice PDFs to CSV in the browser, no upload",
+        "summary": "I made an improved octave clone using OSS projects for TDD",
         "tags": [
-          "javascript",
-          "framework",
-          "convert"
+          "css",
+          "tool",
+          "octave clone"
         ],
-        "why_it_matters": "This is a new JavaScript framework that allows developers to convert PDF invoices to CSV files. It"
+        "why_it_matters": "This is a project that aims to improve the Octave project by creating a clone that is more suitable"
       },
-      "id": "hackernews:51147289",
+      "id": "hackernews:51153183",
       "metadata": {
-        "author": "temanashi",
+        "author": "tesch1",
         "comments": 0,
-        "hn_url": "https://news.ycombinator.com/item?id=51147289",
-        "points": 1,
+        "hn_url": "https://news.ycombinator.com/item?id=51153183",
+        "points": 2,
         "topics": [
           "css_tools"
         ]
       },
-      "published_at": "2027-01-01T14:36:26Z",
+      "published_at": "2027-01-01T22:38:50Z",
       "raw": {
         "_highlightResult": {
           "author": {
             "matchLevel": "none",
             "matchedWords": [],
-            "value": "temanashi"
+            "value": "tesch1"
+          },
+          "story_text": {
+            "fullyHighlighted": false,
+            "matchLevel": "full",
+            "matchedWords": [
+              "css",
+              "tool"
+            ],
+            "value": "A few weeks ago someone asked me about porting some scientific library from matlab to python.<p>I ended up porting a matlab clone to the library instead.<p>Starting with EigenLab, a header-only C++ octave-ish/matlab-ish expression parser for libeigen -\n<a href=\"https://libeigen.gitlab.io/\" rel=\"nofollow\">https://libeigen.gitlab.io/</a>, I just started by getting test cases to pass.<p>It went well, so to increase language coverage, I also added support for a few (eleven) more popular\n<em>OSS</em> libraries.<p>It now passes like ~99% of all tests in these libraries.<p>The approach, in retrospect, was a combination of test driven development and spec driven\ndevelopment.  The <em>OSS</em> projects provided the tests and &quot;the&quot; literature provided the specs.<p>I insisted* on some sane engineering, and kept Claude focused on griding through the implementation.<p>It's departed pretty far from EigenLab, so it got a new name. Definition: A thing which has been\nwrapped with a CLI has been CLI-ed.  But Eigen is a german word, so we have to wrap it in a Klei-d,\nwrapping an eigen gives an Eigenkleid. The UI is written in Rust, so it needs to have an R in it,\nand what's a <em>tool</em> commonly used for drawing mathematical figures, has an R in it, and rhymes with\nKleid?<p>Kreide, obviously.  The Rust UI is Eigenkreide.<p>Here's some mroe details of the strategy and execution, but in respecting for the rules of the &quot;no\nLLM slop&quot; here, fully acknowledge some inhuman help: <a href=\"https://michaeltesch.com/blog/eigenkleid/index.html\" rel=\"nofollow\">https://michaeltesch.com/blog/eigenkleid/index.html</a><p>* - &quot;insist&quot; makes my contributions sound more forceful and substantive."
           },
           "title": {
             "fullyHighlighted": false,
@@ -193,55 +202,50 @@
             "matchedWords": [
               "css"
             ],
-            "value": "Show HN: Convert Japanese invoice PDFs to <em>CSV</em> in the browser, no upload"
+            "value": "Show HN: I made an improved octave clone using <em>OSS</em> projects for TDD"
           },
           "url": {
-            "fullyHighlighted": false,
-            "matchLevel": "partial",
-            "matchedWords": [
-              "tool"
-            ],
-            "value": "https://temanashi.pages.dev/<em>tool</em>"
+            "matchLevel": "none",
+            "matchedWords": [],
+            "value": "https://michaeltesch.com/blog/eigenkleid/"
           }
         },
         "_tags": [
           "story",
-          "author_temanashi",
-          "story_51147289",
+          "author_tesch1",
+          "story_51153183",
           "show_hn"
         ],
-        "author": "temanashi",
-        "children": [
-          51147292
-        ],
-        "created_at": "2027-01-01T14:36:26Z",
-        "created_at_i": 1798814186,
+        "author": "tesch1",
+        "created_at": "2027-01-01T22:38:50Z",
+        "created_at_i": 1798843130,
         "num_comments": 0,
-        "objectID": "51147289",
-        "points": 1,
-        "story_id": 51147289,
-        "title": "Show HN: Convert Japanese invoice PDFs to CSV in the browser, no upload",
-        "updated_at": "2027-01-01T14:50:27Z",
-        "url": "https://temanashi.pages.dev/tool"
+        "objectID": "51153183",
+        "points": 2,
+        "story_id": 51153183,
+        "story_text": "A few weeks ago someone asked me about porting some scientific library from matlab to python.<p>I ended up porting a matlab clone to the library instead.<p>Starting with EigenLab, a header-only C++ octave-ish&#x2F;matlab-ish expression parser for libeigen -\n<a href=\"https:&#x2F;&#x2F;libeigen.gitlab.io&#x2F;\" rel=\"nofollow\">https:&#x2F;&#x2F;libeigen.gitlab.io&#x2F;</a>, I just started by getting test cases to pass.<p>It went well, so to increase language coverage, I also added support for a few (eleven) more popular\nOSS libraries.<p>It now passes like ~99% of all tests in these libraries.<p>The approach, in retrospect, was a combination of test driven development and spec driven\ndevelopment.  The OSS projects provided the tests and &quot;the&quot; literature provided the specs.<p>I insisted* on some sane engineering, and kept Claude focused on griding through the implementation.<p>It&#x27;s departed pretty far from EigenLab, so it got a new name. Definition: A thing which has been\nwrapped with a CLI has been CLI-ed.  But Eigen is a german word, so we have to wrap it in a Klei-d,\nwrapping an eigen gives an Eigenkleid. The UI is written in Rust, so it needs to have an R in it,\nand what&#x27;s a tool commonly used for drawing mathematical figures, has an R in it, and rhymes with\nKleid?<p>Kreide, obviously.  The Rust UI is Eigenkreide.<p>Here&#x27;s some mroe details of the strategy and execution, but in respecting for the rules of the &quot;no\nLLM slop&quot; here, fully acknowledge some inhuman help: <a href=\"https:&#x2F;&#x2F;michaeltesch.com&#x2F;blog&#x2F;eigenkleid&#x2F;index.html\" rel=\"nofollow\">https:&#x2F;&#x2F;michaeltesch.com&#x2F;blog&#x2F;eigenkleid&#x2F;index.html</a><p>* - &quot;insist&quot; makes my contributions sound more forceful and substantive.",
+        "title": "Show HN: I made an improved octave clone using OSS projects for TDD",
+        "updated_at": "2027-01-01T23:15:12Z",
+        "url": "https://michaeltesch.com/blog/eigenkleid/"
       },
       "source": "hackernews",
-      "summary": "",
-      "title": "Show HN: Convert Japanese invoice PDFs to CSV in the browser, no upload",
-      "url": "https://temanashi.pages.dev/tool"
+      "summary": "A few weeks ago someone asked me about porting some scientific library from matlab to python.<p>I ended up porting a matlab clone to the library instead.<p>Starting with EigenLab, a header-only C++ octave-ish&#x2F;matlab-ish expression parser for libeigen -\n<a href=\"https:&#x2F;&#x2F;libeigen.gitlab.io&#x2F;\" rel=\"nofollow\">https:&#x2F;&#x2F;libeigen.gitlab.io&#x2F;</a>, I just started by getting test cases to pass.<p>It went well, so to increase language coverage, I also added support for a few (eleven) more popular\nOSS libraries.<p>It now passes like ~99% of all tests in these libraries.<p>The approach, in retrospect, was a combination of test driven development and spec driven\ndevelopment.  The OSS projects provided the tests and &quot;the&quot; literature provided the specs.<p>I insisted* on some sane engineering, and kept Claude focused on griding through the implementation.<p>It&#x27;s departed pretty far from EigenLab, so it got a new name. Definition: A thing which has been\nwrapped with a CLI has been CLI-ed.  But Eigen is a german word, so we have to wrap it in a Klei-d,\nwrapping an eigen gives an Eigenkleid. The UI is written in Rust, so it needs to have an R in it,\nand what&#x27;s a tool commonly used for drawing mathematical figures, has an R in it, and rhymes with\nKleid?<p>Kreide, obviously.  The Rust UI is Eigenkreide.<p>Here&#x27;s some mroe details of the strategy and execution, but in respecting for the rules of the &quot;no\nLLM slop&quot; here, fully acknowledge some inhuman help: <a href=\"https:&#x2F;&#x2F;michaeltesch.com&#x2F;blog&#x2F;eigenkleid&#x2F;index.html\" rel=\"nofollow\">https:&#x2F;&#x2F;michaeltesch.com&#x2F;blog&#x2F;eigenkleid&#x2F;index.html</a><p>* - &quot;insist&quot; makes my contributions sound more forceful and substantive.",
+      "title": "Show HN: I made an improved octave clone using OSS projects for TDD",
+      "url": "https://michaeltesch.com/blog/eigenkleid/"
     },
     {
       "analysis": {
-        "category": "javascript_framework",
+        "category": "web_technology",
         "recommendation": "наблюдать",
         "relevance_score": 0,
         "status": "ok",
-        "summary": "I Made an Application Development Framework for Rust",
+        "summary": "I built an Application Development Framework for Rust",
         "tags": [
-          "javascript",
+          "rust",
           "framework",
-          "applications"
+          "application building"
         ],
-        "why_it_matters": "This is a new Rust framework that allows developers to build applications. It is a  "
+        "why_it_matters": "This is a framework that allows developers to build applications using Rust. It is a new,"
       },
       "id": "hackernews:51142241",
       "metadata": {
@@ -309,17 +313,17 @@
     },
     {
       "analysis": {
-        "category": "javascript_framework",
+        "category": "web_technology",
         "recommendation": "наблюдать",
         "relevance_score": 0,
         "status": "ok",
         "summary": "Tico – Run Autonomous Companies",
         "tags": [
-          "javascript",
-          "framework",
+          "autonomous",
+          "companies",
           "run"
         ],
-        "why_it_matters": "This is a new open source system that allows developers to run autonomous companies. It is a  "
+        "why_it_matters": "This is a project that aims to build a system for running autonomous companies. It is a new,"
       },
       "id": "hackernews:51149719",
       "metadata": {
@@ -393,10 +397,10 @@
         "summary": "Anyone Remember How YC Started and Aaron Swartz?",
         "tags": [
           "javascript",
-          "javascript_framework",
-          "javascript_library"
+          "framework",
+          "javascript_framework"
         ],
-        "why_it_matters": "The article discusses the history of the YC (Y Combinator) startup, including the founding members, "
+        "why_it_matters": "Описание и история YC (Y Combinator) и его автора, Aaron Swartz, помогает понять, как это может быть"
       },
       "id": "hackernews:51031691",
       "metadata": {
@@ -465,10 +469,10 @@
         "summary": "Show HN: Partingclouds a tool for getting your data out of Apple Shared Albums",
         "tags": [
           "javascript",
-          "javascript_framework",
-          "javascript_library"
+          "framework",
+          "javascript_framework"
         ],
-        "why_it_matters": "The article discusses a tool for retrieving data from Apple's shared albums, which is a common use"
+        "why_it_matters": "Приложение Partingclouds помогает пользователям извлечь данные из Apple Shared Albums, что может пом"
       },
       "id": "hackernews:51119965",
       "metadata": {
@@ -538,40 +542,39 @@
         "recommendation": "наблюдать",
         "relevance_score": 0,
         "status": "ok",
-        "summary": "Show HN: A language server for PSS, the chip-verification stimulus language",
+        "summary": "Show HN: OSS Private Small-Team Hub for Apps on Tailscale",
         "tags": [
           "javascript",
-          "javascript_framework",
-          "javascript_library"
+          "framework",
+          "javascript_framework"
         ],
-        "why_it_matters": "The article discusses a language server for the PSS (Programs and Systems Specification) language, a"
+        "why_it_matters": "Приложение OSS Private Small-Team Hub для Apps на Tailscale помогает пользователям извлечь данные из"
       },
-      "id": "hackernews:51144026",
+      "id": "hackernews:51153092",
       "metadata": {
-        "author": "why_prem",
+        "author": "fritzpaz",
         "comments": 0,
-        "hn_url": "https://news.ycombinator.com/item?id=51144026",
-        "points": 2,
+        "hn_url": "https://news.ycombinator.com/item?id=51153092",
+        "points": 1,
         "topics": [
           "css_tools"
         ]
       },
-      "published_at": "2027-01-01T07:44:37Z",
+      "published_at": "2027-01-01T22:31:26Z",
       "raw": {
         "_highlightResult": {
           "author": {
             "matchLevel": "none",
             "matchedWords": [],
-            "value": "why_prem"
+            "value": "fritzpaz"
           },
           "story_text": {
             "fullyHighlighted": false,
-            "matchLevel": "full",
+            "matchLevel": "partial",
             "matchedWords": [
-              "css",
               "tool"
             ],
-            "value": "I wrote a language server and a VS Code extension for <em>PSS</em> because I wanted to be able to visualise what I am writing (and maybe, speed things up with autocompletion).<p>I work with clients who need us to write test libraries in <em>PSS</em>. I had codebases that exceeded 15,000 lines (a very conservative estimate, I think it was over 20k at least), with one file over 10k lines. Going to definitions, finding references and autocompletion was a headache; and looking at all of that in plain text was boring. Syntax highlighting was the first goal of the VS Code extension, which later led to developing the LSP server for autocompletion and IntelliSense. Highlighting makes code easier on the eyes :P<p>Portable Test and Stimulus Standard (<em>PSS</em>) is an Accellera standard language for chip verification. You describe 'actions' (units of behaviour, along with what each one needs and produces) and combine them into a 'scenario'. <em>PSS</em> <em>tools</em> then generate tests for you to run in simulation, emulation or IIP-VIP setups (C code on a processor or IIP side, with a VIP environment on the other).<p>You write one test spec and it stays portable across multiple test setups. Need SV for one and C for another? The same spec covers both. Tests stay reproducible across the different stages of chip development - pre to post silicon.<p>The server does diagnostics, autocompletion, hover, go to definition, find references and formatting. It's built to run for any editor that can support the Language Server Protocol (thanks Microsoft!) - including the infamous vim :D<p>It doesn't support constraint solving (at least for now) so you might need a standard <em>PSS</em> <em>tool</em> like VC Portable Stimulus (by Synopsys), Perspec (by Cadence), Questa Portable Stimulus (by Siemens), and others.<p>To try it in VS Code, simply go onto this link and click install - <a href=\"https://marketplace.visualstudio.com/items?itemName=darshan.dsp-vsc-pss\" rel=\"nofollow\">https://marketplace.visualstudio.com/items?itemName=darshan....</a><p>Using a VS Code-like editor (Antigravity, Cursor IDE, etc.)? Get the extension from OpenVSX (<a href=\"https://open-vsx.org/extension/Darshan/dsp-vsc-pss\" rel=\"nofollow\">https://open-vsx.org/extension/Darshan/dsp-vsc-<em>pss</em></a>) or simply search for &quot;<em>PSS</em>&quot; in your extensions tab.<p>Check out the source code for the VS Code extension here - <a href=\"https://github.com/thisisthedarshan/vscode-pss\" rel=\"nofollow\">https://github.com/thisisthedarshan/vscode-<em>pss</em></a><p>For other editors: npm install -g <em>pss</em>-langserver<p>Check out the GitHub page to set it up for your IDE - <a href=\"https://github.com/thisisthedarshan/pss-langserver/blob/main/IDE-Setup.md\" rel=\"nofollow\">https://github.com/thisisthedarshan/<em>pss</em>-langserver/blob/main...</a><p>The server is GPL-3.0 and the extension is MIT. If you write <em>PSS</em>, I'd like to know what it gets wrong on your code. I'm also happy to hear from people who have built language servers for other niche languages."
+            "value": "Small internal <em>tool</em>. Main problem it solves is small organization sharing of applications across devices without using the open internet and depending on AI providers for their black-box infra.<p>All feedback welcome"
           },
           "title": {
             "fullyHighlighted": false,
@@ -579,39 +582,36 @@
             "matchedWords": [
               "css"
             ],
-            "value": "Show HN: A language server for <em>PSS</em>, the chip-verification stimulus language"
+            "value": "Show HN: <em>OSS</em> Private Small-Team Hub for Apps on Tailscale"
           },
           "url": {
-            "fullyHighlighted": false,
-            "matchLevel": "partial",
-            "matchedWords": [
-              "css"
-            ],
-            "value": "https://www.npmjs.com/package/<em>pss</em>-langserver"
+            "matchLevel": "none",
+            "matchedWords": [],
+            "value": "https://github.com/Data-Hippo/agent-app-hub"
           }
         },
         "_tags": [
           "story",
-          "author_why_prem",
-          "story_51144026",
+          "author_fritzpaz",
+          "story_51153092",
           "show_hn"
         ],
-        "author": "why_prem",
-        "created_at": "2027-01-01T07:44:37Z",
-        "created_at_i": 1798789477,
+        "author": "fritzpaz",
+        "created_at": "2027-01-01T22:31:26Z",
+        "created_at_i": 1798842686,
         "num_comments": 0,
-        "objectID": "51144026",
-        "points": 2,
-        "story_id": 51144026,
-        "story_text": "I wrote a language server and a VS Code extension for PSS because I wanted to be able to visualise what I am writing (and maybe, speed things up with autocompletion).<p>I work with clients who need us to write test libraries in PSS. I had codebases that exceeded 15,000 lines (a very conservative estimate, I think it was over 20k at least), with one file over 10k lines. Going to definitions, finding references and autocompletion was a headache; and looking at all of that in plain text was boring. Syntax highlighting was the first goal of the VS Code extension, which later led to developing the LSP server for autocompletion and IntelliSense. Highlighting makes code easier on the eyes :P<p>Portable Test and Stimulus Standard (PSS) is an Accellera standard language for chip verification. You describe &#x27;actions&#x27; (units of behaviour, along with what each one needs and produces) and combine them into a &#x27;scenario&#x27;. PSS tools then generate tests for you to run in simulation, emulation or IIP-VIP setups (C code on a processor or IIP side, with a VIP environment on the other).<p>You write one test spec and it stays portable across multiple test setups. Need SV for one and C for another? The same spec covers both. Tests stay reproducible across the different stages of chip development - pre to post silicon.<p>The server does diagnostics, autocompletion, hover, go to definition, find references and formatting. It&#x27;s built to run for any editor that can support the Language Server Protocol (thanks Microsoft!) - including the infamous vim :D<p>It doesn&#x27;t support constraint solving (at least for now) so you might need a standard PSS tool like VC Portable Stimulus (by Synopsys), Perspec (by Cadence), Questa Portable Stimulus (by Siemens), and others.<p>To try it in VS Code, simply go onto this link and click install - <a href=\"https:&#x2F;&#x2F;marketplace.visualstudio.com&#x2F;items?itemName=darshan.dsp-vsc-pss\" rel=\"nofollow\">https:&#x2F;&#x2F;marketplace.visualstudio.com&#x2F;items?itemName=darshan....</a><p>Using a VS Code-like editor (Antigravity, Cursor IDE, etc.)? Get the extension from OpenVSX (<a href=\"https:&#x2F;&#x2F;open-vsx.org&#x2F;extension&#x2F;Darshan&#x2F;dsp-vsc-pss\" rel=\"nofollow\">https:&#x2F;&#x2F;open-vsx.org&#x2F;extension&#x2F;Darshan&#x2F;dsp-vsc-pss</a>) or simply search for &quot;PSS&quot; in your extensions tab.<p>Check out the source code for the VS Code extension here - <a href=\"https:&#x2F;&#x2F;github.com&#x2F;thisisthedarshan&#x2F;vscode-pss\" rel=\"nofollow\">https:&#x2F;&#x2F;github.com&#x2F;thisisthedarshan&#x2F;vscode-pss</a><p>For other editors: npm install -g pss-langserver<p>Check out the GitHub page to set it up for your IDE - <a href=\"https:&#x2F;&#x2F;github.com&#x2F;thisisthedarshan&#x2F;pss-langserver&#x2F;blob&#x2F;main&#x2F;IDE-Setup.md\" rel=\"nofollow\">https:&#x2F;&#x2F;github.com&#x2F;thisisthedarshan&#x2F;pss-langserver&#x2F;blob&#x2F;main...</a><p>The server is GPL-3.0 and the extension is MIT. If you write PSS, I&#x27;d like to know what it gets wrong on your code. I&#x27;m also happy to hear from people who have built language servers for other niche languages.",
-        "title": "Show HN: A language server for PSS, the chip-verification stimulus language",
-        "updated_at": "2027-01-01T20:49:10Z",
-        "url": "https://www.npmjs.com/package/pss-langserver"
+        "objectID": "51153092",
+        "points": 1,
+        "story_id": 51153092,
+        "story_text": "Small internal tool. Main problem it solves is small organization sharing of applications across devices without using the open internet and depending on AI providers for their black-box infra.<p>All feedback welcome",
+        "title": "Show HN: OSS Private Small-Team Hub for Apps on Tailscale",
+        "updated_at": "2027-01-01T22:36:43Z",
+        "url": "https://github.com/Data-Hippo/agent-app-hub"
       },
       "source": "hackernews",
-      "summary": "I wrote a language server and a VS Code extension for PSS because I wanted to be able to visualise what I am writing (and maybe, speed things up with autocompletion).<p>I work with clients who need us to write test libraries in PSS. I had codebases that exceeded 15,000 lines (a very conservative estimate, I think it was over 20k at least), with one file over 10k lines. Going to definitions, finding references and autocompletion was a headache; and looking at all of that in plain text was boring. Syntax highlighting was the first goal of the VS Code extension, which later led to developing the LSP server for autocompletion and IntelliSense. Highlighting makes code easier on the eyes :P<p>Portable Test and Stimulus Standard (PSS) is an Accellera standard language for chip verification. You describe &#x27;actions&#x27; (units of behaviour, along with what each one needs and produces) and combine them into a &#x27;scenario&#x27;. PSS tools then generate tests for you to run in simulation, emulation or IIP-VIP setups (C code on a processor or IIP side, with a VIP environment on the other).<p>You write one test spec and it stays portable across multiple test setups. Need SV for one and C for another? The same spec covers both. Tests stay reproducible across the different stages of chip development - pre to post silicon.<p>The server does diagnostics, autocompletion, hover, go to definition, find references and formatting. It&#x27;s built to run for any editor that can support the Language Server Protocol (thanks Microsoft!) - including the infamous vim :D<p>It doesn&#x27;t support constraint solving (at least for now) so you might need a standard PSS tool like VC Portable Stimulus (by Synopsys), Perspec (by Cadence), Questa Portable Stimulus (by Siemens), and others.<p>To try it in VS Code, simply go onto this link and click install - <a href=\"https:&#x2F;&#x2F;marketplace.visualstudio.com&#x2F;items?itemName=darshan.dsp-vsc-pss\" rel=\"nofollow\">https:&#x2F;&#x2F;marketplace.visualstudio.com&#x2F;items?itemName=darshan....</a><p>Using a VS Code-like editor (Antigravity, Cursor IDE, etc.)? Get the extension from OpenVSX (<a href=\"https:&#x2F;&#x2F;open-vsx.org&#x2F;extension&#x2F;Darshan&#x2F;dsp-vsc-pss\" rel=\"nofollow\">https:&#x2F;&#x2F;open-vsx.org&#x2F;extension&#x2F;Darshan&#x2F;dsp-vsc-pss</a>) or simply search for &quot;PSS&quot; in your extensions tab.<p>Check out the source code for the VS Code extension here - <a href=\"https:&#x2F;&#x2F;github.com&#x2F;thisisthedarshan&#x2F;vscode-pss\" rel=\"nofollow\">https:&#x2F;&#x2F;github.com&#x2F;thisisthedarshan&#x2F;vscode-pss</a><p>For other editors: npm install -g pss-langserver<p>Check out the GitHub page to set it up for your IDE - <a href=\"https:&#x2F;&#x2F;github.com&#x2F;thisisthedarshan&#x2F;pss-langserver&#x2F;blob&#x2F;main&#x2F;IDE-Setup.md\" rel=\"nofollow\">https:&#x2F;&#x2F;github.com&#x2F;thisisthedarshan&#x2F;pss-langserver&#x2F;blob&#x2F;main...</a><p>The server is GPL-3.0 and the extension is MIT. If you write PSS, I&#x27;d like to know what it gets wrong on your code. I&#x27;m also happy to hear from people who have built language servers for other niche languages.",
-      "title": "Show HN: A language server for PSS, the chip-verification stimulus language",
-      "url": "https://www.npmjs.com/package/pss-langserver"
+      "summary": "Small internal tool. Main problem it solves is small organization sharing of applications across devices without using the open internet and depending on AI providers for their black-box infra.<p>All feedback welcome",
+      "title": "Show HN: OSS Private Small-Team Hub for Apps on Tailscale",
+      "url": "https://github.com/Data-Hippo/agent-app-hub"
     },
     {
       "analysis": {
@@ -622,10 +622,10 @@
         "summary": "Show HN: Universal Code Maker, QR and barcode generators with labels and guides",
         "tags": [
           "javascript",
-          "javascript_framework",
-          "javascript_library"
+          "framework",
+          "javascript_framework"
         ],
-        "why_it_matters": "The article discusses a code generator that can generate QR codes and barcodes with labels and"
+        "why_it_matters": "Приложение Universal Code Maker, QR and barcode generators with labels and guides помогает пользоват"
       },
       "id": "hackernews:50906378",
       "metadata": {
@@ -698,10 +698,10 @@
         "summary": "Show HN: Self-hosting Rust compiler from the Language Reference (badr)",
         "tags": [
           "javascript",
-          "javascript_framework",
-          "javascript_library"
+          "framework",
+          "javascript_framework"
         ],
-        "why_it_matters": "The article discusses a Rust compiler that can be self-hosted from the Language Reference (badr),"
+        "why_it_matters": "Приложение Self-hosting Rust compiler from the Language Reference (badr) помогает пользователю извле"
       },
       "id": "hackernews:51137639",
       "metadata": {
@@ -766,7 +766,7 @@
     {
       "analysis": {
         "category": "javascript_framework",
-        "recommendation": "наблюдать",
+        "recommendation": "пропустить",
         "relevance_score": 0,
         "status": "ok",
         "summary": "Why build another JavaScript framework when we have React, Vue, and Angular?",
@@ -775,7 +775,7 @@
           "vue",
           "angular"
         ],
-        "why_it_matters": "The authors argue that React, Vue, and Angular are not the best frameworks for JavaScript and that a"
+        "why_it_matters": "The article discusses the reasons why developers might choose to build a new JavaScript framework, a"
       },
       "id": "hackernews:50898411",
       "metadata": {
@@ -837,16 +837,16 @@
     {
       "analysis": {
         "category": "javascript_library",
-        "recommendation": "наблюдать",
+        "recommendation": "пропустить",
         "relevance_score": 0,
         "status": "ok",
         "summary": "Show HN: Monsieur No No, an arcade game with no image or audio files",
         "tags": [
           "arcade",
           "game",
-          "JavaScript"
+          "no-image"
         ],
-        "why_it_matters": "The author describes how he created Monsieur No No, an arcade game with no image or audio files, and"
+        "why_it_matters": "The article describes Monsieur No No, an arcade game that has no image or audio files, which is a"
       },
       "id": "hackernews:51103735",
       "metadata": {
@@ -912,16 +912,90 @@
     {
       "analysis": {
         "category": "css_tool",
-        "recommendation": "наблюдать",
+        "recommendation": "пропустить",
+        "relevance_score": 0,
+        "status": "ok",
+        "summary": "Show HN: Convert Japanese invoice PDFs to CSV in the browser, no upload",
+        "tags": [
+          "invoice",
+          "csv",
+          "pdf"
+        ],
+        "why_it_matters": "The article discusses a JavaScript library that converts Japanese invoice PDFs to CSV in the browser"
+      },
+      "id": "hackernews:51147289",
+      "metadata": {
+        "author": "temanashi",
+        "comments": 0,
+        "hn_url": "https://news.ycombinator.com/item?id=51147289",
+        "points": 2,
+        "topics": [
+          "css_tools"
+        ]
+      },
+      "published_at": "2027-01-01T14:36:26Z",
+      "raw": {
+        "_highlightResult": {
+          "author": {
+            "matchLevel": "none",
+            "matchedWords": [],
+            "value": "temanashi"
+          },
+          "title": {
+            "fullyHighlighted": false,
+            "matchLevel": "partial",
+            "matchedWords": [
+              "css"
+            ],
+            "value": "Show HN: Convert Japanese invoice PDFs to <em>CSV</em> in the browser, no upload"
+          },
+          "url": {
+            "fullyHighlighted": false,
+            "matchLevel": "partial",
+            "matchedWords": [
+              "tool"
+            ],
+            "value": "https://temanashi.pages.dev/<em>tool</em>"
+          }
+        },
+        "_tags": [
+          "story",
+          "author_temanashi",
+          "story_51147289",
+          "show_hn"
+        ],
+        "author": "temanashi",
+        "children": [
+          51147292
+        ],
+        "created_at": "2027-01-01T14:36:26Z",
+        "created_at_i": 1798814186,
+        "num_comments": 0,
+        "objectID": "51147289",
+        "points": 2,
+        "story_id": 51147289,
+        "title": "Show HN: Convert Japanese invoice PDFs to CSV in the browser, no upload",
+        "updated_at": "2027-01-01T23:31:26Z",
+        "url": "https://temanashi.pages.dev/tool"
+      },
+      "source": "hackernews",
+      "summary": "",
+      "title": "Show HN: Convert Japanese invoice PDFs to CSV in the browser, no upload",
+      "url": "https://temanashi.pages.dev/tool"
+    },
+    {
+      "analysis": {
+        "category": "web_technology",
+        "recommendation": "пропустить",
         "relevance_score": 0,
         "status": "ok",
         "summary": "Show HN: Surveil.watch – Magic: The Gathering Meta Viewer (Node.js, SQLite)",
         "tags": [
-          "Magic: The Gathering",
-          "Meta Viewer",
-          "CSS"
+          "meta",
+          "viewer",
+          "meta-viewer"
         ],
-        "why_it_matters": "The author describes how he created Surveil.watch, a Magic: The Gathering Meta Viewer for Node.js,"
+        "why_it_matters": "The article describes a JavaScript library that allows users to view the Meta Viewer of Magic: The"
       },
       "id": "hackernews:50867547",
       "metadata": {
@@ -987,16 +1061,16 @@
     {
       "analysis": {
         "category": "web_technology",
-        "recommendation": "наблюдать",
+        "recommendation": "пропустить",
         "relevance_score": 0,
         "status": "ok",
-        "summary": "Show HN: Helios ADE, all your coding agents in single chat, across machines",
+        "summary": "Helios ADE, all your coding agents in single chat, across machines",
         "tags": [
-          "Helios",
-          "AI",
+          "coding",
+          "agents",
           "chatbot"
         ],
-        "why_it_matters": "The author describes how he created Helios ADE, a chatbot that can answer questions across multiple"
+        "why_it_matters": "The article describes Helios ADE, a chatbot that allows users to interact with their coding agents"
       },
       "id": "hackernews:51135972",
       "metadata": {
@@ -1060,17 +1134,17 @@
     },
     {
       "analysis": {
-        "category": "web_technology",
-        "recommendation": "наблюдать",
+        "category": "javascript_framework",
+        "recommendation": "пропустить",
         "relevance_score": 0,
         "status": "ok",
         "summary": "Show HN: Graphvein – Trace calls to handlers and tables across repos, no LLM",
         "tags": [
-          "Graphvein",
-          "LLM",
-          "tools"
+          "javascript",
+          "library",
+          "framework"
         ],
-        "why_it_matters": "The author describes how he created Graphvein, a tool that can trace calls to handlers and tables"
+        "why_it_matters": "This is a JavaScript library that allows you to trace calls to handlers and tables across your code,"
       },
       "id": "hackernews:50656925",
       "metadata": {
@@ -1144,13 +1218,13 @@
         "recommendation": "пропустить",
         "relevance_score": 0,
         "status": "ok",
-        "summary": "ES3D – Making 3D files up to 700 times smaller",
+        "summary": "Show HN: ES3D – Making 3D files up to 700 times smaller",
         "tags": [
-          "ES3D",
-          "3D",
-          "compression"
+          "javascript",
+          "library",
+          "framework"
         ],
-        "why_it_matters": "JavaScript library on np"
+        "why_it_matters": "This is a JavaScript library that compresses 3D files by sending them as a description of shapes"
       },
       "id": "hackernews:51061491",
       "metadata": {
@@ -1197,8 +1271,8 @@
           51146932,
           51145584,
           51132806,
-          51131433,
           51117827,
+          51131433,
           51118533,
           51087349,
           51062127,
@@ -1216,7 +1290,7 @@
         "story_id": 51061491,
         "story_text": "ES3D compresses 3D files by sending them as a description of shapes rather than tessellated triangles. Procedural scenes come out 30–696 times smaller than the smallest glTF variant, Draco included, when working on models that can be built from shapes and repetition. It is a JavaScript library on npm.<p>Open-source under Apache-2.0 at <a href=\"https:&#x2F;&#x2F;github.com&#x2F;bitilia&#x2F;es3d\" rel=\"nofollow\">https:&#x2F;&#x2F;github.com&#x2F;bitilia&#x2F;es3d</a> with documentation at <a href=\"https:&#x2F;&#x2F;es3d.org&#x2F;\" rel=\"nofollow\">https:&#x2F;&#x2F;es3d.org&#x2F;</a><p>Feedback wanted: What scenes can I add to the demos? What integrations do I need to work on to make this easier to integrate for you personally? How could I test the usability of the format for modelling done by LLMs?",
         "title": "Show HN: ES3D – Making 3D files up to 700 times smaller",
-        "updated_at": "2027-01-01T16:50:11Z"
+        "updated_at": "2027-01-02T01:44:27Z"
       },
       "source": "hackernews",
       "summary": "ES3D compresses 3D files by sending them as a description of shapes rather than tessellated triangles. Procedural scenes come out 30–696 times smaller than the smallest glTF variant, Draco included, when working on models that can be built from shapes and repetition. It is a JavaScript library on npm.<p>Open-source under Apache-2.0 at <a href=\"https:&#x2F;&#x2F;github.com&#x2F;bitilia&#x2F;es3d\" rel=\"nofollow\">https:&#x2F;&#x2F;github.com&#x2F;bitilia&#x2F;es3d</a> with documentation at <a href=\"https:&#x2F;&#x2F;es3d.org&#x2F;\" rel=\"nofollow\">https:&#x2F;&#x2F;es3d.org&#x2F;</a><p>Feedback wanted: What scenes can I add to the demos? What integrations do I need to work on to make this easier to integrate for you personally? How could I test the usability of the format for modelling done by LLMs?",
@@ -1229,39 +1303,40 @@
         "recommendation": "пропустить",
         "relevance_score": 0,
         "status": "ok",
-        "summary": "Ixway – OSS AI gateway for coding agents, apps and teams in Elixir",
+        "summary": "Show HN: A language server for PSS, the chip-verification stimulus language",
         "tags": [
-          "Ixway",
-          "AI",
-          "OSS"
+          "javascript",
+          "library",
+          "framework"
         ],
-        "why_it_matters": "JavaScript library on np"
+        "why_it_matters": "This is a JavaScript library that allows you to write code that can be executed by a language server"
       },
-      "id": "hackernews:51108296",
+      "id": "hackernews:51144026",
       "metadata": {
-        "author": "bloff",
-        "comments": 1,
-        "hn_url": "https://news.ycombinator.com/item?id=51108296",
-        "points": 7,
+        "author": "why_prem",
+        "comments": 0,
+        "hn_url": "https://news.ycombinator.com/item?id=51144026",
+        "points": 2,
         "topics": [
           "css_tools"
         ]
       },
-      "published_at": "2026-12-29T19:07:27Z",
+      "published_at": "2027-01-01T07:44:37Z",
       "raw": {
         "_highlightResult": {
           "author": {
             "matchLevel": "none",
             "matchedWords": [],
-            "value": "bloff"
+            "value": "why_prem"
           },
           "story_text": {
             "fullyHighlighted": false,
-            "matchLevel": "partial",
+            "matchLevel": "full",
             "matchedWords": [
+              "css",
               "tool"
             ],
-            "value": "Hey Hacker News! We wanted to share a project we've been working on for the past few months that we recently officially open-sourced (AGPL-3.0).<p>My colleague and I kept finding ourselves in the same couple of conversations regarding AI visibility, governance and cost-control: so we started playing around with some of the existing solutions out there (LiteLLM, Bifrost, OpenRouter, etc.), but none of them really did what we wanted.<p>We also grappled with the fact that we have all this extra, unused compute lying around locally in our homelabs (Mac Minis, Laptops, GPUs) that - while not powerful enough to run the largest open-weight models - could still handle some medium sized models for small tasks.<p>So we built Ixway! It's a performant AI gateway/router that enables insight and control over how your agents, apps and users interact with LLMs. It's fully self-hosted and open-source. We have a number of features geared towards enterprises, but we wanted to also make sure the experience for a single user homelabber was pleasant too: so it also works super well with various LLM subscription accounts to simplify giving your agents an API interface to request inference through.<p>Ixway enables session replay down to individual <em>tool</em> calls, identifies wasted context, and enables experimenting with local-first inference without changing your applications.<p>Under the hood it uses Elixir/OTP, has streaming backpressure and keeps Postgres off the inference request path to allow Ixway to only introduce added request latency in the order of microseconds <i>with</i> intelligence enabled on requests: all running on pretty minimal compute requirements.<p>We'd love for you to check it out and provide any feedback!<p>- Interactive demo — <a href=\"https://ixway.ai/#session-example\" rel=\"nofollow\">https://ixway.ai/#session-example</a>\n- Product Hunt (if that's your thing) — <a href=\"https://www.producthunt.com/products/ixway\" rel=\"nofollow\">https://www.producthunt.com/products/ixway</a>"
+            "value": "I wrote a language server and a VS Code extension for <em>PSS</em> because I wanted to be able to visualise what I am writing (and maybe, speed things up with autocompletion).<p>I work with clients who need us to write test libraries in <em>PSS</em>. I had codebases that exceeded 15,000 lines (a very conservative estimate, I think it was over 20k at least), with one file over 10k lines. Going to definitions, finding references and autocompletion was a headache; and looking at all of that in plain text was boring. Syntax highlighting was the first goal of the VS Code extension, which later led to developing the LSP server for autocompletion and IntelliSense. Highlighting makes code easier on the eyes :P<p>Portable Test and Stimulus Standard (<em>PSS</em>) is an Accellera standard language for chip verification. You describe 'actions' (units of behaviour, along with what each one needs and produces) and combine them into a 'scenario'. <em>PSS</em> <em>tools</em> then generate tests for you to run in simulation, emulation or IIP-VIP setups (C code on a processor or IIP side, with a VIP environment on the other).<p>You write one test spec and it stays portable across multiple test setups. Need SV for one and C for another? The same spec covers both. Tests stay reproducible across the different stages of chip development - pre to post silicon.<p>The server does diagnostics, autocompletion, hover, go to definition, find references and formatting. It's built to run for any editor that can support the Language Server Protocol (thanks Microsoft!) - including the infamous vim :D<p>It doesn't support constraint solving (at least for now) so you might need a standard <em>PSS</em> <em>tool</em> like VC Portable Stimulus (by Synopsys), Perspec (by Cadence), Questa Portable Stimulus (by Siemens), and others.<p>To try it in VS Code, simply go onto this link and click install - <a href=\"https://marketplace.visualstudio.com/items?itemName=darshan.dsp-vsc-pss\" rel=\"nofollow\">https://marketplace.visualstudio.com/items?itemName=darshan....</a><p>Using a VS Code-like editor (Antigravity, Cursor IDE, etc.)? Get the extension from OpenVSX (<a href=\"https://open-vsx.org/extension/Darshan/dsp-vsc-pss\" rel=\"nofollow\">https://open-vsx.org/extension/Darshan/dsp-vsc-<em>pss</em></a>) or simply search for &quot;<em>PSS</em>&quot; in your extensions tab.<p>Check out the source code for the VS Code extension here - <a href=\"https://github.com/thisisthedarshan/vscode-pss\" rel=\"nofollow\">https://github.com/thisisthedarshan/vscode-<em>pss</em></a><p>For other editors: npm install -g <em>pss</em>-langserver<p>Check out the GitHub page to set it up for your IDE - <a href=\"https://github.com/thisisthedarshan/pss-langserver/blob/main/IDE-Setup.md\" rel=\"nofollow\">https://github.com/thisisthedarshan/<em>pss</em>-langserver/blob/main...</a><p>The server is GPL-3.0 and the extension is MIT. If you write <em>PSS</em>, I'd like to know what it gets wrong on your code. I'm also happy to hear from people who have built language servers for other niche languages."
           },
           "title": {
             "fullyHighlighted": false,
@@ -1269,58 +1344,53 @@
             "matchedWords": [
               "css"
             ],
-            "value": "Show HN: Ixway – <em>OSS</em> AI gateway for coding agents, apps and teams in Elixir"
+            "value": "Show HN: A language server for <em>PSS</em>, the chip-verification stimulus language"
           },
           "url": {
-            "matchLevel": "none",
-            "matchedWords": [],
-            "value": "https://github.com/Ixway-Labs/ixway"
+            "fullyHighlighted": false,
+            "matchLevel": "partial",
+            "matchedWords": [
+              "css"
+            ],
+            "value": "https://www.npmjs.com/package/<em>pss</em>-langserver"
           }
         },
         "_tags": [
           "story",
-          "author_bloff",
-          "story_51108296",
+          "author_why_prem",
+          "story_51144026",
           "show_hn"
         ],
-        "author": "bloff",
-        "children": [
-          51117286,
-          51145904,
-          51132594,
-          51129894,
-          51131685,
-          51118322
-        ],
-        "created_at": "2026-12-29T19:07:27Z",
-        "created_at_i": 1798571247,
-        "num_comments": 1,
-        "objectID": "51108296",
-        "points": 7,
-        "story_id": 51108296,
-        "story_text": "Hey Hacker News! We wanted to share a project we&#x27;ve been working on for the past few months that we recently officially open-sourced (AGPL-3.0).<p>My colleague and I kept finding ourselves in the same couple of conversations regarding AI visibility, governance and cost-control: so we started playing around with some of the existing solutions out there (LiteLLM, Bifrost, OpenRouter, etc.), but none of them really did what we wanted.<p>We also grappled with the fact that we have all this extra, unused compute lying around locally in our homelabs (Mac Minis, Laptops, GPUs) that - while not powerful enough to run the largest open-weight models - could still handle some medium sized models for small tasks.<p>So we built Ixway! It&#x27;s a performant AI gateway&#x2F;router that enables insight and control over how your agents, apps and users interact with LLMs. It&#x27;s fully self-hosted and open-source. We have a number of features geared towards enterprises, but we wanted to also make sure the experience for a single user homelabber was pleasant too: so it also works super well with various LLM subscription accounts to simplify giving your agents an API interface to request inference through.<p>Ixway enables session replay down to individual tool calls, identifies wasted context, and enables experimenting with local-first inference without changing your applications.<p>Under the hood it uses Elixir&#x2F;OTP, has streaming backpressure and keeps Postgres off the inference request path to allow Ixway to only introduce added request latency in the order of microseconds <i>with</i> intelligence enabled on requests: all running on pretty minimal compute requirements.<p>We&#x27;d love for you to check it out and provide any feedback!<p>- Interactive demo — <a href=\"https:&#x2F;&#x2F;ixway.ai&#x2F;#session-example\" rel=\"nofollow\">https:&#x2F;&#x2F;ixway.ai&#x2F;#session-example</a>\n- Product Hunt (if that&#x27;s your thing) — <a href=\"https:&#x2F;&#x2F;www.producthunt.com&#x2F;products&#x2F;ixway\" rel=\"nofollow\">https:&#x2F;&#x2F;www.producthunt.com&#x2F;products&#x2F;ixway</a>",
-        "title": "Show HN: Ixway – OSS AI gateway for coding agents, apps and teams in Elixir",
-        "updated_at": "2027-01-01T19:10:11Z",
-        "url": "https://github.com/Ixway-Labs/ixway"
+        "author": "why_prem",
+        "created_at": "2027-01-01T07:44:37Z",
+        "created_at_i": 1798789477,
+        "num_comments": 0,
+        "objectID": "51144026",
+        "points": 2,
+        "story_id": 51144026,
+        "story_text": "I wrote a language server and a VS Code extension for PSS because I wanted to be able to visualise what I am writing (and maybe, speed things up with autocompletion).<p>I work with clients who need us to write test libraries in PSS. I had codebases that exceeded 15,000 lines (a very conservative estimate, I think it was over 20k at least), with one file over 10k lines. Going to definitions, finding references and autocompletion was a headache; and looking at all of that in plain text was boring. Syntax highlighting was the first goal of the VS Code extension, which later led to developing the LSP server for autocompletion and IntelliSense. Highlighting makes code easier on the eyes :P<p>Portable Test and Stimulus Standard (PSS) is an Accellera standard language for chip verification. You describe &#x27;actions&#x27; (units of behaviour, along with what each one needs and produces) and combine them into a &#x27;scenario&#x27;. PSS tools then generate tests for you to run in simulation, emulation or IIP-VIP setups (C code on a processor or IIP side, with a VIP environment on the other).<p>You write one test spec and it stays portable across multiple test setups. Need SV for one and C for another? The same spec covers both. Tests stay reproducible across the different stages of chip development - pre to post silicon.<p>The server does diagnostics, autocompletion, hover, go to definition, find references and formatting. It&#x27;s built to run for any editor that can support the Language Server Protocol (thanks Microsoft!) - including the infamous vim :D<p>It doesn&#x27;t support constraint solving (at least for now) so you might need a standard PSS tool like VC Portable Stimulus (by Synopsys), Perspec (by Cadence), Questa Portable Stimulus (by Siemens), and others.<p>To try it in VS Code, simply go onto this link and click install - <a href=\"https:&#x2F;&#x2F;marketplace.visualstudio.com&#x2F;items?itemName=darshan.dsp-vsc-pss\" rel=\"nofollow\">https:&#x2F;&#x2F;marketplace.visualstudio.com&#x2F;items?itemName=darshan....</a><p>Using a VS Code-like editor (Antigravity, Cursor IDE, etc.)? Get the extension from OpenVSX (<a href=\"https:&#x2F;&#x2F;open-vsx.org&#x2F;extension&#x2F;Darshan&#x2F;dsp-vsc-pss\" rel=\"nofollow\">https:&#x2F;&#x2F;open-vsx.org&#x2F;extension&#x2F;Darshan&#x2F;dsp-vsc-pss</a>) or simply search for &quot;PSS&quot; in your extensions tab.<p>Check out the source code for the VS Code extension here - <a href=\"https:&#x2F;&#x2F;github.com&#x2F;thisisthedarshan&#x2F;vscode-pss\" rel=\"nofollow\">https:&#x2F;&#x2F;github.com&#x2F;thisisthedarshan&#x2F;vscode-pss</a><p>For other editors: npm install -g pss-langserver<p>Check out the GitHub page to set it up for your IDE - <a href=\"https:&#x2F;&#x2F;github.com&#x2F;thisisthedarshan&#x2F;pss-langserver&#x2F;blob&#x2F;main&#x2F;IDE-Setup.md\" rel=\"nofollow\">https:&#x2F;&#x2F;github.com&#x2F;thisisthedarshan&#x2F;pss-langserver&#x2F;blob&#x2F;main...</a><p>The server is GPL-3.0 and the extension is MIT. If you write PSS, I&#x27;d like to know what it gets wrong on your code. I&#x27;m also happy to hear from people who have built language servers for other niche languages.",
+        "title": "Show HN: A language server for PSS, the chip-verification stimulus language",
+        "updated_at": "2027-01-01T20:49:10Z",
+        "url": "https://www.npmjs.com/package/pss-langserver"
       },
       "source": "hackernews",
-      "summary": "Hey Hacker News! We wanted to share a project we&#x27;ve been working on for the past few months that we recently officially open-sourced (AGPL-3.0).<p>My colleague and I kept finding ourselves in the same couple of conversations regarding AI visibility, governance and cost-control: so we started playing around with some of the existing solutions out there (LiteLLM, Bifrost, OpenRouter, etc.), but none of them really did what we wanted.<p>We also grappled with the fact that we have all this extra, unused compute lying around locally in our homelabs (Mac Minis, Laptops, GPUs) that - while not powerful enough to run the largest open-weight models - could still handle some medium sized models for small tasks.<p>So we built Ixway! It&#x27;s a performant AI gateway&#x2F;router that enables insight and control over how your agents, apps and users interact with LLMs. It&#x27;s fully self-hosted and open-source. We have a number of features geared towards enterprises, but we wanted to also make sure the experience for a single user homelabber was pleasant too: so it also works super well with various LLM subscription accounts to simplify giving your agents an API interface to request inference through.<p>Ixway enables session replay down to individual tool calls, identifies wasted context, and enables experimenting with local-first inference without changing your applications.<p>Under the hood it uses Elixir&#x2F;OTP, has streaming backpressure and keeps Postgres off the inference request path to allow Ixway to only introduce added request latency in the order of microseconds <i>with</i> intelligence enabled on requests: all running on pretty minimal compute requirements.<p>We&#x27;d love for you to check it out and provide any feedback!<p>- Interactive demo — <a href=\"https:&#x2F;&#x2F;ixway.ai&#x2F;#session-example\" rel=\"nofollow\">https:&#x2F;&#x2F;ixway.ai&#x2F;#session-example</a>\n- Product Hunt (if that&#x27;s your thing) — <a href=\"https:&#x2F;&#x2F;www.producthunt.com&#x2F;products&#x2F;ixway\" rel=\"nofollow\">https:&#x2F;&#x2F;www.producthunt.com&#x2F;products&#x2F;ixway</a>",
-      "title": "Show HN: Ixway – OSS AI gateway for coding agents, apps and teams in Elixir",
-      "url": "https://github.com/Ixway-Labs/ixway"
+      "summary": "I wrote a language server and a VS Code extension for PSS because I wanted to be able to visualise what I am writing (and maybe, speed things up with autocompletion).<p>I work with clients who need us to write test libraries in PSS. I had codebases that exceeded 15,000 lines (a very conservative estimate, I think it was over 20k at least), with one file over 10k lines. Going to definitions, finding references and autocompletion was a headache; and looking at all of that in plain text was boring. Syntax highlighting was the first goal of the VS Code extension, which later led to developing the LSP server for autocompletion and IntelliSense. Highlighting makes code easier on the eyes :P<p>Portable Test and Stimulus Standard (PSS) is an Accellera standard language for chip verification. You describe &#x27;actions&#x27; (units of behaviour, along with what each one needs and produces) and combine them into a &#x27;scenario&#x27;. PSS tools then generate tests for you to run in simulation, emulation or IIP-VIP setups (C code on a processor or IIP side, with a VIP environment on the other).<p>You write one test spec and it stays portable across multiple test setups. Need SV for one and C for another? The same spec covers both. Tests stay reproducible across the different stages of chip development - pre to post silicon.<p>The server does diagnostics, autocompletion, hover, go to definition, find references and formatting. It&#x27;s built to run for any editor that can support the Language Server Protocol (thanks Microsoft!) - including the infamous vim :D<p>It doesn&#x27;t support constraint solving (at least for now) so you might need a standard PSS tool like VC Portable Stimulus (by Synopsys), Perspec (by Cadence), Questa Portable Stimulus (by Siemens), and others.<p>To try it in VS Code, simply go onto this link and click install - <a href=\"https:&#x2F;&#x2F;marketplace.visualstudio.com&#x2F;items?itemName=darshan.dsp-vsc-pss\" rel=\"nofollow\">https:&#x2F;&#x2F;marketplace.visualstudio.com&#x2F;items?itemName=darshan....</a><p>Using a VS Code-like editor (Antigravity, Cursor IDE, etc.)? Get the extension from OpenVSX (<a href=\"https:&#x2F;&#x2F;open-vsx.org&#x2F;extension&#x2F;Darshan&#x2F;dsp-vsc-pss\" rel=\"nofollow\">https:&#x2F;&#x2F;open-vsx.org&#x2F;extension&#x2F;Darshan&#x2F;dsp-vsc-pss</a>) or simply search for &quot;PSS&quot; in your extensions tab.<p>Check out the source code for the VS Code extension here - <a href=\"https:&#x2F;&#x2F;github.com&#x2F;thisisthedarshan&#x2F;vscode-pss\" rel=\"nofollow\">https:&#x2F;&#x2F;github.com&#x2F;thisisthedarshan&#x2F;vscode-pss</a><p>For other editors: npm install -g pss-langserver<p>Check out the GitHub page to set it up for your IDE - <a href=\"https:&#x2F;&#x2F;github.com&#x2F;thisisthedarshan&#x2F;pss-langserver&#x2F;blob&#x2F;main&#x2F;IDE-Setup.md\" rel=\"nofollow\">https:&#x2F;&#x2F;github.com&#x2F;thisisthedarshan&#x2F;pss-langserver&#x2F;blob&#x2F;main...</a><p>The server is GPL-3.0 and the extension is MIT. If you write PSS, I&#x27;d like to know what it gets wrong on your code. I&#x27;m also happy to hear from people who have built language servers for other niche languages.",
+      "title": "Show HN: A language server for PSS, the chip-verification stimulus language",
+      "url": "https://www.npmjs.com/package/pss-langserver"
     },
     {
       "analysis": {
-        "category": "css_framework",
+        "category": "javascript_framework",
         "recommendation": "пропустить",
         "relevance_score": 0,
         "status": "ok",
-        "summary": "Kerf – a CSS framework that fails the build on accessibility errors",
+        "summary": "Show HN: Kerf – a CSS framework that fails the build on accessibility errors",
         "tags": [
-          "Kerf",
-          "CSS",
-          "build"
+          "javascript",
+          "library",
+          "framework"
         ],
-        "why_it_matters": "CSS framework on np"
+        "why_it_matters": "This is a JavaScript library that allows you to create a CSS framework that can be used with WebKit"
       },
       "id": "hackernews:50795839",
       "metadata": {
@@ -1383,17 +1453,17 @@
     },
     {
       "analysis": {
-        "category": "web_technology",
+        "category": "javascript_framework",
         "recommendation": "пропустить",
         "relevance_score": 0,
         "status": "ok",
-        "summary": "XBill 2.1 game ported to WebAssembly",
+        "summary": "Show HN: XBill 2.1 game ported to WebAssembly",
         "tags": [
-          "XBill",
-          "WebAssembly",
-          "game"
+          "javascript",
+          "library",
+          "framework"
         ],
-        "why_it_matters": "WebAssembly port"
+        "why_it_matters": "This is a JavaScript library that allows you to write code that can be executed by a language server"
       },
       "id": "hackernews:51133719",
       "metadata": {
@@ -1457,84 +1527,9 @@
       "summary": "XBill is a Unix game from 1994 that shipped with many Linux distros in the early 2000s. You&#x27;re a sysadmin stopping little Bills from installing &quot;Wingdows&quot; on your computers.<p>This is a WebAssembly port of version 2.1. The game logic is almost untouched: I just added a web front end (web.c and page.js) alongside the existing GTK, Motif and Athena ones. The port was done using Opus 5.6.<p>Play: <a href=\"http:&#x2F;&#x2F;simone.computer&#x2F;xbill\" rel=\"nofollow\">http:&#x2F;&#x2F;simone.computer&#x2F;xbill</a>\nSource: <a href=\"https:&#x2F;&#x2F;github.com&#x2F;syxanash&#x2F;xbill-wasm\" rel=\"nofollow\">https:&#x2F;&#x2F;github.com&#x2F;syxanash&#x2F;xbill-wasm</a>",
       "title": "Show HN: XBill 2.1 game ported to WebAssembly",
       "url": "https://simone.computer/xbill/"
-    },
-    {
-      "analysis": {
-        "category": "other",
-        "recommendation": "пропустить",
-        "relevance_score": 0,
-        "status": "ok",
-        "summary": "mib – A 300KiB Vim-Style Markdown Scratchpad for Linux / Wayland",
-        "tags": [
-          "mib",
-          "vim",
-          "Markdown"
-        ],
-        "why_it_matters": "Markdown scratchpad"
-      },
-      "id": "hackernews:50456803",
-      "metadata": {
-        "author": "osigurdson",
-        "comments": 0,
-        "hn_url": "https://news.ycombinator.com/item?id=50456803",
-        "points": 4,
-        "topics": [
-          "javascript_frameworks"
-        ]
-      },
-      "published_at": "2026-11-11T18:33:24Z",
-      "raw": {
-        "_highlightResult": {
-          "author": {
-            "matchLevel": "none",
-            "matchedWords": [],
-            "value": "osigurdson"
-          },
-          "story_text": {
-            "fullyHighlighted": false,
-            "matchLevel": "full",
-            "matchedWords": [
-              "javascript",
-              "framework"
-            ],
-            "value": "I tend to make a lot of scratch notes as a way to help me think. These usually don't last very long and what does survive usually ends up in a git repo, a wiki or (most often) just gets thrown away.<p>I was using Obsidian for this, but gosh, 4 or 5 Electron processes just for throwaway notes seemed like overkill. Neovim is a better fit but I like it just the way it is for coding and didn't want to install any image plug-ins for that.<p>mib is a bit like a basic Vim editor, with a few Obsidian features cherry-picked and a workflow optimized around scratch notes (with just 9 glorious pages - no files or folders to organize).<p>It's called &quot;mib&quot; because it is, and always will be under 1MiB (currently &lt; 300KiB). Its a fully local, native app that is smaller than some <em>JavaScript</em> <em>frameworks</em>.<p>Disclosure: I still write a lot of code by hand but this project is 100% AI generated (Claude and Codex). I was a tough taskmaster though - we worked through a lot of approaches to arrive at something this small."
-          },
-          "title": {
-            "matchLevel": "none",
-            "matchedWords": [],
-            "value": "Show HN: mib – A 300KiB Vim-Style Markdown Scratchpad for Linux / Wayland"
-          },
-          "url": {
-            "matchLevel": "none",
-            "matchedWords": [],
-            "value": "https://github.com/osigurdson/mib"
-          }
-        },
-        "_tags": [
-          "story",
-          "author_osigurdson",
-          "story_50456803",
-          "show_hn"
-        ],
-        "author": "osigurdson",
-        "created_at": "2026-11-11T18:33:24Z",
-        "created_at_i": 1794422004,
-        "num_comments": 0,
-        "objectID": "50456803",
-        "points": 4,
-        "story_id": 50456803,
-        "story_text": "I tend to make a lot of scratch notes as a way to help me think. These usually don&#x27;t last very long and what does survive usually ends up in a git repo, a wiki or (most often) just gets thrown away.<p>I was using Obsidian for this, but gosh, 4 or 5 Electron processes just for throwaway notes seemed like overkill. Neovim is a better fit but I like it just the way it is for coding and didn&#x27;t want to install any image plug-ins for that.<p>mib is a bit like a basic Vim editor, with a few Obsidian features cherry-picked and a workflow optimized around scratch notes (with just 9 glorious pages - no files or folders to organize).<p>It&#x27;s called &quot;mib&quot; because it is, and always will be under 1MiB (currently &lt; 300KiB). Its a fully local, native app that is smaller than some JavaScript frameworks.<p>Disclosure: I still write a lot of code by hand but this project is 100% AI generated (Claude and Codex). I was a tough taskmaster though - we worked through a lot of approaches to arrive at something this small.",
-        "title": "Show HN: mib – A 300KiB Vim-Style Markdown Scratchpad for Linux / Wayland",
-        "updated_at": "2026-11-27T01:35:13Z",
-        "url": "https://github.com/osigurdson/mib"
-      },
-      "source": "hackernews",
-      "summary": "I tend to make a lot of scratch notes as a way to help me think. These usually don&#x27;t last very long and what does survive usually ends up in a git repo, a wiki or (most often) just gets thrown away.<p>I was using Obsidian for this, but gosh, 4 or 5 Electron processes just for throwaway notes seemed like overkill. Neovim is a better fit but I like it just the way it is for coding and didn&#x27;t want to install any image plug-ins for that.<p>mib is a bit like a basic Vim editor, with a few Obsidian features cherry-picked and a workflow optimized around scratch notes (with just 9 glorious pages - no files or folders to organize).<p>It&#x27;s called &quot;mib&quot; because it is, and always will be under 1MiB (currently &lt; 300KiB). Its a fully local, native app that is smaller than some JavaScript frameworks.<p>Disclosure: I still write a lot of code by hand but this project is 100% AI generated (Claude and Codex). I was a tough taskmaster though - we worked through a lot of approaches to arrive at something this small.",
-      "title": "Show HN: mib – A 300KiB Vim-Style Markdown Scratchpad for Linux / Wayland",
-      "url": "https://github.com/osigurdson/mib"
     }
   ],
-  "generated_at": "2027-01-01T21:35:17.800067+00:00",
+  "generated_at": "2027-01-02T04:40:44.240437+00:00",
   "schema_version": 1,
   "sources": {
     "css_frameworks": {

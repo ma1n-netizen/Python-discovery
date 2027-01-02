@@ -17,9 +17,9 @@
         "tags": [
           "javascript",
           "framework",
-          "agent building"
+          "coding agents"
         ],
-        "why_it_matters": "This is a JavaScript framework that allows developers to build agents for coding tasks. It is a new,"
+        "why_it_matters": "JavaScript framework for coding agents"
       },
       "id": "hackernews:51114697",
       "metadata": {
@@ -92,7 +92,7 @@
           "framework",
           "reverse engineering"
         ],
-        "why_it_matters": "This is a reverse engineering project that aims to understand the bytecode and integrity header of a"
+        "why_it_matters": "Reverse engineering bet365's bytecode VM and integrity header in Rust"
       },
       "id": "hackernews:51152264",
       "metadata": {
@@ -157,17 +157,17 @@
     },
     {
       "analysis": {
-        "category": "css_tool",
+        "category": "javascript_framework",
         "recommendation": "наблюдать",
         "relevance_score": 0,
         "status": "ok",
         "summary": "I made an improved octave clone using OSS projects for TDD",
         "tags": [
-          "css",
-          "tool",
+          "javascript",
+          "framework",
           "octave clone"
         ],
-        "why_it_matters": "This is a project that aims to improve the Octave project by creating a clone that is more suitable"
+        "why_it_matters": "I made an improved octave clone using OSS projects for TDD"
       },
       "id": "hackernews:51153183",
       "metadata": {
@@ -235,17 +235,17 @@
     },
     {
       "analysis": {
-        "category": "web_technology",
+        "category": "javascript_framework",
         "recommendation": "наблюдать",
         "relevance_score": 0,
         "status": "ok",
         "summary": "I built an Application Development Framework for Rust",
         "tags": [
-          "rust",
+          "javascript",
           "framework",
-          "application building"
+          "application"
         ],
-        "why_it_matters": "This is a framework that allows developers to build applications using Rust. It is a new,"
+        "why_it_matters": "I built an Application Development Framework for Rust"
       },
       "id": "hackernews:51142241",
       "metadata": {
@@ -313,17 +313,17 @@
     },
     {
       "analysis": {
-        "category": "web_technology",
+        "category": "javascript_framework",
         "recommendation": "наблюдать",
         "relevance_score": 0,
         "status": "ok",
         "summary": "Tico – Run Autonomous Companies",
         "tags": [
-          "autonomous",
-          "companies",
-          "run"
+          "javascript",
+          "framework",
+          "autonomous companies"
         ],
-        "why_it_matters": "This is a project that aims to build a system for running autonomous companies. It is a new,"
+        "why_it_matters": "Tico – Run Autonomous Companies"
       },
       "id": "hackernews:51149719",
       "metadata": {
@@ -370,7 +370,8 @@
         ],
         "author": "mchusma",
         "children": [
-          51149846
+          51149846,
+          51158745
         ],
         "created_at": "2027-01-01T18:01:23Z",
         "created_at_i": 1798826483,
@@ -380,7 +381,7 @@
         "story_id": 51149719,
         "story_text": "In 2026 I worked with 6 different companies to make them highly automated from the tops down. Today I’m sharing Tico, the open source system I&#x27;ve used to align humans+agents at companies with over $100M in combined revenue. Managing large volumes of agents has a number of issues that we solved, and we are releasing what we used to get there.<p>What is it?\nIt is a server, MCP, and frontend you can use the pieces of to align and control all your agents. Your agents running in Claude Code, OpenAI, etc all run here and interact with the other companies via the MCP. You can bring your own compute and AI subscriptions.<p>Who is it for?\nThis is for people managing organizations or departments (even solo founders). The focus is on the whole company, which includes go to market, software factories, and operations.<p>How does it align?\nThe main difference is this starts at the top. We create an org chart of your agents, with cascading goals, plans, tasks, updates, rules, etc. All agents and humans can see how things work together. Rules are decision models that run in between agent actions to prevent or steer agents towards any outcome in an easy way.<p>How does it control?\nIt offers shared password, compute, token management, budgets, controls and more. Pipelines can have steps with criteria.<p>UI:\nWe offer a out of the box UI but many create their own frontends to match their business function, and we encourage it. The backend provides primitives for things like a ranked inbox for humans.<p>What is it not?<p>- It&#x27;s not a replacement for ADEs like T3Code, Orca, etc. You can use it that way but many use those in combination with Tico.<p>- It&#x27;s not an agent itself. Agents are most often a repo running Claude Code, Antigravity, etc.<p>What have we done with it at companies?<p>- We have increased developer velocity 4x over using standard Claude Code&#x2F;Codex etc agents.<p>- We have grown revenue 100% in 6 months at one company powered by agents.<p>- We have won cases in arbitration managed 100% by Tico run by agents.<p>How we make money?\nTico is 100% free and open source. You can pay us for hosting and some tools, but these are mostly for convenience. Because we are experts at making companies more autonomous, our main offer is a fractional Chief AI Officer option for teams, where we will run this for them at transparent low pricing (compared to hiring).<p>Happy 2027! We think it will be a year of autonomous organizations, happy to keep learning with everyone.",
         "title": "Show HN: Tico – Run Autonomous Companies",
-        "updated_at": "2027-01-01T18:25:55Z",
+        "updated_at": "2027-01-02T11:03:43Z",
         "url": "https://tico.dev/"
       },
       "source": "hackernews",
@@ -398,9 +399,9 @@
         "tags": [
           "javascript",
           "framework",
-          "javascript_framework"
+          "web development"
         ],
-        "why_it_matters": "Описание и история YC (Y Combinator) и его автора, Aaron Swartz, помогает понять, как это может быть"
+        "why_it_matters": "The article discusses the history of the Y Combinator, a startup accelerator, and the life of Aaron "
       },
       "id": "hackernews:51031691",
       "metadata": {
@@ -470,9 +471,9 @@
         "tags": [
           "javascript",
           "framework",
-          "javascript_framework"
+          "web development"
         ],
-        "why_it_matters": "Приложение Partingclouds помогает пользователям извлечь данные из Apple Shared Albums, что может пом"
+        "why_it_matters": "The article discusses a tool for getting data out of Apple's shared albums, which is a common issue."
       },
       "id": "hackernews:51119965",
       "metadata": {
@@ -546,9 +547,9 @@
         "tags": [
           "javascript",
           "framework",
-          "javascript_framework"
+          "web development"
         ],
-        "why_it_matters": "Приложение OSS Private Small-Team Hub для Apps на Tailscale помогает пользователям извлечь данные из"
+        "why_it_matters": "The article discusses a private small-team hub for apps on Tailscale, which is a popular platform."
       },
       "id": "hackernews:51153092",
       "metadata": {
@@ -623,9 +624,9 @@
         "tags": [
           "javascript",
           "framework",
-          "javascript_framework"
+          "web development"
         ],
-        "why_it_matters": "Приложение Universal Code Maker, QR and barcode generators with labels and guides помогает пользоват"
+        "why_it_matters": "The article discusses a code generator tool that generates QR codes and barcodes, which can be used."
       },
       "id": "hackernews:50906378",
       "metadata": {
@@ -699,9 +700,9 @@
         "tags": [
           "javascript",
           "framework",
-          "javascript_framework"
+          "web development"
         ],
-        "why_it_matters": "Приложение Self-hosting Rust compiler from the Language Reference (badr) помогает пользователю извле"
+        "why_it_matters": "The article discusses a Rust compiler that can be self-hosted, which is a common issue."
       },
       "id": "hackernews:51137639",
       "metadata": {
@@ -775,7 +776,7 @@
           "vue",
           "angular"
         ],
-        "why_it_matters": "The article discusses the reasons why developers might choose to build a new JavaScript framework, a"
+        "why_it_matters": "The article discusses the advantages of using React, Vue, and Angular over other JavaScript-based UI"
       },
       "id": "hackernews:50898411",
       "metadata": {
@@ -846,7 +847,7 @@
           "game",
           "no-image"
         ],
-        "why_it_matters": "The article describes Monsieur No No, an arcade game that has no image or audio files, which is a"
+        "why_it_matters": "The article describes a new arcade game that uses no image or audio files, which is a significant"
       },
       "id": "hackernews:51103735",
       "metadata": {
@@ -921,7 +922,7 @@
           "csv",
           "pdf"
         ],
-        "why_it_matters": "The article discusses a JavaScript library that converts Japanese invoice PDFs to CSV in the browser"
+        "why_it_matters": "The article describes a new tool that converts Japanese invoice PDFs to CSV in the browser, without"
       },
       "id": "hackernews:51147289",
       "metadata": {
@@ -993,9 +994,9 @@
         "tags": [
           "meta",
           "viewer",
-          "meta-viewer"
+          "magic-the-gathering"
         ],
-        "why_it_matters": "The article describes a JavaScript library that allows users to view the Meta Viewer of Magic: The"
+        "why_it_matters": "The article describes a new tool that allows users to view the Meta Viewer for Magic: The Gathering"
       },
       "id": "hackernews:50867547",
       "metadata": {
@@ -1068,9 +1069,9 @@
         "tags": [
           "coding",
           "agents",
-          "chatbot"
+          "chat"
         ],
-        "why_it_matters": "The article describes Helios ADE, a chatbot that allows users to interact with their coding agents"
+        "why_it_matters": "The article describes a new tool that allows users to chat with their coding agents across machines"
       },
       "id": "hackernews:51135972",
       "metadata": {
@@ -1140,11 +1141,11 @@
         "status": "ok",
         "summary": "Show HN: Graphvein – Trace calls to handlers and tables across repos, no LLM",
         "tags": [
-          "javascript",
-          "library",
-          "framework"
+          "graphvein",
+          "tracing",
+          "repos"
         ],
-        "why_it_matters": "This is a JavaScript library that allows you to trace calls to handlers and tables across your code,"
+        "why_it_matters": "This is a JavaScript library that allows you to trace calls to handlers and tables across your repos"
       },
       "id": "hackernews:50656925",
       "metadata": {
@@ -1214,24 +1215,24 @@
     },
     {
       "analysis": {
-        "category": "javascript_framework",
+        "category": "javascript_library",
         "recommendation": "пропустить",
         "relevance_score": 0,
         "status": "ok",
         "summary": "Show HN: ES3D – Making 3D files up to 700 times smaller",
         "tags": [
-          "javascript",
-          "library",
-          "framework"
+          "es3d",
+          "compression",
+          "3d files"
         ],
-        "why_it_matters": "This is a JavaScript library that compresses 3D files by sending them as a description of shapes"
+        "why_it_matters": "This is a JavaScript library that compresses 3D files"
       },
       "id": "hackernews:51061491",
       "metadata": {
         "author": "bitilia",
         "comments": 1,
         "hn_url": "https://news.ycombinator.com/item?id=51061491",
-        "points": 12,
+        "points": 13,
         "topics": [
           "javascript_libraries"
         ]
@@ -1267,30 +1268,31 @@
         ],
         "author": "bitilia",
         "children": [
+          51159320,
           51067840,
           51146932,
           51145584,
           51132806,
           51117827,
-          51131433,
           51118533,
+          51131433,
           51087349,
           51062127,
-          51086128,
           51073083,
-          51103296,
+          51086128,
           51074357,
+          51103296,
           51086553
         ],
         "created_at": "2026-12-26T14:36:22Z",
         "created_at_i": 1798295782,
         "num_comments": 1,
         "objectID": "51061491",
-        "points": 12,
+        "points": 13,
         "story_id": 51061491,
         "story_text": "ES3D compresses 3D files by sending them as a description of shapes rather than tessellated triangles. Procedural scenes come out 30–696 times smaller than the smallest glTF variant, Draco included, when working on models that can be built from shapes and repetition. It is a JavaScript library on npm.<p>Open-source under Apache-2.0 at <a href=\"https:&#x2F;&#x2F;github.com&#x2F;bitilia&#x2F;es3d\" rel=\"nofollow\">https:&#x2F;&#x2F;github.com&#x2F;bitilia&#x2F;es3d</a> with documentation at <a href=\"https:&#x2F;&#x2F;es3d.org&#x2F;\" rel=\"nofollow\">https:&#x2F;&#x2F;es3d.org&#x2F;</a><p>Feedback wanted: What scenes can I add to the demos? What integrations do I need to work on to make this easier to integrate for you personally? How could I test the usability of the format for modelling done by LLMs?",
         "title": "Show HN: ES3D – Making 3D files up to 700 times smaller",
-        "updated_at": "2027-01-02T01:44:27Z"
+        "updated_at": "2027-01-02T12:22:27Z"
       },
       "source": "hackernews",
       "summary": "ES3D compresses 3D files by sending them as a description of shapes rather than tessellated triangles. Procedural scenes come out 30–696 times smaller than the smallest glTF variant, Draco included, when working on models that can be built from shapes and repetition. It is a JavaScript library on npm.<p>Open-source under Apache-2.0 at <a href=\"https:&#x2F;&#x2F;github.com&#x2F;bitilia&#x2F;es3d\" rel=\"nofollow\">https:&#x2F;&#x2F;github.com&#x2F;bitilia&#x2F;es3d</a> with documentation at <a href=\"https:&#x2F;&#x2F;es3d.org&#x2F;\" rel=\"nofollow\">https:&#x2F;&#x2F;es3d.org&#x2F;</a><p>Feedback wanted: What scenes can I add to the demos? What integrations do I need to work on to make this easier to integrate for you personally? How could I test the usability of the format for modelling done by LLMs?",
@@ -1305,11 +1307,11 @@
         "status": "ok",
         "summary": "Show HN: A language server for PSS, the chip-verification stimulus language",
         "tags": [
-          "javascript",
-          "library",
-          "framework"
+          "pss",
+          "language server",
+          "pss"
         ],
-        "why_it_matters": "This is a JavaScript library that allows you to write code that can be executed by a language server"
+        "why_it_matters": "This is a JavaScript library that allows you to write code for PSS"
       },
       "id": "hackernews:51144026",
       "metadata": {
@@ -1386,11 +1388,11 @@
         "status": "ok",
         "summary": "Show HN: Kerf – a CSS framework that fails the build on accessibility errors",
         "tags": [
-          "javascript",
-          "library",
+          "kerf",
+          "css",
           "framework"
         ],
-        "why_it_matters": "This is a JavaScript library that allows you to create a CSS framework that can be used with WebKit"
+        "why_it_matters": "This is a JavaScript library that allows you to write CSS"
       },
       "id": "hackernews:50795839",
       "metadata": {
@@ -1459,11 +1461,11 @@
         "status": "ok",
         "summary": "Show HN: XBill 2.1 game ported to WebAssembly",
         "tags": [
-          "javascript",
-          "library",
-          "framework"
+          "xbill",
+          "webassembly",
+          "javascript"
         ],
-        "why_it_matters": "This is a JavaScript library that allows you to write code that can be executed by a language server"
+        "why_it_matters": "This is a JavaScript library that allows you to write code for XBill"
       },
       "id": "hackernews:51133719",
       "metadata": {
@@ -1529,7 +1531,7 @@
       "url": "https://simone.computer/xbill/"
     }
   ],
-  "generated_at": "2027-01-02T04:40:44.240437+00:00",
+  "generated_at": "2027-01-02T12:58:18.078889+00:00",
   "schema_version": 1,
   "sources": {
     "css_frameworks": {

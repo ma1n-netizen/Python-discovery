@@ -139,6 +139,9 @@
           "show_hn"
         ],
         "author": "0xARYA",
+        "children": [
+          51163896
+        ],
         "created_at": "2027-01-01T21:12:40Z",
         "created_at_i": 1798837960,
         "num_comments": 0,
@@ -147,7 +150,7 @@
         "story_id": 51152264,
         "story_text": "Hi HN, first post here. I&#x27;ve been in the RE game for a while (came up through sneaker botting), and I am now incredibly grateful to have my paycheque depend on taking apart bot detection on a day to day basis. This has also led me to become a staunch skeptic of it. I don&#x27;t want to be a doomer, but with AI and a little domain knowledge, a scalable bypass for many of these systems is now a day or two of work, and I don&#x27;t think the defensive side of the industry has caught up with that. This is concerning as a lot of these systems are used to protect critical infrastructure like credit card processors, logins, government websites etc, and the people who build them are clearly not as motivated or well suited to make them secure.<p>It&#x27;s probably one thing for me to constantly moan the industry is complacent and another to show it, so I plan to open-source some of what I&#x27;ve built over the next while. I will be leaving out the systems that guard more critical things, such as Shape, PerimeterX and Akamai, as I really don&#x27;t want to hand anyone an attack.<p>I&#x27;m starting with bet365&#x27;s proprietary solution, which adds an encrypted header, X-Net-Sync-Term, to its requests. It&#x27;s a good example of how these systems work and how they fingerprint.<p>The site doesn&#x27;t ship the header algo as JS. It ships an interpreter and base64&#x27;d bytecode. It&#x27;s a simple machine: it has up to 256 registers, no operand stack and 39 opcodes. The instruction pointer is a register as well, so the dispatch loop is just one line:<p><pre><code>  while (registers[IP] &lt; bytecode.length) handlers[bytecode[registers[IP]++]]();\n</code></pre>\nThe sportsbook, the members area and the casino each use the same 39 operations under their own numbering. So xor, for example, ends up being 0x50, 0x85 or 0x34. So we have an extractor identify each handler by what its code does to the registers, and never by its opcode alone.<p>There is a quirk I found: bet365 got bit by their own VM. Because of how a call copies registers back to the caller, x = f(x) can silently do nothing. The sportsbook tries to cut long lists of WS push topics to 1,023 characters, but sends them whole. So my version has to reproduce the bug to match.<p>Their payload encryption functionally hides nothing. The payload uses AES-128-CTR, the key is the same for every visitor and the counter is sent along unencrypted, so anyone who finds the key in the script can decrypt a header.<p>Within the header, it&#x27;s fairly standard if you&#x27;re familiar with web fingerprinting (a canvas hash, screen width, core count) and there are also a few things that are not as standard:<p>- The script hooks querySelector and its relatives, and sets a flag when a selector mentions words such as odds, stake or login.<p>- It records the milliseconds from picking a bet to placing it.<p>- On the sportsbook script the browser queries a STUN server. The address in the answer holds the current time, and the script sends it back in the payload.<p>- The site refuses the time zones UTC, Etc&#x2F;Unknown and Europe&#x2F;Moscow.<p>Anyways, the repo is a Rust solving library, plus a CLI that disassembles the bytecode, decompiles it to readable JavaScript, or can emit JS that can run in place of the original script.<p>Happy to answer questions about the VM, the header, or the state of bot detection :)",
         "title": "Show HN: Reverse engineering bet365's bytecode VM and integrity header in Rust",
-        "updated_at": "2027-01-01T21:32:12Z",
+        "updated_at": "2027-01-02T19:13:29Z",
         "url": "https://github.com/0xARYA/bet365-solver"
       },
       "source": "hackernews",
@@ -317,13 +320,377 @@
         "recommendation": "наблюдать",
         "relevance_score": 0,
         "status": "ok",
-        "summary": "Tico – Run Autonomous Companies",
+        "summary": "Ask HN: Is \"ADE\" becoming the name for agentic coding tools?",
         "tags": [
           "javascript",
           "framework",
-          "autonomous companies"
+          "name"
         ],
-        "why_it_matters": "Tico – Run Autonomous Companies"
+        "why_it_matters": "Ask HN: Is \"ADE\" becoming the name for agentic coding tools?"
+      },
+      "id": "hackernews:51163599",
+      "metadata": {
+        "author": "julesrms",
+        "comments": 0,
+        "hn_url": "https://news.ycombinator.com/item?id=51163599",
+        "points": 1,
+        "topics": [
+          "web_technologies"
+        ]
+      },
+      "published_at": "2027-01-02T18:47:39Z",
+      "raw": {
+        "_highlightResult": {
+          "author": {
+            "matchLevel": "none",
+            "matchedWords": [],
+            "value": "julesrms"
+          },
+          "story_text": {
+            "fullyHighlighted": false,
+            "matchLevel": "full",
+            "matchedWords": [
+              "frontend"
+            ],
+            "value": "For 6 months I've been shipping Juggler [https://github.com/juggler-ai/juggler], a GUI + harness for coding agents, but I've constantly struggled to find the right term for what category of thing it actually is..<p>Most people would probably call an app like this a &quot;coding agent&quot; or a &quot;harness&quot;. But others insist &quot;harness&quot; only means the LLM loop logic, and that &quot;agent&quot; means harness plus model, not the <em>front end</em>. By that definition, tools like mine aren't agents at all: they're the thing that <i>uses</i> an agent.<p>This week I've seen &quot;ADE&quot; a couple of times, which I assume means &quot;Agentic Dev Environment&quot;. I've talked about IDEs for 30 years and this chimes with me, but the places I've seen it are mostly tools for running parallel agents in worktrees (which is only a small part of what mine does).<p>Is that where people are settling? If my website said &quot;Juggler is an ADE&quot;, would you know what I meant, or would it just read as another acronym?"
+          },
+          "title": {
+            "matchLevel": "none",
+            "matchedWords": [],
+            "value": "Ask HN: Is \"ADE\" becoming the name for agentic coding tools?"
+          }
+        },
+        "_tags": [
+          "story",
+          "author_julesrms",
+          "story_51163599",
+          "ask_hn"
+        ],
+        "author": "julesrms",
+        "created_at": "2027-01-02T18:47:39Z",
+        "created_at_i": 1798915659,
+        "num_comments": 0,
+        "objectID": "51163599",
+        "points": 1,
+        "story_id": 51163599,
+        "story_text": "For 6 months I&#x27;ve been shipping Juggler [https:&#x2F;&#x2F;github.com&#x2F;juggler-ai&#x2F;juggler], a GUI + harness for coding agents, but I&#x27;ve constantly struggled to find the right term for what category of thing it actually is..<p>Most people would probably call an app like this a &quot;coding agent&quot; or a &quot;harness&quot;. But others insist &quot;harness&quot; only means the LLM loop logic, and that &quot;agent&quot; means harness plus model, not the front end. By that definition, tools like mine aren&#x27;t agents at all: they&#x27;re the thing that <i>uses</i> an agent.<p>This week I&#x27;ve seen &quot;ADE&quot; a couple of times, which I assume means &quot;Agentic Dev Environment&quot;. I&#x27;ve talked about IDEs for 30 years and this chimes with me, but the places I&#x27;ve seen it are mostly tools for running parallel agents in worktrees (which is only a small part of what mine does).<p>Is that where people are settling? If my website said &quot;Juggler is an ADE&quot;, would you know what I meant, or would it just read as another acronym?",
+        "title": "Ask HN: Is \"ADE\" becoming the name for agentic coding tools?",
+        "updated_at": "2027-01-02T18:52:44Z"
+      },
+      "source": "hackernews",
+      "summary": "For 6 months I&#x27;ve been shipping Juggler [https:&#x2F;&#x2F;github.com&#x2F;juggler-ai&#x2F;juggler], a GUI + harness for coding agents, but I&#x27;ve constantly struggled to find the right term for what category of thing it actually is..<p>Most people would probably call an app like this a &quot;coding agent&quot; or a &quot;harness&quot;. But others insist &quot;harness&quot; only means the LLM loop logic, and that &quot;agent&quot; means harness plus model, not the front end. By that definition, tools like mine aren&#x27;t agents at all: they&#x27;re the thing that <i>uses</i> an agent.<p>This week I&#x27;ve seen &quot;ADE&quot; a couple of times, which I assume means &quot;Agentic Dev Environment&quot;. I&#x27;ve talked about IDEs for 30 years and this chimes with me, but the places I&#x27;ve seen it are mostly tools for running parallel agents in worktrees (which is only a small part of what mine does).<p>Is that where people are settling? If my website said &quot;Juggler is an ADE&quot;, would you know what I meant, or would it just read as another acronym?",
+      "title": "Ask HN: Is \"ADE\" becoming the name for agentic coding tools?",
+      "url": "https://news.ycombinator.com/item?id=51163599"
+    },
+    {
+      "analysis": {
+        "category": "css_tool",
+        "recommendation": "пропустить",
+        "relevance_score": 0,
+        "status": "ok",
+        "summary": "Show HN: Partingclouds a tool for getting your data out of Apple Shared Albums",
+        "tags": [
+          "css_tool",
+          "css_framework"
+        ],
+        "why_it_matters": "This is a new tool that allows users to access their data from Apple's shared albums without using a"
+      },
+      "id": "hackernews:51031691",
+      "metadata": {
+        "author": "sfraise",
+        "comments": 3,
+        "hn_url": "https://news.ycombinator.com/item?id=51031691",
+        "points": 3,
+        "topics": [
+          "javascript_frameworks"
+        ]
+      },
+      "published_at": "2026-12-24T01:24:57Z",
+      "raw": {
+        "_highlightResult": {
+          "author": {
+            "matchLevel": "none",
+            "matchedWords": [],
+            "value": "sfraise"
+          },
+          "story_text": {
+            "fullyHighlighted": false,
+            "matchLevel": "full",
+            "matchedWords": [
+              "javascript",
+              "framework"
+            ],
+            "value": "But there's a dark side to everything, nothing is good without the bad and the thing about lightning in a bottle is you can't hold it for very long.<p>I can tell you the day Yahoo died before anyone knew it was dead.  If you know, you know.  I'd like to say MySpace was as cut and dry as Yahoo but let's be honest, the minute they let you design your own profile and auto-play music on page load had that writing on the wall rapidly lol.<p>I've spent all of these years, decades now, building my own startups and companies as well as working for other startups and companies.  I'd like to say that I hit a homerun and retired a billionaire but I didn't and I'm not.  I'm still building at 50 years old because I need a support group for compulsive founders disorder (CFD) and refuse to settle for &quot;lifestyle&quot; good enough companies and it forces me to just keep gambling on the next idea that won't let me sleep until I make it happen.  I think it might be a legit problem someone should diagnose lol.<p>I have sat with partners trying to figure out what bills we could pay this month and what bills could wait to keep the lights on and get us through one more month, and I've sat at conference tables with fortune 500 company executive teams.<p>I've gone from the old timex sinclair (still sitting here above my desk by the way), to dos to lamp stacks (php before it was actually OOP and we tried to fake it with things like cake).  To the new flavor of the week of what's hot for a <em>Javascript</em> <em>framework</em>.  Angular, React, Vue, etc.  Everybody wants their apps rewritten in the cool new <em>framework</em> right?  It works fine as is, just sayin.<p>Backstory is to just set it up to convey that I've been here a minute or two.<p>Now we get to where I said I left the AWS conference sad.<p>Every session at that conference was about AI.  Every booth in the expo regardless of if it was big blue or some startup, shouting AI.  That's fine, it's boring but it's fine and honestly expected.<p>What made me sad was the conversations I had with other &quot;developers&quot; at the conference.  Maybe I show my age but when I talk to other devs I usually ask &quot;what stack are you working with&quot; and that's never a point of confusion.  I'm a LAMP stack guy or I'm a Node.js guy and use xyz <em>framework</em> or I'm super old and running massive mainframes with COBOL (again, if you know you know lol).<p>Every single &quot;developer&quot; I talked to in Vegas and asked the question to, they looked like a deer in the headlights.  Most of them settled on Python as the stack they work with now.  What does that even mean?  Vibe coding with AI is one thing, working for actual companies as a paid dev saying Python is your main stack?  I've either gotten too old to where I don't understand and Python has evolved or we have an entirely new generation of &quot;devs&quot; that know how to vibe code with AI with no understanding of what's actually happening under the hood.<p>I'm not even saying this is all a bad thing, the most valuable thing AI has brought me (and I use a full fleet now with Claude, Codex, Grok and even a little bit of opencode go with deepseek if I have to) is they could start making sense of AWS's FUCKING DOCS!!!!  Again, if you know YOU KNOW!  I still want to find the guy that writes docs for AWS in a dark alley lmao.<p>AI is cool, AI is way more capable than I thought it would be at this point even a year ago.  Until 2 years ago I didn't even take it seriously if I'm being honest.  But here we are.<p>At what cost if we have no more actual developers out there solving hard problems with actual code and cutting their teeth learning how to just do something as simple as a foreach loop or navigate and search arrays?  We can't have an entire industry of &quot;developers&quot; that say &quot;Claude, build me this&quot;."
+          },
+          "title": {
+            "matchLevel": "none",
+            "matchedWords": [],
+            "value": "Anyone Remember How YC Started and Aaron Swartz? Part 2"
+          }
+        },
+        "_tags": [
+          "story",
+          "author_sfraise",
+          "story_51031691",
+          "ask_hn"
+        ],
+        "author": "sfraise",
+        "children": [
+          51032696
+        ],
+        "created_at": "2026-12-24T01:24:57Z",
+        "created_at_i": 1798075497,
+        "num_comments": 3,
+        "objectID": "51031691",
+        "points": 3,
+        "story_id": 51031691,
+        "story_text": "But there&#x27;s a dark side to everything, nothing is good without the bad and the thing about lightning in a bottle is you can&#x27;t hold it for very long.<p>I can tell you the day Yahoo died before anyone knew it was dead.  If you know, you know.  I&#x27;d like to say MySpace was as cut and dry as Yahoo but let&#x27;s be honest, the minute they let you design your own profile and auto-play music on page load had that writing on the wall rapidly lol.<p>I&#x27;ve spent all of these years, decades now, building my own startups and companies as well as working for other startups and companies.  I&#x27;d like to say that I hit a homerun and retired a billionaire but I didn&#x27;t and I&#x27;m not.  I&#x27;m still building at 50 years old because I need a support group for compulsive founders disorder (CFD) and refuse to settle for &quot;lifestyle&quot; good enough companies and it forces me to just keep gambling on the next idea that won&#x27;t let me sleep until I make it happen.  I think it might be a legit problem someone should diagnose lol.<p>I have sat with partners trying to figure out what bills we could pay this month and what bills could wait to keep the lights on and get us through one more month, and I&#x27;ve sat at conference tables with fortune 500 company executive teams.<p>I&#x27;ve gone from the old timex sinclair (still sitting here above my desk by the way), to dos to lamp stacks (php before it was actually OOP and we tried to fake it with things like cake).  To the new flavor of the week of what&#x27;s hot for a Javascript framework.  Angular, React, Vue, etc.  Everybody wants their apps rewritten in the cool new framework right?  It works fine as is, just sayin.<p>Backstory is to just set it up to convey that I&#x27;ve been here a minute or two.<p>Now we get to where I said I left the AWS conference sad.<p>Every session at that conference was about AI.  Every booth in the expo regardless of if it was big blue or some startup, shouting AI.  That&#x27;s fine, it&#x27;s boring but it&#x27;s fine and honestly expected.<p>What made me sad was the conversations I had with other &quot;developers&quot; at the conference.  Maybe I show my age but when I talk to other devs I usually ask &quot;what stack are you working with&quot; and that&#x27;s never a point of confusion.  I&#x27;m a LAMP stack guy or I&#x27;m a Node.js guy and use xyz framework or I&#x27;m super old and running massive mainframes with COBOL (again, if you know you know lol).<p>Every single &quot;developer&quot; I talked to in Vegas and asked the question to, they looked like a deer in the headlights.  Most of them settled on Python as the stack they work with now.  What does that even mean?  Vibe coding with AI is one thing, working for actual companies as a paid dev saying Python is your main stack?  I&#x27;ve either gotten too old to where I don&#x27;t understand and Python has evolved or we have an entirely new generation of &quot;devs&quot; that know how to vibe code with AI with no understanding of what&#x27;s actually happening under the hood.<p>I&#x27;m not even saying this is all a bad thing, the most valuable thing AI has brought me (and I use a full fleet now with Claude, Codex, Grok and even a little bit of opencode go with deepseek if I have to) is they could start making sense of AWS&#x27;s FUCKING DOCS!!!!  Again, if you know YOU KNOW!  I still want to find the guy that writes docs for AWS in a dark alley lmao.<p>AI is cool, AI is way more capable than I thought it would be at this point even a year ago.  Until 2 years ago I didn&#x27;t even take it seriously if I&#x27;m being honest.  But here we are.<p>At what cost if we have no more actual developers out there solving hard problems with actual code and cutting their teeth learning how to just do something as simple as a foreach loop or navigate and search arrays?  We can&#x27;t have an entire industry of &quot;developers&quot; that say &quot;Claude, build me this&quot;.",
+        "title": "Anyone Remember How YC Started and Aaron Swartz? Part 2",
+        "updated_at": "2026-12-24T05:11:26Z"
+      },
+      "source": "hackernews",
+      "summary": "But there&#x27;s a dark side to everything, nothing is good without the bad and the thing about lightning in a bottle is you can&#x27;t hold it for very long.<p>I can tell you the day Yahoo died before anyone knew it was dead.  If you know, you know.  I&#x27;d like to say MySpace was as cut and dry as Yahoo but let&#x27;s be honest, the minute they let you design your own profile and auto-play music on page load had that writing on the wall rapidly lol.<p>I&#x27;ve spent all of these years, decades now, building my own startups and companies as well as working for other startups and companies.  I&#x27;d like to say that I hit a homerun and retired a billionaire but I didn&#x27;t and I&#x27;m not.  I&#x27;m still building at 50 years old because I need a support group for compulsive founders disorder (CFD) and refuse to settle for &quot;lifestyle&quot; good enough companies and it forces me to just keep gambling on the next idea that won&#x27;t let me sleep until I make it happen.  I think it might be a legit problem someone should diagnose lol.<p>I have sat with partners trying to figure out what bills we could pay this month and what bills could wait to keep the lights on and get us through one more month, and I&#x27;ve sat at conference tables with fortune 500 company executive teams.<p>I&#x27;ve gone from the old timex sinclair (still sitting here above my desk by the way), to dos to lamp stacks (php before it was actually OOP and we tried to fake it with things like cake).  To the new flavor of the week of what&#x27;s hot for a Javascript framework.  Angular, React, Vue, etc.  Everybody wants their apps rewritten in the cool new framework right?  It works fine as is, just sayin.<p>Backstory is to just set it up to convey that I&#x27;ve been here a minute or two.<p>Now we get to where I said I left the AWS conference sad.<p>Every session at that conference was about AI.  Every booth in the expo regardless of if it was big blue or some startup, shouting AI.  That&#x27;s fine, it&#x27;s boring but it&#x27;s fine and honestly expected.<p>What made me sad was the conversations I had with other &quot;developers&quot; at the conference.  Maybe I show my age but when I talk to other devs I usually ask &quot;what stack are you working with&quot; and that&#x27;s never a point of confusion.  I&#x27;m a LAMP stack guy or I&#x27;m a Node.js guy and use xyz framework or I&#x27;m super old and running massive mainframes with COBOL (again, if you know you know lol).<p>Every single &quot;developer&quot; I talked to in Vegas and asked the question to, they looked like a deer in the headlights.  Most of them settled on Python as the stack they work with now.  What does that even mean?  Vibe coding with AI is one thing, working for actual companies as a paid dev saying Python is your main stack?  I&#x27;ve either gotten too old to where I don&#x27;t understand and Python has evolved or we have an entirely new generation of &quot;devs&quot; that know how to vibe code with AI with no understanding of what&#x27;s actually happening under the hood.<p>I&#x27;m not even saying this is all a bad thing, the most valuable thing AI has brought me (and I use a full fleet now with Claude, Codex, Grok and even a little bit of opencode go with deepseek if I have to) is they could start making sense of AWS&#x27;s FUCKING DOCS!!!!  Again, if you know YOU KNOW!  I still want to find the guy that writes docs for AWS in a dark alley lmao.<p>AI is cool, AI is way more capable than I thought it would be at this point even a year ago.  Until 2 years ago I didn&#x27;t even take it seriously if I&#x27;m being honest.  But here we are.<p>At what cost if we have no more actual developers out there solving hard problems with actual code and cutting their teeth learning how to just do something as simple as a foreach loop or navigate and search arrays?  We can&#x27;t have an entire industry of &quot;developers&quot; that say &quot;Claude, build me this&quot;.",
+      "title": "Anyone Remember How YC Started and Aaron Swartz? Part 2",
+      "url": "https://news.ycombinator.com/item?id=51031691"
+    },
+    {
+      "analysis": {
+        "category": "css_tool",
+        "recommendation": "пропустить",
+        "relevance_score": 0,
+        "status": "ok",
+        "summary": "Show HN: Partingclouds a tool for getting your data out of Apple Shared Albums",
+        "tags": [
+          "css_tool",
+          "css_framework"
+        ],
+        "why_it_matters": "This is a new tool that allows users to access their data from Apple's shared albums without using a"
+      },
+      "id": "hackernews:51119965",
+      "metadata": {
+        "author": "tabs_and_coffee",
+        "comments": 0,
+        "hn_url": "https://news.ycombinator.com/item?id=51119965",
+        "points": 1,
+        "topics": [
+          "javascript_libraries",
+          "css_tools"
+        ]
+      },
+      "published_at": "2026-12-30T15:27:08Z",
+      "raw": {
+        "_highlightResult": {
+          "author": {
+            "matchLevel": "none",
+            "matchedWords": [],
+            "value": "tabs_and_coffee"
+          },
+          "story_text": {
+            "fullyHighlighted": false,
+            "matchLevel": "full",
+            "matchedWords": [
+              "javascript",
+              "library"
+            ],
+            "value": "I wanted to share this in case anyone else would get use/value out of it. I put it together the other week after a scare with one of my wife's shared albums and concerns about how the albums would be handled going forward with the recent MacOS 27 updates. In MacOS 27 shared albums now support new features like full resolution uploads but at the cost of new albums counting against iCloud storage. Old albums are still exempt for now but I did not want to take a risk of that changing in the coming months.<p>The <em>library</em> itself is vanilla Python, HTML, CSS, and <em>Javascript</em>. It will download all media and create a db of your albums along with any likes, captions and comments. There's a built in viewer to locally host the <em>library</em>. It uses Apples own APIs exposed in icloud.com/photos. A few interesting finds about Apple's API when building this out:<p>- Every single call is a POST<p>- Albums live on numbered servers. Hit the wrong one and you get HTTP status 330, which isn't in any standard, with the right server's name in the reply (`X-Apple-MMe-Host`). Don't confuse it with Chrome's &quot;Error 330&quot;: that's an unrelated browser error that just happens to share the number.<p>- Dates count from 2001, Apple's own epoch, not 1970.<p>- Comments only carry a person ID. To get names you have to fetch the member list, which also hands back everyone's email and phone numbers. PartingClouds keeps the names and throws the rest away.<p>- ~1 minute tax on big albums: On a big album, every listing request costs about a minute no matter how many items you ask for. It works out to roughly 60 seconds up front, plus about 0.07 seconds per item regardless if you asked for 50 items or 500.<p>I hope someone gets use out of this, as far as I know there's not currently any official way to extract your albums along with all the comment and like info."
+          },
+          "title": {
+            "matchLevel": "none",
+            "matchedWords": [],
+            "value": "Show HN: Partingclouds a tool for getting your data out of Apple Shared Albums"
+          },
+          "url": {
+            "matchLevel": "none",
+            "matchedWords": [],
+            "value": "https://github.com/basecommit/partingclouds"
+          }
+        },
+        "_tags": [
+          "story",
+          "author_tabs_and_coffee",
+          "story_51119965",
+          "show_hn"
+        ],
+        "author": "tabs_and_coffee",
+        "created_at": "2026-12-30T15:27:08Z",
+        "created_at_i": 1798644428,
+        "num_comments": 0,
+        "objectID": "51119965",
+        "points": 1,
+        "story_id": 51119965,
+        "story_text": "I wanted to share this in case anyone else would get use&#x2F;value out of it. I put it together the other week after a scare with one of my wife&#x27;s shared albums and concerns about how the albums would be handled going forward with the recent MacOS 27 updates. In MacOS 27 shared albums now support new features like full resolution uploads but at the cost of new albums counting against iCloud storage. Old albums are still exempt for now but I did not want to take a risk of that changing in the coming months.<p>The library itself is vanilla Python, HTML, CSS, and Javascript. It will download all media and create a db of your albums along with any likes, captions and comments. There&#x27;s a built in viewer to locally host the library. It uses Apples own APIs exposed in icloud.com&#x2F;photos. A few interesting finds about Apple&#x27;s API when building this out:<p>- Every single call is a POST<p>- Albums live on numbered servers. Hit the wrong one and you get HTTP status 330, which isn&#x27;t in any standard, with the right server&#x27;s name in the reply (`X-Apple-MMe-Host`). Don&#x27;t confuse it with Chrome&#x27;s &quot;Error 330&quot;: that&#x27;s an unrelated browser error that just happens to share the number.<p>- Dates count from 2001, Apple&#x27;s own epoch, not 1970.<p>- Comments only carry a person ID. To get names you have to fetch the member list, which also hands back everyone&#x27;s email and phone numbers. PartingClouds keeps the names and throws the rest away.<p>- ~1 minute tax on big albums: On a big album, every listing request costs about a minute no matter how many items you ask for. It works out to roughly 60 seconds up front, plus about 0.07 seconds per item regardless if you asked for 50 items or 500.<p>I hope someone gets use out of this, as far as I know there&#x27;s not currently any official way to extract your albums along with all the comment and like info.",
+        "title": "Show HN: Partingclouds a tool for getting your data out of Apple Shared Albums",
+        "updated_at": "2026-12-30T15:34:48Z",
+        "url": "https://github.com/basecommit/partingclouds"
+      },
+      "source": "hackernews",
+      "summary": "I wanted to share this in case anyone else would get use&#x2F;value out of it. I put it together the other week after a scare with one of my wife&#x27;s shared albums and concerns about how the albums would be handled going forward with the recent MacOS 27 updates. In MacOS 27 shared albums now support new features like full resolution uploads but at the cost of new albums counting against iCloud storage. Old albums are still exempt for now but I did not want to take a risk of that changing in the coming months.<p>The library itself is vanilla Python, HTML, CSS, and Javascript. It will download all media and create a db of your albums along with any likes, captions and comments. There&#x27;s a built in viewer to locally host the library. It uses Apples own APIs exposed in icloud.com&#x2F;photos. A few interesting finds about Apple&#x27;s API when building this out:<p>- Every single call is a POST<p>- Albums live on numbered servers. Hit the wrong one and you get HTTP status 330, which isn&#x27;t in any standard, with the right server&#x27;s name in the reply (`X-Apple-MMe-Host`). Don&#x27;t confuse it with Chrome&#x27;s &quot;Error 330&quot;: that&#x27;s an unrelated browser error that just happens to share the number.<p>- Dates count from 2001, Apple&#x27;s own epoch, not 1970.<p>- Comments only carry a person ID. To get names you have to fetch the member list, which also hands back everyone&#x27;s email and phone numbers. PartingClouds keeps the names and throws the rest away.<p>- ~1 minute tax on big albums: On a big album, every listing request costs about a minute no matter how many items you ask for. It works out to roughly 60 seconds up front, plus about 0.07 seconds per item regardless if you asked for 50 items or 500.<p>I hope someone gets use out of this, as far as I know there&#x27;s not currently any official way to extract your albums along with all the comment and like info.",
+      "title": "Show HN: Partingclouds a tool for getting your data out of Apple Shared Albums",
+      "url": "https://github.com/basecommit/partingclouds"
+    },
+    {
+      "analysis": {
+        "category": "css_tool",
+        "recommendation": "пропустить",
+        "relevance_score": 0,
+        "status": "ok",
+        "summary": "Show HN: OSS Private Small-Team Hub for Apps on Tailscale",
+        "tags": [
+          "css_tool",
+          "css_framework"
+        ],
+        "why_it_matters": "This is a new tool that allows users to access their data from private small teams without using a"
+      },
+      "id": "hackernews:51153092",
+      "metadata": {
+        "author": "fritzpaz",
+        "comments": 0,
+        "hn_url": "https://news.ycombinator.com/item?id=51153092",
+        "points": 1,
+        "topics": [
+          "css_tools"
+        ]
+      },
+      "published_at": "2027-01-01T22:31:26Z",
+      "raw": {
+        "_highlightResult": {
+          "author": {
+            "matchLevel": "none",
+            "matchedWords": [],
+            "value": "fritzpaz"
+          },
+          "story_text": {
+            "fullyHighlighted": false,
+            "matchLevel": "partial",
+            "matchedWords": [
+              "tool"
+            ],
+            "value": "Small internal <em>tool</em>. Main problem it solves is small organization sharing of applications across devices without using the open internet and depending on AI providers for their black-box infra.<p>All feedback welcome"
+          },
+          "title": {
+            "fullyHighlighted": false,
+            "matchLevel": "partial",
+            "matchedWords": [
+              "css"
+            ],
+            "value": "Show HN: <em>OSS</em> Private Small-Team Hub for Apps on Tailscale"
+          },
+          "url": {
+            "matchLevel": "none",
+            "matchedWords": [],
+            "value": "https://github.com/Data-Hippo/agent-app-hub"
+          }
+        },
+        "_tags": [
+          "story",
+          "author_fritzpaz",
+          "story_51153092",
+          "show_hn"
+        ],
+        "author": "fritzpaz",
+        "created_at": "2027-01-01T22:31:26Z",
+        "created_at_i": 1798842686,
+        "num_comments": 0,
+        "objectID": "51153092",
+        "points": 1,
+        "story_id": 51153092,
+        "story_text": "Small internal tool. Main problem it solves is small organization sharing of applications across devices without using the open internet and depending on AI providers for their black-box infra.<p>All feedback welcome",
+        "title": "Show HN: OSS Private Small-Team Hub for Apps on Tailscale",
+        "updated_at": "2027-01-01T22:36:43Z",
+        "url": "https://github.com/Data-Hippo/agent-app-hub"
+      },
+      "source": "hackernews",
+      "summary": "Small internal tool. Main problem it solves is small organization sharing of applications across devices without using the open internet and depending on AI providers for their black-box infra.<p>All feedback welcome",
+      "title": "Show HN: OSS Private Small-Team Hub for Apps on Tailscale",
+      "url": "https://github.com/Data-Hippo/agent-app-hub"
+    },
+    {
+      "analysis": {
+        "category": "javascript_framework",
+        "recommendation": "пропустить",
+        "relevance_score": 0,
+        "status": "ok",
+        "summary": "Show HN: Universal Code Maker, QR and barcode generators with labels and guides",
+        "tags": [
+          "javascript_framework",
+          "javascript_library"
+        ],
+        "why_it_matters": "This is a new tool that allows users to generate codes and generate barcodes for applications"
+      },
+      "id": "hackernews:50906378",
+      "metadata": {
+        "author": "chandramani1451",
+        "comments": 0,
+        "hn_url": "https://news.ycombinator.com/item?id=50906378",
+        "points": 1,
+        "topics": [
+          "css_tools",
+          "css_frameworks"
+        ]
+      },
+      "published_at": "2026-12-15T15:48:03Z",
+      "raw": {
+        "_highlightResult": {
+          "author": {
+            "matchLevel": "none",
+            "matchedWords": [],
+            "value": "chandramani1451"
+          },
+          "story_text": {
+            "fullyHighlighted": false,
+            "matchLevel": "full",
+            "matchedWords": [
+              "css",
+              "tool"
+            ],
+            "value": "Hi, \nThis project offers a free set of QR and barcode generators.\nThe <em>tool</em> is completely free to use, as it's browser based application we are not uploading any of your codes or camera frames, it all stays locally in your browser.\nThis project is intended as a suite that offers generation to customization of codes and labels complete with guides.\nCurrently this project supports 10 barcode and 13 QR code types. \nUnder the hood, it's plain HTML, <em>CSS</em> and JS with no frameworks or backend. All of the generation of codes and scanning is done in your browser locally using unmodified open-source libraries.\nThings to know before use:\n    Every code is static only (we are not doing dynamic codes for now)\n    The <em>tool</em> can generate retail barcodes but you have to get the number from legitimate source (Check for your country specific requirements), we also offer guides on how to get those.\n    Always check the generated codes with a scanner before mass printing.\n    We use Google Analytics, AdSense, Cloudflare Web Analytics, normal server logs, and disclosed Amazon affiliate links on barcode pages.<p>I would appreciate some feedback on how our <em>tool</em> is helping you out, or if you need more features or some modifications. We are open to suggestions."
+          },
+          "title": {
+            "matchLevel": "none",
+            "matchedWords": [],
+            "value": "Show HN: Universal Code Maker, QR and barcode generators with labels and guides"
+          },
+          "url": {
+            "matchLevel": "none",
+            "matchedWords": [],
+            "value": "https://universalcodemaker.com/"
+          }
+        },
+        "_tags": [
+          "story",
+          "author_chandramani1451",
+          "story_50906378",
+          "show_hn"
+        ],
+        "author": "chandramani1451",
+        "created_at": "2026-12-15T15:48:03Z",
+        "created_at_i": 1797349683,
+        "num_comments": 0,
+        "objectID": "50906378",
+        "points": 1,
+        "story_id": 50906378,
+        "story_text": "Hi, \nThis project offers a free set of QR and barcode generators.\nThe tool is completely free to use, as it&#x27;s browser based application we are not uploading any of your codes or camera frames, it all stays locally in your browser.\nThis project is intended as a suite that offers generation to customization of codes and labels complete with guides.\nCurrently this project supports 10 barcode and 13 QR code types. \nUnder the hood, it&#x27;s plain HTML, CSS and JS with no frameworks or backend. All of the generation of codes and scanning is done in your browser locally using unmodified open-source libraries.\nThings to know before use:\n    Every code is static only (we are not doing dynamic codes for now)\n    The tool can generate retail barcodes but you have to get the number from legitimate source (Check for your country specific requirements), we also offer guides on how to get those.\n    Always check the generated codes with a scanner before mass printing.\n    We use Google Analytics, AdSense, Cloudflare Web Analytics, normal server logs, and disclosed Amazon affiliate links on barcode pages.<p>I would appreciate some feedback on how our tool is helping you out, or if you need more features or some modifications. We are open to suggestions.",
+        "title": "Show HN: Universal Code Maker, QR and barcode generators with labels and guides",
+        "updated_at": "2026-12-15T15:54:38Z",
+        "url": "https://universalcodemaker.com/"
+      },
+      "source": "hackernews",
+      "summary": "Hi, \nThis project offers a free set of QR and barcode generators.\nThe tool is completely free to use, as it&#x27;s browser based application we are not uploading any of your codes or camera frames, it all stays locally in your browser.\nThis project is intended as a suite that offers generation to customization of codes and labels complete with guides.\nCurrently this project supports 10 barcode and 13 QR code types. \nUnder the hood, it&#x27;s plain HTML, CSS and JS with no frameworks or backend. All of the generation of codes and scanning is done in your browser locally using unmodified open-source libraries.\nThings to know before use:\n    Every code is static only (we are not doing dynamic codes for now)\n    The tool can generate retail barcodes but you have to get the number from legitimate source (Check for your country specific requirements), we also offer guides on how to get those.\n    Always check the generated codes with a scanner before mass printing.\n    We use Google Analytics, AdSense, Cloudflare Web Analytics, normal server logs, and disclosed Amazon affiliate links on barcode pages.<p>I would appreciate some feedback on how our tool is helping you out, or if you need more features or some modifications. We are open to suggestions.",
+      "title": "Show HN: Universal Code Maker, QR and barcode generators with labels and guides",
+      "url": "https://universalcodemaker.com/"
+    },
+    {
+      "analysis": {
+        "category": "web_technology",
+        "recommendation": "пропустить",
+        "relevance_score": 0,
+        "status": "ok",
+        "summary": "Show HN: Tico – Run Autonomous Companies",
+        "tags": [
+          "web_technology",
+          "web_framework"
+        ],
+        "why_it_matters": "This is a new tool that allows users to run autonomous companies"
       },
       "id": "hackernews:51149719",
       "metadata": {
@@ -392,107 +759,104 @@
     {
       "analysis": {
         "category": "javascript_framework",
-        "recommendation": "наблюдать",
+        "recommendation": "изучить",
         "relevance_score": 0,
         "status": "ok",
-        "summary": "Anyone Remember How YC Started and Aaron Swartz?",
+        "summary": "Why build another JavaScript framework when we have React, Vue, and Angular?",
         "tags": [
-          "javascript",
-          "framework",
-          "web development"
+          "react",
+          "vue",
+          "angular"
         ],
-        "why_it_matters": "The article discusses the history of the Y Combinator, a startup accelerator, and the life of Aaron "
+        "why_it_matters": "It's a question of versatility and compatibility with existing frameworks. React, Vue, and Angular, "
       },
-      "id": "hackernews:51031691",
+      "id": "hackernews:50898411",
       "metadata": {
-        "author": "sfraise",
-        "comments": 3,
-        "hn_url": "https://news.ycombinator.com/item?id=51031691",
-        "points": 3,
+        "author": "akhi-ninja",
+        "comments": 0,
+        "hn_url": "https://news.ycombinator.com/item?id=50898411",
+        "points": 2,
         "topics": [
           "javascript_frameworks"
         ]
       },
-      "published_at": "2026-12-24T01:24:57Z",
+      "published_at": "2026-12-14T22:51:44Z",
       "raw": {
         "_highlightResult": {
           "author": {
             "matchLevel": "none",
             "matchedWords": [],
-            "value": "sfraise"
+            "value": "akhi-ninja"
           },
-          "story_text": {
+          "title": {
             "fullyHighlighted": false,
             "matchLevel": "full",
             "matchedWords": [
               "javascript",
               "framework"
             ],
-            "value": "But there's a dark side to everything, nothing is good without the bad and the thing about lightning in a bottle is you can't hold it for very long.<p>I can tell you the day Yahoo died before anyone knew it was dead.  If you know, you know.  I'd like to say MySpace was as cut and dry as Yahoo but let's be honest, the minute they let you design your own profile and auto-play music on page load had that writing on the wall rapidly lol.<p>I've spent all of these years, decades now, building my own startups and companies as well as working for other startups and companies.  I'd like to say that I hit a homerun and retired a billionaire but I didn't and I'm not.  I'm still building at 50 years old because I need a support group for compulsive founders disorder (CFD) and refuse to settle for &quot;lifestyle&quot; good enough companies and it forces me to just keep gambling on the next idea that won't let me sleep until I make it happen.  I think it might be a legit problem someone should diagnose lol.<p>I have sat with partners trying to figure out what bills we could pay this month and what bills could wait to keep the lights on and get us through one more month, and I've sat at conference tables with fortune 500 company executive teams.<p>I've gone from the old timex sinclair (still sitting here above my desk by the way), to dos to lamp stacks (php before it was actually OOP and we tried to fake it with things like cake).  To the new flavor of the week of what's hot for a <em>Javascript</em> <em>framework</em>.  Angular, React, Vue, etc.  Everybody wants their apps rewritten in the cool new <em>framework</em> right?  It works fine as is, just sayin.<p>Backstory is to just set it up to convey that I've been here a minute or two.<p>Now we get to where I said I left the AWS conference sad.<p>Every session at that conference was about AI.  Every booth in the expo regardless of if it was big blue or some startup, shouting AI.  That's fine, it's boring but it's fine and honestly expected.<p>What made me sad was the conversations I had with other &quot;developers&quot; at the conference.  Maybe I show my age but when I talk to other devs I usually ask &quot;what stack are you working with&quot; and that's never a point of confusion.  I'm a LAMP stack guy or I'm a Node.js guy and use xyz <em>framework</em> or I'm super old and running massive mainframes with COBOL (again, if you know you know lol).<p>Every single &quot;developer&quot; I talked to in Vegas and asked the question to, they looked like a deer in the headlights.  Most of them settled on Python as the stack they work with now.  What does that even mean?  Vibe coding with AI is one thing, working for actual companies as a paid dev saying Python is your main stack?  I've either gotten too old to where I don't understand and Python has evolved or we have an entirely new generation of &quot;devs&quot; that know how to vibe code with AI with no understanding of what's actually happening under the hood.<p>I'm not even saying this is all a bad thing, the most valuable thing AI has brought me (and I use a full fleet now with Claude, Codex, Grok and even a little bit of opencode go with deepseek if I have to) is they could start making sense of AWS's FUCKING DOCS!!!!  Again, if you know YOU KNOW!  I still want to find the guy that writes docs for AWS in a dark alley lmao.<p>AI is cool, AI is way more capable than I thought it would be at this point even a year ago.  Until 2 years ago I didn't even take it seriously if I'm being honest.  But here we are.<p>At what cost if we have no more actual developers out there solving hard problems with actual code and cutting their teeth learning how to just do something as simple as a foreach loop or navigate and search arrays?  We can't have an entire industry of &quot;developers&quot; that say &quot;Claude, build me this&quot;."
+            "value": "Why build another <em>JavaScript</em> <em>framework</em> when we have React, Vue, and Angular?"
           },
-          "title": {
+          "url": {
             "matchLevel": "none",
             "matchedWords": [],
-            "value": "Anyone Remember How YC Started and Aaron Swartz? Part 2"
+            "value": "https://rivunex.vercel.app/"
           }
         },
         "_tags": [
           "story",
-          "author_sfraise",
-          "story_51031691",
-          "ask_hn"
+          "author_akhi-ninja",
+          "story_50898411"
         ],
-        "author": "sfraise",
+        "author": "akhi-ninja",
         "children": [
-          51032696
+          50898412
         ],
-        "created_at": "2026-12-24T01:24:57Z",
-        "created_at_i": 1798075497,
-        "num_comments": 3,
-        "objectID": "51031691",
-        "points": 3,
-        "story_id": 51031691,
-        "story_text": "But there&#x27;s a dark side to everything, nothing is good without the bad and the thing about lightning in a bottle is you can&#x27;t hold it for very long.<p>I can tell you the day Yahoo died before anyone knew it was dead.  If you know, you know.  I&#x27;d like to say MySpace was as cut and dry as Yahoo but let&#x27;s be honest, the minute they let you design your own profile and auto-play music on page load had that writing on the wall rapidly lol.<p>I&#x27;ve spent all of these years, decades now, building my own startups and companies as well as working for other startups and companies.  I&#x27;d like to say that I hit a homerun and retired a billionaire but I didn&#x27;t and I&#x27;m not.  I&#x27;m still building at 50 years old because I need a support group for compulsive founders disorder (CFD) and refuse to settle for &quot;lifestyle&quot; good enough companies and it forces me to just keep gambling on the next idea that won&#x27;t let me sleep until I make it happen.  I think it might be a legit problem someone should diagnose lol.<p>I have sat with partners trying to figure out what bills we could pay this month and what bills could wait to keep the lights on and get us through one more month, and I&#x27;ve sat at conference tables with fortune 500 company executive teams.<p>I&#x27;ve gone from the old timex sinclair (still sitting here above my desk by the way), to dos to lamp stacks (php before it was actually OOP and we tried to fake it with things like cake).  To the new flavor of the week of what&#x27;s hot for a Javascript framework.  Angular, React, Vue, etc.  Everybody wants their apps rewritten in the cool new framework right?  It works fine as is, just sayin.<p>Backstory is to just set it up to convey that I&#x27;ve been here a minute or two.<p>Now we get to where I said I left the AWS conference sad.<p>Every session at that conference was about AI.  Every booth in the expo regardless of if it was big blue or some startup, shouting AI.  That&#x27;s fine, it&#x27;s boring but it&#x27;s fine and honestly expected.<p>What made me sad was the conversations I had with other &quot;developers&quot; at the conference.  Maybe I show my age but when I talk to other devs I usually ask &quot;what stack are you working with&quot; and that&#x27;s never a point of confusion.  I&#x27;m a LAMP stack guy or I&#x27;m a Node.js guy and use xyz framework or I&#x27;m super old and running massive mainframes with COBOL (again, if you know you know lol).<p>Every single &quot;developer&quot; I talked to in Vegas and asked the question to, they looked like a deer in the headlights.  Most of them settled on Python as the stack they work with now.  What does that even mean?  Vibe coding with AI is one thing, working for actual companies as a paid dev saying Python is your main stack?  I&#x27;ve either gotten too old to where I don&#x27;t understand and Python has evolved or we have an entirely new generation of &quot;devs&quot; that know how to vibe code with AI with no understanding of what&#x27;s actually happening under the hood.<p>I&#x27;m not even saying this is all a bad thing, the most valuable thing AI has brought me (and I use a full fleet now with Claude, Codex, Grok and even a little bit of opencode go with deepseek if I have to) is they could start making sense of AWS&#x27;s FUCKING DOCS!!!!  Again, if you know YOU KNOW!  I still want to find the guy that writes docs for AWS in a dark alley lmao.<p>AI is cool, AI is way more capable than I thought it would be at this point even a year ago.  Until 2 years ago I didn&#x27;t even take it seriously if I&#x27;m being honest.  But here we are.<p>At what cost if we have no more actual developers out there solving hard problems with actual code and cutting their teeth learning how to just do something as simple as a foreach loop or navigate and search arrays?  We can&#x27;t have an entire industry of &quot;developers&quot; that say &quot;Claude, build me this&quot;.",
-        "title": "Anyone Remember How YC Started and Aaron Swartz? Part 2",
-        "updated_at": "2026-12-24T05:11:26Z"
+        "created_at": "2026-12-14T22:51:44Z",
+        "created_at_i": 1797288704,
+        "num_comments": 0,
+        "objectID": "50898411",
+        "points": 2,
+        "story_id": 50898411,
+        "title": "Why build another JavaScript framework when we have React, Vue, and Angular?",
+        "updated_at": "2026-12-15T04:29:37Z",
+        "url": "https://rivunex.vercel.app/"
       },
       "source": "hackernews",
-      "summary": "But there&#x27;s a dark side to everything, nothing is good without the bad and the thing about lightning in a bottle is you can&#x27;t hold it for very long.<p>I can tell you the day Yahoo died before anyone knew it was dead.  If you know, you know.  I&#x27;d like to say MySpace was as cut and dry as Yahoo but let&#x27;s be honest, the minute they let you design your own profile and auto-play music on page load had that writing on the wall rapidly lol.<p>I&#x27;ve spent all of these years, decades now, building my own startups and companies as well as working for other startups and companies.  I&#x27;d like to say that I hit a homerun and retired a billionaire but I didn&#x27;t and I&#x27;m not.  I&#x27;m still building at 50 years old because I need a support group for compulsive founders disorder (CFD) and refuse to settle for &quot;lifestyle&quot; good enough companies and it forces me to just keep gambling on the next idea that won&#x27;t let me sleep until I make it happen.  I think it might be a legit problem someone should diagnose lol.<p>I have sat with partners trying to figure out what bills we could pay this month and what bills could wait to keep the lights on and get us through one more month, and I&#x27;ve sat at conference tables with fortune 500 company executive teams.<p>I&#x27;ve gone from the old timex sinclair (still sitting here above my desk by the way), to dos to lamp stacks (php before it was actually OOP and we tried to fake it with things like cake).  To the new flavor of the week of what&#x27;s hot for a Javascript framework.  Angular, React, Vue, etc.  Everybody wants their apps rewritten in the cool new framework right?  It works fine as is, just sayin.<p>Backstory is to just set it up to convey that I&#x27;ve been here a minute or two.<p>Now we get to where I said I left the AWS conference sad.<p>Every session at that conference was about AI.  Every booth in the expo regardless of if it was big blue or some startup, shouting AI.  That&#x27;s fine, it&#x27;s boring but it&#x27;s fine and honestly expected.<p>What made me sad was the conversations I had with other &quot;developers&quot; at the conference.  Maybe I show my age but when I talk to other devs I usually ask &quot;what stack are you working with&quot; and that&#x27;s never a point of confusion.  I&#x27;m a LAMP stack guy or I&#x27;m a Node.js guy and use xyz framework or I&#x27;m super old and running massive mainframes with COBOL (again, if you know you know lol).<p>Every single &quot;developer&quot; I talked to in Vegas and asked the question to, they looked like a deer in the headlights.  Most of them settled on Python as the stack they work with now.  What does that even mean?  Vibe coding with AI is one thing, working for actual companies as a paid dev saying Python is your main stack?  I&#x27;ve either gotten too old to where I don&#x27;t understand and Python has evolved or we have an entirely new generation of &quot;devs&quot; that know how to vibe code with AI with no understanding of what&#x27;s actually happening under the hood.<p>I&#x27;m not even saying this is all a bad thing, the most valuable thing AI has brought me (and I use a full fleet now with Claude, Codex, Grok and even a little bit of opencode go with deepseek if I have to) is they could start making sense of AWS&#x27;s FUCKING DOCS!!!!  Again, if you know YOU KNOW!  I still want to find the guy that writes docs for AWS in a dark alley lmao.<p>AI is cool, AI is way more capable than I thought it would be at this point even a year ago.  Until 2 years ago I didn&#x27;t even take it seriously if I&#x27;m being honest.  But here we are.<p>At what cost if we have no more actual developers out there solving hard problems with actual code and cutting their teeth learning how to just do something as simple as a foreach loop or navigate and search arrays?  We can&#x27;t have an entire industry of &quot;developers&quot; that say &quot;Claude, build me this&quot;.",
-      "title": "Anyone Remember How YC Started and Aaron Swartz? Part 2",
-      "url": "https://news.ycombinator.com/item?id=51031691"
+      "summary": "",
+      "title": "Why build another JavaScript framework when we have React, Vue, and Angular?",
+      "url": "https://rivunex.vercel.app/"
     },
     {
       "analysis": {
         "category": "javascript_framework",
-        "recommendation": "наблюдать",
+        "recommendation": "пропустить",
         "relevance_score": 0,
         "status": "ok",
-        "summary": "Show HN: Partingclouds a tool for getting your data out of Apple Shared Albums",
+        "summary": "Show HN: Monsieur No No, an arcade game with no image or audio files",
         "tags": [
-          "javascript",
-          "framework",
-          "web development"
+          "arcade",
+          "game"
         ],
-        "why_it_matters": "The article discusses a tool for getting data out of Apple's shared albums, which is a common issue."
+        "why_it_matters": "It's a simple yet fun arcade game that can be played on any device. It's a great example of a game"
       },
-      "id": "hackernews:51119965",
+      "id": "hackernews:51103735",
       "metadata": {
-        "author": "tabs_and_coffee",
+        "author": "marcomezzavilla",
         "comments": 0,
-        "hn_url": "https://news.ycombinator.com/item?id=51119965",
+        "hn_url": "https://news.ycombinator.com/item?id=51103735",
         "points": 1,
         "topics": [
-          "javascript_libraries",
-          "css_tools"
+          "javascript_libraries"
         ]
       },
-      "published_at": "2026-12-30T15:27:08Z",
+      "published_at": "2026-12-29T13:51:44Z",
       "raw": {
         "_highlightResult": {
           "author": {
             "matchLevel": "none",
             "matchedWords": [],
-            "value": "tabs_and_coffee"
+            "value": "marcomezzavilla"
           },
           "story_text": {
             "fullyHighlighted": false,
@@ -501,81 +865,73 @@
               "javascript",
               "library"
             ],
-            "value": "I wanted to share this in case anyone else would get use/value out of it. I put it together the other week after a scare with one of my wife's shared albums and concerns about how the albums would be handled going forward with the recent MacOS 27 updates. In MacOS 27 shared albums now support new features like full resolution uploads but at the cost of new albums counting against iCloud storage. Old albums are still exempt for now but I did not want to take a risk of that changing in the coming months.<p>The <em>library</em> itself is vanilla Python, HTML, CSS, and <em>Javascript</em>. It will download all media and create a db of your albums along with any likes, captions and comments. There's a built in viewer to locally host the <em>library</em>. It uses Apples own APIs exposed in icloud.com/photos. A few interesting finds about Apple's API when building this out:<p>- Every single call is a POST<p>- Albums live on numbered servers. Hit the wrong one and you get HTTP status 330, which isn't in any standard, with the right server's name in the reply (`X-Apple-MMe-Host`). Don't confuse it with Chrome's &quot;Error 330&quot;: that's an unrelated browser error that just happens to share the number.<p>- Dates count from 2001, Apple's own epoch, not 1970.<p>- Comments only carry a person ID. To get names you have to fetch the member list, which also hands back everyone's email and phone numbers. PartingClouds keeps the names and throws the rest away.<p>- ~1 minute tax on big albums: On a big album, every listing request costs about a minute no matter how many items you ask for. It works out to roughly 60 seconds up front, plus about 0.07 seconds per item regardless if you asked for 50 items or 500.<p>I hope someone gets use out of this, as far as I know there's not currently any official way to extract your albums along with all the comment and like info."
+            "value": "I've always wanted to make a little arcade game, and I finally scratched that itch.<p>The goal is pretty simple: dodge the various objects that appear on screen. There are 10 levels of increasing difficulty, 60 seconds each.<p>I came up with the game mechanics (I had a very specific idea of how I wanted it to play) and designed some of the original sprites, which were later refined with animations, outlines, etc. Claude (Opus 5.6) did the rest, including the code and the music.<p>A few details I found interesting:\n- Plain <em>JavaScript</em>, no <em>libraries</em>, a 320×180 canvas. About 160 KB of JS\n- No image, font or audio files. Even the lettering is drawn in code\n- Sprites are made of rectangles, ellipses, lines and polygons, rasterized at startup and cached in memory\n- Music and sound effects are synthesized using the Web Audio API\n- Levels are written like musical scores. Each character represents half a beat, and each letter specifies an obstacle and the exact moment it should reach the player. Uppercase means it comes from the right, lowercase from the left. A dot is a rest<p>This is my first attempt at making a game. Is it fun? Does the difficulty curve feel right?<p>I had a few friends try it and we had a good time (at least until level 8), so I figured I'd share it here.\nI'd love to hear what you think!"
           },
           "title": {
             "matchLevel": "none",
             "matchedWords": [],
-            "value": "Show HN: Partingclouds a tool for getting your data out of Apple Shared Albums"
+            "value": "Show HN: Monsieur No No, an arcade game with no image or audio files"
           },
           "url": {
             "matchLevel": "none",
             "matchedWords": [],
-            "value": "https://github.com/basecommit/partingclouds"
+            "value": "https://marcomezzavilla.itch.io/monsieur-no-no"
           }
         },
         "_tags": [
           "story",
-          "author_tabs_and_coffee",
-          "story_51119965",
+          "author_marcomezzavilla",
+          "story_51103735",
           "show_hn"
         ],
-        "author": "tabs_and_coffee",
-        "created_at": "2026-12-30T15:27:08Z",
-        "created_at_i": 1798644428,
+        "author": "marcomezzavilla",
+        "created_at": "2026-12-29T13:51:44Z",
+        "created_at_i": 1798552304,
         "num_comments": 0,
-        "objectID": "51119965",
+        "objectID": "51103735",
         "points": 1,
-        "story_id": 51119965,
-        "story_text": "I wanted to share this in case anyone else would get use&#x2F;value out of it. I put it together the other week after a scare with one of my wife&#x27;s shared albums and concerns about how the albums would be handled going forward with the recent MacOS 27 updates. In MacOS 27 shared albums now support new features like full resolution uploads but at the cost of new albums counting against iCloud storage. Old albums are still exempt for now but I did not want to take a risk of that changing in the coming months.<p>The library itself is vanilla Python, HTML, CSS, and Javascript. It will download all media and create a db of your albums along with any likes, captions and comments. There&#x27;s a built in viewer to locally host the library. It uses Apples own APIs exposed in icloud.com&#x2F;photos. A few interesting finds about Apple&#x27;s API when building this out:<p>- Every single call is a POST<p>- Albums live on numbered servers. Hit the wrong one and you get HTTP status 330, which isn&#x27;t in any standard, with the right server&#x27;s name in the reply (`X-Apple-MMe-Host`). Don&#x27;t confuse it with Chrome&#x27;s &quot;Error 330&quot;: that&#x27;s an unrelated browser error that just happens to share the number.<p>- Dates count from 2001, Apple&#x27;s own epoch, not 1970.<p>- Comments only carry a person ID. To get names you have to fetch the member list, which also hands back everyone&#x27;s email and phone numbers. PartingClouds keeps the names and throws the rest away.<p>- ~1 minute tax on big albums: On a big album, every listing request costs about a minute no matter how many items you ask for. It works out to roughly 60 seconds up front, plus about 0.07 seconds per item regardless if you asked for 50 items or 500.<p>I hope someone gets use out of this, as far as I know there&#x27;s not currently any official way to extract your albums along with all the comment and like info.",
-        "title": "Show HN: Partingclouds a tool for getting your data out of Apple Shared Albums",
-        "updated_at": "2026-12-30T15:34:48Z",
-        "url": "https://github.com/basecommit/partingclouds"
+        "story_id": 51103735,
+        "story_text": "I&#x27;ve always wanted to make a little arcade game, and I finally scratched that itch.<p>The goal is pretty simple: dodge the various objects that appear on screen. There are 10 levels of increasing difficulty, 60 seconds each.<p>I came up with the game mechanics (I had a very specific idea of how I wanted it to play) and designed some of the original sprites, which were later refined with animations, outlines, etc. Claude (Opus 5.6) did the rest, including the code and the music.<p>A few details I found interesting:\n- Plain JavaScript, no libraries, a 320×180 canvas. About 160 KB of JS\n- No image, font or audio files. Even the lettering is drawn in code\n- Sprites are made of rectangles, ellipses, lines and polygons, rasterized at startup and cached in memory\n- Music and sound effects are synthesized using the Web Audio API\n- Levels are written like musical scores. Each character represents half a beat, and each letter specifies an obstacle and the exact moment it should reach the player. Uppercase means it comes from the right, lowercase from the left. A dot is a rest<p>This is my first attempt at making a game. Is it fun? Does the difficulty curve feel right?<p>I had a few friends try it and we had a good time (at least until level 8), so I figured I&#x27;d share it here.\nI&#x27;d love to hear what you think!",
+        "title": "Show HN: Monsieur No No, an arcade game with no image or audio files",
+        "updated_at": "2026-12-29T13:56:02Z",
+        "url": "https://marcomezzavilla.itch.io/monsieur-no-no"
       },
       "source": "hackernews",
-      "summary": "I wanted to share this in case anyone else would get use&#x2F;value out of it. I put it together the other week after a scare with one of my wife&#x27;s shared albums and concerns about how the albums would be handled going forward with the recent MacOS 27 updates. In MacOS 27 shared albums now support new features like full resolution uploads but at the cost of new albums counting against iCloud storage. Old albums are still exempt for now but I did not want to take a risk of that changing in the coming months.<p>The library itself is vanilla Python, HTML, CSS, and Javascript. It will download all media and create a db of your albums along with any likes, captions and comments. There&#x27;s a built in viewer to locally host the library. It uses Apples own APIs exposed in icloud.com&#x2F;photos. A few interesting finds about Apple&#x27;s API when building this out:<p>- Every single call is a POST<p>- Albums live on numbered servers. Hit the wrong one and you get HTTP status 330, which isn&#x27;t in any standard, with the right server&#x27;s name in the reply (`X-Apple-MMe-Host`). Don&#x27;t confuse it with Chrome&#x27;s &quot;Error 330&quot;: that&#x27;s an unrelated browser error that just happens to share the number.<p>- Dates count from 2001, Apple&#x27;s own epoch, not 1970.<p>- Comments only carry a person ID. To get names you have to fetch the member list, which also hands back everyone&#x27;s email and phone numbers. PartingClouds keeps the names and throws the rest away.<p>- ~1 minute tax on big albums: On a big album, every listing request costs about a minute no matter how many items you ask for. It works out to roughly 60 seconds up front, plus about 0.07 seconds per item regardless if you asked for 50 items or 500.<p>I hope someone gets use out of this, as far as I know there&#x27;s not currently any official way to extract your albums along with all the comment and like info.",
-      "title": "Show HN: Partingclouds a tool for getting your data out of Apple Shared Albums",
-      "url": "https://github.com/basecommit/partingclouds"
+      "summary": "I&#x27;ve always wanted to make a little arcade game, and I finally scratched that itch.<p>The goal is pretty simple: dodge the various objects that appear on screen. There are 10 levels of increasing difficulty, 60 seconds each.<p>I came up with the game mechanics (I had a very specific idea of how I wanted it to play) and designed some of the original sprites, which were later refined with animations, outlines, etc. Claude (Opus 5.6) did the rest, including the code and the music.<p>A few details I found interesting:\n- Plain JavaScript, no libraries, a 320×180 canvas. About 160 KB of JS\n- No image, font or audio files. Even the lettering is drawn in code\n- Sprites are made of rectangles, ellipses, lines and polygons, rasterized at startup and cached in memory\n- Music and sound effects are synthesized using the Web Audio API\n- Levels are written like musical scores. Each character represents half a beat, and each letter specifies an obstacle and the exact moment it should reach the player. Uppercase means it comes from the right, lowercase from the left. A dot is a rest<p>This is my first attempt at making a game. Is it fun? Does the difficulty curve feel right?<p>I had a few friends try it and we had a good time (at least until level 8), so I figured I&#x27;d share it here.\nI&#x27;d love to hear what you think!",
+      "title": "Show HN: Monsieur No No, an arcade game with no image or audio files",
+      "url": "https://marcomezzavilla.itch.io/monsieur-no-no"
     },
     {
       "analysis": {
         "category": "javascript_framework",
-        "recommendation": "наблюдать",
+        "recommendation": "пропустить",
         "relevance_score": 0,
         "status": "ok",
-        "summary": "Show HN: OSS Private Small-Team Hub for Apps on Tailscale",
+        "summary": "Show HN: Convert Japanese invoice PDFs to CSV in the browser, no upload",
         "tags": [
-          "javascript",
-          "framework",
-          "web development"
+          "invoice",
+          "csv",
+          "pdf"
         ],
-        "why_it_matters": "The article discusses a private small-team hub for apps on Tailscale, which is a popular platform."
+        "why_it_matters": "It's a useful tool for data processing and can be used in a variety of applications. It's a great"
       },
-      "id": "hackernews:51153092",
+      "id": "hackernews:51147289",
       "metadata": {
-        "author": "fritzpaz",
+        "author": "temanashi",
         "comments": 0,
-        "hn_url": "https://news.ycombinator.com/item?id=51153092",
-        "points": 1,
+        "hn_url": "https://news.ycombinator.com/item?id=51147289",
+        "points": 2,
         "topics": [
           "css_tools"
         ]
       },
-      "published_at": "2027-01-01T22:31:26Z",
+      "published_at": "2027-01-01T14:36:26Z",
       "raw": {
         "_highlightResult": {
           "author": {
             "matchLevel": "none",
             "matchedWords": [],
-            "value": "fritzpaz"
-          },
-          "story_text": {
-            "fullyHighlighted": false,
-            "matchLevel": "partial",
-            "matchedWords": [
-              "tool"
-            ],
-            "value": "Small internal <em>tool</em>. Main problem it solves is small organization sharing of applications across devices without using the open internet and depending on AI providers for their black-box infra.<p>All feedback welcome"
+            "value": "temanashi"
           },
           "title": {
             "fullyHighlighted": false,
@@ -583,126 +939,130 @@
             "matchedWords": [
               "css"
             ],
-            "value": "Show HN: <em>OSS</em> Private Small-Team Hub for Apps on Tailscale"
+            "value": "Show HN: Convert Japanese invoice PDFs to <em>CSV</em> in the browser, no upload"
           },
           "url": {
-            "matchLevel": "none",
-            "matchedWords": [],
-            "value": "https://github.com/Data-Hippo/agent-app-hub"
+            "fullyHighlighted": false,
+            "matchLevel": "partial",
+            "matchedWords": [
+              "tool"
+            ],
+            "value": "https://temanashi.pages.dev/<em>tool</em>"
           }
         },
         "_tags": [
           "story",
-          "author_fritzpaz",
-          "story_51153092",
+          "author_temanashi",
+          "story_51147289",
           "show_hn"
         ],
-        "author": "fritzpaz",
-        "created_at": "2027-01-01T22:31:26Z",
-        "created_at_i": 1798842686,
+        "author": "temanashi",
+        "children": [
+          51147292
+        ],
+        "created_at": "2027-01-01T14:36:26Z",
+        "created_at_i": 1798814186,
         "num_comments": 0,
-        "objectID": "51153092",
-        "points": 1,
-        "story_id": 51153092,
-        "story_text": "Small internal tool. Main problem it solves is small organization sharing of applications across devices without using the open internet and depending on AI providers for their black-box infra.<p>All feedback welcome",
-        "title": "Show HN: OSS Private Small-Team Hub for Apps on Tailscale",
-        "updated_at": "2027-01-01T22:36:43Z",
-        "url": "https://github.com/Data-Hippo/agent-app-hub"
+        "objectID": "51147289",
+        "points": 2,
+        "story_id": 51147289,
+        "title": "Show HN: Convert Japanese invoice PDFs to CSV in the browser, no upload",
+        "updated_at": "2027-01-01T23:31:26Z",
+        "url": "https://temanashi.pages.dev/tool"
       },
       "source": "hackernews",
-      "summary": "Small internal tool. Main problem it solves is small organization sharing of applications across devices without using the open internet and depending on AI providers for their black-box infra.<p>All feedback welcome",
-      "title": "Show HN: OSS Private Small-Team Hub for Apps on Tailscale",
-      "url": "https://github.com/Data-Hippo/agent-app-hub"
+      "summary": "",
+      "title": "Show HN: Convert Japanese invoice PDFs to CSV in the browser, no upload",
+      "url": "https://temanashi.pages.dev/tool"
     },
     {
       "analysis": {
         "category": "javascript_framework",
-        "recommendation": "наблюдать",
+        "recommendation": "пропустить",
         "relevance_score": 0,
         "status": "ok",
-        "summary": "Show HN: Universal Code Maker, QR and barcode generators with labels and guides",
+        "summary": "Show HN: Surveil.watch – Magic: The Gathering Meta Viewer (Node.js, SQLite)",
         "tags": [
-          "javascript",
-          "framework",
-          "web development"
+          "meta",
+          "viewer",
+          "database"
         ],
-        "why_it_matters": "The article discusses a code generator tool that generates QR codes and barcodes, which can be used."
+        "why_it_matters": "It's a powerful tool for data analysis and visualization. It can be used in a variety of"
       },
-      "id": "hackernews:50906378",
+      "id": "hackernews:50867547",
       "metadata": {
-        "author": "chandramani1451",
+        "author": "Otman77",
         "comments": 0,
-        "hn_url": "https://news.ycombinator.com/item?id=50906378",
-        "points": 1,
+        "hn_url": "https://news.ycombinator.com/item?id=50867547",
+        "points": 2,
         "topics": [
-          "css_tools",
           "css_frameworks"
         ]
       },
-      "published_at": "2026-12-15T15:48:03Z",
+      "published_at": "2026-12-12T17:39:26Z",
       "raw": {
         "_highlightResult": {
           "author": {
             "matchLevel": "none",
             "matchedWords": [],
-            "value": "chandramani1451"
+            "value": "Otman77"
           },
           "story_text": {
             "fullyHighlighted": false,
             "matchLevel": "full",
             "matchedWords": [
               "css",
-              "tool"
+              "framework"
             ],
-            "value": "Hi, \nThis project offers a free set of QR and barcode generators.\nThe <em>tool</em> is completely free to use, as it's browser based application we are not uploading any of your codes or camera frames, it all stays locally in your browser.\nThis project is intended as a suite that offers generation to customization of codes and labels complete with guides.\nCurrently this project supports 10 barcode and 13 QR code types. \nUnder the hood, it's plain HTML, <em>CSS</em> and JS with no frameworks or backend. All of the generation of codes and scanning is done in your browser locally using unmodified open-source libraries.\nThings to know before use:\n    Every code is static only (we are not doing dynamic codes for now)\n    The <em>tool</em> can generate retail barcodes but you have to get the number from legitimate source (Check for your country specific requirements), we also offer guides on how to get those.\n    Always check the generated codes with a scanner before mass printing.\n    We use Google Analytics, AdSense, Cloudflare Web Analytics, normal server logs, and disclosed Amazon affiliate links on barcode pages.<p>I would appreciate some feedback on how our <em>tool</em> is helping you out, or if you need more features or some modifications. We are open to suggestions."
+            "value": "Hello, I'm Otman.<p>I've made a website about Magic: The Gathering and I wanted to share it to get feedback and such.<p>I've done it because I enjoy MTG and I do programming as a hobbyist. I tried to do a scraper that I published on NPM like two or three years ago (mtg-scraper2), and after abandoning it at some point, I thought of making a website directly.<p>My goal is to have a simple and direct website about the metagame of MTG, and adding more features over time. Also I wanted it to be fast.<p>My tech stack is: Node.js (26+), Zod, Fastify, EtaJS, SQLite (node:sqlite) and as few deps as possible outside of that (mostly fastify plugins).<p>I also use BunnyNet for CDN/DNS and main storage, Ionos for VPS because it is cheap (Tho I hesitate for moving on Hetzner or OVH) with Debian on it, Porkbun for the domain. I also have Google Cloud for &quot;Archive Cloud storage&quot; and I plan to use more stuff there (I want to learn to use data stuff more, and Vertex too).<p>The views are pure HTML/<em>CSS</em> because I don't need a JS <em>framework</em> nor <em>CSS</em> <em>framework</em>, I wrote most of the HTML but I let Gemini deal with the <em>CSS</em> mostly. (It is hard for me to &quot;see things&quot; and I tend to do the bare minimum)<p>For the website in itself I have tried to make the archetypes as correct as possible but I'm not into certain formats so it will be enhanced over time, there are probably a few bugs here and there but I'm happy with the overall result.<p>At the moment the data comes from Magic Online mostly, but I want to expand to IRL events.<p>I made a prototype the past summer about the website and decided to give it a real go late September and first published late October. Gemini helped a lot on which indexes in the DB and explaining concepts to me I was not even aware of (for the FTS-ish thing for the card search, as an example).<p>It is a lot of fun to experiment and do that thing really and I plan to make more stuff.<p>Happy to get feedback about the project if you're interested."
           },
           "title": {
             "matchLevel": "none",
             "matchedWords": [],
-            "value": "Show HN: Universal Code Maker, QR and barcode generators with labels and guides"
+            "value": "Show HN: Surveil.watch – Magic: The Gathering Meta Viewer (Node.js, SQLite)"
           },
           "url": {
             "matchLevel": "none",
             "matchedWords": [],
-            "value": "https://universalcodemaker.com/"
+            "value": "https://surveil.watch/"
           }
         },
         "_tags": [
           "story",
-          "author_chandramani1451",
-          "story_50906378",
+          "author_Otman77",
+          "story_50867547",
           "show_hn"
         ],
-        "author": "chandramani1451",
-        "created_at": "2026-12-15T15:48:03Z",
-        "created_at_i": 1797349683,
+        "author": "Otman77",
+        "created_at": "2026-12-12T17:39:26Z",
+        "created_at_i": 1797097166,
         "num_comments": 0,
-        "objectID": "50906378",
-        "points": 1,
-        "story_id": 50906378,
-        "story_text": "Hi, \nThis project offers a free set of QR and barcode generators.\nThe tool is completely free to use, as it&#x27;s browser based application we are not uploading any of your codes or camera frames, it all stays locally in your browser.\nThis project is intended as a suite that offers generation to customization of codes and labels complete with guides.\nCurrently this project supports 10 barcode and 13 QR code types. \nUnder the hood, it&#x27;s plain HTML, CSS and JS with no frameworks or backend. All of the generation of codes and scanning is done in your browser locally using unmodified open-source libraries.\nThings to know before use:\n    Every code is static only (we are not doing dynamic codes for now)\n    The tool can generate retail barcodes but you have to get the number from legitimate source (Check for your country specific requirements), we also offer guides on how to get those.\n    Always check the generated codes with a scanner before mass printing.\n    We use Google Analytics, AdSense, Cloudflare Web Analytics, normal server logs, and disclosed Amazon affiliate links on barcode pages.<p>I would appreciate some feedback on how our tool is helping you out, or if you need more features or some modifications. We are open to suggestions.",
-        "title": "Show HN: Universal Code Maker, QR and barcode generators with labels and guides",
-        "updated_at": "2026-12-15T15:54:38Z",
-        "url": "https://universalcodemaker.com/"
+        "objectID": "50867547",
+        "points": 2,
+        "story_id": 50867547,
+        "story_text": "Hello, I&#x27;m Otman.<p>I&#x27;ve made a website about Magic: The Gathering and I wanted to share it to get feedback and such.<p>I&#x27;ve done it because I enjoy MTG and I do programming as a hobbyist. I tried to do a scraper that I published on NPM like two or three years ago (mtg-scraper2), and after abandoning it at some point, I thought of making a website directly.<p>My goal is to have a simple and direct website about the metagame of MTG, and adding more features over time. Also I wanted it to be fast.<p>My tech stack is: Node.js (26+), Zod, Fastify, EtaJS, SQLite (node:sqlite) and as few deps as possible outside of that (mostly fastify plugins).<p>I also use BunnyNet for CDN&#x2F;DNS and main storage, Ionos for VPS because it is cheap (Tho I hesitate for moving on Hetzner or OVH) with Debian on it, Porkbun for the domain. I also have Google Cloud for &quot;Archive Cloud storage&quot; and I plan to use more stuff there (I want to learn to use data stuff more, and Vertex too).<p>The views are pure HTML&#x2F;CSS because I don&#x27;t need a JS framework nor CSS framework, I wrote most of the HTML but I let Gemini deal with the CSS mostly. (It is hard for me to &quot;see things&quot; and I tend to do the bare minimum)<p>For the website in itself I have tried to make the archetypes as correct as possible but I&#x27;m not into certain formats so it will be enhanced over time, there are probably a few bugs here and there but I&#x27;m happy with the overall result.<p>At the moment the data comes from Magic Online mostly, but I want to expand to IRL events.<p>I made a prototype the past summer about the website and decided to give it a real go late September and first published late October. Gemini helped a lot on which indexes in the DB and explaining concepts to me I was not even aware of (for the FTS-ish thing for the card search, as an example).<p>It is a lot of fun to experiment and do that thing really and I plan to make more stuff.<p>Happy to get feedback about the project if you&#x27;re interested.",
+        "title": "Show HN: Surveil.watch – Magic: The Gathering Meta Viewer (Node.js, SQLite)",
+        "updated_at": "2026-12-12T21:50:30Z",
+        "url": "https://surveil.watch/"
       },
       "source": "hackernews",
-      "summary": "Hi, \nThis project offers a free set of QR and barcode generators.\nThe tool is completely free to use, as it&#x27;s browser based application we are not uploading any of your codes or camera frames, it all stays locally in your browser.\nThis project is intended as a suite that offers generation to customization of codes and labels complete with guides.\nCurrently this project supports 10 barcode and 13 QR code types. \nUnder the hood, it&#x27;s plain HTML, CSS and JS with no frameworks or backend. All of the generation of codes and scanning is done in your browser locally using unmodified open-source libraries.\nThings to know before use:\n    Every code is static only (we are not doing dynamic codes for now)\n    The tool can generate retail barcodes but you have to get the number from legitimate source (Check for your country specific requirements), we also offer guides on how to get those.\n    Always check the generated codes with a scanner before mass printing.\n    We use Google Analytics, AdSense, Cloudflare Web Analytics, normal server logs, and disclosed Amazon affiliate links on barcode pages.<p>I would appreciate some feedback on how our tool is helping you out, or if you need more features or some modifications. We are open to suggestions.",
-      "title": "Show HN: Universal Code Maker, QR and barcode generators with labels and guides",
-      "url": "https://universalcodemaker.com/"
+      "summary": "Hello, I&#x27;m Otman.<p>I&#x27;ve made a website about Magic: The Gathering and I wanted to share it to get feedback and such.<p>I&#x27;ve done it because I enjoy MTG and I do programming as a hobbyist. I tried to do a scraper that I published on NPM like two or three years ago (mtg-scraper2), and after abandoning it at some point, I thought of making a website directly.<p>My goal is to have a simple and direct website about the metagame of MTG, and adding more features over time. Also I wanted it to be fast.<p>My tech stack is: Node.js (26+), Zod, Fastify, EtaJS, SQLite (node:sqlite) and as few deps as possible outside of that (mostly fastify plugins).<p>I also use BunnyNet for CDN&#x2F;DNS and main storage, Ionos for VPS because it is cheap (Tho I hesitate for moving on Hetzner or OVH) with Debian on it, Porkbun for the domain. I also have Google Cloud for &quot;Archive Cloud storage&quot; and I plan to use more stuff there (I want to learn to use data stuff more, and Vertex too).<p>The views are pure HTML&#x2F;CSS because I don&#x27;t need a JS framework nor CSS framework, I wrote most of the HTML but I let Gemini deal with the CSS mostly. (It is hard for me to &quot;see things&quot; and I tend to do the bare minimum)<p>For the website in itself I have tried to make the archetypes as correct as possible but I&#x27;m not into certain formats so it will be enhanced over time, there are probably a few bugs here and there but I&#x27;m happy with the overall result.<p>At the moment the data comes from Magic Online mostly, but I want to expand to IRL events.<p>I made a prototype the past summer about the website and decided to give it a real go late September and first published late October. Gemini helped a lot on which indexes in the DB and explaining concepts to me I was not even aware of (for the FTS-ish thing for the card search, as an example).<p>It is a lot of fun to experiment and do that thing really and I plan to make more stuff.<p>Happy to get feedback about the project if you&#x27;re interested.",
+      "title": "Show HN: Surveil.watch – Magic: The Gathering Meta Viewer (Node.js, SQLite)",
+      "url": "https://surveil.watch/"
     },
     {
       "analysis": {
         "category": "javascript_framework",
-        "recommendation": "наблюдать",
+        "recommendation": "пропустить",
         "relevance_score": 0,
         "status": "ok",
         "summary": "Show HN: Self-hosting Rust compiler from the Language Reference (badr)",
         "tags": [
-          "javascript",
-          "framework",
-          "web development"
+          "rust",
+          "compiler",
+          "language"
         ],
-        "why_it_matters": "The article discusses a Rust compiler that can be self-hosted, which is a common issue."
+        "why_it_matters": "It's a useful tool for developing Rust applications. It can be used in a variety of"
       },
       "id": "hackernews:51137639",
       "metadata": {
@@ -770,382 +1130,13 @@
         "recommendation": "пропустить",
         "relevance_score": 0,
         "status": "ok",
-        "summary": "Why build another JavaScript framework when we have React, Vue, and Angular?",
-        "tags": [
-          "react",
-          "vue",
-          "angular"
-        ],
-        "why_it_matters": "The article discusses the advantages of using React, Vue, and Angular over other JavaScript-based UI"
-      },
-      "id": "hackernews:50898411",
-      "metadata": {
-        "author": "akhi-ninja",
-        "comments": 0,
-        "hn_url": "https://news.ycombinator.com/item?id=50898411",
-        "points": 2,
-        "topics": [
-          "javascript_frameworks"
-        ]
-      },
-      "published_at": "2026-12-14T22:51:44Z",
-      "raw": {
-        "_highlightResult": {
-          "author": {
-            "matchLevel": "none",
-            "matchedWords": [],
-            "value": "akhi-ninja"
-          },
-          "title": {
-            "fullyHighlighted": false,
-            "matchLevel": "full",
-            "matchedWords": [
-              "javascript",
-              "framework"
-            ],
-            "value": "Why build another <em>JavaScript</em> <em>framework</em> when we have React, Vue, and Angular?"
-          },
-          "url": {
-            "matchLevel": "none",
-            "matchedWords": [],
-            "value": "https://rivunex.vercel.app/"
-          }
-        },
-        "_tags": [
-          "story",
-          "author_akhi-ninja",
-          "story_50898411"
-        ],
-        "author": "akhi-ninja",
-        "children": [
-          50898412
-        ],
-        "created_at": "2026-12-14T22:51:44Z",
-        "created_at_i": 1797288704,
-        "num_comments": 0,
-        "objectID": "50898411",
-        "points": 2,
-        "story_id": 50898411,
-        "title": "Why build another JavaScript framework when we have React, Vue, and Angular?",
-        "updated_at": "2026-12-15T04:29:37Z",
-        "url": "https://rivunex.vercel.app/"
-      },
-      "source": "hackernews",
-      "summary": "",
-      "title": "Why build another JavaScript framework when we have React, Vue, and Angular?",
-      "url": "https://rivunex.vercel.app/"
-    },
-    {
-      "analysis": {
-        "category": "javascript_library",
-        "recommendation": "пропустить",
-        "relevance_score": 0,
-        "status": "ok",
-        "summary": "Show HN: Monsieur No No, an arcade game with no image or audio files",
-        "tags": [
-          "arcade",
-          "game",
-          "no-image"
-        ],
-        "why_it_matters": "The article describes a new arcade game that uses no image or audio files, which is a significant"
-      },
-      "id": "hackernews:51103735",
-      "metadata": {
-        "author": "marcomezzavilla",
-        "comments": 0,
-        "hn_url": "https://news.ycombinator.com/item?id=51103735",
-        "points": 1,
-        "topics": [
-          "javascript_libraries"
-        ]
-      },
-      "published_at": "2026-12-29T13:51:44Z",
-      "raw": {
-        "_highlightResult": {
-          "author": {
-            "matchLevel": "none",
-            "matchedWords": [],
-            "value": "marcomezzavilla"
-          },
-          "story_text": {
-            "fullyHighlighted": false,
-            "matchLevel": "full",
-            "matchedWords": [
-              "javascript",
-              "library"
-            ],
-            "value": "I've always wanted to make a little arcade game, and I finally scratched that itch.<p>The goal is pretty simple: dodge the various objects that appear on screen. There are 10 levels of increasing difficulty, 60 seconds each.<p>I came up with the game mechanics (I had a very specific idea of how I wanted it to play) and designed some of the original sprites, which were later refined with animations, outlines, etc. Claude (Opus 5.6) did the rest, including the code and the music.<p>A few details I found interesting:\n- Plain <em>JavaScript</em>, no <em>libraries</em>, a 320×180 canvas. About 160 KB of JS\n- No image, font or audio files. Even the lettering is drawn in code\n- Sprites are made of rectangles, ellipses, lines and polygons, rasterized at startup and cached in memory\n- Music and sound effects are synthesized using the Web Audio API\n- Levels are written like musical scores. Each character represents half a beat, and each letter specifies an obstacle and the exact moment it should reach the player. Uppercase means it comes from the right, lowercase from the left. A dot is a rest<p>This is my first attempt at making a game. Is it fun? Does the difficulty curve feel right?<p>I had a few friends try it and we had a good time (at least until level 8), so I figured I'd share it here.\nI'd love to hear what you think!"
-          },
-          "title": {
-            "matchLevel": "none",
-            "matchedWords": [],
-            "value": "Show HN: Monsieur No No, an arcade game with no image or audio files"
-          },
-          "url": {
-            "matchLevel": "none",
-            "matchedWords": [],
-            "value": "https://marcomezzavilla.itch.io/monsieur-no-no"
-          }
-        },
-        "_tags": [
-          "story",
-          "author_marcomezzavilla",
-          "story_51103735",
-          "show_hn"
-        ],
-        "author": "marcomezzavilla",
-        "created_at": "2026-12-29T13:51:44Z",
-        "created_at_i": 1798552304,
-        "num_comments": 0,
-        "objectID": "51103735",
-        "points": 1,
-        "story_id": 51103735,
-        "story_text": "I&#x27;ve always wanted to make a little arcade game, and I finally scratched that itch.<p>The goal is pretty simple: dodge the various objects that appear on screen. There are 10 levels of increasing difficulty, 60 seconds each.<p>I came up with the game mechanics (I had a very specific idea of how I wanted it to play) and designed some of the original sprites, which were later refined with animations, outlines, etc. Claude (Opus 5.6) did the rest, including the code and the music.<p>A few details I found interesting:\n- Plain JavaScript, no libraries, a 320×180 canvas. About 160 KB of JS\n- No image, font or audio files. Even the lettering is drawn in code\n- Sprites are made of rectangles, ellipses, lines and polygons, rasterized at startup and cached in memory\n- Music and sound effects are synthesized using the Web Audio API\n- Levels are written like musical scores. Each character represents half a beat, and each letter specifies an obstacle and the exact moment it should reach the player. Uppercase means it comes from the right, lowercase from the left. A dot is a rest<p>This is my first attempt at making a game. Is it fun? Does the difficulty curve feel right?<p>I had a few friends try it and we had a good time (at least until level 8), so I figured I&#x27;d share it here.\nI&#x27;d love to hear what you think!",
-        "title": "Show HN: Monsieur No No, an arcade game with no image or audio files",
-        "updated_at": "2026-12-29T13:56:02Z",
-        "url": "https://marcomezzavilla.itch.io/monsieur-no-no"
-      },
-      "source": "hackernews",
-      "summary": "I&#x27;ve always wanted to make a little arcade game, and I finally scratched that itch.<p>The goal is pretty simple: dodge the various objects that appear on screen. There are 10 levels of increasing difficulty, 60 seconds each.<p>I came up with the game mechanics (I had a very specific idea of how I wanted it to play) and designed some of the original sprites, which were later refined with animations, outlines, etc. Claude (Opus 5.6) did the rest, including the code and the music.<p>A few details I found interesting:\n- Plain JavaScript, no libraries, a 320×180 canvas. About 160 KB of JS\n- No image, font or audio files. Even the lettering is drawn in code\n- Sprites are made of rectangles, ellipses, lines and polygons, rasterized at startup and cached in memory\n- Music and sound effects are synthesized using the Web Audio API\n- Levels are written like musical scores. Each character represents half a beat, and each letter specifies an obstacle and the exact moment it should reach the player. Uppercase means it comes from the right, lowercase from the left. A dot is a rest<p>This is my first attempt at making a game. Is it fun? Does the difficulty curve feel right?<p>I had a few friends try it and we had a good time (at least until level 8), so I figured I&#x27;d share it here.\nI&#x27;d love to hear what you think!",
-      "title": "Show HN: Monsieur No No, an arcade game with no image or audio files",
-      "url": "https://marcomezzavilla.itch.io/monsieur-no-no"
-    },
-    {
-      "analysis": {
-        "category": "css_tool",
-        "recommendation": "пропустить",
-        "relevance_score": 0,
-        "status": "ok",
-        "summary": "Show HN: Convert Japanese invoice PDFs to CSV in the browser, no upload",
-        "tags": [
-          "invoice",
-          "csv",
-          "pdf"
-        ],
-        "why_it_matters": "The article describes a new tool that converts Japanese invoice PDFs to CSV in the browser, without"
-      },
-      "id": "hackernews:51147289",
-      "metadata": {
-        "author": "temanashi",
-        "comments": 0,
-        "hn_url": "https://news.ycombinator.com/item?id=51147289",
-        "points": 2,
-        "topics": [
-          "css_tools"
-        ]
-      },
-      "published_at": "2027-01-01T14:36:26Z",
-      "raw": {
-        "_highlightResult": {
-          "author": {
-            "matchLevel": "none",
-            "matchedWords": [],
-            "value": "temanashi"
-          },
-          "title": {
-            "fullyHighlighted": false,
-            "matchLevel": "partial",
-            "matchedWords": [
-              "css"
-            ],
-            "value": "Show HN: Convert Japanese invoice PDFs to <em>CSV</em> in the browser, no upload"
-          },
-          "url": {
-            "fullyHighlighted": false,
-            "matchLevel": "partial",
-            "matchedWords": [
-              "tool"
-            ],
-            "value": "https://temanashi.pages.dev/<em>tool</em>"
-          }
-        },
-        "_tags": [
-          "story",
-          "author_temanashi",
-          "story_51147289",
-          "show_hn"
-        ],
-        "author": "temanashi",
-        "children": [
-          51147292
-        ],
-        "created_at": "2027-01-01T14:36:26Z",
-        "created_at_i": 1798814186,
-        "num_comments": 0,
-        "objectID": "51147289",
-        "points": 2,
-        "story_id": 51147289,
-        "title": "Show HN: Convert Japanese invoice PDFs to CSV in the browser, no upload",
-        "updated_at": "2027-01-01T23:31:26Z",
-        "url": "https://temanashi.pages.dev/tool"
-      },
-      "source": "hackernews",
-      "summary": "",
-      "title": "Show HN: Convert Japanese invoice PDFs to CSV in the browser, no upload",
-      "url": "https://temanashi.pages.dev/tool"
-    },
-    {
-      "analysis": {
-        "category": "web_technology",
-        "recommendation": "пропустить",
-        "relevance_score": 0,
-        "status": "ok",
-        "summary": "Show HN: Surveil.watch – Magic: The Gathering Meta Viewer (Node.js, SQLite)",
-        "tags": [
-          "meta",
-          "viewer",
-          "magic-the-gathering"
-        ],
-        "why_it_matters": "The article describes a new tool that allows users to view the Meta Viewer for Magic: The Gathering"
-      },
-      "id": "hackernews:50867547",
-      "metadata": {
-        "author": "Otman77",
-        "comments": 0,
-        "hn_url": "https://news.ycombinator.com/item?id=50867547",
-        "points": 2,
-        "topics": [
-          "css_frameworks"
-        ]
-      },
-      "published_at": "2026-12-12T17:39:26Z",
-      "raw": {
-        "_highlightResult": {
-          "author": {
-            "matchLevel": "none",
-            "matchedWords": [],
-            "value": "Otman77"
-          },
-          "story_text": {
-            "fullyHighlighted": false,
-            "matchLevel": "full",
-            "matchedWords": [
-              "css",
-              "framework"
-            ],
-            "value": "Hello, I'm Otman.<p>I've made a website about Magic: The Gathering and I wanted to share it to get feedback and such.<p>I've done it because I enjoy MTG and I do programming as a hobbyist. I tried to do a scraper that I published on NPM like two or three years ago (mtg-scraper2), and after abandoning it at some point, I thought of making a website directly.<p>My goal is to have a simple and direct website about the metagame of MTG, and adding more features over time. Also I wanted it to be fast.<p>My tech stack is: Node.js (26+), Zod, Fastify, EtaJS, SQLite (node:sqlite) and as few deps as possible outside of that (mostly fastify plugins).<p>I also use BunnyNet for CDN/DNS and main storage, Ionos for VPS because it is cheap (Tho I hesitate for moving on Hetzner or OVH) with Debian on it, Porkbun for the domain. I also have Google Cloud for &quot;Archive Cloud storage&quot; and I plan to use more stuff there (I want to learn to use data stuff more, and Vertex too).<p>The views are pure HTML/<em>CSS</em> because I don't need a JS <em>framework</em> nor <em>CSS</em> <em>framework</em>, I wrote most of the HTML but I let Gemini deal with the <em>CSS</em> mostly. (It is hard for me to &quot;see things&quot; and I tend to do the bare minimum)<p>For the website in itself I have tried to make the archetypes as correct as possible but I'm not into certain formats so it will be enhanced over time, there are probably a few bugs here and there but I'm happy with the overall result.<p>At the moment the data comes from Magic Online mostly, but I want to expand to IRL events.<p>I made a prototype the past summer about the website and decided to give it a real go late September and first published late October. Gemini helped a lot on which indexes in the DB and explaining concepts to me I was not even aware of (for the FTS-ish thing for the card search, as an example).<p>It is a lot of fun to experiment and do that thing really and I plan to make more stuff.<p>Happy to get feedback about the project if you're interested."
-          },
-          "title": {
-            "matchLevel": "none",
-            "matchedWords": [],
-            "value": "Show HN: Surveil.watch – Magic: The Gathering Meta Viewer (Node.js, SQLite)"
-          },
-          "url": {
-            "matchLevel": "none",
-            "matchedWords": [],
-            "value": "https://surveil.watch/"
-          }
-        },
-        "_tags": [
-          "story",
-          "author_Otman77",
-          "story_50867547",
-          "show_hn"
-        ],
-        "author": "Otman77",
-        "created_at": "2026-12-12T17:39:26Z",
-        "created_at_i": 1797097166,
-        "num_comments": 0,
-        "objectID": "50867547",
-        "points": 2,
-        "story_id": 50867547,
-        "story_text": "Hello, I&#x27;m Otman.<p>I&#x27;ve made a website about Magic: The Gathering and I wanted to share it to get feedback and such.<p>I&#x27;ve done it because I enjoy MTG and I do programming as a hobbyist. I tried to do a scraper that I published on NPM like two or three years ago (mtg-scraper2), and after abandoning it at some point, I thought of making a website directly.<p>My goal is to have a simple and direct website about the metagame of MTG, and adding more features over time. Also I wanted it to be fast.<p>My tech stack is: Node.js (26+), Zod, Fastify, EtaJS, SQLite (node:sqlite) and as few deps as possible outside of that (mostly fastify plugins).<p>I also use BunnyNet for CDN&#x2F;DNS and main storage, Ionos for VPS because it is cheap (Tho I hesitate for moving on Hetzner or OVH) with Debian on it, Porkbun for the domain. I also have Google Cloud for &quot;Archive Cloud storage&quot; and I plan to use more stuff there (I want to learn to use data stuff more, and Vertex too).<p>The views are pure HTML&#x2F;CSS because I don&#x27;t need a JS framework nor CSS framework, I wrote most of the HTML but I let Gemini deal with the CSS mostly. (It is hard for me to &quot;see things&quot; and I tend to do the bare minimum)<p>For the website in itself I have tried to make the archetypes as correct as possible but I&#x27;m not into certain formats so it will be enhanced over time, there are probably a few bugs here and there but I&#x27;m happy with the overall result.<p>At the moment the data comes from Magic Online mostly, but I want to expand to IRL events.<p>I made a prototype the past summer about the website and decided to give it a real go late September and first published late October. Gemini helped a lot on which indexes in the DB and explaining concepts to me I was not even aware of (for the FTS-ish thing for the card search, as an example).<p>It is a lot of fun to experiment and do that thing really and I plan to make more stuff.<p>Happy to get feedback about the project if you&#x27;re interested.",
-        "title": "Show HN: Surveil.watch – Magic: The Gathering Meta Viewer (Node.js, SQLite)",
-        "updated_at": "2026-12-12T21:50:30Z",
-        "url": "https://surveil.watch/"
-      },
-      "source": "hackernews",
-      "summary": "Hello, I&#x27;m Otman.<p>I&#x27;ve made a website about Magic: The Gathering and I wanted to share it to get feedback and such.<p>I&#x27;ve done it because I enjoy MTG and I do programming as a hobbyist. I tried to do a scraper that I published on NPM like two or three years ago (mtg-scraper2), and after abandoning it at some point, I thought of making a website directly.<p>My goal is to have a simple and direct website about the metagame of MTG, and adding more features over time. Also I wanted it to be fast.<p>My tech stack is: Node.js (26+), Zod, Fastify, EtaJS, SQLite (node:sqlite) and as few deps as possible outside of that (mostly fastify plugins).<p>I also use BunnyNet for CDN&#x2F;DNS and main storage, Ionos for VPS because it is cheap (Tho I hesitate for moving on Hetzner or OVH) with Debian on it, Porkbun for the domain. I also have Google Cloud for &quot;Archive Cloud storage&quot; and I plan to use more stuff there (I want to learn to use data stuff more, and Vertex too).<p>The views are pure HTML&#x2F;CSS because I don&#x27;t need a JS framework nor CSS framework, I wrote most of the HTML but I let Gemini deal with the CSS mostly. (It is hard for me to &quot;see things&quot; and I tend to do the bare minimum)<p>For the website in itself I have tried to make the archetypes as correct as possible but I&#x27;m not into certain formats so it will be enhanced over time, there are probably a few bugs here and there but I&#x27;m happy with the overall result.<p>At the moment the data comes from Magic Online mostly, but I want to expand to IRL events.<p>I made a prototype the past summer about the website and decided to give it a real go late September and first published late October. Gemini helped a lot on which indexes in the DB and explaining concepts to me I was not even aware of (for the FTS-ish thing for the card search, as an example).<p>It is a lot of fun to experiment and do that thing really and I plan to make more stuff.<p>Happy to get feedback about the project if you&#x27;re interested.",
-      "title": "Show HN: Surveil.watch – Magic: The Gathering Meta Viewer (Node.js, SQLite)",
-      "url": "https://surveil.watch/"
-    },
-    {
-      "analysis": {
-        "category": "web_technology",
-        "recommendation": "пропустить",
-        "relevance_score": 0,
-        "status": "ok",
-        "summary": "Helios ADE, all your coding agents in single chat, across machines",
-        "tags": [
-          "coding",
-          "agents",
-          "chat"
-        ],
-        "why_it_matters": "The article describes a new tool that allows users to chat with their coding agents across machines"
-      },
-      "id": "hackernews:51135972",
-      "metadata": {
-        "author": "vidit-vidit",
-        "comments": 0,
-        "hn_url": "https://news.ycombinator.com/item?id=51135972",
-        "points": 5,
-        "topics": [
-          "web_technologies"
-        ]
-      },
-      "published_at": "2026-12-31T17:36:35Z",
-      "raw": {
-        "_highlightResult": {
-          "author": {
-            "matchLevel": "none",
-            "matchedWords": [],
-            "value": "vidit-vidit"
-          },
-          "story_text": {
-            "fullyHighlighted": false,
-            "matchLevel": "full",
-            "matchedWords": [
-              "frontend"
-            ],
-            "value": "Hi HN, I'm Vidit and I've been building Helios for the past few weeks because I work with a lot of coding agents. I like using different agents for different tasks, but switching applications, transferring context and managing development across machines got annoying. This was also an issue I faced at work with the amount of different servers and subscriptions I work with in parallel, while having my own set of same.<p>So I went down the ADE rabbit hole and tried the known ones: herdr, orca, t3code but I didn't find myself liking those, they were either too complex, or just had a long learning curve, so ended building one myself with a simple goal: making a light weight and native-feeling ADE.<p>How is it any different from other ADEs?<p>1. Native session continuity, its bidirectional so you can continue a codex chat in helios, then if ever needed, go back after continuing it in helios, so no context is lost.<p>2. One true chat for all agents, unlike most ADEs that 'tab' / isolate the agents by putting them in terminals (i dont like TUI agents), a Helios chat is truly multi-agent/participant.<p>3. Native /commands support, I could be wrong here but the tools ive tried did not expose the agent's native /commands, and its something that i really like. Sure there are ADEs that have terminal based multi-agent implementations but kills the first point of it being truly multi-participant.<p>Some of my favorite features:<p>1. Agent handoffs: start with Claude Code, continue with Codex and have another agent review the implementation, have tried making everything feel agent-native, and the whole process is as simple as just switching the agent. It all stays in one thread.<p>2. Devices &amp; remote execution: delegation can also work across devices, you can have backend work running on a different system, while working on <em>frontend</em> locally. Also supports moving conversations and changes without committing between your system and connected Linux machines, by just selecting and switching your working machine.<p>3. Multiple accounts: use your existing agent accounts or add more, Helios detects installed agents and works on Agent Context Protocol, with Codex also supporting app server. You can also install new agents available via ACP catalog on any device of choice. Agents and runtime can be updated from Helios all at once in your other devices.<p>4. Scratchpads: I like working with excalidraw when working or having development discussions with my team, Helios allows drawing diagrams, connecting them, adding notes (in a dedicated notes mode) and referencing the scratchpad directly in conversations.<p>5. Stateful threads: chat sidebar can be seen in 2 views: Projects view, the one all agents have and we are used to, or the Activity view (a blend of Cursor/T3's approach to this) with states: Working, Completed, Review and Needs Attention.<p>6. Visual Responses: similar to ChatGPT's intelligent UI, Helios provides visual and interactive responses, HTML outputs (good for before-after comparisons when working on <em>frontend</em>), LaTeX/KaTeX, Mermaid, keeping the usually verbose and long agent responses simpler and easier to understand.<p>7. Native commands: /commands from your coding agents are available here, something I like having from Codex and Antigravity that I missed in other ADEs.<p>It works with Codex, Claude Code, Cursor, Antigravity and other ACP agents and is built with TypeScript and Tauri, it’s MIT licensed, and it’s an early preview, so some things will break. Builds are on the releases page.<p>Github: <a href=\"https://github.com/viditvidit/helios-ade\" rel=\"nofollow\">https://github.com/viditvidit/helios-ade</a>\nWebsite (has the documentation): <a href=\"https://heliosade.vercel.app/\" rel=\"nofollow\">https://heliosade.vercel.app/</a><p>Some tools might cover parts mentioned, but again I feel like the abstractions they bring along (in most tools) just overcomplicates it/tries reinventing the wheel all over again."
-          },
-          "title": {
-            "matchLevel": "none",
-            "matchedWords": [],
-            "value": "Show HN: Helios ADE, all your coding agents in single chat, across machines"
-          },
-          "url": {
-            "matchLevel": "none",
-            "matchedWords": [],
-            "value": "https://github.com/viditvidit/helios-ade"
-          }
-        },
-        "_tags": [
-          "story",
-          "author_vidit-vidit",
-          "story_51135972",
-          "show_hn"
-        ],
-        "author": "vidit-vidit",
-        "created_at": "2026-12-31T17:36:35Z",
-        "created_at_i": 1798738595,
-        "num_comments": 0,
-        "objectID": "51135972",
-        "points": 5,
-        "story_id": 51135972,
-        "story_text": "Hi HN, I&#x27;m Vidit and I&#x27;ve been building Helios for the past few weeks because I work with a lot of coding agents. I like using different agents for different tasks, but switching applications, transferring context and managing development across machines got annoying. This was also an issue I faced at work with the amount of different servers and subscriptions I work with in parallel, while having my own set of same.<p>So I went down the ADE rabbit hole and tried the known ones: herdr, orca, t3code but I didn&#x27;t find myself liking those, they were either too complex, or just had a long learning curve, so ended building one myself with a simple goal: making a light weight and native-feeling ADE.<p>How is it any different from other ADEs?<p>1. Native session continuity, its bidirectional so you can continue a codex chat in helios, then if ever needed, go back after continuing it in helios, so no context is lost.<p>2. One true chat for all agents, unlike most ADEs that &#x27;tab&#x27; &#x2F; isolate the agents by putting them in terminals (i dont like TUI agents), a Helios chat is truly multi-agent&#x2F;participant.<p>3. Native &#x2F;commands support, I could be wrong here but the tools ive tried did not expose the agent&#x27;s native &#x2F;commands, and its something that i really like. Sure there are ADEs that have terminal based multi-agent implementations but kills the first point of it being truly multi-participant.<p>Some of my favorite features:<p>1. Agent handoffs: start with Claude Code, continue with Codex and have another agent review the implementation, have tried making everything feel agent-native, and the whole process is as simple as just switching the agent. It all stays in one thread.<p>2. Devices &amp; remote execution: delegation can also work across devices, you can have backend work running on a different system, while working on frontend locally. Also supports moving conversations and changes without committing between your system and connected Linux machines, by just selecting and switching your working machine.<p>3. Multiple accounts: use your existing agent accounts or add more, Helios detects installed agents and works on Agent Context Protocol, with Codex also supporting app server. You can also install new agents available via ACP catalog on any device of choice. Agents and runtime can be updated from Helios all at once in your other devices.<p>4. Scratchpads: I like working with excalidraw when working or having development discussions with my team, Helios allows drawing diagrams, connecting them, adding notes (in a dedicated notes mode) and referencing the scratchpad directly in conversations.<p>5. Stateful threads: chat sidebar can be seen in 2 views: Projects view, the one all agents have and we are used to, or the Activity view (a blend of Cursor&#x2F;T3&#x27;s approach to this) with states: Working, Completed, Review and Needs Attention.<p>6. Visual Responses: similar to ChatGPT&#x27;s intelligent UI, Helios provides visual and interactive responses, HTML outputs (good for before-after comparisons when working on frontend), LaTeX&#x2F;KaTeX, Mermaid, keeping the usually verbose and long agent responses simpler and easier to understand.<p>7. Native commands: &#x2F;commands from your coding agents are available here, something I like having from Codex and Antigravity that I missed in other ADEs.<p>It works with Codex, Claude Code, Cursor, Antigravity and other ACP agents and is built with TypeScript and Tauri, it’s MIT licensed, and it’s an early preview, so some things will break. Builds are on the releases page.<p>Github: <a href=\"https:&#x2F;&#x2F;github.com&#x2F;viditvidit&#x2F;helios-ade\" rel=\"nofollow\">https:&#x2F;&#x2F;github.com&#x2F;viditvidit&#x2F;helios-ade</a>\nWebsite (has the documentation): <a href=\"https:&#x2F;&#x2F;heliosade.vercel.app&#x2F;\" rel=\"nofollow\">https:&#x2F;&#x2F;heliosade.vercel.app&#x2F;</a><p>Some tools might cover parts mentioned, but again I feel like the abstractions they bring along (in most tools) just overcomplicates it&#x2F;tries reinventing the wheel all over again.",
-        "title": "Show HN: Helios ADE, all your coding agents in single chat, across machines",
-        "updated_at": "2027-01-01T15:29:39Z",
-        "url": "https://github.com/viditvidit/helios-ade"
-      },
-      "source": "hackernews",
-      "summary": "Hi HN, I&#x27;m Vidit and I&#x27;ve been building Helios for the past few weeks because I work with a lot of coding agents. I like using different agents for different tasks, but switching applications, transferring context and managing development across machines got annoying. This was also an issue I faced at work with the amount of different servers and subscriptions I work with in parallel, while having my own set of same.<p>So I went down the ADE rabbit hole and tried the known ones: herdr, orca, t3code but I didn&#x27;t find myself liking those, they were either too complex, or just had a long learning curve, so ended building one myself with a simple goal: making a light weight and native-feeling ADE.<p>How is it any different from other ADEs?<p>1. Native session continuity, its bidirectional so you can continue a codex chat in helios, then if ever needed, go back after continuing it in helios, so no context is lost.<p>2. One true chat for all agents, unlike most ADEs that &#x27;tab&#x27; &#x2F; isolate the agents by putting them in terminals (i dont like TUI agents), a Helios chat is truly multi-agent&#x2F;participant.<p>3. Native &#x2F;commands support, I could be wrong here but the tools ive tried did not expose the agent&#x27;s native &#x2F;commands, and its something that i really like. Sure there are ADEs that have terminal based multi-agent implementations but kills the first point of it being truly multi-participant.<p>Some of my favorite features:<p>1. Agent handoffs: start with Claude Code, continue with Codex and have another agent review the implementation, have tried making everything feel agent-native, and the whole process is as simple as just switching the agent. It all stays in one thread.<p>2. Devices &amp; remote execution: delegation can also work across devices, you can have backend work running on a different system, while working on frontend locally. Also supports moving conversations and changes without committing between your system and connected Linux machines, by just selecting and switching your working machine.<p>3. Multiple accounts: use your existing agent accounts or add more, Helios detects installed agents and works on Agent Context Protocol, with Codex also supporting app server. You can also install new agents available via ACP catalog on any device of choice. Agents and runtime can be updated from Helios all at once in your other devices.<p>4. Scratchpads: I like working with excalidraw when working or having development discussions with my team, Helios allows drawing diagrams, connecting them, adding notes (in a dedicated notes mode) and referencing the scratchpad directly in conversations.<p>5. Stateful threads: chat sidebar can be seen in 2 views: Projects view, the one all agents have and we are used to, or the Activity view (a blend of Cursor&#x2F;T3&#x27;s approach to this) with states: Working, Completed, Review and Needs Attention.<p>6. Visual Responses: similar to ChatGPT&#x27;s intelligent UI, Helios provides visual and interactive responses, HTML outputs (good for before-after comparisons when working on frontend), LaTeX&#x2F;KaTeX, Mermaid, keeping the usually verbose and long agent responses simpler and easier to understand.<p>7. Native commands: &#x2F;commands from your coding agents are available here, something I like having from Codex and Antigravity that I missed in other ADEs.<p>It works with Codex, Claude Code, Cursor, Antigravity and other ACP agents and is built with TypeScript and Tauri, it’s MIT licensed, and it’s an early preview, so some things will break. Builds are on the releases page.<p>Github: <a href=\"https:&#x2F;&#x2F;github.com&#x2F;viditvidit&#x2F;helios-ade\" rel=\"nofollow\">https:&#x2F;&#x2F;github.com&#x2F;viditvidit&#x2F;helios-ade</a>\nWebsite (has the documentation): <a href=\"https:&#x2F;&#x2F;heliosade.vercel.app&#x2F;\" rel=\"nofollow\">https:&#x2F;&#x2F;heliosade.vercel.app&#x2F;</a><p>Some tools might cover parts mentioned, but again I feel like the abstractions they bring along (in most tools) just overcomplicates it&#x2F;tries reinventing the wheel all over again.",
-      "title": "Show HN: Helios ADE, all your coding agents in single chat, across machines",
-      "url": "https://github.com/viditvidit/helios-ade"
-    },
-    {
-      "analysis": {
-        "category": "javascript_framework",
-        "recommendation": "пропустить",
-        "relevance_score": 0,
-        "status": "ok",
         "summary": "Show HN: Graphvein – Trace calls to handlers and tables across repos, no LLM",
         "tags": [
           "graphvein",
-          "tracing",
-          "repos"
+          "llm",
+          "javascript"
         ],
-        "why_it_matters": "This is a JavaScript library that allows you to trace calls to handlers and tables across your repos"
+        "why_it_matters": "JavaScript-фреймворки и библиотеки, CSS-инструменты и фреймворки, новые веб-технологии"
       },
       "id": "hackernews:50656925",
       "metadata": {
@@ -1215,24 +1206,24 @@
     },
     {
       "analysis": {
-        "category": "javascript_library",
+        "category": "javascript_framework",
         "recommendation": "пропустить",
         "relevance_score": 0,
         "status": "ok",
         "summary": "Show HN: ES3D – Making 3D files up to 700 times smaller",
         "tags": [
           "es3d",
-          "compression",
-          "3d files"
+          "3d",
+          "javascript"
         ],
-        "why_it_matters": "This is a JavaScript library that compresses 3D files"
+        "why_it_matters": "JavaScript-фреймворки и библиотеки, CSS-инструменты и фреймворки, новые веб-технологии"
       },
       "id": "hackernews:51061491",
       "metadata": {
         "author": "bitilia",
         "comments": 1,
         "hn_url": "https://news.ycombinator.com/item?id=51061491",
-        "points": 13,
+        "points": 14,
         "topics": [
           "javascript_libraries"
         ]
@@ -1268,12 +1259,13 @@
         ],
         "author": "bitilia",
         "children": [
-          51159320,
           51067840,
+          51159320,
+          51160539,
           51146932,
           51145584,
-          51132806,
           51117827,
+          51132806,
           51118533,
           51131433,
           51087349,
@@ -1288,11 +1280,11 @@
         "created_at_i": 1798295782,
         "num_comments": 1,
         "objectID": "51061491",
-        "points": 13,
+        "points": 14,
         "story_id": 51061491,
         "story_text": "ES3D compresses 3D files by sending them as a description of shapes rather than tessellated triangles. Procedural scenes come out 30–696 times smaller than the smallest glTF variant, Draco included, when working on models that can be built from shapes and repetition. It is a JavaScript library on npm.<p>Open-source under Apache-2.0 at <a href=\"https:&#x2F;&#x2F;github.com&#x2F;bitilia&#x2F;es3d\" rel=\"nofollow\">https:&#x2F;&#x2F;github.com&#x2F;bitilia&#x2F;es3d</a> with documentation at <a href=\"https:&#x2F;&#x2F;es3d.org&#x2F;\" rel=\"nofollow\">https:&#x2F;&#x2F;es3d.org&#x2F;</a><p>Feedback wanted: What scenes can I add to the demos? What integrations do I need to work on to make this easier to integrate for you personally? How could I test the usability of the format for modelling done by LLMs?",
         "title": "Show HN: ES3D – Making 3D files up to 700 times smaller",
-        "updated_at": "2027-01-02T12:22:27Z"
+        "updated_at": "2027-01-02T19:26:43Z"
       },
       "source": "hackernews",
       "summary": "ES3D compresses 3D files by sending them as a description of shapes rather than tessellated triangles. Procedural scenes come out 30–696 times smaller than the smallest glTF variant, Draco included, when working on models that can be built from shapes and repetition. It is a JavaScript library on npm.<p>Open-source under Apache-2.0 at <a href=\"https:&#x2F;&#x2F;github.com&#x2F;bitilia&#x2F;es3d\" rel=\"nofollow\">https:&#x2F;&#x2F;github.com&#x2F;bitilia&#x2F;es3d</a> with documentation at <a href=\"https:&#x2F;&#x2F;es3d.org&#x2F;\" rel=\"nofollow\">https:&#x2F;&#x2F;es3d.org&#x2F;</a><p>Feedback wanted: What scenes can I add to the demos? What integrations do I need to work on to make this easier to integrate for you personally? How could I test the usability of the format for modelling done by LLMs?",
@@ -1307,11 +1299,11 @@
         "status": "ok",
         "summary": "Show HN: A language server for PSS, the chip-verification stimulus language",
         "tags": [
+          "language_server",
           "pss",
-          "language server",
-          "pss"
+          "javascript"
         ],
-        "why_it_matters": "This is a JavaScript library that allows you to write code for PSS"
+        "why_it_matters": "JavaScript-фреймворки и библиотеки, CSS-инструменты и фреймворки, новые веб-технологии"
       },
       "id": "hackernews:51144026",
       "metadata": {
@@ -1390,9 +1382,9 @@
         "tags": [
           "kerf",
           "css",
-          "framework"
+          "javascript"
         ],
-        "why_it_matters": "This is a JavaScript library that allows you to write CSS"
+        "why_it_matters": "JavaScript-фреймворки и библиотеки, CSS-инструменты и фреймворки, новые веб-технологии"
       },
       "id": "hackernews:50795839",
       "metadata": {
@@ -1459,31 +1451,31 @@
         "recommendation": "пропустить",
         "relevance_score": 0,
         "status": "ok",
-        "summary": "Show HN: XBill 2.1 game ported to WebAssembly",
+        "summary": "Show HN: Helios ADE, all your coding agents in single chat, across machines",
         "tags": [
-          "xbill",
-          "webassembly",
+          "heliosade",
+          "agents",
           "javascript"
         ],
-        "why_it_matters": "This is a JavaScript library that allows you to write code for XBill"
+        "why_it_matters": "JavaScript-фреймворки и библиотеки, CSS-инструменты и фреймворки, новые веб-технологии"
       },
-      "id": "hackernews:51133719",
+      "id": "hackernews:51135972",
       "metadata": {
-        "author": "syx",
-        "comments": 2,
-        "hn_url": "https://news.ycombinator.com/item?id=51133719",
-        "points": 2,
+        "author": "vidit-vidit",
+        "comments": 0,
+        "hn_url": "https://news.ycombinator.com/item?id=51135972",
+        "points": 5,
         "topics": [
           "web_technologies"
         ]
       },
-      "published_at": "2026-12-31T15:04:24Z",
+      "published_at": "2026-12-31T17:36:35Z",
       "raw": {
         "_highlightResult": {
           "author": {
             "matchLevel": "none",
             "matchedWords": [],
-            "value": "syx"
+            "value": "vidit-vidit"
           },
           "story_text": {
             "fullyHighlighted": false,
@@ -1491,47 +1483,47 @@
             "matchedWords": [
               "frontend"
             ],
-            "value": "XBill is a Unix game from 1994 that shipped with many Linux distros in the early 2000s. You're a sysadmin stopping little Bills from installing &quot;Wingdows&quot; on your computers.<p>This is a WebAssembly port of version 2.1. The game logic is almost untouched: I just added a web <em>front end</em> (web.c and page.js) alongside the existing GTK, Motif and Athena ones. The port was done using Opus 5.6.<p>Play: <a href=\"http://simone.computer/xbill\" rel=\"nofollow\">http://simone.computer/xbill</a>\nSource: <a href=\"https://github.com/syxanash/xbill-wasm\" rel=\"nofollow\">https://github.com/syxanash/xbill-wasm</a>"
+            "value": "Hi HN, I'm Vidit and I've been building Helios for the past few weeks because I work with a lot of coding agents. I like using different agents for different tasks, but switching applications, transferring context and managing development across machines got annoying. This was also an issue I faced at work with the amount of different servers and subscriptions I work with in parallel, while having my own set of same.<p>So I went down the ADE rabbit hole and tried the known ones: herdr, orca, t3code but I didn't find myself liking those, they were either too complex, or just had a long learning curve, so ended building one myself with a simple goal: making a light weight and native-feeling ADE.<p>How is it any different from other ADEs?<p>1. Native session continuity, its bidirectional so you can continue a codex chat in helios, then if ever needed, go back after continuing it in helios, so no context is lost.<p>2. One true chat for all agents, unlike most ADEs that 'tab' / isolate the agents by putting them in terminals (i dont like TUI agents), a Helios chat is truly multi-agent/participant.<p>3. Native /commands support, I could be wrong here but the tools ive tried did not expose the agent's native /commands, and its something that i really like. Sure there are ADEs that have terminal based multi-agent implementations but kills the first point of it being truly multi-participant.<p>Some of my favorite features:<p>1. Agent handoffs: start with Claude Code, continue with Codex and have another agent review the implementation, have tried making everything feel agent-native, and the whole process is as simple as just switching the agent. It all stays in one thread.<p>2. Devices &amp; remote execution: delegation can also work across devices, you can have backend work running on a different system, while working on <em>frontend</em> locally. Also supports moving conversations and changes without committing between your system and connected Linux machines, by just selecting and switching your working machine.<p>3. Multiple accounts: use your existing agent accounts or add more, Helios detects installed agents and works on Agent Context Protocol, with Codex also supporting app server. You can also install new agents available via ACP catalog on any device of choice. Agents and runtime can be updated from Helios all at once in your other devices.<p>4. Scratchpads: I like working with excalidraw when working or having development discussions with my team, Helios allows drawing diagrams, connecting them, adding notes (in a dedicated notes mode) and referencing the scratchpad directly in conversations.<p>5. Stateful threads: chat sidebar can be seen in 2 views: Projects view, the one all agents have and we are used to, or the Activity view (a blend of Cursor/T3's approach to this) with states: Working, Completed, Review and Needs Attention.<p>6. Visual Responses: similar to ChatGPT's intelligent UI, Helios provides visual and interactive responses, HTML outputs (good for before-after comparisons when working on <em>frontend</em>), LaTeX/KaTeX, Mermaid, keeping the usually verbose and long agent responses simpler and easier to understand.<p>7. Native commands: /commands from your coding agents are available here, something I like having from Codex and Antigravity that I missed in other ADEs.<p>It works with Codex, Claude Code, Cursor, Antigravity and other ACP agents and is built with TypeScript and Tauri, it’s MIT licensed, and it’s an early preview, so some things will break. Builds are on the releases page.<p>Github: <a href=\"https://github.com/viditvidit/helios-ade\" rel=\"nofollow\">https://github.com/viditvidit/helios-ade</a>\nWebsite (has the documentation): <a href=\"https://heliosade.vercel.app/\" rel=\"nofollow\">https://heliosade.vercel.app/</a><p>Some tools might cover parts mentioned, but again I feel like the abstractions they bring along (in most tools) just overcomplicates it/tries reinventing the wheel all over again."
           },
           "title": {
             "matchLevel": "none",
             "matchedWords": [],
-            "value": "Show HN: XBill 2.1 game ported to WebAssembly"
+            "value": "Show HN: Helios ADE, all your coding agents in single chat, across machines"
           },
           "url": {
             "matchLevel": "none",
             "matchedWords": [],
-            "value": "https://simone.computer/xbill/"
+            "value": "https://github.com/viditvidit/helios-ade"
           }
         },
         "_tags": [
           "story",
-          "author_syx",
-          "story_51133719",
+          "author_vidit-vidit",
+          "story_51135972",
           "show_hn"
         ],
-        "author": "syx",
+        "author": "vidit-vidit",
         "children": [
-          51138191
+          51159787
         ],
-        "created_at": "2026-12-31T15:04:24Z",
-        "created_at_i": 1798729464,
-        "num_comments": 2,
-        "objectID": "51133719",
-        "points": 2,
-        "story_id": 51133719,
-        "story_text": "XBill is a Unix game from 1994 that shipped with many Linux distros in the early 2000s. You&#x27;re a sysadmin stopping little Bills from installing &quot;Wingdows&quot; on your computers.<p>This is a WebAssembly port of version 2.1. The game logic is almost untouched: I just added a web front end (web.c and page.js) alongside the existing GTK, Motif and Athena ones. The port was done using Opus 5.6.<p>Play: <a href=\"http:&#x2F;&#x2F;simone.computer&#x2F;xbill\" rel=\"nofollow\">http:&#x2F;&#x2F;simone.computer&#x2F;xbill</a>\nSource: <a href=\"https:&#x2F;&#x2F;github.com&#x2F;syxanash&#x2F;xbill-wasm\" rel=\"nofollow\">https:&#x2F;&#x2F;github.com&#x2F;syxanash&#x2F;xbill-wasm</a>",
-        "title": "Show HN: XBill 2.1 game ported to WebAssembly",
-        "updated_at": "2027-01-01T17:12:55Z",
-        "url": "https://simone.computer/xbill/"
+        "created_at": "2026-12-31T17:36:35Z",
+        "created_at_i": 1798738595,
+        "num_comments": 0,
+        "objectID": "51135972",
+        "points": 5,
+        "story_id": 51135972,
+        "story_text": "Hi HN, I&#x27;m Vidit and I&#x27;ve been building Helios for the past few weeks because I work with a lot of coding agents. I like using different agents for different tasks, but switching applications, transferring context and managing development across machines got annoying. This was also an issue I faced at work with the amount of different servers and subscriptions I work with in parallel, while having my own set of same.<p>So I went down the ADE rabbit hole and tried the known ones: herdr, orca, t3code but I didn&#x27;t find myself liking those, they were either too complex, or just had a long learning curve, so ended building one myself with a simple goal: making a light weight and native-feeling ADE.<p>How is it any different from other ADEs?<p>1. Native session continuity, its bidirectional so you can continue a codex chat in helios, then if ever needed, go back after continuing it in helios, so no context is lost.<p>2. One true chat for all agents, unlike most ADEs that &#x27;tab&#x27; &#x2F; isolate the agents by putting them in terminals (i dont like TUI agents), a Helios chat is truly multi-agent&#x2F;participant.<p>3. Native &#x2F;commands support, I could be wrong here but the tools ive tried did not expose the agent&#x27;s native &#x2F;commands, and its something that i really like. Sure there are ADEs that have terminal based multi-agent implementations but kills the first point of it being truly multi-participant.<p>Some of my favorite features:<p>1. Agent handoffs: start with Claude Code, continue with Codex and have another agent review the implementation, have tried making everything feel agent-native, and the whole process is as simple as just switching the agent. It all stays in one thread.<p>2. Devices &amp; remote execution: delegation can also work across devices, you can have backend work running on a different system, while working on frontend locally. Also supports moving conversations and changes without committing between your system and connected Linux machines, by just selecting and switching your working machine.<p>3. Multiple accounts: use your existing agent accounts or add more, Helios detects installed agents and works on Agent Context Protocol, with Codex also supporting app server. You can also install new agents available via ACP catalog on any device of choice. Agents and runtime can be updated from Helios all at once in your other devices.<p>4. Scratchpads: I like working with excalidraw when working or having development discussions with my team, Helios allows drawing diagrams, connecting them, adding notes (in a dedicated notes mode) and referencing the scratchpad directly in conversations.<p>5. Stateful threads: chat sidebar can be seen in 2 views: Projects view, the one all agents have and we are used to, or the Activity view (a blend of Cursor&#x2F;T3&#x27;s approach to this) with states: Working, Completed, Review and Needs Attention.<p>6. Visual Responses: similar to ChatGPT&#x27;s intelligent UI, Helios provides visual and interactive responses, HTML outputs (good for before-after comparisons when working on frontend), LaTeX&#x2F;KaTeX, Mermaid, keeping the usually verbose and long agent responses simpler and easier to understand.<p>7. Native commands: &#x2F;commands from your coding agents are available here, something I like having from Codex and Antigravity that I missed in other ADEs.<p>It works with Codex, Claude Code, Cursor, Antigravity and other ACP agents and is built with TypeScript and Tauri, it’s MIT licensed, and it’s an early preview, so some things will break. Builds are on the releases page.<p>Github: <a href=\"https:&#x2F;&#x2F;github.com&#x2F;viditvidit&#x2F;helios-ade\" rel=\"nofollow\">https:&#x2F;&#x2F;github.com&#x2F;viditvidit&#x2F;helios-ade</a>\nWebsite (has the documentation): <a href=\"https:&#x2F;&#x2F;heliosade.vercel.app&#x2F;\" rel=\"nofollow\">https:&#x2F;&#x2F;heliosade.vercel.app&#x2F;</a><p>Some tools might cover parts mentioned, but again I feel like the abstractions they bring along (in most tools) just overcomplicates it&#x2F;tries reinventing the wheel all over again.",
+        "title": "Show HN: Helios ADE, all your coding agents in single chat, across machines",
+        "updated_at": "2027-01-02T13:23:12Z",
+        "url": "https://github.com/viditvidit/helios-ade"
       },
       "source": "hackernews",
-      "summary": "XBill is a Unix game from 1994 that shipped with many Linux distros in the early 2000s. You&#x27;re a sysadmin stopping little Bills from installing &quot;Wingdows&quot; on your computers.<p>This is a WebAssembly port of version 2.1. The game logic is almost untouched: I just added a web front end (web.c and page.js) alongside the existing GTK, Motif and Athena ones. The port was done using Opus 5.6.<p>Play: <a href=\"http:&#x2F;&#x2F;simone.computer&#x2F;xbill\" rel=\"nofollow\">http:&#x2F;&#x2F;simone.computer&#x2F;xbill</a>\nSource: <a href=\"https:&#x2F;&#x2F;github.com&#x2F;syxanash&#x2F;xbill-wasm\" rel=\"nofollow\">https:&#x2F;&#x2F;github.com&#x2F;syxanash&#x2F;xbill-wasm</a>",
-      "title": "Show HN: XBill 2.1 game ported to WebAssembly",
-      "url": "https://simone.computer/xbill/"
+      "summary": "Hi HN, I&#x27;m Vidit and I&#x27;ve been building Helios for the past few weeks because I work with a lot of coding agents. I like using different agents for different tasks, but switching applications, transferring context and managing development across machines got annoying. This was also an issue I faced at work with the amount of different servers and subscriptions I work with in parallel, while having my own set of same.<p>So I went down the ADE rabbit hole and tried the known ones: herdr, orca, t3code but I didn&#x27;t find myself liking those, they were either too complex, or just had a long learning curve, so ended building one myself with a simple goal: making a light weight and native-feeling ADE.<p>How is it any different from other ADEs?<p>1. Native session continuity, its bidirectional so you can continue a codex chat in helios, then if ever needed, go back after continuing it in helios, so no context is lost.<p>2. One true chat for all agents, unlike most ADEs that &#x27;tab&#x27; &#x2F; isolate the agents by putting them in terminals (i dont like TUI agents), a Helios chat is truly multi-agent&#x2F;participant.<p>3. Native &#x2F;commands support, I could be wrong here but the tools ive tried did not expose the agent&#x27;s native &#x2F;commands, and its something that i really like. Sure there are ADEs that have terminal based multi-agent implementations but kills the first point of it being truly multi-participant.<p>Some of my favorite features:<p>1. Agent handoffs: start with Claude Code, continue with Codex and have another agent review the implementation, have tried making everything feel agent-native, and the whole process is as simple as just switching the agent. It all stays in one thread.<p>2. Devices &amp; remote execution: delegation can also work across devices, you can have backend work running on a different system, while working on frontend locally. Also supports moving conversations and changes without committing between your system and connected Linux machines, by just selecting and switching your working machine.<p>3. Multiple accounts: use your existing agent accounts or add more, Helios detects installed agents and works on Agent Context Protocol, with Codex also supporting app server. You can also install new agents available via ACP catalog on any device of choice. Agents and runtime can be updated from Helios all at once in your other devices.<p>4. Scratchpads: I like working with excalidraw when working or having development discussions with my team, Helios allows drawing diagrams, connecting them, adding notes (in a dedicated notes mode) and referencing the scratchpad directly in conversations.<p>5. Stateful threads: chat sidebar can be seen in 2 views: Projects view, the one all agents have and we are used to, or the Activity view (a blend of Cursor&#x2F;T3&#x27;s approach to this) with states: Working, Completed, Review and Needs Attention.<p>6. Visual Responses: similar to ChatGPT&#x27;s intelligent UI, Helios provides visual and interactive responses, HTML outputs (good for before-after comparisons when working on frontend), LaTeX&#x2F;KaTeX, Mermaid, keeping the usually verbose and long agent responses simpler and easier to understand.<p>7. Native commands: &#x2F;commands from your coding agents are available here, something I like having from Codex and Antigravity that I missed in other ADEs.<p>It works with Codex, Claude Code, Cursor, Antigravity and other ACP agents and is built with TypeScript and Tauri, it’s MIT licensed, and it’s an early preview, so some things will break. Builds are on the releases page.<p>Github: <a href=\"https:&#x2F;&#x2F;github.com&#x2F;viditvidit&#x2F;helios-ade\" rel=\"nofollow\">https:&#x2F;&#x2F;github.com&#x2F;viditvidit&#x2F;helios-ade</a>\nWebsite (has the documentation): <a href=\"https:&#x2F;&#x2F;heliosade.vercel.app&#x2F;\" rel=\"nofollow\">https:&#x2F;&#x2F;heliosade.vercel.app&#x2F;</a><p>Some tools might cover parts mentioned, but again I feel like the abstractions they bring along (in most tools) just overcomplicates it&#x2F;tries reinventing the wheel all over again.",
+      "title": "Show HN: Helios ADE, all your coding agents in single chat, across machines",
+      "url": "https://github.com/viditvidit/helios-ade"
     }
   ],
-  "generated_at": "2027-01-02T12:58:18.078889+00:00",
+  "generated_at": "2027-01-02T19:51:19.086065+00:00",
   "schema_version": 1,
   "sources": {
     "css_frameworks": {
